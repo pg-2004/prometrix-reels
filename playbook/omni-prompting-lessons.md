@@ -56,3 +56,10 @@ Found 2026-12-08 on [konkan-emetro-restaurant-reel](../clients/Konkan/_notes/kon
 - **Omni can cross-dissolve to a new camera angle in the middle of a 4 s clip** (a catering hand-over, about 2.2–2.7 s). Cut the dissolve frames out and join the two angles with a hard cut, which reads as an ordinary edit.
 - **Background that a moving subject uncovers can get invented print.** A printed rice sack with a pseudo-label appeared once the vehicle drove off. End the shot before it shows.
 - **Gemini called three clips "silent" that had quiet ambience** (about −35 dB mean). Measure the sound with volumedetect before believing it.
+
+Found 2026-12-11 on [edu-reel1-admission-guidance](../clients/Edu-consultancy/_notes/edu-reel1-admission-guidance.md) (a 29 s AI presenter talking to camera):
+- **For one presenter longer than 10 s, use Clip 1 + Extend, not separate clips.** Clip 1 (10 s) + Extend 1 (+10 s) + Extend 2 (+9 s) kept the face, the voice and the room identical, and the transcript was word for word. Separate clips risk a different voice in each one (see the TCT Blinky lesson above).
+- **Approve Clip 1 before extending.** Every Extend continues from it, so redoing Clip 1 means redoing every Extend.
+- **An Extend can run out of time mid-sentence.** Extend 1 stopped before "process". Start the next Extend's script with the missing word; the join was seamless.
+- **The last Extend clip holds the whole take** (29.03 s here). Put only that one on the timeline.
+- **Prompted "cuts" inside a take came out as smooth camera eases**, and a push-in re-centred a presenter framed left of centre. Lay out the editor graphics on the actual clip, not the plan.

@@ -16,6 +16,13 @@ Edu Consultancy was onboarded on 2026-12-11. The folder is `C:\Users\Admin\Deskt
 - Estimate about ₹250, cap ₹350. The sample is shot A for about ₹75.
 - Open: the number, across India vs a city, which courses, confirming "100% free", OK for an AI presenter, and the brand name.
 
+**Status (2026-12-11, later):** Reel 1 is made: 31.5 s, about ₹200. The opening sample, the full v1 and the full v2 with the colour Prometrix P are exported. See [edu-reel1-admission-guidance](edu-reel1-admission-guidance.md).
+- In this repo: `clients/Edu-consultancy/Week - 6-13 dec/Reel - Admission Guidance/`. In the owner's archive the folder is `Reel 1 - Admission Guidance`.
+- Still open:
+  - the client confirmations above;
+  - the AI-disclosure line on screen;
+  - a music bed.
+
 **Tools:**
 - Instagram fetching through the web-fetch agent and mirrors was denied by the classifier. The public profile works in Claude in Chrome (close the login popup).
 

@@ -1,0 +1,46 @@
+{
+ "project_id": "cd04fe7c-81eb-4b8f-8dd5-c21f502e7409",
+ "project_name": "Edu Consultancy - Can you afford a wrong admission? (9:16)",
+ "clips": {
+  "clip1": "f518997c-f906-4705-9cd8-b5b2d1b7bb33",
+  "extend1": "b2302edc (full id not recorded; superseded by extend2)",
+  "extend2_take": "67fdde30-11ee-42b2-9e04-a3ba2e4c7b3c"
+ },
+ "take_len": 29.03,
+ "card_at": 28.53,
+ "assets": {
+  "end_card": "16e64f51-c901-4ff6-8f26-a2f2b03425f3",
+  "logo_box": "0d667b9a-ce6a-440d-8695-876d47e7cd25",
+  "headline": "c551610f-045b-4789-bf7c-8f863b58d9d3",
+  "pill1": "f611689f-6da7-4883-aa9d-bb9a525845e3",
+  "pill2": "dc187f94-91c1-4db9-ad1b-a8eea6ebe5f8",
+  "pill3": "a159d852-199a-477d-bc97-eb8726b2e54e",
+  "pill4": "9cb47d8c-6946-47d9-bd3f-0e25f41d6f36",
+  "dont_worry": "cfba7a6d-dce8-43ff-8606-9790e851b949",
+  "sub_guidance": "7a79b9ea-93b7-462d-8315-87844b1f105b",
+  "chk1": "479a6857-3589-4e7a-b11c-485386a590eb",
+  "chk2": "38590c9c-eae1-45ad-a864-2403aabad6a3",
+  "chk3": "c7aaf7e5-b178-4333-b817-11f57b106908",
+  "chk4": "c01a7233-fa72-46b0-adac-06c327f1e968",
+  "chk5": "f60df435-7be8-4edc-a2b6-e63712523550",
+  "course1": "7aa95580-4dfc-48dd-831b-5ce2b34771a8",
+  "course2": "52782355-75ae-46de-91c3-37e51034fce3",
+  "course3": "f79d65c1-2cb8-4b3b-8592-439dcd3d6c9c",
+  "course4": "559f57b3-184d-49de-bf1b-ffdb5eff2208",
+  "ugpg": "9e82ef5e-82e6-45f6-a812-b6d21047c9eb",
+  "free": "b6812f7e-47db-46e3-8783-a57c1ed8eecb",
+  "cta": "b6e1577e-10ca-47ce-b87b-654b4a4af98c",
+  "prometrix_wm": "c83aadfe-bea0-4185-b8c2-48a52efff0cf",
+  "prometrix_wm_card": "d2d7572b-d2c3-4f4f-a647-d2135f8f3fdc"
+ },
+ "audio": {
+  "pop": "3ef99d11-23f2-4ebe-8fec-1b78bd1fd0e2",
+  "whoosh": "be24735b-fc26-4983-9c46-6a5a0b25ed53",
+  "chime": "ec80a98b-0ad1-41d9-bda2-e1160617f830"
+ },
+ "exports": {
+  "opening_10s_v1": "EDU_Reel1_opening_10s_v1.mp4",
+  "full_v1": "EDU_Reel1_full_31s_v1.mp4 (946 frames, 31.53 s)",
+  "full_v2_watermark": "EDU_Reel1_full_31s_v2_watermark.mp4 (946 frames, colour P)"
+ }
+}
