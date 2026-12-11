@@ -18,7 +18,10 @@ This repo is the team's shared memory for making client videos: reels, ads and e
 1. `git pull`.
 2. Read [playbook/video-director-method.md](playbook/video-director-method.md), the method, and [playbook/reel-craft-user-style.md](playbook/reel-craft-user-style.md), the owner's on-screen style.
 3. Read the client's notes: `clients/<Client>/_notes/INDEX.md` and every note it lists. If the client folder has a `READ ME*.md`, read that too. For example, [clients/Dr. Pradhan/READ ME - making a Dr Pradhan reel.md](clients/Dr.%20Pradhan/READ%20ME%20-%20making%20a%20Dr%20Pradhan%20reel.md).
-4. Skim [playbook/INDEX.md](playbook/INDEX.md). Open the notes that fit the job:
+4. **Choose how to make it**, without waiting to be told:
+   - software or an app → an **HTML stage on real product screens** (no AI footage). Follow [playbook/html-stage-videos.md](playbook/html-stage-videos.md).
+   - a service or real-world business → Omni footage from controlled first frames.
+5. Skim [playbook/INDEX.md](playbook/INDEX.md). Open the notes that fit the job:
    - Omni prompting;
    - voices (ElevenLabs v3 tags, clarity, Hinglish);
    - the export frame rule;

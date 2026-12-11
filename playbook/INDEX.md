@@ -1,5 +1,6 @@
 # Playbook notes
 
+- [html-stage-videos](html-stage-videos.md) — explainers/how-tos from real product screens (Kreo, VIDYA, Jaladhaara): when to choose it, pipeline, setup, examples
 - [voices](voices.md) — every client's voice with its ElevenLabs ID, model and style tag; spare voices already auditioned
 - [video-director-method](video-director-method.md) — The user's canonical video-making playbook (pasted 2026-11-30): brief → approach → story → on-screen style → voice → AI footage → real screens → sound → honesty → workflow. Follow it on every reel/ad/explainer.
 - [reel-craft-user-style](reel-craft-user-style.md) — How the user wants reels to look (learned 2026-11-28 from their edits to Pradhan, LexAI and Konkan): minimal text, big serif at the bottom, yellow subtitles, no boxes, subject clear, big logo
