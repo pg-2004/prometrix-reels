@@ -1,0 +1,9 @@
+# Kreo: notes from past reels
+
+Read these before starting a new reel for Kreo. Newest learnings are at the bottom of each note.
+
+- [kreo-sticky-notes-reel](kreo-sticky-notes-reel.md) — Kreo Health 'The Sticky Notes' reel made 2026-11-26 in CAST; project id, brand kit, the exact-text-notes + Frames-peel method
+- [kreodental-explainer-video](kreodental-explainer-video.md) — KreoDental 16:9 explainer made the VIDYA way (HTML stage + real screens, NO AI footage) after the user rejected the Omni hook; project 6f5cbcf0; real frontend run locally with demo fixtures
+- [kreophysio-explainer-video](kreophysio-explainer-video.md) — KreoPhysio 16:9 explainer v1 (86 s, ₹7.24) delivered 2026-12-10, project 42f6e5e7; public /kreophysio build run locally; Movement AI left out (no posture photo)
+- [kreopms-explainer-video](kreopms-explainer-video.md) — KreoPMS 16:9 explainer (started 2026-12-10), same method as KreoDental v4; app = the public kreohealth.com/pms build run locally (no repo access); plan awaiting go
+- [kreodental-hook-reel](kreodental-hook-reel.md) — KreoDental (Kreo Health) series plan + hook reel 1 'Gloves on.' made 2026-12-10 (project 6c6b1854, 19.3 s, ₹68.28); product facts from Kreo's own film; dashboard not seen

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Achievers Studio reel: packages + end card stage</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@700&family=Inter:wght@400;500;600;700;800&display=block" rel="stylesheet">
+<style>
+  /* colours and card styles are the website draft's own (source/website_draft.html), scaled x2 for a 1080x1920 frame */
+  :root{ --blue:#0C3FA6; --blue-dark:#062B73; --yellow:#FFC928; --cream:#FFFBEF; --ink:#0B1B3A; }
+  html,body{ margin:0; width:1080px; height:1920px; overflow:hidden; background:transparent; }
+  body{ font-family:'Inter',sans-serif; -webkit-font-smoothing:antialiased; }
+  .shot{ position:absolute; inset:0; display:none; }
+
+  /* ---------- packages ---------- */
+  #pk .bg{ position:absolute; inset:-60px; background:url(plate.png) center 40%/cover; filter:blur(26px) saturate(1.1); }
+  #pk .tint{ position:absolute; inset:0; background:linear-gradient(180deg, rgba(6,43,115,.90) 0%, rgba(12,63,166,.78) 45%, rgba(6,43,115,.94) 100%); }
+  .card{ position:absolute; left:540px; top:900px; width:800px; transform-origin:50% 50%; will-change:transform; }
+  .tab{ position:relative; z-index:3; margin:0 32px -52px; padding:38px 28px 70px; text-align:center; font-family:'Anton',sans-serif; font-size:56px;
+        letter-spacing:3px; clip-path:polygon(0 0,100% 0,100% 78%,92% 100%,8% 100%,0 78%); }
+  .tab-silver{ background:linear-gradient(135deg,#d8dde3,#9aa4b2); color:var(--blue-dark); }
+  .tab-gold{ background:linear-gradient(135deg,#FFE48C,var(--yellow)); color:var(--blue-dark); }
+  .tab-platinum{ background:#fff; color:var(--blue); border:4px solid var(--blue); border-bottom:none; }
+  .body{ position:relative; border-radius:40px; overflow:hidden; background:#fff; box-shadow:0 30px 70px rgba(0,0,0,.38); }
+  .card.gold .body{ background:var(--cream); box-shadow:0 0 0 9px rgba(255,201,40,.55), 0 34px 80px rgba(0,0,0,.42); }
+  .card.platinum .body{ border:4px solid var(--blue); }
+  .badge{ position:absolute; top:-30px; right:30px; z-index:5; background:var(--yellow); color:var(--blue-dark); font-weight:800; font-size:27px;
+          letter-spacing:2px; padding:15px 30px; border-radius:999px; box-shadow:0 8px 24px rgba(0,0,0,.25); }
+  .price{ position:relative; background:var(--blue-dark); color:#fff; text-align:center; padding:74px 40px 40px; }
+  .amt{ font-family:'Anton',sans-serif; font-size:150px; line-height:1; display:inline-block; }
+  .amt sup{ font-size:66px; vertical-align:top; margin-right:6px; position:relative; top:14px; }
+  .per{ font-size:36px; font-weight:600; color:var(--yellow); margin-left:10px; }
+  .uline{ position:absolute; left:50%; bottom:26px; height:8px; border-radius:4px; background:var(--yellow); transform:translateX(-50%); width:0; }
+  .feats{ padding:30px 46px 40px; }
+  .row{ position:relative; display:flex; align-items:center; gap:22px; padding:18px 12px; font-weight:500; font-size:36px; color:var(--ink);
+        border-bottom:2px dashed rgba(11,27,58,.12); }
+  .row:last-child{ border-bottom:none; }
+  .row .hl{ position:absolute; left:0; top:6px; bottom:6px; width:0; border-radius:14px; background:linear-gradient(90deg, rgba(255,201,40,.85), rgba(255,201,40,.35)); z-index:0; }
+  .row > *:not(.hl){ position:relative; z-index:1; }
+  .check{ width:50px; height:50px; border-radius:50%; background:var(--blue); color:#fff; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .check svg{ width:27px; height:27px; }
+  .ficon{ width:40px; height:40px; color:var(--blue); flex-shrink:0; }
+  .row b{ font-weight:700; }
+
+  /* ---------- end card ---------- */
+  #end .cols{ position:absolute; inset:0; }
+  .col{ position:absolute; top:0; height:1920px; overflow:hidden; }
+  .col .y, .col .b{ position:absolute; left:0; right:0; bottom:0; height:0; }
+  .col .y{ background:var(--yellow); }
+  .col .b{ background:radial-gradient(circle at 50% 36%, #1a56d6 0%, #0C3FA6 40%, #062B73 100%); background-size:1080px 1920px; }
+  #end .content{ position:absolute; inset:0; }
+  #logo{ position:absolute; left:540px; top:560px; width:940px; transform:translate(-50%,-50%); }
+  #eq{ position:absolute; left:540px; top:742px; transform:translateX(-50%); display:flex; gap:12px; align-items:center; height:80px; }
+  #eq i{ display:block; width:12px; border-radius:6px; background:var(--yellow); }
+  #tag{ position:absolute; left:0; right:0; top:820px; text-align:center; font-family:'Caveat',cursive; font-weight:700; font-size:112px; color:var(--yellow);
+        text-shadow:0 4px 18px rgba(0,0,0,.25); }
+  #what{ position:absolute; left:0; right:0; top:985px; text-align:center; color:#fff; }
+  #what .a{ font-weight:800; font-size:48px; letter-spacing:.5px; }
+  #what .b{ margin-top:12px; font-weight:500; font-size:38px; color:rgba(255,255,255,.86); display:flex; justify-content:center; align-items:center; gap:12px; }
+  #what .b svg{ width:36px; height:36px; color:var(--yellow); }
+  #btn{ position:absolute; left:540px; top:1220px; transform:translate(-50%,-50%); display:flex; align-items:center; gap:22px; padding:30px 64px; border-radius:999px;
+        background:var(--yellow); color:var(--blue-dark); font-family:'Anton',sans-serif; font-size:60px; letter-spacing:2px; box-shadow:0 16px 40px rgba(0,0,0,.35); white-space:nowrap; }
+  #btn svg{ width:58px; height:58px; }
+  #wa{ position:absolute; left:0; right:0; top:1330px; text-align:center; color:#fff; font-weight:700; font-size:46px; display:flex; justify-content:center; align-items:center; gap:16px; }
+  #wa .dot{ width:56px; height:56px; border-radius:50%; background:#25D366; display:flex; align-items:center; justify-content:center; }
+  #wa .dot svg{ width:34px; height:34px; }
+  #cri{ position:absolute; left:0; right:0; top:1430px; text-align:center; color:rgba(255,255,255,.72); font-weight:700; font-size:28px; letter-spacing:11px; }
+</style>
+</head>
+<body>
+<div id="pk" class="shot">
+  <div class="bg"></div><div class="tint"></div>
+  <div id="cards"></div>
+</div>
+<div id="end" class="shot">
+  <div class="cols" id="cols"></div>
+  <div class="content">
+    <img id="logo" src="logo.png" alt="">
+    <div id="eq"></div>
+    <div id="tag">Your Story. Our Studio.</div>
+    <div id="what"><div class="a">Podcast Studio on Rent</div>
+      <div class="b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s7-6.1 7-12a7 7 0 0 0-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><span id="place"></span></div></div>
+    <div id="btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="3" y="4.5" width="18" height="16.5" rx="2.5"/><line x1="3" y1="9.5" x2="21" y2="9.5"/><line x1="8" y1="2.5" x2="8" y2="6.5"/><line x1="16" y1="2.5" x2="16" y2="6.5"/><path d="m9 15 2.2 2.2L15.5 13"/></svg>BOOK YOUR SLOT</div>
+    <div id="wa"><span class="dot"><svg viewBox="0 0 24 24" fill="#fff"><path d="M6.6 3.5c.4-.1.8 0 1 .4l1.6 3.4c.2.4.1.8-.2 1.1l-1.2 1.2c.9 2 2.6 3.7 4.6 4.6l1.2-1.2c.3-.3.7-.4 1.1-.2l3.4 1.6c.4.2.6.6.4 1l-.6 2.3c-.2.6-.7 1-1.3 1C9.9 18.7 5.3 14.1 5.3 7.4c0-.6.4-1.1 1-1.3z"/></svg></span><span id="phone"></span></div>
+    <div id="cri">CREATE · RECORD · INSPIRE</div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script>
+const D = window.DATA, P = D.P;
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const eo = u => 1 - Math.pow(1 - clamp(u), 3);                    // ease out cubic
+const eio = u => { u = clamp(u); return u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2; };
+const lerp = (a, b, u) => a + (b - a) * u;
+const span = (t, a, b) => clamp((t - a) / (b - a));
+
+// ---------- package cards (the website's three cards, word for word) ----------
+const ICON = {
+  ac: '<line x1="12" y1="2" x2="12" y2="22"/><line x1="4.9" y1="4.9" x2="19.1" y2="19.1"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="4.9" y1="19.1" x2="19.1" y2="4.9"/>',
+  two: '<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 19c0-3 2.7-5 6-5s6 2 6 5M15.5 19c0-2 1-3.4 2.5-3.9"/>',
+  light: '<rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="16" y2="10"/>',
+  raw: '<rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>',
+  collar: '<path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/>',
+  deity: '<path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Z"/><path d="M19 11a7 7 0 0 1-14 0"/><line x1="12" y1="18" x2="12" y2="22"/>',
+  cam: '<rect x="2" y="6" width="15" height="12" rx="2"/><path d="m22 8-5 4 5 4V8Z"/>',
+};
+const CARDS = [
+  {id: "silver", name: "SILVER", price: "999", rows: [["ac", "Air-conditioned studio room"], ["two", "Podcast setup for two persons"], ["light", "Professional lighting"], ["raw", "Raw audio files handed over"]]},
+  {id: "gold", name: "GOLD", price: "1999", rows: [["ac", "Air-conditioned studio room"], ["two", "Full podcast setup"], ["light", "Professional lighting"], ["collar", "Hollyland wireless collar mics"], ["raw", "Raw audio files handed over"]]},
+  {id: "platinum", name: "PLATINUM", price: "2999", rows: [["ac", "Air-conditioned studio room"], ["two", "Podcast setup for two persons"], ["light", "Professional lighting"], ["collar", "Hollyland wireless collar mics"], ["deity", "Deity microphone"], ["cam", "Camera included — raw video too"]]},
+];
+const CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>';
+const host = document.getElementById("cards");
+for (const c of CARDS) {
+  const el = document.createElement("div"); el.className = "card " + c.id; el.id = "c_" + c.id;
+  el.innerHTML = (c.badge ? `<span class="badge">${c.badge}</span>` : "") + `<div class="tab tab-${c.id}">${c.name}</div>` +
+    `<div class="body"><div class="price"><span class="amt"><sup>₹</sup>${c.price}</span><span class="per">/1 hour</span><div class="uline"></div></div>` +
+    `<div class="feats">${c.rows.map(r => `<div class="row"><span class="hl"></span><span class="check">${CHECK}</span>` +
+      `<svg class="ficon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">${ICON[r[0]]}</svg><span>${r[1]}</span></div>`).join("")}</div></div>`;
+  host.appendChild(el);
+}
+// card height decides its centre so every card sits in the same band (logo above, subtitles below)
+const SLOT = {C: {x: 0, y: 0, s: 1.04, o: 1, b: 0, br: 1}, L: {x: -470, y: 10, s: .80, o: 1, b: 1.6, br: .58}, LL: {x: -860, y: 20, s: .66, o: 0, b: 3, br: .45},
+              R: {x: 680, y: 0, s: .96, o: 0, b: 0, br: 1}, IN: {x: 0, y: 110, s: .98, o: 0, b: 0, br: 1}};
+function mixSlot(a, b, u) { const o = {}; for (const k in a) o[k] = lerp(a[k], b[k], u); return o; }
+function cardState(id, t) {
+  const pk = P.pk, t0 = P.packages;
+  let st;
+  if (id === "silver") {
+    st = mixSlot(SLOT.IN, SLOT.C, eo(span(t, t0 + .02, t0 + .60)));
+    if (t > pk.gold - .15) st = mixSlot(SLOT.C, SLOT.L, eio(span(t, pk.gold - .15, pk.gold + .42)));
+    if (t > pk.plat - .15) st = mixSlot(SLOT.L, SLOT.LL, eio(span(t, pk.plat - .15, pk.plat + .42)));
+  } else if (id === "gold") {
+    st = mixSlot(SLOT.R, SLOT.C, eio(span(t, pk.gold - .15, pk.gold + .45)));
+    if (t > pk.plat - .15) st = mixSlot(SLOT.C, SLOT.L, eio(span(t, pk.plat - .15, pk.plat + .42)));
+  } else {
+    st = mixSlot(SLOT.R, SLOT.C, eio(span(t, pk.plat - .15, pk.plat + .45)));
+  }
+  return st;
+}
+function rowsIn(id, t) {
+  const pk = P.pk; const start = {silver: P.packages + .40, gold: pk.gold + .22, platinum: pk.plat + .22}[id];
+  const gap = id === "silver" ? .13 : .09;
+  return i => eo(span(t, start + i * gap, start + i * gap + .30));
+}
+function renderPk(t) {
+  const pk = P.pk;
+  document.querySelector("#pk .bg").style.transform = `scale(${1.0 + .04 * clamp((t - P.packages) / 10)})`;
+  for (const c of CARDS) {
+    const el = document.getElementById("c_" + c.id), st = cardState(c.id, t);
+    el.style.display = st.o < .002 ? "none" : "block";
+    if (st.o < .002) continue;
+    const h = el.offsetHeight;
+    el.style.transform = `translate(-50%, ${-h / 2}px) translate(${st.x}px, ${st.y}px) scale(${st.s})`;
+    el.style.opacity = st.o; el.style.filter = `blur(${st.b}px) brightness(${st.br})`;
+    el.style.zIndex = st.x === 0 ? 10 : (st.x < 0 ? 5 : 8);
+    const rin = rowsIn(c.id, t);
+    el.querySelectorAll(".row").forEach((r, i) => { const u = rin(i); r.style.opacity = u; r.style.transform = `translateX(${(1 - u) * -26}px)`; });
+    // the line the voice is talking about lights up
+    const hl = {gold: [[3, pk.holly - .05]], platinum: [[4, pk.camera - .30], [5, pk.camera - .05]]}[c.id] || [];
+    el.querySelectorAll(".row").forEach((r, i) => {
+      const h = hl.find(x => x[0] === i); const bar = r.querySelector(".hl"), chk = r.querySelector(".check");
+      if (!h) { bar.style.width = "0"; return; }
+      const u = eo(span(t, h[1], h[1] + .38)); bar.style.width = (u * 100) + "%";
+      chk.style.background = u > .5 ? "var(--blue-dark)" : "var(--blue)";
+      const p = Math.sin(Math.PI * span(t, h[1], h[1] + .45)); r.style.transform = `scale(${1 + .035 * p})`; r.querySelector("span:last-child").style.fontWeight = u > .5 ? 700 : 500;
+    });
+  }
+  // Silver's price: underline sweeps in while the voice says "nau sau ninyanve rupaye"
+  const ul = document.querySelector("#c_silver .uline"); ul.style.width = (eo(span(t, pk.price0, pk.price0 + .55)) * 470) + "px";
+  const amt = document.querySelector("#c_silver .amt"); const pp = Math.sin(Math.PI * span(t, pk.price0, pk.price0 + .5)); amt.style.transform = `scale(${1 + .06 * pp})`;
+}
+
+// ---------- end card ----------
+const NC = 22, CW = 1080 / NC, cols = document.getElementById("cols");
+for (let i = 0; i < NC; i++) {
+  const c = document.createElement("div"); c.className = "col"; c.style.left = (i * CW) + "px"; c.style.width = (CW + 1) + "px";
+  c.innerHTML = `<div class="y"></div><div class="b" style="background-position:${-i * CW}px 0"></div>`; cols.appendChild(c);
+}
+const eq = document.getElementById("eq"); const NEQ = 13;
+for (let i = 0; i < NEQ; i++) eq.appendChild(document.createElement("i"));
+document.getElementById("place").textContent = D.PLACE; document.getElementById("phone").textContent = D.PHONE;
+function fadeUp(el, t, a, d = .5, dy = 26) { const u = eo(span(t, a, a + d)); el.style.opacity = u; el.style.transform = (el.dataset.base || "") + ` translateY(${(1 - u) * dy}px)`; }
+function renderEnd(t) {
+  const E = P.endcard, W0 = E - .62;
+  document.querySelectorAll(".col").forEach((c, i) => {
+    const u = t - W0 - i * .0115;
+    c.querySelector(".y").style.height = (clamp(u / .20) * 100) + "%";
+    c.querySelector(".b").style.height = (eio(clamp((u - .14) / .24)) * 100) + "%";
+  });
+  const lg = document.getElementById("logo"); const ul = eo(span(t, E - .05, E + .45));
+  lg.style.opacity = ul; lg.style.transform = `translate(-50%,-50%) translateY(${(1 - ul) * 24}px) scale(${.90 + .10 * ul})`;
+  const fr = Math.round(t * 30); const lv = D.LEVELS;
+  eq.style.opacity = eo(span(t, E + .45, E + .85));
+  eq.querySelectorAll("i").forEach((b, i) => {
+    const k = fr - Math.abs(i - (NEQ - 1) / 2) * 2; const v = (k >= 0 && k < lv.length) ? lv[k] : 0;
+    const base = 10 + 6 * Math.sin(t * 3.1 + i * .9) ** 2;
+    b.style.height = (base + v * 64 * (1 - Math.abs(i - (NEQ - 1) / 2) / NEQ)) + "px";
+  });
+  fadeUp(document.getElementById("tag"), t, E + .70);
+  fadeUp(document.getElementById("what"), t, E + 1.05);
+  fadeUp(document.getElementById("cri"), t, E + 1.40, .5, 14);
+  const btn = document.getElementById("btn"); const ub = span(t, P.cta.aaj - .10, P.cta.aaj + .40);
+  const pop = ub <= 0 ? 0 : (ub >= 1 ? 1 : 1 + .10 * Math.sin(Math.PI * ub) * (1 - ub) + (eo(ub) - 1));
+  const pulse = 1 + .045 * Math.sin(Math.PI * span(t, P.cta.slot - .05, P.cta.slot + .45));
+  btn.style.opacity = eo(ub); btn.style.transform = `translate(-50%,-50%) scale(${(.86 + .14 * eo(ub)) * pulse})`;
+  fadeUp(document.getElementById("wa"), t, P.cta.aaj + .30, .45, 18);
+}
+
+window.render = function (t) {
+  const showPk = t >= P.packages - 0.001 && t < P.promise, showEnd = t >= P.endcard - .62;
+  document.getElementById("pk").style.display = showPk ? "block" : "none";
+  document.getElementById("end").style.display = showEnd ? "block" : "none";
+  if (showPk) renderPk(t);
+  if (showEnd) renderEnd(t);
+};
+</script>
+</body>
+</html>

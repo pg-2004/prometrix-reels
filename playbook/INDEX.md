@@ -1,0 +1,22 @@
+# Playbook notes
+
+- [video-director-method](video-director-method.md) — The user's canonical video-making playbook (pasted 2026-11-30): brief → approach → story → on-screen style → voice → AI footage → real screens → sound → honesty → workflow. Follow it on every reel/ad/explainer.
+- [reel-craft-user-style](reel-craft-user-style.md) — How the user wants reels to look (learned 2026-11-28 from their edits to Pradhan, LexAI and Konkan): minimal text, big serif at the bottom, yellow subtitles, no boxes, subject clear, big logo
+- [ad-script-craft](ad-script-craft.md) — Researched 2026-12-01 at the user's request: how to write great short-form ad/reel scripts (Google ABCD, Meta Reels findings, sketch 'game' + rule of three, Indian slice-of-life humour, making AI video feel human). Use for every script.
+- [omni-prompting-lessons](omni-prompting-lessons.md) — Gemini Omni 1.2 prompt pitfalls found on real client reels: hex codes become on-screen text, 'no legs' needs strong wording, stray SFX like a cat meow; what worked
+- [omni-real-names-blocked](omni-real-names-blocked.md) — Gemini Omni refuses prompts that name a well-known real person (e.g. Dr. Rajendra Prasad); unbilled; say the role and put the name on screen
+- [omni-files-recoverable](omni-files-recoverable.md) — Gemini Omni's generated videos stay in the Gemini Files API; a paid clip whose bytes were lost can be re-downloaded free
+- [elevenlabs-v3-style-tags](elevenlabs-v3-style-tags.md) — ElevenLabs v3 reads a long [style] tag aloud; keep CAST voiceover styles short. Bill is the best stock voice for grave Hindi narration
+- [reel-voice-clarity](reel-voice-clarity.md) — User feedback 2026-11-27: a reel narration must be clear word by word; never squeeze pauses or rush to hit a length
+- [hinglish-voice-lines](hinglish-voice-lines.md) — User correction 2026-12-05: my Hinglish VO lines read stiff/wrong; write the way urban Indians talk, mixing English words freely (package, only, and)
+- [reel-export-trim-bug](reel-export-trim-bug.md) — Reel Lab export bug (found 2026-11-16, unfixed): trims to an Omni clip's stored end ask for missing frames; segments come up short, A/V drifts, a later crossfade truncates the video while the render reports done
+- [prometrix-watermark-client-reels](prometrix-watermark-client-reels.md) — User puts the Prometrix COLOUR 'P' (the Kreo one) on client reels; white P rejected 2026-12-11; tool CLIENT\_tools\add_watermark.py
+- [offline-transcribe-tool](offline-transcribe-tool.md) — Word check for voice takes without Gemini — stt.py (faster-whisper, offline) for English, stt_sarvam.py (Sarvam saarika) for Malayalam/Indic
+- [keep-working-files-per-business](keep-working-files-per-business.md) — User decision 2026-12-01: keep every business's reel working files permanently (more videos coming for all clients); never leave them only in the temp scratchpad
+- [cast-dev-tenant](cast-dev-tenant.md) — Which CAST tenant/workspace the dev identity in backend/.env uses, and the 2026-11-17 reel move between tenants
+- [cast-dev-shares-production](cast-dev-shares-production.md) — backend/.env likely reaches CAST's production Postgres and uses production S3 buckets, AWS key and Prometrix; don't treat it as a local sandbox
+- [cast-backend-venv](cast-backend-venv.md) — CAST's dependencies live in backend/venv; plain `python` on this machine is the bare Windows Store 3.12
+- [cast-env-file-handling](cast-env-file-handling.md) — How to inspect CAST's backend/.env without printing secrets; some lines use `KEY = value` with spaces
+- [improve-cast-while-making-reels](improve-cast-while-making-reels.md) — Standing instruction (2026-11-21): when making any reel, fix CAST bugs found and add missing features to CAST itself, not just work around them
+- [icon-reveal-rebuild](icon-reveal-rebuild.md) — 2026-11-25 rebuild of a 25 s neon Google-app-icon reveal (user's WhatsApp video) in CAST Clips + Editor; project id, method, files, cost
+- [screen-film-agent-plan](screen-film-agent-plan.md) — Standalone 'Screen Film Agent' (code animation + real screens, no Omni) planned 2026-12-01 at C:\Users\Admin\Desktop\Piyush\ScreenFilm-Agent: PLAN.md + CLAUDE.md + reference/ copies of the VIDYA and Jaladhaara build files

@@ -1,0 +1,65 @@
+"""Achievers Studio host reel: builds the CAST timeline straight from the Omni clips (their style: plain cuts, no text),
+the speech-to-speech voice under each shot, low music, and the colour Prometrix "P" watermark (Kreo mark) as an editor overlay
+(delete the overlay in the editor and re-export to remove it). Run ONE at a time (state.json).
+  python tl.py up-audio <file> <key>      python tl.py up-image <file> <key>
+  python tl.py save sample|full           python tl.py render <name>"""
+import json, subprocess, sys, time
+from pathlib import Path
+import httpx
+HERE = Path(__file__).parent; ST = HERE / "state.json"; OUT = HERE / "out"
+FF = "d:/My Agent/CAST/backend/venv/Lib/site-packages/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v7.1.exe"
+s = json.loads(ST.read_text()); BASE = f"http://localhost:3001/api/reel-lab/projects/{s['project_id']}"
+def save_state(): ST.write_text(json.dumps(s, indent=2))
+
+# (clip key, voice key, first 24 fps frame, length in 30 fps output frames: a multiple of 5 so nominal = real)
+SHOTS = {"sample": [("cA", "sA", 7, 125), ("cB", "sB", 10, 160)],
+         "full": [("cA", "sA", 7, 125), ("cB", "sB", 10, 160), ("cC", "sC", 19, 95, 0.08), ("cD", "sD", 8, 145), ("cE", "sE", 9, 165)]}
+MUSIC_KEY, MUSIC_VOL = "music", 0.16
+WATERMARK = dict(x=0.923, y=0.9635, w=0.060, opacity=0.8)   # colour Prometrix P (Kreo mark), 2026-12-11; the white P was replaced
+
+
+def dur(p):
+    out = subprocess.run([FF, "-i", str(p)], capture_output=True, text=True).stderr
+    h, m, sec = out.split("Duration: ")[1].split(",")[0].split(":"); return round(int(h) * 3600 + int(m) * 60 + float(sec), 3)
+
+
+def build(kind):
+    video, audio, t = [], [], 0.0
+    for i, (clip, voice, f0, n, *over) in enumerate(SHOTS[kind]):      # over: seconds the voice may run past the cut
+        k = 4 * n // 5; tin = int(f0 / 24 * 1000) / 1000; length = round(k / 24 + 0.001, 3)    # trim rules: memory reel-export-trim-bug
+        video.append({"id": f"v_{clip}", "clip_id": s["clips"][clip], "trim_in": tin, "trim_out": round(tin + length, 3),
+                      "volume": 0.0, "muted": True, "transition": {"type": "cut", "duration": 0}})
+        a_in = f0 / 24
+        audio.append({"id": f"a_{voice}", "asset_id": s["audio"][voice], "start": round(t, 4), "trim_in": round(a_in, 4),
+                      "trim_out": round(min(a_in + n / 30 + (over[0] if over else 0), s["audio_dur"][voice]), 4), "volume": 1.0, "fade_in": 0.0, "fade_out": 0.0})
+        t += n / 30
+    audio.append({"id": "a_music", "asset_id": s["audio"][MUSIC_KEY], "start": 0.0, "trim_in": 0.0, "trim_out": round(min(t, s["audio_dur"][MUSIC_KEY]), 3),
+                  "volume": MUSIC_VOL, "fade_in": 0.3, "fade_out": 1.2})
+    overlay = [{"id": "o_prometrix_wm", "asset_id": s["assets"]["watermark_color"], "start": 0.0, "end": round(t, 3), "full": True,
+                "x": WATERMARK["x"], "y": WATERMARK["y"], "w": WATERMARK["w"], "opacity": WATERMARK["opacity"], "track": 0}]
+    return {"version": 2, "video": video, "text": [], "audio": audio, "overlay": overlay, "captions": {"enabled": False}}
+
+
+if __name__ == "__main__":
+    c = sys.argv[1]
+    with httpx.Client(timeout=300) as h:
+        if c == "up-audio":
+            p = Path(sys.argv[2]); mime = "audio/wav" if p.suffix == ".wav" else "audio/mpeg"
+            d = h.post(f"{BASE}/assets/audio", files={"file": (p.name, p.read_bytes(), mime)}).json()["data"]
+            s.setdefault("audio", {})[sys.argv[3]] = d["id"]; s.setdefault("audio_dur", {})[sys.argv[3]] = dur(p); save_state(); print(sys.argv[3], d["id"], dur(p))
+        elif c == "up-image":
+            p = Path(sys.argv[2]); d = h.post(f"{BASE}/assets", files={"file": (p.name, p.read_bytes(), "image/png")}).json()["data"]
+            s.setdefault("assets", {})[sys.argv[3]] = d["id"]; save_state(); print(sys.argv[3], d["id"], d.get("handle"))
+        elif c == "save":
+            r = h.put(f"{BASE}/timeline", json={"timeline": build(sys.argv[2])})
+            print(r.status_code, r.json()["data"].get("duration_seconds") if r.status_code == 200 else r.text[:400])
+        elif c == "render":
+            print(h.post(f"{BASE}/render", json={"quality": "1080p"}).status_code); t0 = time.time()
+            while True:
+                time.sleep(6)
+                try: d = h.get(f"{BASE}/render").json()["data"]
+                except httpx.HTTPError: continue
+                if d.get("status") in ("done", "failed"):
+                    print(int(time.time() - t0), d.get("status"), d.get("duration_seconds"), d.get("error"))
+                    if d.get("final_video_url"): (OUT / f"{sys.argv[2]}.mp4").write_bytes(httpx.get(d["final_video_url"], timeout=300).content)
+                    break

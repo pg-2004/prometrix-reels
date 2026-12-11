@@ -1,0 +1,63 @@
+Konkan GreenCo — "One Plug, One Week" (NDuro 3.0) — v1, made in CAST Clips + Editor
+CAST project: b98c63f6-2558-4e86-a07f-edc87528d1ee (Reel Lab, 9:16, Gemini Omni 1.2 Flash, 720p clips, exported 1080x1920, 21.6 s)
+
+BEFORE PUBLISHING
+- v2 shows ESTIMATED distances (rider assumed to live in Ribandar and work in Patto, Panjim): Mon 11, Tue 14, Wed 37 (office + Mapusa run), Thu 12, Fri 17 (office + Panelim), Sat 23 (Porvorim and back) = week total 114 km. The script and plan require real odometer numbers in the published reel: replace each with the real reading after Sun 29 Nov - Sat 5 Dec.
+  Editor: open the project, click each km text, type the real number, Export again (free, about 30 s).
+- If the real week goes over 142 km, the script says to change the end text to '[__] days on one charge'.
+- 142 km: Lectrix's own NDuro page currently says '142 Km* IDC range on NDuro 3.0' (launch-era coverage said 117 km). Keep the plan's spec-sheet check.
+- The footage is AI-generated (Omni). The script's production note asks for a real week of riding; client to approve AI footage or reshoot.
+
+REFERENCES
+- @nduro: official Lectrix NDuro 3.0 Quantum Black cut-out (lectrixev.com/products/NDuro).
+- @rider: generated in CAST from @nduro (the workspace image model, gpt-image-2.5). Prompt:
+  A natural daylight photograph of this exact black electric scooter, unchanged in shape, colour and details, parked at the kerb of a quiet residential street in Goa with green trees and a low laterite stone wall. Its rider sits on it, feet on the ground: an Indian man in his thirties wearing a plain matte charcoal-grey full-face helmet with the dark visor down, a plain olive-green half-sleeve shirt, dark trousers and sandals. Three-quarter front view, the whole scooter and rider in frame, eye-level camera. No text or writing anywhere.
+
+OMNI PROMPTS (Ingredients -> Video; @rider and @nduro sent as reference images)
+
+[socket] 4 s
+Night on the front verandah of a Goan home, lit by one warm porch bulb. A locked-off close-up of an ordinary white Indian modular switchboard with a three-pin socket on a cream wall. The black scooter @nduro stands parked just behind, softly out of focus.
+[0-1.2s] Still frame. Crickets.
+[1.2-2.4s] A man's hand comes into frame holding the scooter's charger plug and pushes it firmly into the socket.
+[2.4-3.0s] He flips the switch down; a small green light on the charger box glows.
+[3.0-4s] The hand leaves and the frame holds still.
+Hands only, no face. The camera never moves. No text or writing anywhere.
+Sound: crickets and a quiet night, one solid plastic click as the plug goes in and a small switch click. No music, no voice.
+
+[mon] 3 s
+Natural documentary look, real everyday Goa (not touristy), soft natural light, handheld phone-camera feel. The rider is always the man from @rider in the same matte charcoal-grey full-face helmet with the visor down, riding the black scooter @nduro. Everyone on a two-wheeler wears a helmet. No beach, no sunset. Shop signs and boards have no readable words; no logos. No text or captions on screen. Monday morning in Panjim. The rider, in a white formal shirt with a laptop bag on his back, rides past the camera along a street of old Portuguese-era buildings painted ochre and blue, toward a plain modern office building, and slows at its gate. The camera on the pavement pans with him. A few other scooters in light traffic.
+Sound: light morning street ambience. The scooter is electric and silent: no engine sound from it. No music, no voice-over. 
+
+[tue] 3 s
+Natural documentary look, real everyday Goa (not touristy), soft natural light, handheld phone-camera feel. The rider is always the man from @rider in the same matte charcoal-grey full-face helmet with the visor down, riding the black scooter @nduro. Everyone on a two-wheeler wears a helmet. No beach, no sunset. Shop signs and boards have no readable words; no logos. No text or captions on screen. Tuesday morning outside a school gate in Goa. The rider, in a light blue shirt, pulls up with his small son in school uniform riding pillion, the boy in a small blue helmet. The boy climbs off and waves. Other parents on scooters, all in helmets. Camera across the road at eye level.
+Sound: children chattering, a school bell far away. The scooter is electric and silent: no engine sound from it. No music, no voice-over. 
+
+[wed] 3 s
+Natural documentary look, real everyday Goa (not touristy), soft natural light, handheld phone-camera feel. The rider is always the man from @rider in the same matte charcoal-grey full-face helmet with the visor down, riding the black scooter @nduro. Everyone on a two-wheeler wears a helmet. No beach, no sunset. Shop signs and boards have no readable words; no logos. No text or captions on screen. Wednesday midday at the busy covered market in Mapusa: vegetable and fruit stalls, woven baskets, local shoppers. The rider, in a mustard-yellow t-shirt, rides slowly along the edge of the market, a cloth bag of vegetables hanging from the hook in front of his knees. Camera at stall height as he passes.
+Sound: market bustle, vendors calling with no clear words. The scooter is electric and silent: no engine sound from it. No music, no voice-over. 
+
+[thu] 3 s
+Natural documentary look, real everyday Goa (not touristy), soft natural light, handheld phone-camera feel. The rider is always the man from @rider in the same matte charcoal-grey full-face helmet with the visor down, riding the black scooter @nduro. Everyone on a two-wheeler wears a helmet. No beach, no sunset. Shop signs and boards have no readable words; no logos. No text or captions on screen. Thursday afternoon. The rider, in a grey checked shirt, stops outside a small gas agency office with a row of plain red LPG cylinders stacked by its door, puts his feet down and holds up a paper booking slip. Camera on the other side of the narrow street.
+Sound: quiet street, a cylinder clanks softly. The scooter is electric and silent: no engine sound from it. No music, no voice-over. 
+
+[fri] 3 s
+Natural documentary look, real everyday Goa (not touristy), soft natural light, handheld phone-camera feel. The rider is always the man from @rider in the same matte charcoal-grey full-face helmet with the visor down, riding the black scooter @nduro. Everyone on a two-wheeler wears a helmet. No beach, no sunset. Shop signs and boards have no readable words; no logos. No text or captions on screen. Friday, overcast late afternoon, a small weekly street market in a Goan village: stalls with fish baskets, coconuts, bananas and plastic buckets. The rider, in a maroon t-shirt, rides slowly through the market lane toward the camera, shoppers stepping aside.
+Sound: lively market murmur. The scooter is electric and silent: no engine sound from it. No music, no voice-over. 
+
+[sat] 3 s
+Natural documentary look, real everyday Goa (not touristy), soft natural light, handheld phone-camera feel. The rider is always the man from @rider in the same matte charcoal-grey full-face helmet with the visor down, riding the black scooter @nduro. Everyone on a two-wheeler wears a helmet. No beach, no sunset. Shop signs and boards have no readable words; no logos. No text or captions on screen. Saturday late morning in Porvorim. A traditional Goan house with a red tiled roof, a pillared front verandah and a small garden gate. The rider, in a printed short-sleeve shirt, rides up to the gate with his wife riding pillion, both in helmets; an elderly couple on the verandah waves. Camera from the garden.
+Sound: birds, a soft happy greeting with no clear words. The scooter is electric and silent: no engine sound from it. No music, no voice-over. 
+
+[pump] 3 s
+Natural documentary look, real everyday Goa (not touristy), soft natural light, handheld phone-camera feel. The rider is always the man from @rider in the same matte charcoal-grey full-face helmet with the visor down, riding the black scooter @nduro. Everyone on a two-wheeler wears a helmet. No beach, no sunset. Shop signs and boards have no readable words; no logos. No text or captions on screen. Daytime on a main road in Goa. On the left, a long queue of petrol scooters and motorbikes waits at an unbranded petrol station with plain white canopy and pumps, their riders in helmets. The rider, in an olive-green shirt, glides past the queue on the right without slowing, and the camera pans with him. No logos, brand colours or readable text on the station.
+Sound: the idling engines of the queue as a low hum that fades away as he passes. The scooter is electric and silent: no engine sound from it. No music, no voice-over. 
+
+EDIT (on-screen text, all editable in CAST)
+0.0-2.6  socket (night)       'Sunday. Plugged in.'
+2.6-13.6 six days, 1.83 s each, clay odometer card top-left: MON · Panjim office / TUE · School run / WED · Mapusa market / THU · Gas booking / FRI · Panelim market / SAT · Porvorim, each '__ km'; one tick per day
+13.6-15.6 petrol queue        'Petrol pump: skipped.'
+15.6-17.6 same socket again   card 'Week total / __ km' + 'Range on one charge: 142 km'
+17.6-21.6 end card (sand field, palm-green band, NDuro cut-out, Konkan GreenCo mark): 'Goa, On One Charge.' / 'Authorised Lectrix dealer · Goa' / CTA 'Book a free test ride' (the one clay accent)
+Colours from the plan: palm green #0E3B2E, clay #C0522F, sand #F5F0E4, text #15201C. No music (script). Helmet on every rider.
+
+v3 (27 Nov): the Konkan GreenCo logo now sits in the top-right corner for the whole reel, up to the end card (which shows it large). Use v3.

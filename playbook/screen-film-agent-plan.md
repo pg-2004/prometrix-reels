@@ -1,0 +1,9 @@
+<!-- Standalone 'Screen Film Agent' (code animation + real screens, no Omni) planned 2026-12-01 at C:\Users\Admin\Desktop\Piyush\ScreenFilm-Agent: PLAN.md + CLAUDE.md + reference/ copies of the VIDYA and Jaladhaara build files -->
+
+On 2026-12-01 the user asked for an agent that makes videos the way the VIDYA film and the Jaladhaara Expert reel were made (code animation + real screens, ElevenLabs v3 voice, synthesized sound; **no Omni/AI video**, which they find costly). They will build it with Claude in a separate session from the plan.
+
+- Folder: `C:\Users\Admin\Desktop\Piyush\ScreenFilm-Agent\` holds `PLAN.md` (about 2,500 lines: architecture, storyboard schema, time expressions, 13 templates with exact numbers, renderer, voice, sound, director, screens/URL capture, QC, web app, phases 0–8 with acceptance criteria, pitfalls, prompts), `CLAUDE.md`, and `reference/` (26 MB: the stage pages, scripts, captures, screenshots, voice takes, music and delivered notes, copied out of the temp scratchpad where they were the only copies).
+- Decisions in the plan: standalone app (Python/FastAPI, vanilla UI, SQLite + JSON on disk, separate worker for Playwright); director in "pair" mode by default (GPT authors, Gemini reviews with a JSON Patch), switchable or single; four gates (plan, voice, sample, final); per-project budget.
+- Open questions left for the user are in PLAN.md section 23: which models, the English voice, the default music, team use, CAST link, a Sarvam option.
+
+**Why:** the user wants a repeatable agent, not one-off sessions. **How to apply:** if asked about it again, read PLAN.md there first; build changes go into that folder, not CAST. Related: [video-director-method](../playbook/video-director-method.md), [vidya-explainer-video](../clients/Prometrix/_notes/vidya-explainer-video.md), [jaladhaara-expert-howto-reel](../clients/Jaladhara/_notes/jaladhaara-expert-howto-reel.md).

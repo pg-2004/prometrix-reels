@@ -1,0 +1,150 @@
+PROMPTS SENT TO GEMINI OMNI 1.2 (Ingredients -> Video, 720p)
+TRSCH - Tiru welcomes Prometrix AI, final cut: 96 s (v2: shots 5, 6 and 7 remade with fewer icons and clearer expectations)
+
+Each prompt is built the same way: the LOOK block, then @TIRU, then one setting block if the shot uses one, then the SHOT. CAST adds one line in front by itself, for example:
+Reference images (match how each looks): image 1 shows tiru.
+
+All eight shots below are in the final video, in this order (0:02 to 1:21). Everything else was added in the CAST editor, not generated from a prompt:
+- the opening logo card (0:00-0:02)
+- the end card and the closing cards (1:20-1:36)
+- the small TRSCH logo card overlay in the top-left corner (0:02-1:33)
+- two text boxes, "Prometrix.ai" and "Hamari ummeedein"
+See TRSCH_Tiru_welcomes_Prometrix_script.md for the full running order.
+
+
+====================================================================
+SHARED BLOCKS
+====================================================================
+
+--- LOOK (every shot) ---
+
+Polished 3D animated short in a soft, premium family-animated-film style: rounded shapes, soft feather texture, warm gentle lighting, rich but natural colours. Tiru is rendered in exactly this soft 3D style, matching the reference. Full-frame 16:9 picture with no black bars or letterboxing at any moment; Tiru's whole head and face always stay inside the frame. All dialogue is natural Hinglish (Hindi mixed with English) with a warm Indian accent, spoken exactly as written and lip-synced to Tiru's beak. No on-screen text, captions, subtitles, logos or watermarks unless the scene describes them. No people.
+
+Note: Shot 1 was made before I changed one sentence. Where the block above says "Full-frame 16:9 picture with no black bars or letterboxing at any moment;", shot 1's prompt said "Cinematic 16:9 widescreen framing;". That word "cinematic" caused the black bars in its first 1.4 s, which were trimmed off.
+
+
+--- @TIRU (every shot; the image is the front/three-quarter/side turnaround cut from the sticker sheet) ---
+
+@tiru is Tiru, the hospital's mascot: a small, round, cute house sparrow (the image shows the same character from the front, three-quarter and side). Warm chestnut-brown head and back with a slightly darker cap and a little tuft on top, big glossy dark-brown eyes with white highlights and small eyelashes, soft pink blush cheeks, a cream face and a round cream belly, a short golden-yellow beak, layered brown wings, short orange-yellow legs, and a dark forest-green knitted scarf with a small yellow heart on the front. Tiru gestures with the wings like hands. Voice: a sweet, bright, cheerful young cartoon voice with a light Indian accent, clear and friendly, the same voice in every scene.
+
+
+--- @HOSPITAL (shot 1; the image is "Tiru Welcomes You to the Hospital" with the garbled blue board blanked) ---
+
+@hospital shows the front of Tirath Ram Shah Hospital, with the same Tiru standing in it: a clean white multi-storey building with large windows, a covered entrance porch with glass doors and wide steps, potted palms in terracotta pots and a leafy tree. Match this building and courtyard. The dark signboard over the entrance reads "TIRATH RAM SHAH HOSPITAL" in white capital letters; the large blue board on the wall is plain. There is only one Tiru.
+
+
+--- HALL (shots 5 and 8) ---
+
+A modern presentation hall: a stage with a large wide screen glowing deep navy blue with soft light rays, a small podium with a microphone, warm spotlights, and rows of empty seats in soft focus.
+
+
+--- STUDIO (shots 6 and 7) ---
+
+A bright, clean cream studio (#FDF6E3) with deep navy (#2A176F) and soft red (#C0392B) accents, soft warm light and gentle depth of field.
+
+
+====================================================================
+SHOT 1: INTRO (8 s; @tiru + @hospital)
+====================================================================
+
+Sunny morning in the hospital's front courtyard: soft Delhi sunlight, dappled leaf shadows, birdsong.
+[0-3s] Wide shot. Tiru flutters down from the leafy tree into the courtyard in front of the hospital entrance, lands lightly on the paving and fluffs up the feathers.
+[3-8s] The camera eases into a medium shot. Tiru waves one wing at the camera with a big smile.
+Tiru (cheerful, welcoming): "Namaste! Main hoon Tiru... Tirath Ram Shah ka apna sparrow!"
+Sound: a soft wing flutter, a happy chirp, light birdsong, the dialogue. No background music.
+
+
+====================================================================
+SHOT 2: HERITAGE (10 s; @tiru)
+====================================================================
+
+A warm, golden memory scene. Tiru stands on a polished wooden table beside a large antique wooden photo frame on a small easel. The frame holds a sepia photograph of a 1950s hospital entrance decorated with marigold garlands and a ceremonial ribbon across the doorway, with no people in it. Soft warm lamplight, floating dust motes, a few marigold petals on the table.
+[0-4s] Medium shot. Tiru looks up at the photo with pride, then turns to the camera.
+Tiru (proud, warm): "Saal unnees sau pachpan..."
+[4-10s] Slow push-in as Tiru places one wing over the heart and speaks with respect.
+Tiru (respectful, proud): "...aur is hospital ka udghaatan kiya tha Bharat ke pehle Rashtrapati ji ne!"
+Sound: a soft clock tick, the dialogue. No background music.
+
+Note: My first version of this line named "Dr. Rajendra Prasad ji", and Google refused it (the refusal wasn't charged). That's why the name is on screen instead.
+
+
+====================================================================
+SHOT 3: TODAY (12 s; @tiru)
+====================================================================
+
+Inside a bright, spotless, modern hospital: a wide sunlit corridor with clean white walls, polished floors, green plants and soft daylight.
+[0-4s] Gentle tracking shot as Tiru hops along the corridor towards the camera.
+Tiru (cheerful): "Ek charitable trust hospital..."
+[4-9s] Tiru stops and counts on the wing feathers as soft glowing 3D icons pop up in the air beside Tiru one by one: a hospital bed, a stethoscope, a lab flask, and a shield with a check mark (icons only, no letters).
+Tiru (proud): "...do sau se zyada beds, tees se zyada specialities, N-A-B-H aur N-A-B-L accredited."
+[9-12s] Tiru spreads both wings wide with a warm smile.
+Tiru (warm): "Aur vaada wahi: Health to All!"
+Sound: soft hops, gentle pops as each icon appears, the dialogue. No background music.
+
+
+====================================================================
+SHOT 4: WHY PROMETRIX (10 s; @tiru)
+====================================================================
+
+The hospital's bright reception lounge in soft daylight.
+[0-5s] Medium shot. Tiru holds up a smartphone with both wings; its glowing screen shows simple icons, a search bar, a map pin and a sparkle, with no readable words. Tiru looks from the phone to the camera, thoughtful.
+Tiru (thoughtful): "Aaj mareez hospital ko pehle Google, Maps aur AI par dhoondhte hain."
+[5-10s] Tiru lowers the phone and turns with an excited, welcoming wing gesture towards a warm glowing doorway of light at the side of the frame.
+Tiru (excited, welcoming): "Isliye aaj hamare khaas mehmaan hain... Prometrix AI!"
+Sound: a soft phone tap, a gentle whoosh of light, the dialogue. No background music.
+
+
+====================================================================
+SHOT 5: PROMETRIX AND ITS FOUNDER (13 s; @tiru + HALL)
+====================================================================
+
+[0-5s] Tiru stands at the edge of the stage in a spotlight and gestures proudly towards the glowing screen.
+Tiru (enthusiastic): "Prometrix ke AI agents marketing aur branding sambhalte hain."
+[5-9s] A second spotlight lights up the empty podium; Tiru turns to it with an open-wing welcoming gesture.
+Tiru (respectful): "Aur unke founder, Shri Sudhir Rohilla ji, aaj presentation denge..."
+[9-13s] Tiru looks back at the camera, excited, as a single thin ring of soft golden light slowly draws one full circle on the big navy screen behind. Nothing else appears: no icons, no symbols, no letters.
+Tiru (excited): "...three-sixty degree AI-driven digital marketing and branding par!"
+Sound: a soft spotlight thunk, a gentle rising shimmer, the dialogue. No background music.
+
+Note (v2): v1 had six orbiting icons here; v2 replaces them with one ring of light.
+
+
+====================================================================
+SHOT 6: EXPECTATIONS 1-2 (12 s; @tiru + STUDIO; used to 11 s)
+====================================================================
+
+[0-3s] Medium shot. Tiru looks straight at the camera with a bright, curious smile and raises one wing.
+Tiru (cheerful, asking): "Prometrix se hamari ummeedein?"
+The studio stays simple and uncluttered: no floating icons, cards or objects at any moment. Tiru stands slightly left of centre, leaving open space on the right.
+[3-7s] Tiru holds up one wing feather, counting one, and nods confidently.
+Tiru (clear, confident): "Pehli... zyada patients, zyada business."
+[7-12s] Tiru holds up two feathers, counting two, with a proud smile.
+Tiru (warm, proud): "Doosri... ek behtar, bharosemand brand."
+Sound: the dialogue only, with soft room tone. No background music.
+
+
+====================================================================
+SHOT 7: EXPECTATIONS 3-4 (11 s; @tiru + STUDIO)
+====================================================================
+
+The studio stays simple and uncluttered: no floating icons, cards or objects at any moment. Tiru stands slightly left of centre, leaving open space on the right.
+[0-2s] Medium shot. Tiru holds up three feathers, counting three, looking keen.
+Tiru (clear): "Teesri..."
+[2-5s] Tiru keeps the three feathers up and nods.
+Tiru (clear, upbeat): "...Google, Maps aur AI par TRSCH ki mazboot pehchaan."
+[5-11s] Tiru holds up four feathers, then gives a confident thumbs-up with one wing and a warm smile.
+Tiru (confident, sincere): "Aur chauthi... har mahine saaf results, sab kuch NMC guidelines ke saath!"
+Sound: the dialogue only, with soft room tone. No background music.
+
+Notes (v2): the expectations no longer have floating icon cards. The list is drawn by the editor in the open space right of Tiru: "Hamari ummeedein", then 1 · More patients, more business / 2 · A better, trusted brand / 3 · Strong on Google, Maps & AI / 4 · Clear results, every month / All within NMC guidelines, each appearing as Tiru says it. "Teesri" has its own line because the first v2 take dropped it.
+
+
+====================================================================
+SHOT 8: WELCOME (8 s; @tiru + HALL)
+====================================================================
+
+The stage glows with warm light and the big screen shines navy blue.
+[0-5s] Tiru hops to the centre of the stage, spreads both wings wide and beams at the camera.
+Tiru (joyful, inviting): "Toh chaliye... swagat karte hain Prometrix ka!"
+[5-8s] Tiru takes a small, polite bow as gentle golden confetti drifts down and applause swells.
+Sound: warm applause, soft confetti rustle, the dialogue. No background music.

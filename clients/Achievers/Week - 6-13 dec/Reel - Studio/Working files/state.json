@@ -1,0 +1,33 @@
+{
+  "project_id": "fc4cf0e1-b8f8-4001-9b9e-c022707c51cb",
+  "assets": {
+    "ref_set": "b17b22e7-c609-4870-b770-5122e3830550",
+    "studio_plate": "ec8eaf56-76ec-49d5-aed3-58cff131f06b",
+    "bedroom": "37a7d149-ae28-4a7a-8877-098d9d390539",
+    "mic_first": "ff1ea6e3-c342-4919-9b21-6a07603f0bb7",
+    "creators": "197202e1-e645-425c-86fb-6e2fbf5ac5b0"
+  },
+  "clips": {
+    "hook": "67b2a994-502a-4c5e-b66f-5a169fb36234",
+    "mic": "6e78bcc7-ddfc-4dfd-974d-3e7bc4925a39",
+    "creators": "191da115-f9df-4ddf-b474-997ca2b7e0f7"
+  },
+  "clips_up": {
+    "picture_nivaan": "c9a04695-7703-4504-8b4e-ede4cd29cb9d",
+    "picture_kanika": "2ebf0dbd-1e1f-4085-b509-56796befde4b",
+    "picture_nivaan_full": "7fbaf13f-4669-4568-809e-6d485f2058b4",
+    "picture_kanika_full": "003526f2-1f23-4d4f-9a74-89b9ff8c643b"
+  },
+  "picture_frames": {
+    "nivaan": 524,
+    "kanika": 537,
+    "nivaan_full": 1199,
+    "kanika_full": 1208
+  },
+  "audio": {
+    "mix_nivaan": "bc3e5f20-e9c1-40b4-9b89-357d2c87238e",
+    "mix_kanika": "e9500b89-f137-43ae-bd41-c717070e8d24",
+    "mix_nivaan_full": "e104e6e3-a059-4eeb-9050-feefc1490e0d",
+    "mix_kanika_full": "80aae597-c430-4650-9331-d2f3857d86a3"
+  }
+}

@@ -1,0 +1,98 @@
+{
+ "hook": {
+  "id": "0df7c650-9ecd-4b4b-9846-b9f0d72bc7a4",
+  "seconds": 7.2,
+  "take": "hook_4t.wav",
+  "marks": {
+   "groundwater": 1.18,
+   "so": 3.47,
+   "jala": 4.32
+  }
+ },
+ "download": {
+  "id": "3c28fcba-7371-4d7a-869e-be95764df053",
+  "seconds": 6.66,
+  "take": "download_4t.wav",
+  "marks": {
+   "name": 0.64,
+   "tap": 4.31,
+   "install": 4.31,
+   "open": 6.2
+  }
+ },
+ "location": {
+  "id": "be219d60-dd02-426c-8cc5-1b4d9dd2a92c",
+  "seconds": 3.87,
+  "take": "location_2.mp3",
+  "marks": {
+   "allow": 0.45,
+   "so": 1.72,
+   "experts": 3.11
+  }
+ },
+ "login": {
+  "id": "0f346cd0-391f-4646-bb47-69c4ce53a246",
+  "seconds": 4.68,
+  "take": "login_2.mp3",
+  "marks": {
+   "mobile": 0.74,
+   "get": 2.45,
+   "verification": 2.45,
+   "login": 3.83
+  }
+ },
+ "profile": {
+  "id": "7e9f8314-c989-4071-8018-2ee6136875eb",
+  "seconds": 4.21,
+  "take": "profile_1.mp3",
+  "marks": {
+   "name": 0.26,
+   "then": 1.18,
+   "complete": 1.88
+  }
+ },
+ "agree": {
+  "id": "8b32dabe-5677-412c-a271-120a768192c2",
+  "seconds": 4.28,
+  "take": "agree_1.mp3",
+  "marks": {
+   "agreement": 0.37,
+   "tick": 1.49,
+   "then": 2.09,
+   "iagree": 2.85
+  }
+ },
+ "home": {
+  "id": "4d2bcb21-2cb9-4d95-8658-244d36138cc7",
+  "seconds": 7.69,
+  "take": "home_1t.wav",
+  "marks": {
+   "thats": 0.09,
+   "agri": 1.26,
+   "house": 2.17,
+   "comm": 2.85,
+   "ind": 3.64,
+   "now": 4.57,
+   "here": 6.42,
+   "book": 6.95
+  }
+ },
+ "notice": {
+  "id": "e28f698f-4a3a-465e-ae36-f0223f18e108",
+  "seconds": 2.59,
+  "take": "notice_2.mp3",
+  "marks": {
+   "survey": 0.01,
+   "date": 1.44
+  }
+ },
+ "cta": {
+  "id": "b010ec2f-0aa6-475b-b0ba-8fc4cc54c150",
+  "seconds": 2.43,
+  "take": "cta_3.mp3",
+  "marks": {
+   "download": 0.67,
+   "jala": 1.65
+  }
+ }
+}

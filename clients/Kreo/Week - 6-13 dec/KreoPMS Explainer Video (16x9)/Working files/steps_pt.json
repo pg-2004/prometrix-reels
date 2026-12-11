@@ -1,0 +1,5 @@
+[{"shot": "pt_0_overview"}, {"box": ["p_last", ".card:has-text('Last visit')"]}, {"box": ["p_vitals_row", "text=BP 128/84 mmHg"]}, {"box": ["p_stats", "text=visits >> xpath=ancestor::div[2]"]},
+ {"click": "text=Open the visit"}, {"wait": 2000}, {"shot": "pt_1_visit"}, {"box": ["p_list", "text=12 Nov 2026 >> nth=0"]}, {"box": ["p_v_vitals", "text=BP 128/84 mmHg >> nth=-1"]},
+ {"box": ["p_v_tests", "text=Report received"]},
+ {"eval": "(() => { const els=[...document.querySelectorAll('*')].filter(e=>e.scrollHeight>e.clientHeight+40 && /auto|scroll/.test(getComputedStyle(e).overflowY)); els.forEach(e=>e.scrollTop=600); window.scrollTo(0,600); return els.length; })()"},
+ {"wait": 700}, {"shot": "pt_2_report"}, {"box": ["p_summary", "text=Haemoglobin >> xpath=ancestor::div[2]"]}, {"box": ["p_report_row", "text=CBC report - Anjali Verma.pdf"]}]

@@ -1,0 +1,54 @@
+{
+  "project_id": "dd7a8321-e067-43d6-9621-0567c9c911e5",
+  "assets": {
+    "fH": "a487c9d5-55ab-45f5-8617-b7c8afcd365b",
+    "emetro_ref": "5fe84a7f-0467-4e72-85c3-448c84ffbb90",
+    "fK": "e58302c7-77d9-44c7-9b25-bae4dc49e653",
+    "fR1": "8f41405b-35be-4440-9b87-8c95b8062925",
+    "fR2": "db81dd63-5c88-4bf9-a735-7b98d965723b",
+    "logo_pill": "95d9d141-7bc9-44d0-ae2f-ddcbf933c442",
+    "fR3": "b29269cb-ab4d-45d3-bce2-23a349924368",
+    "fR4": "c6a6d5d2-baab-4066-ba5f-f1900e6db034",
+    "fR5": "e0d420c5-3647-4c1b-b27d-e6bad8f5e503",
+    "fJ": "402a03d7-1450-49d6-9158-03229af09554"
+  },
+  "clips": {
+    "cK": "34eb5788-9656-49f0-8c14-c76b7881499b",
+    "cR1": "00c6a1f8-8c95-4a54-a1de-d6524987b324",
+    "cR2": "e7dfe2c3-1bec-42a2-9ba8-332d11b89e2d",
+    "cR3": "a2ffa28b-afad-4284-be7b-219e222a9912",
+    "cR4": "23634c57-7e29-4f8e-93b0-cbd0c4ec315a",
+    "cR5": "bda49bad-82c5-41c3-b1df-447798fdfa9b",
+    "cJ": "1f857f3f-0784-4919-8818-4701e9c72229"
+  },
+  "clips_up": {
+    "pic_sample": "13d65b2b-9d78-4ae0-8cea-ab8e7251b3db",
+    "pic_full": "1ae850e6-16ba-4b38-a804-61c7614f03ce"
+  },
+  "audio": {
+    "v1": "10cb1dfc-ca30-4c23-b31a-b3cb908536f6",
+    "r1": "1d69b0f6-f699-4ef4-8aff-4d162b8460a6",
+    "r2": "6fd276f6-881d-4e65-a8ee-1b5f98d37a86",
+    "bed_sample": "2b756aa9-cc2e-421c-946d-c312ca8ac28c",
+    "r3": "093e546d-716e-4be0-a054-1d8a46b86583",
+    "r4": "a5af2080-70f1-4378-97cf-afb773f5d132",
+    "r5": "6ab4b03b-9c16-4fe4-b003-5441c39d4ed7",
+    "v6": "6f5eb356-7242-457d-8b86-f32bb2f0af83",
+    "v7": "4caec100-31bd-49e1-bf91-742fe7556479",
+    "end": "24187828-7bb6-498a-998f-4f801b6e0838",
+    "bed_full": "9566b729-2e39-4b08-aa7c-c8fa22b08d06"
+  },
+  "audio_dur": {
+    "v1": 4.68,
+    "r1": 2.12,
+    "r2": 1.72,
+    "bed_sample": 16.7,
+    "r3": 2.19,
+    "r4": 1.96,
+    "r5": 2.19,
+    "v6": 3.0,
+    "v7": 6.84,
+    "end": 5.07,
+    "bed_full": 49.1
+  }
+}

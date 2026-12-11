@@ -1,0 +1,8 @@
+DgH_RJOvHWh.mp4 -> Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\CLIENT\Konkan\Week - 6-13 dec\Andaaz E-Metro restaurant reel\Working files\describe.py", line 11, in <module>
+    r.raise_for_status(); print(p.name, "->", r.json()["candidates"][0]["content"]["parts"][0]["text"], flush=True)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u20b9' in position 1779: character maps to <undefined>

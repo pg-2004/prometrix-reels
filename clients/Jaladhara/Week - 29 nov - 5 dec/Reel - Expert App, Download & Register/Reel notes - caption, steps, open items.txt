@@ -1,0 +1,81 @@
+Jaladhaara — "Jaladhaara: Expert — Download & Register" (how-to reel)
+Instagram + Facebook Reel · 9:16 · 57.9 s
+Built in CAST Reel Lab, project 197ef676-f593-4cf4-8bd5-ad94af5bf337
+Files:
+- "Jaladhaara Expert - Download & Register v1.mp4"
+- "Cover - 9x16 (grid crops centre 3x4).jpg"
+
+WHAT IT IS
+A step-by-step guide for groundwater experts: find the app on Google Play, install it, then register in the app's
+5 steps and verify the mobile number. Every screen is one of the 26 real phone screenshots supplied, shown in a phone and
+animated so it plays like a screen recording:
+- scrolling pages move continuously;
+- apps open out of the tapped icon;
+- each tap shows a finger dot;
+- the field being talked about gets a highlight ring.
+The top of the frame names the step ("STEP 2 OF 5 · Qualification & experience") with a 5-dot progress bar that mirrors
+the app's own wizard. Roman Hinglish subtitles run through it, so it works with the sound off.
+
+CAPTION (ready to paste)
+Groundwater expert? Join Jaladhaara: Expert in a few simple steps — download the app from Google Play, fill in your
+details, verify your mobile number, and start getting survey bookings on your phone.
+Search "Jaladhaara Expert" on Google Play today.
+
+Suggested hashtags: #Jaladhaara #JaladhaaraExpert #Groundwater #GroundwaterSurvey #Hydrogeologist #Geophysicist #GroundwaterExpert #SurveyBooking
+
+CTA: Search "Jaladhaara Expert" on Google Play (the end card shows the real Play Store listing).
+
+STEP BY STEP (screen numbers are your file names)
+0:00–0:06  Hook: Jaladhaara logo, "Groundwater expert?", "Join Jaladhaara: Expert — here's how, step by step".
+0:06–0:13  Download (1, 3, 2): Play Store on the home screen, the search for "jaladhaara expert", the app page, then Open.
+0:13–0:16  First launch (4, 7, 10): Turn on GPS / Allow location, "While using the app", then Sign Up on the login screen.
+0:16–0:24  Step 1, Basic information (5, 6, 8, 9): name, email, mobile, then the designation and password.
+0:24–0:27  Step 2, Qualification & experience (13, 11, 12, 16), then "Next: Training".
+0:27–0:33  Step 3, Certificates & service (17, 15, 18, 14): certificates, survey equipment and the survey fee, then "Next: KYC".
+0:33–0:36  Step 4, KYC (20): PAN and Aadhaar.
+0:36–0:44  Step 5, Service area (19, 21, 22, 24, 23): location, radius and travel, the declarations ticked, then "Complete Registration".
+0:44–0:48  Verify (25, 26): sending the OTP, entering it, then "Verify & Register".
+0:48–0:53  A green check: "Registration complete". "Bas! Ab survey bookings… seedhe aapke phone par."
+0:53–0:58  End card: logo, the real "Jaladhaara: Expert" Play Store listing, a "Download Jaladhaara: Expert" button.
+
+ORDER OF THE SCREENSHOTS
+All 26 are used. They follow your numbering except where the app's own flow runs differently:
+- 3 before 2: search first, then the app page.
+- 7 straight after 4: the system location prompt follows the app's.
+- 10 before 5: the login screen, where Sign Up starts registration.
+- 16 at the end of step 2.
+- 14 at the end of step 3.
+- 20 (KYC, step 4) before 19 (Service area, step 5), as the app's step icons show.
+Order used: 1, 3, 2, 4, 7, 10, 5, 6, 8, 9, 13, 11, 12, 16, 17, 15, 18, 14, 20, 19, 21, 22, 24, 23, 25, 26.
+
+NARRATION
+Voice: "Nivaan", the same native Hindi voice as the Prometrix VIDYA film (ElevenLabs v3, performed with real pauses and
+breaths). Two takes were recorded of every line, each transcribed to check every word; "Jaladhaara" is said correctly.
+  Groundwater expert hain? Toh chaliye… Jaladhaara Expert app par, aapka account banaate hain.
+  Play Store kholiye… 'Jaladhaara Expert' search kijiye, install kijiye… aur open.
+  Location allow kijiye… aur 'Sign Up' par tap kijiye.
+  Pehla step — aapki basic jaankaari: naam, mobile, designation… aur password.
+  Doosra — aapki qualification, aur experience.
+  Teesra — certificates, survey equipment… aur aapki survey fee.
+  Chautha — KYC ke liye, PAN aur Aadhaar.
+  Aur aakhir mein — aapka service area. Declarations par tick kijiye… aur 'Complete Registration'.
+  Mobile par aaya OTP daaliye… aur 'Verify and Register'.
+  Bas! Ab survey bookings… seedhe aapke phone par. Aaj hi download kijiye — Jaladhaara Expert.
+
+SOUND
+A soft pad and a gentle pulse under the steps; a tap sound on every tap, whooshes on screen changes, a tick on each
+highlight, a chime on the green check. Mixed under the voice at −14 LUFS.
+
+OPEN BEFORE POSTING
+1. The screenshots carry test entries, and they are on screen:
+   - mobile 9999999999 (also on the OTP screen);
+   - date of birth 11/11/11;
+   - "ABC university";
+   - a Noida office address as the service location.
+   Fine for a demo; if the client wants real-looking values, send new screenshots and they drop in.
+2. Not shown, because no screenshot has them: the phone's file picker when uploading certificates or PAN/Aadhaar, and
+   adding a custom equipment type.
+3. The "Registration complete" check on the phone is an animated overlay, not an app screen. Swap it for a real
+   success screenshot if the app has one.
+4. "Survey bookings on your phone" matches the app's own declaration (experts accept or decline bookings within 30 minutes).
+   No other claims are made.

@@ -1,0 +1,34 @@
+NOTES : Upload all Source Excel files and also select the Analyze file/data option from chat (+) and directly hit the Enter button :- It will analyze all excel file and will give a summary after the response, attach the targe.pdf report and paste the prompt and hit the enter It will give a report pdf. 
+ 
+Scenerio 1 :
+
+You are a senior data analyst. Thoroughly analyze and understand all the attached Excel files and
+the provided reference PDF (target.pdf).
+Go through all relevant Excel sheets and understand the available data, columns, categories,
+dates, quantities, totals, averages, percentages, and other relevant information.
+Study the structure, layout, tables, charts, calculations, visual formatting, and page ordering of
+target.pdf carefully.
+Use the Excel data to populate, update, and reproduce the report based on the same structure and
+content of target.pdf.
+Perform all necessary calculations, aggregations, comparisons, totals, averages, percentage
+shares, year-on-year comparisons, month-to-date calculations, year-to-date calculations, and trend
+analysis required to accurately generate the updated report.
+Ensure that all figures, tables, graphs, charts, and visual elements are calculated from the provided
+Excel data and are accurate.
+Maintain the same sections, table structure, chart placement, ordering, page flow, and overall
+organization as the reference PDF.
+Do not add any new sections, tables, charts, visuals, or information that are not present in
+target.pdf.
+For every graph, chart, bar chart, line chart, column chart, pie chart, donut chart, circular graph, or
+any other visual element, clearly display the numeric data values directly on the visual, matching
+the style shown in the input/reference PDF.
+For bar and column charts, show the value labels on or near each bar/column.
+For line charts, show the numeric value labels at each data point.
+For pie charts, donut charts, and circular graphs, show the numeric value and percentage share on
+or next to each segment, as applicable.
+Ensure all graph and chart labels are readable, correctly positioned, and do not overlap.
+Ensure that chart legends, axis labels, titles, data labels, and units such as ₹, Rs. in Lacs, %,
+counts, or totals are consistent with the reference PDF.
+The final report must strictly follow the content, layout, visual style, and structure of target.pdf, with
+the underlying data updated using the attached Excel files and all visual graphs and charts
+displaying their numeric data labels clearly.

@@ -1,0 +1,71 @@
+<!-- New client onboarded 2026-12-03: Axiona Health (healthcare recruitment + EZEE Medical Licensing, India→Gulf); brief at CLIENT\Axiona; blockers before any creative -->
+
+Axiona Health was onboarded on 2026-12-03. The user calls it "Axiona HealthCare". The brief is at `C:\Users\Admin\Desktop\CLIENT\Axiona\Axiona-Health-Brand-Brief.md`. Working files go in that folder ([keep-working-files-per-business](../../../playbook/keep-working-files-per-business.md)). The first task was not given yet when this was written.
+
+The brief tags each fact: **[SITE]** is safe to use, **[CONFIRM]** must not be used, and **[PROPOSED]** needs sign-off.
+
+**Blockers from the brief (§13):**
+- no logo file (the palette is a guess until the logo is sampled);
+- the brand name is inconsistent (Axiona Health / Axionhealth / AxionaHealth / @axionahealthcare);
+- the phone, address and email are unsettled, so none may go on a creative;
+- the "1+" stats are template data;
+- the "5 years private healthcare" line is template copy;
+- there is no package pricing;
+- HAAD/NCLEX support is unclear.
+
+**Hard rules that clash with the usual reel method:**
+- Never guarantee a job, visa or licence.
+- No salary figures.
+- No authority logos (DHA/MOH/DOH/Dataflow).
+- No patients or clinical imagery.
+- No candidate documents.
+- No invented testimonials or counts.
+- One audience per piece (candidate *or* hospital).
+- Imagery is modest and Gulf-appropriate.
+- AI-made doctors and nurses need client OK ([video-director-method](../../../playbook/video-director-method.md) §8).
+
+**Instagram audit (2026-12-03)** is in `CLIENT\Axiona\Instagram reference\Instagram-audit.md`, with 12 thumbnails.
+- The real logo is a white serif "Axiona" with a gold swoosh and star, "HEALTH" in gold, and the tagline "Where Strategy Meets Care", on navy. Sampled colours: **navy #031634 and gold #DBA233**. The brief's teal palette is wrong.
+- Licensing covers DHA/DOH/MOH/**SCFHS/OMSB**. Germany is also a market.
+- There are two phone numbers (9582899939 for WhatsApp, 8929647040). There are also two emails: hr@ for hiring and contact@ for licensing.
+- The account already posts salaries, "20% OFF", flags, AI people and a 3D cartoon style. Ask the client before following any of these.
+
+**CAST fit:**
+- The proposed fonts (Plus Jakarta Sans / Inter) are not in `reel_fonts`. The brief names Poppins SemiBold as its fallback, and CAST already has it.
+- Proposed colours: navy #0A2540, teal #0C6B74, gold #F2A33C (CTA only).
+- Reels: 1080×1920 with content inside the middle 1080×1420. The logo goes bottom-centre on reel covers.
+
+**DHA Licence reel (started 2026-12-03):**
+- Reel Lab project `b9ff9c20-d77d-4793-86f8-7837d4e80bc1`. Files are in `CLIENT\Axiona\DHA Licence reel\`; `Working files` holds PLAN.md, state.json, vo.py, check.py, mid.py, bed.py and tl.py.
+- The user said "go, create 15 seconds" without answering the 4 open questions (number, spoken name, AI people, "free"). I used "Axiona Healthcare" in the voiceover.
+- **Opening sample v2: 18.3 s**, −14.1 LUFS.
+  - Shot A: a nurse in a break room.
+  - Shot B: a close-up of her face while the jargon piles up (DHA, DataFlow, Exams, Documents, plus 6 more).
+  - Then a navy logo reveal, using a logo cut from IG post 12, alpha-unmixed on #031634.
+  - Narrator: Irina (`o6qTxWUeRyzRYZyUNDVJ`). Nivaan was also auditioned.
+- Cost ₹115.28: Omni 15 s = ₹105, 2 gpt-image = ₹3, 16 v3 takes = ₹7.28.
+- Irina is slower than planned, so the full reel will run about 52 s unless the user picks Nivaan or trims words.
+- **Voice feedback (2026-12-03):** the user liked the picture but rejected Irina, saying the calm girl's voice "will not go here, do it something energetic".
+  - Auditioned 4 energetic Indian male library voices on eleven_v3 with `[excited]` tags: Viraj `bajNon13EdhNMndG3z05` (sounds British, out), Rian `dtb2DcRUiZX01F9bvBi0` (glitch on line 2), **Ishan `N09NFwYJJG9VSSgdLQbT`** (picked) and Leo `TNHbwIMY5QmLqZdvjhNn`.
+  - **v3 sample** uses Ishan, runs 15.5 s and is re-timed. Shot B starts 1.5 s into its clip, and the bed now has a 100 bpm kick and a logo impact. The Irina-timed scripts are kept as `*_irina_v2.py`.
+  - Gemini still called Ishan "warm, professional, measured". If the user wants more hype, next to try: Leo, Jeevan `kgtHcFiFHhJ3FFuaGsN7`, Bunty `nwj0s2LU9bDWRKND5yzA`.
+  - Project total so far: ₹124.47.
+- **Lesson:** never run `vo.py` for several voices in parallel. They all write one `vo.json` and corrupt it, and the lost takes are still billed.
+- **Full reel v1 delivered (2026-12-03):** `Axiona DHA reel - full v1 (48.5s).mp4` plus a notes .md (timeline, caption, hashtags, open items) and a cover jpg, in `CLIENT\Axiona\DHA Licence reel\`.
+  - Built by `full.py` (opening from `mid.py`, then skyline cD, a step-rail graphic, case manager cE (muted, because Omni added speech), nurse at home cF with a notification banner, corridor cG, and the end card) and by `tl.py save full`.
+  - The end-card call to action, the WhatsApp +91 95828 99939 button and the handle are CAST text items, so they can be edited.
+  - A bottom dark gradient (`shade()`) keeps white subtitles readable on bright shots.
+  - Gemini QC was clean, with no guarantee or salary claims.
+  - Total ₹271.15: Omni 34 s = ₹238, 6 images = ₹9, 48 voice takes = ₹24.15.
+  - Still open: the number, the spoken name ("Healthcare" vs the logo's "Health"), the real logo file, OK for AI people, "free", and whether to keep Sheryan/Prometric.
+
+**"Which licence is yours" reel (2026-12-10), the second reel:**
+- Reel Lab project `dccdc062-cb6d-45ed-88c6-34d588e21d7e`. Files are in `CLIENT\Axiona\Which Licence reel\`. `Working files` holds `lic.py` (the picture), `kit.py` (a copy of the DHA `mid.py`), `bed.py`, `vo.py`, `check.py` and `tl.py`.
+- It's all navy and gold motion graphics, with no AI people or Omni: five acronyms slam in, then a board pairs each place with its authority, then the logo and end card.
+- Full v1 delivered: 35.8 s, Ishan voice, ₹6.56.
+- Facts checked:
+  - MOH (MOHAP) covers Ajman, UAQ, RAK and Fujairah. **Sharjah is moving to SHA, so it's left off.**
+  - DOH was formerly HAAD.
+  - OMSB runs Oman's exam; Oman's MoH issues the licence.
+- **Lesson:** v3 can say "DOH" as the word "doh" even when the per-take check says it spelled the letters. Write it as "D.O.H." and ask Gemini a direct letters-or-word question for each acronym take.
+- **Series idea:** one deep-dive per authority in the DHA reel's format.

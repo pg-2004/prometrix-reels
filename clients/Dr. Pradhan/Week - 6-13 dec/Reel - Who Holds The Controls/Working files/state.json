@@ -1,0 +1,54 @@
+{
+  "project_id": "9a5ef4b2-b1de-4ba2-b0ee-12fc67d2c2e9",
+  "assets": {
+    "doc_console": "7a60c610-461f-4b11-9272-7c4608540b98",
+    "hook_first": "e143fb45-1dc3-4731-933a-3bd52cbe8077",
+    "rice_first": "b55c381a-07c5-469f-b733-a3008340a308",
+    "wide_first": "0b782ec3-7ef3-4a5a-a5c3-3f32867f9325",
+    "thumb_plate": "d71747e6-f6cc-4059-9a01-83f9670134c4",
+    "home_first": "5eb9b381-aa7e-4a23-a6aa-0350a2965fbd",
+    "wide_built": "0501438e-baa2-4e50-900a-b9cf03da6967",
+    "black": "a7c59809-0a92-4afc-b294-c0cd0d8404b8",
+    "doc_seated": "d2f358c9-7789-45d8-97a3-04588d5eb03f"
+  },
+  "clips": {
+    "doc_console": "dcab8b2e-0bb5-488b-89df-d23e11a0ce50",
+    "hook": "8e22a121-c291-41f4-86b2-e9a84e1a4d68",
+    "rice": "abf97885-73c4-4b0b-b484-d46fd9c0ab15",
+    "magnify": "cfb72c90-52c7-427e-8b3c-174e46c3e087",
+    "home": "8e2a527d-3de7-4eb9-a36f-bfd3336c38f9",
+    "doc_speaks": "4a556c86-8f67-4aea-9a73-5d74930367b4"
+  },
+  "audio": {
+    "father": "523c50bc-7e5c-46ea-84e4-e7d131749061",
+    "no_robot": "8ee92e57-ffc7-43f4-b3ef-d4a30f58d7ca",
+    "view3d": "081bd4c9-a8b3-412d-9399-d97746035dcf",
+    "bed_sample": "9dc272f0-1ed6-4cea-87fb-d2e541e26ecb",
+    "father3": "0b8dc931-5e25-4885-b8f1-9fbfa2124a3d",
+    "openings": "b14a01b9-595d-4b92-81df-8ab5787cc95e",
+    "promise": "3be3d4ba-9f39-4859-a55b-7a9d42b2d210",
+    "cancer": "6eba4760-6a17-47c0-8b8f-cd125eee3c4a",
+    "cta": "8fe44586-63d0-402b-8dbf-e1ac08eb40fc",
+    "bed_full": "27cf03c2-2752-4432-800e-419e8754b904",
+    "father_nb": "0789a501-fd4c-4f46-a21b-f5cadae3898a",
+    "speaks": "4cd8ea3e-65d4-4143-b41d-9f5d0c2a93fd"
+  },
+  "audio_dur": {
+    "father": 2.35,
+    "no_robot": 5.64,
+    "view3d": 7.39,
+    "bed_sample": 15.0,
+    "father3": 3.32,
+    "openings": 3.79,
+    "promise": 8.75,
+    "cancer": 2.85,
+    "cta": 3.71,
+    "bed_full": 48.0,
+    "father_nb": 1.93,
+    "speaks": 10.06
+  },
+  "clips_up": {
+    "dots": "2d98b77d-09c1-4682-952c-745cb2bd645b",
+    "endcard": "df560abd-72c3-4ade-bf02-d30e4fa9a133"
+  }
+}

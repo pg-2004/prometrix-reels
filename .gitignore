@@ -1,0 +1,38 @@
+# video and audio: share finished videos through Drive, not git
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+*.ogg
+
+# scratch output of the reel scripts
+out/
+qc/
+frames/
+
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*env/Lib/
+*env/Scripts/
+pwenv/
+sttenv/
+
+# secrets: keys live only in CAST's backend/.env
+.env
+.env.*
+*.key
+
+# logs and OS files
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,11 @@
+<!-- Kreo Health 'The Sticky Notes' reel made 2026-11-26 in CAST; project id, brand kit, the exact-text-notes + Frames-peel method -->
+
+Client Kreo Health (healthcare AI; campaign "Nobody Had To Ask."). Script: reel 2 of `CLIENT\Reel Scripts — Client Campaigns, Nov–Dec 2026 1-1.pdf`. Plan: `CLIENT\Kreo\Week - 29 nov - 5 dec\Kreo-Health_Weekly_Plan…pdf` — ink navy #0F2B3D, done-green #17A35F (completed actions only), paper #F6F7F5, text #121417; serif gap lines, small sans log cards with the timestamp bolder; never smiling doctors, robots, outcome numbers or patient detail. kreohealth.com loads its logo by JS, so no logo file was available and the lock-up was set in a serif ("times_bold").
+
+Made 2026-11-26: project `fecc7a0d-c66c-4b3c-b314-0216fb61a1be`, 9:16, 20.2 s, ₹134.5 (19 s Omni + 1 image). Files are in `CLIENT\Kreo\Week - 29 nov - 5 dec\Reel - The Sticky Notes\`.
+
+**v2 (same day, 49 s):** at the user's request: narrated in one voice (George, v3), a new voice-command phone shot, headline "Nobody has to remember anymore." + "Just say it. KreoHealth gets it done — automatically.", tagline "Your clinic's to-do list, on voice command." The logo was redrawn in PIL from the user's 198×66 image: turquoise #4DC6E2 square, white ring + dot, Poppins wordmark #0D1F26; the site's real brand colour is #4DC6E2. Open: the site doesn't list staff voice commands, so the client must confirm. That build found and fixed a CAST bug: `MAX_AUDIO_ITEMS` was 12 and silently dropped extra audio on save (now 40, tested, uncommitted).
+
+**Method worth reusing (readable text that has to animate):** draw the text objects exactly in PIL (handwriting fonts Inkfree / segoepr / LHANDW) onto one generated background, make a frame per state, then use Omni Frames → Video with first = before and last = after. All 5 peel clips came out right first time, with the untouched notes staying pinned and readable. Cards are PNG overlays placed at each note's position when the clip settles (measured by frame diff to the last frame). See [omni-prompting-lessons](../../../playbook/omni-prompting-lessons.md), [reel-export-trim-bug](../../../playbook/reel-export-trim-bug.md).
+
+Logo for the whole reel added 2026-11-27 (v3): the `o_badge` now runs to the white end card (0-44.66 s), covering the dark cards too.

@@ -1,0 +1,33 @@
+<!-- Achievers Studio rejected the creative Cooker reel (2026-12-09); they want reels exactly like their own: one AI woman host in their set speaking Hindi to camera, no text -->
+
+On 2026-12-09 the user said Achievers Studio didn't like the "Cooker Ki Seeti" reel ([achievers-studio-reel](../../../clients/Achievers/_notes/achievers-studio-reel.md)). The user called them non-creative and non-social-media. They want reels of the same type as the ones they post themselves on @achievers.studio, 20–25 s long.
+
+**Why:** the client judges by their own format, not by ad craft. My usual style rules ([reel-craft-user-style](../../../playbook/reel-craft-user-style.md), [ad-script-craft](../../../playbook/ad-script-craft.md)) don't apply to this client's reels.
+
+**How to apply:** copy their format exactly.
+- One AI woman host (Gemini-made; ✦ watermark) in their set: a blue wall with prints, orange fluted panels, two white armchairs, a gold side table with "A" mugs, Godox softboxes, boom mics.
+- She speaks Hindi straight to camera, cheerful and promotional.
+- 4–5 static shots, wide → medium → close-up → wide, plus a mic/mug cutaway.
+- Light upbeat music, low. No captions, logo, phone or price text.
+- She ends with "Dhanyawaad" and folded hands.
+
+**Their reels:** downloaded with headless Chrome. The tools are `source/grab.py` (logs the fbcdn .mp4 responses) and `source/fetch.py` (strips bytestart/byteend, downloads, joins video + audio). Files and Gemini breakdowns are in `CLIENT\Achievers\Week - 6-13 dec\Reel - Studio Host\Working files\source\client_reels\`.
+
+**Plan v1:** `…\Reel - Studio Host\Working files\PLAN.md`.
+- 22 s, 9:16, 5 shots.
+- One voice via ElevenLabs STS (Kanika).
+- ~₹170; the sample is shots 1–2 for ~₹70.
+- **Status (2026-12-09):** sample v1, shots 1–2, delivered as `…\Reel - Studio Host\sample v1 - shots 1-2 (9.5s).mp4`.
+  - Project 6519392b; ₹80 so far (2 gpt-images + Omni 5 s + 6 s; STS unbilled).
+  - **FULL v1 delivered 2026-12-09:** `…\Reel - Studio Host\full v1 (23s).mp4` (690 frames, −14.8 LUFS), notes beside it.
+    - ₹196.50 total (5 images, Omni 27 s).
+    - Takes: sA_2, sB_1, sC_2, sD_1, sE_2.
+    - Open: Omni said "sirf" instead of "only" in the price line (Sarvam confirmed it); a retake is ~₹42 if the user wants the exact word.
+    - Omni's off-screen cutaway VO speaks slowly (the 3-word line filled 1.27–3.95 s of a 4 s clip).
+  - Build: `Working files\tl.py` (up-audio/up-image/save/render; the SHOTS dict holds clip, voice, first 24 fps frame, and 30 fps frame count as a multiple of 5). Takes picked: sA_2, sB_1. Music: music_628139 at 0.16.
+
+**Watermark (user rule, 2026-12-09):** no Gemini ✦ anywhere.
+- Crop it out of the references and say "no watermark/sparkle" in the prompts.
+- Put the Prometrix white "P" (`brand/prometrix_P_watermark_white.png`, CAST asset img4) on as an **editor overlay**, so the user can delete it without remaking the video.
+- Placement: full reel, x 0.885, y 0.918, w 0.075, opacity 0.8.
+- It's faint over the white armchairs.

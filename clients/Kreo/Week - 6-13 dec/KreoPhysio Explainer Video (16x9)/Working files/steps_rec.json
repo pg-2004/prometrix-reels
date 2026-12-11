@@ -1,0 +1,10 @@
+[{"shot": "consult_before"}, {"box": ["c_record", "button[aria-label='Record the consultation']"]}, {"box": ["c_map", ".card:has-text('Body & pain map')"]},
+ {"click": "button[aria-label='Record the consultation']"}, {"wait": 700}, {"shot": "rec_0_consent"}, {"box": ["c_keep", "button:has-text('Keep — patient agreed')"]},
+ {"click": "button:has-text('Keep — patient agreed')"}, {"wait": 4200}, {"shot": "rec_1_recording"}, {"wait": 1000}, {"shot": "rec_1b_recording"},
+ {"box": ["c_stop", "button[aria-label='Stop recording']"]},
+ {"click": "button[aria-label='Stop recording']"}, {"wait": 250}, {"shot": "rec_2_processing"}, {"wait": 3500}, {"shot": "rec_3_ready"},
+ {"box": ["c_fromrec", ".card:has-text('From the recording') >> nth=0"]}, {"box": ["c_chip_lb", "text=Lower back — Pain"]}, {"box": ["c_chip_rom", "text=Flexion (lumbar spine)"]},
+ {"box": ["c_chip_slr", "text=SLR (right) positive"]}, {"box": ["c_lines", "text=Treatment discussed >> xpath=.."]}, {"box": ["c_map_after", ".card:has-text('Body & pain map') >> nth=-1"]},
+ {"box": ["c_pathway", ".card:has-text('Care pathway') >> nth=-1"]},
+ {"eval": "(() => { const h=[...document.querySelectorAll('h3,h2,div')].find(e=>e.textContent.trim()==='SOAP notes'); if(!h) return 'none'; h.scrollIntoView({block:'start'}); const els=[...document.querySelectorAll('*')].filter(e=>e.scrollHeight>e.clientHeight+40 && /auto|scroll/.test(getComputedStyle(e).overflowY)); els.forEach(e=>e.scrollTop-=60); return 'ok'; })()"},
+ {"wait": 600}, {"shot": "rec_4_soap"}, {"box": ["c_soap", ".card:has-text('SOAP notes') >> nth=-1"]}]

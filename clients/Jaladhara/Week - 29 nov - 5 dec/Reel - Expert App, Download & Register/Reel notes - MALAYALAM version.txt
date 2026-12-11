@@ -1,0 +1,40 @@
+Jaladhaara — "Jaladhaara: Expert — Download & Register" (how-to reel), MALAYALAM version
+Instagram + Facebook Reel · 9:16 · same length and pictures as the Hindi v1
+Built in CAST Reel Lab, same project as the Hindi one: 197ef676-f593-4cf4-8bd5-ad94af5bf337
+Files:
+- "Jaladhaara Expert - Download & Register (Malayalam) v1.mp4"
+- Cover: use the same "Cover - 9x16 (grid crops centre 3x4).jpg" (it is all English)
+- Working files (Malayalam)\ : scripts, voice takes, the Gemini check of every take, the Hindi timeline backup
+
+WHAT CHANGED FROM THE HINDI VERSION
+- Narration: a native Malayalam male voice ("Ajay", ElevenLabs v3) instead of Nivaan's Hindi.
+- Subtitles, the closing line and the CTA line: now in Malayalam, in the same place and style.
+  English app words (Play Store, Sign Up, KYC, Complete Registration…) stay in English, the way Malayalis say them,
+  and the app name is written "Jaladhaara Expert" so people can type it into Play Store.
+- Everything else is the same: every screen, tap, ring, step title (English), the 5-dot progress bar and the sound bed.
+
+NARRATION (Malayalam)
+  Groundwater expert ആണോ? എങ്കിൽ, ജലധാര Expert app-ൽ നിങ്ങളുടെ account തുടങ്ങാം.
+  Play Store തുറക്കൂ… 'ജലധാര Expert' search ചെയ്യൂ, install ചെയ്യൂ… എന്നിട്ട് open.
+  Location allow ചെയ്യൂ… എന്നിട്ട് 'Sign Up' tap ചെയ്യൂ.
+  ആദ്യ step — നിങ്ങളുടെ basic വിവരങ്ങൾ: പേര്, mobile, designation… പിന്നെ password.
+  രണ്ടാമത് — നിങ്ങളുടെ qualification, experience.
+  മൂന്നാമത് — certificates, survey equipment… പിന്നെ നിങ്ങളുടെ survey fee.
+  നാലാമത് — KYC-ക്ക്, PAN-ഉം Aadhaar-ഉം.
+  ഒടുവിൽ — നിങ്ങളുടെ service area. Declarations tick ചെയ്യൂ… എന്നിട്ട് 'Complete Registration'.
+  Mobile-ൽ വന്ന OTP നൽകൂ… എന്നിട്ട് 'Verify and Register'.
+  കഴിഞ്ഞു! ഇനി survey bookings… നേരെ നിങ്ങളുടെ phone-ൽ.
+  ഇന്നുതന്നെ download ചെയ്യൂ — ജലധാര Expert.
+
+CAPTION (Malayalam + English, ready to paste)
+Groundwater expert ആണോ? ജലധാര Expert app-ൽ കുറച്ച് simple steps-ൽ register ചെയ്യൂ — Google Play-ൽ നിന്ന് download ചെയ്ത്,
+നിങ്ങളുടെ details നൽകി, mobile number verify ചെയ്യൂ. ഇനി survey bookings നേരെ നിങ്ങളുടെ phone-ൽ.
+Search "Jaladhaara Expert" on Google Play today.
+#Jaladhaara #JaladhaaraExpert #Groundwater #GroundwaterSurvey #Kerala #Hydrogeologist #GroundwaterExpert
+
+OPEN BEFORE POSTING
+1. Have a Malayali on the client side read the lines once. Gemini checked every take (native accent and clarity 10/10,
+   no wrong words), but a native ear should sign off on the wording.
+2. Everything open on the Hindi version still applies: test values on screen (9999999999, 11/11/11, ABC university,
+   a Noida address), no file-picker screens, and the "Registration complete" check is an overlay.
+3. For a Kerala audience, a Kerala service address in the screenshots would look more local than the Noida one.

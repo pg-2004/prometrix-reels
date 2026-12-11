@@ -1,0 +1,47 @@
+LexAI & VIDYA — "60 Seconds at a Red Light"
+Instagram + Facebook Reel · 9:16 · 62.5 s · Sun 29 Nov, 19:30 · pin to both profiles
+Built in CAST Reel Lab (Clips + Editor), project 0890dd44-8ee8-4790-9476-bd2d66ca8cd7
+
+CAPTION (ready to paste)
+One red light. 60 seconds. Zero keyboards.
+
+An advocate dictates a writ petition from the back of a cab. A tutor runs her whole evening (attendance, fee reminders to parents, Monday's test paper) with one Hinglish sentence from an auto.
+
+By the time the light turns green, both jobs are done.
+
+LexAI for legal drafting. VIDYA for coaching institutes.
+See both agents on prometrix.ai
+
+#Prometrix #LexAI #VIDYA #LegalTech #AdvocatesOfIndia #DelhiHighCourt #CoachingInstitute #TuitionCentre #AIForBusiness #DelhiNCR
+
+CTA: See both agents on prometrix.ai
+COVER: "Cover - 9x16 (grid crops centre 3x4).jpg" (the grid's 3:4 crop keeps the "60" and the headline)
+
+WHAT'S ON SCREEN
+0:00–0:03  Red signal, its timer reads 60. "One red light. 60 seconds." / "Two people. A day's paperwork. Will it get done before green?"
+0:03–0:05  Cab and auto side by side at the line. "Same signal. Two jobs pending." Small red timer top right, counting down the whole reel.
+0:05–0:09  Advocate in the cab. "Advocate. Writ petition due by 4 PM." Clerk on WhatsApp: "Sir, petition aaj 4 baje tak file karni hai. Draft kab tak?"
+0:09–0:13  Tutor in the auto. "Tutor. 40 students. All of it still pending." Three parent messages.
+0:13–0:16  He leaves the laptop bag shut, picks up his phone. "Neither of them opens a laptop."
+0:16–0:25  He dictates (navy quote + waveform): "In the High Court of Delhi at New Delhi — writ petition, civil — under Article 226 of the Constitution of India."
+0:25–0:30  LexAI console: the petition page builds block by block, stamp "DRAFT READY · Court format · DOCX & PDF". "LexAI · Dictated in a cab. Formatted to Delhi High Court rules."
+0:30–0:33  He breathes out, looks at the auto. "One done. 24 seconds left."
+0:33–0:41  She speaks (teal quote + waveform + English subtitle): "Aaj ki attendance lagao, aur jinki fees pending hai, unke parents ko WhatsApp kar do. Aur Monday ka test paper bhi bana do."
+0:41–0:47  "VIDYA · One sentence. Four jobs done." Cards: Roll call marked (38 of 40) · Pending fees listed (6) · Parents WhatsApped (UPI link attached) · Monday's test paper ready. A parent replies: "Thank you ma'am, aaj hi bhej deta hoon."
+0:47–0:52  5 · 4 · 3 · 2 on real seconds, both relax; "1" on the signal.
+0:52–0:56  The light turns green; cab and auto pull away together. "0 keyboards opened."
+0:56–0:62  Navy card "LexAI — Legal drafting, by voice." → teal card "VIDYA — Your academy, by voice." → black "Say It. It's Done." + Prometrix logo + "See both agents on prometrix.ai"
+
+SOUND
+No music in the first 3 s (horns, idling). Then a low synthesised bed with a soft pulse on every timer tick, dipping under both voices; a rising build over the last five seconds; a hit on green; a warm chord under the end cards. One stamp thud for LexAI's draft, one thud per VIDYA card.
+Voices: Sarvam Bulbul v3 Indian stock voices — "Amit" (advocate, Indian English), "Priya" (tutor, Hinglish). Both characters are AI-generated and fictional; nobody speaking is driving (cab back seat, auto back bench).
+
+BRAND RULES KEPT
+Navy #1B2A4A only on LexAI shots and teal #17857E only on VIDYA shots, never both in one frame (the end cards are sequential). Spoken lines in a serif, outputs in a clean sans. No one at a laptop. Hinglish written as spoken.
+
+OPEN BEFORE POSTING
+1. The LexAI page on screen is typeset by us in Delhi High Court layout (party names are placeholders), not a real LexAI export — the production note asks for a real output. Swap in a real LexAI draft, or get the client's OK. The line "Formatted to Delhi High Court rules" is backed by the LexAI listing on prometrix.ai ("formatted per Practice Directions No. 90/Rules/DHC"); keep it only if the real output shows it.
+2. VIDYA's results (38 of 40, 6 students, 40 marks) are illustrative numbers.
+3. Hinglish line: have a native speaker give it a final listen (plan's "done when").
+
+v4 (27 Nov): the Prometrix logo now sits small in the top-left corner for the whole reel, up to the Prometrix end card. Use v4.

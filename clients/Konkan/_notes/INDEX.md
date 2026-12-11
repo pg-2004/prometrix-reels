@@ -1,0 +1,7 @@
+# Konkan: notes from past reels
+
+Read these before starting a new reel for Konkan. Newest learnings are at the bottom of each note.
+
+- [konkan-one-plug-reel](konkan-one-plug-reel.md) — Konkan GreenCo 'One Plug, One Week' NDuro 3.0 reel made 2026-11-25 in CAST Clips + Editor; project id, brand kit, sources, placeholders still to fill
+- [konkan-andaaz-emetro-reel](konkan-andaaz-emetro-reel.md) — Konkan GreenCo Andaaz E-Metro reel, started 2026-12-03: 'Poora din chalega?' one-day-on-one-charge plan; folder, sources, spec facts, open items
+- [konkan-emetro-restaurant-reel](konkan-emetro-restaurant-reel.md) — Konkan Andaaz E-Metro remade for restaurants: 'Ek gaadi. Saare kaam.' full v1 49 s delivered 2026-12-08 (project dd7a8321, ₹223.60); vehicle/AI-people OK still open

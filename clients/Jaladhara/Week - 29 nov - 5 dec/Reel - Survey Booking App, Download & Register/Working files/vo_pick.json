@@ -1,0 +1,88 @@
+{
+ "hook": {
+  "id": "604de451-d7a0-4023-96a7-7a55475df984",
+  "seconds": 7.08,
+  "marks": {
+   "groundwater": 0.93,
+   "तो चलिए": 3.02,
+   "जलधारा": 4.08,
+   "account": 5.57
+  }
+ },
+ "download": {
+  "id": "63564055-70b9-40d9-a3e5-ad992a03e93e",
+  "seconds": 6.69,
+  "marks": {
+   "Play Store": 0.0,
+   "खोजिए": 2.36,
+   "install": 4.63,
+   "open": 6.16
+  }
+ },
+ "location": {
+  "id": "5f2eab81-fc9c-4b50-98c5-3c0de7b694f4",
+  "seconds": 3.87,
+  "marks": {
+   "Location": 0.0,
+   "allow": 0.44,
+   "ताकि": 1.56,
+   "experts": 2.55
+  }
+ },
+ "login": {
+  "id": "58d30690-07e8-4d9e-beb5-273fb9f73a99",
+  "seconds": 5.25,
+  "marks": {
+   "mobile": 0.45,
+   "verification": 3.02,
+   "login": 4.24
+  }
+ },
+ "profile": {
+  "id": "8a05f296-0135-4879-b62f-729b2a31ff2c",
+  "seconds": 4.21,
+  "marks": {
+   "नाम": 0.36,
+   "Complete": 2.72
+  }
+ },
+ "agree": {
+  "id": "41914c2b-371e-4958-8328-456ed5468df5",
+  "seconds": 3.79,
+  "marks": {
+   "agreement": 0.21,
+   "tick": 1.47,
+   "I Agree": 3.04
+  }
+ },
+ "home": {
+  "id": "022eb1d1-a429-44b4-a174-dcad5a17ee77",
+  "seconds": 7.55,
+  "marks": {
+   "बस": 0.48,
+   "खेती": 1.35,
+   "घर": 2.11,
+   "commercial": 2.69,
+   "industrial": 3.58,
+   "survey": 5.67,
+   "book": 7.06
+  }
+ },
+ "notice": {
+  "id": "684df54c-84ce-4571-ad24-3d5d5f766018",
+  "seconds": 2.59,
+  "marks": {
+   "Survey": 0.0,
+   "पंद्रह": 1.24,
+   "शुरू": 2.16
+  }
+ },
+ "cta": {
+  "id": "db158b41-80f5-4825-b895-75d1065ae3c6",
+  "seconds": 2.27,
+  "marks": {
+   "download": 0.36,
+   "जलधारा": 1.68
+  }
+ }
+}

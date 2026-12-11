@@ -1,0 +1,93 @@
+Jaladhaara — "Jaladhaara: Survey Booking App — Download & Register" (how-to reel), ODIA VERSION
+Instagram + Facebook Reel · 9:16 · 53.3 s
+Built in CAST Reel Lab, its own project: 5c098780-fe90-4fe7-af7f-c715227d078c
+(the Hinglish, English, Malayalam, Tamil, Telugu, Kannada and Marathi projects are untouched)
+Files:
+- "Jaladhaara Survey Booking - Download & Register (Odia) v1.mp4"
+- Cover: the same "Cover - 9x16 (grid crops centre 3x4).jpg" as the other versions (its text is all English).
+- Working files: "Working files (Odia)\" (voice takes, voice auditions, timing table, animation page, scripts).
+
+WHAT CHANGED FROM THE HINGLISH REEL
+- The narration is a native Odia male voice, "Manohar" (ElevenLabs v3). The library describes him as a casual, friendly,
+  easygoing Odia podcast host. He is the most-used Odia voice in the library.
+  - Four Odia voices were auditioned (Manohar, Swastik M, Biju S, Aashutosh M). Manohar, Swastik and Biju said every
+    word right, including the app name. Aashutosh changed one word.
+  - The auditions are in "Working files (Odia)\out\vo\aud_*.mp3".
+- Odia is not on ElevenLabs v3's official language list. The voice was made without a language setting, letting the
+  native Odia voice and the Odia script carry it. Every word was then checked with Sarvam, which supports Odia
+  officially, and the takes used are word-perfect. This is the main reason a native ear matters (see below).
+- The app name is written ଜଳଧାରା, the normal Odia spelling of the word. An Odia speaker reads it with Odia vowels
+  (close to "Jolodhara"), which is how the word sounds in Odia. The on-screen name stays "Jaladhaara".
+- The narration is written in everyday spoken Odia in the polite form ("search କରନ୍ତୁ", "install କରନ୍ତୁ", "ତାପରେ").
+  English app words stay in English, and the app name is written "Jaladhaara" on screen so people can type it into
+  Play Store.
+- The two big closing lines are "Survey bookings — ଡିସେମ୍ବର 15 ରୁ." and "ଆଜି ହିଁ download କରନ୍ତୁ — Jaladhaara."
+- Everything else is the same reel, as in the other language versions:
+  - the 9 screenshots, taps, highlight rings and the drawn tick;
+  - the step titles and progress bar (in English);
+  - the hook text and the end card.
+  No AI video or image generation was used. The page was re-rendered with Odia text.
+- The screen actions are re-timed to the Odia words. Each Survey Purpose card is ringed as ଚାଷ, ଘର, commercial and
+  industrial are said.
+
+NARRATION (Odia, as spoken)
+  ଆପଣଙ୍କ ଜମିରେ groundwater survey କରାଇବାକୁ ଚାହୁଁଛନ୍ତି କି? ତେବେ, ଜଳଧାରା app ରେ ଆପଣଙ୍କ account ଆରମ୍ଭ କରିବା.
+  Play Store ରେ 'ଜଳଧାରା Survey Booking' search କରନ୍ତୁ… install କରନ୍ତୁ… ତାପରେ open କରନ୍ତୁ.
+  Location allow କରନ୍ତୁ… ତାହାହେଲେ ଆପଣଙ୍କ ପାଖରେ ଥିବା experts ମିଳିଯିବେ.
+  ତାପରେ ଆପଣଙ୍କ mobile number ଦିଅନ୍ତୁ… verification code ଦେଇ login କରନ୍ତୁ.
+  ଆପଣଙ୍କ ନାମ ଦିଅନ୍ତୁ… ତାପରେ 'Complete and Continue' tap କରନ୍ତୁ.
+  User agreement ପଢ଼ନ୍ତୁ, tick କରନ୍ତୁ… ତାପରେ 'I Agree' tap କରନ୍ତୁ.
+  ହୋଇଗଲା! ଚାଷ, ଘର, commercial, industrial — ଯେକୌଣସି survey… ଏବେ ଏଇଠି book କରିପାରିବେ.
+  Survey bookings… ଡିସେମ୍ବର ପନ୍ଦର ତାରିଖରୁ ଆରମ୍ଭ.
+  ଆଜି ହିଁ download କରନ୍ତୁ — ଜଳଧାରା.
+
+CAPTION (Odia + English, ready to paste)
+ଆପଣଙ୍କ ଜମିରେ groundwater survey କରାଇବାକୁ ଚାହୁଁଛନ୍ତି କି? Google Play ରୁ Jaladhaara Survey Booking App download କରନ୍ତୁ
+ଏବଂ ଆପଣଙ୍କ mobile number ଦେଇ କିଛି simple steps ରେ sign up କରନ୍ତୁ. ଚାଷ, ଘର, business, factory — ଯେକୌଣସି କାମ ପାଇଁ
+verified groundwater expert book କରନ୍ତୁ. Survey bookings ଡିସେମ୍ବର 15, 2026 ରୁ ଆରମ୍ଭ.
+Search "Jaladhaara Survey Booking" on Google Play today.
+#Jaladhaara #GroundwaterSurvey #Groundwater #Odisha #Borewell #Farmers #Agriculture #Odia
+
+STEP BY STEP
+0:00–0:08  Hook: Jaladhaara logo, "Groundwater survey?", "Book it on Jaladhaara — here's how to sign up".
+0:08–0:15  Step 1, Download: the Play Store listing; Install turns into Uninstall / Open; tap Open.
+0:15–0:26  Step 2, Allow location & log in: the app's location prompt, Android's prompt, then the login screen with the
+           mobile-number field ringed and "Get Verification Code".
+0:26–0:31  Step 3, Your profile: full name, then "Complete & Continue".
+0:31–0:35  Step 4, Accept the agreement: tick the box, then "I Agree & Accept Agreement".
+0:35–0:45  "You're in!": the home screen, each Survey Purpose card ringed as it is named, then the Book button.
+0:45–0:49  The app's notice "Survey Bookings will be open from 15th December, 2026" is highlighted:
+           "Survey bookings — ଡିସେମ୍ବର 15 ରୁ."
+0:49–0:53  End card: logo, the real Play Store listing, the "Download Jaladhaara" button and the
+           "Survey bookings open 15 Dec 2026" chip.
+
+CHECKS
+- Every take was transcribed on its own with Sarvam speech-to-text, which is built for Indian languages. Only takes
+  with every word right, and the app name said clearly, were used. (One opening-line take garbled three words; the
+  other take was used. One agreement take ended in 2 s of silence; the other was used.)
+- The first export used a download take whose "P" of "Play" was soft: on its own, the first 3 s were heard as "ଲେ
+  Store". It was swapped for the other take, which says "ପ୍ଲେ Store" clearly in the same test, and re-rendered.
+  (The same test was run on the other language versions; all of them say "Play" clearly.)
+- Four long pauses were shortened by cutting inside pure silence, so there is no audible join:
+  - after the opening question, 1.1 s became 0.95 s;
+  - after "search କରନ୍ତୁ…", 3.7 s became 0.9 s;
+  - before "ତାପରେ open", 1.6 s became 0.7 s;
+  - after "mobile number ଦିଅନ୍ତୁ…", 1.9 s became 0.85 s.
+- Where the voice service's word timings were off (ତେବେ, login), the moment was found by cutting out
+  the stretch and transcribing it alone, so the taps and screen changes land on the right word.
+- The finished reel was transcribed again end to end, and its loudness checked (about −14 LUFS, peaks below −1 dB).
+
+OPEN BEFORE POSTING
+1. Have an Odia speaker on the client side listen once. This matters more here than for the other languages, because
+   Odia is not on the voice model's official list. The words were checked by machine, but a native ear should sign
+   off on the accent, the wording and how the app name sounds.
+2. The same as the other versions:
+   - no screenshots of the Play Store search or the OTP screen;
+   - the agreement tick is drawn;
+   - the 15 December date line and chip should come out once bookings are live.
+3. The step titles, the hook text and the end card are in English. They can be put into Odia for free (a re-render,
+   no new voice) if the client prefers.
+
+COST
+Voice ₹14.84: 18 ElevenLabs v3 takes (₹10.80) plus 4 voice auditions (₹4.04). The Sarvam word checks cost about ₹1, and
+Prometrix doesn't record them. Nothing else was paid for.

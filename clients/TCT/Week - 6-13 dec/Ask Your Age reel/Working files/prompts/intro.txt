@@ -1,0 +1,15 @@
+Flat cartoon animation on one sheet of plain warm off-white paper, seen straight on and filling the whole frame, lit flat and evenly. Locked-off camera: no zoom, no pan, no camera movement at all. The paper stays completely plain and empty: no lines, no grid, no props unless written below, and no writing of any kind anywhere — no text, letters, numbers, labels, captions, logos, watermarks, colour codes, dates or form fields. The top half of the frame stays empty paper the whole time; all action stays in the lower half, and both characters stay the same size as in the frames, never bigger.
+
+@blinky is Blinky, the eye-care mascot: a round glossy yellow ball body, thick round royal-blue glasses over big white eyes with dark pupils, a few short black hair-tick lines on top, rosy cheeks, short yellow arms with white cartoon gloves, short yellow legs and blue sneakers with white soles. He stands on the paper on the left. Voice: excited, slightly nerdy and boyish.
+
+@smiley is Smiley, the dental mascot: a flat 2D puffy ivory-cream cloud with a teal outline, big round dark-teal eyes with white highlights, peach blush cheeks, a wide smile showing two tiny front teeth, and two short stubby cloud arms. He has no legs and no feet at all: the bottom of his body is round, and he always hovers a little above the paper, even when he moves. He floats on the right. Voice: soft, warm, cute and playful.
+
+Keep each character looking exactly as in the frames and their references.
+
+[0-1.2s] The paper starts empty. Blinky hops up into view from below the bottom edge on the left and lands on his feet with a small bounce; Smiley floats up from below on the right with a soft whoosh. Each quickly settles into his place, never larger than in the last frame.
+[1.2-4.3s] Both look up towards the empty top of the page, curious and pleased. Blinky pushes his glasses up his nose with one gloved finger. Nobody speaks.
+[4.3-5.5s] Blinky points straight up above his head and says, excited: "Eyes — with me!"
+[5.5-6.6s] Smiley raises one cloud arm straight up, beaming, and says: "Teeth — with me!"
+[6.6-7s] Both settle back into exactly the pose of the last frame.
+Only these two lines are spoken, in English with an Indian accent, lip-synced. No narrator, no other voices.
+Sound: a small soft boing as Blinky lands, a soft whoosh for Smiley, then the two lines. No music, no other sound effects.

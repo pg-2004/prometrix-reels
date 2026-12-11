@@ -1,0 +1,14 @@
+All from Pixabay (Pixabay Content License: free for commercial use, no attribution required). Music tracks chosen were NOT marked "Content ID Registered".
+cooker_195236.mp3  https://pixabay.com/sound-effects/household-pessure-cooker-whistle-sound-195236/ (dailyz)
+switch_382714.mp3  https://pixabay.com/sound-effects/household-light-switch-on-382714/
+switch_272436.mp3  https://pixabay.com/sound-effects/household-light-switch-flip-272436/
+cambeep_81273.mp3  https://pixabay.com/sound-effects/film-special-effects-053825-camera-beep-amp-flashmp3-81273/
+beep_104060.mp3    https://pixabay.com/sound-effects/technology-beep-104060/
+fan_625134.mp3     https://pixabay.com/sound-effects/film-special-effects-ceiling-fan-hum-625134/
+fan_72370.mp3      https://pixabay.com/sound-effects/household-ceiling-fan-72370/
+music_578467.mp3   https://pixabay.com/music/introoutro-podcast-intro-opening-talk-show-578467/
+music_576194.mp3   https://pixabay.com/music/beats-podcast-intro-576194/
+music_628139.mp3   https://pixabay.com/music/old-school-hip-hop-happy-advertising-hip-hop-magic-moments-628139/
+el_seeti_a/b/c/d.mp3  ElevenLabs Sound Effects (eleven_text_to_sound_v2), made 5 Dec 2026 with sfxgen.py. v2 of the opening uses el_seeti_b
+                      with cooker_195236 (real steam) under it. d sounded like a referee whistle - not used.
+cooker_396078/54311/30888/71274/608671.mp3  more Pixabay cooker recordings checked 5 Dec; none had the pitched seeti tone.

@@ -1,0 +1,82 @@
+Jaladhaara — "Jaladhaara: Survey Booking App — Download & Register" (how-to reel), KANNADA VERSION
+Instagram + Facebook Reel · 9:16 · 52.5 s
+Built in CAST Reel Lab, its own project: ee3b9fc9-74e0-409b-a213-ebd578abdf3a
+(the Hinglish, English, Malayalam, Tamil and Telugu projects are untouched)
+Files:
+- "Jaladhaara Survey Booking - Download & Register (Kannada) v1.mp4"
+- Cover: the same "Cover - 9x16 (grid crops centre 3x4).jpg" as the other versions (its text is all English).
+- Working files: "Working files (Kannada)\" (voice takes, voice auditions, timing table, animation page, scripts).
+
+WHAT CHANGED FROM THE HINGLISH REEL
+- The narration is a native Kannada male voice, "Kumaran" (ElevenLabs v3). The library describes him as an expressive,
+  friendly, conversational Kannada voice.
+  - Four Kannada voices were auditioned (Kumaran, Ishvak, Subbanna, Srivatsa). All four said every word right,
+    including the app name in full. Kumaran was picked for the warmest, most natural delivery.
+  - The auditions are in "Working files (Kannada)\out\vo\aud_*.mp3".
+- The app name is written ಜಲಧಾರಾ (long final vowel, as in Hindi जलधारा) in the voice script. This is the lesson from the
+  Telugu version, where the short spelling made the voice clip it to "Jaladhaar". Every Kannada take says it in full.
+- The narration is written in everyday spoken Kannada, the way people talk ("search ಮಾಡಿ", "install ಮಾಡಿ", "ಆಮೇಲೆ").
+  English app words stay in English, and the app name is written "Jaladhaara" on screen so people can type it into
+  Play Store.
+- The two big closing lines are "Survey bookings — ಡಿಸೆಂಬರ್ 15 ರಿಂದ." and "ಇವತ್ತೇ download ಮಾಡಿ — Jaladhaara."
+- Everything else is the same reel, as in the Malayalam, Tamil and Telugu versions:
+  - the 9 screenshots, taps, highlight rings and the drawn tick;
+  - the step titles and progress bar (in English);
+  - the hook text and the end card.
+  No AI video or image generation was used. The page was re-rendered with Kannada text.
+- The screen actions are re-timed to the Kannada words. Each Survey Purpose card is ringed as ಕೃಷಿ, ಮನೆ, commercial
+  and industrial are said.
+
+NARRATION (Kannada, as spoken)
+  ನಿಮ್ಮ ಜಮೀನಿನಲ್ಲಿ groundwater survey ಮಾಡಿಸಬೇಕಾ? ಹಾಗಾದರೆ, ಜಲಧಾರಾ app-ನಲ್ಲಿ ನಿಮ್ಮ account ಶುರು ಮಾಡೋಣ.
+  Play Store-ನಲ್ಲಿ 'ಜಲಧಾರಾ Survey Booking' ಅಂತ search ಮಾಡಿ… install ಮಾಡಿ… ಆಮೇಲೆ open.
+  Location allow ಮಾಡಿ… ಆಗಲೇ ನಿಮ್ಮ ಹತ್ತಿರದ experts ಸಿಗುತ್ತಾರೆ.
+  ಆಮೇಲೆ ನಿಮ್ಮ mobile number ಹಾಕಿ… verification code ಮೂಲಕ login ಮಾಡಿ.
+  ನಿಮ್ಮ ಹೆಸರು ಹಾಕಿ… ಆಮೇಲೆ 'Complete and Continue' tap ಮಾಡಿ.
+  User agreement ಓದಿ, tick ಮಾಡಿ… ಆಮೇಲೆ 'I Agree' tap ಮಾಡಿ.
+  ಅಷ್ಟೇ! ಕೃಷಿ, ಮನೆ, commercial, industrial — ಯಾವುದಾದರೂ ಸರಿ, survey… ಇನ್ನು ಇಲ್ಲೇ book ಮಾಡಬಹುದು.
+  Survey bookings… ಡಿಸೆಂಬರ್ ಹದಿನೈದರಿಂದ ಶುರು.
+  ಇವತ್ತೇ download ಮಾಡಿ — ಜಲಧಾರಾ.
+
+CAPTION (Kannada + English, ready to paste)
+ನಿಮ್ಮ ಜಮೀನಿನಲ್ಲಿ groundwater survey ಮಾಡಿಸಬೇಕಾ? Google Play-ನಿಂದ Jaladhaara Survey Booking App download ಮಾಡಿ, ನಿಮ್ಮ
+mobile number ಮೂಲಕ ಕೆಲವೇ simple steps-ನಲ್ಲಿ sign up ಮಾಡಿ. ಕೃಷಿ, ಮನೆ, business, factory — ಯಾವುದಕ್ಕಾದರೂ verified
+groundwater expert ಅನ್ನು book ಮಾಡಿ. Survey bookings ಡಿಸೆಂಬರ್ 15, 2026 ರಿಂದ ಶುರು.
+Search "Jaladhaara Survey Booking" on Google Play today.
+#Jaladhaara #GroundwaterSurvey #Groundwater #Karnataka #Borewell #Farmers #Agriculture #Kannada
+
+STEP BY STEP
+0:00–0:07  Hook: Jaladhaara logo, "Groundwater survey?", "Book it on Jaladhaara — here's how to sign up".
+0:07–0:15  Step 1, Download: the Play Store listing; Install turns into Uninstall / Open; tap Open.
+0:15–0:26  Step 2, Allow location & log in: the app's location prompt, Android's prompt, then the login screen with the
+           mobile-number field ringed and "Get Verification Code".
+0:26–0:30  Step 3, Your profile: full name, then "Complete & Continue".
+0:30–0:36  Step 4, Accept the agreement: tick the box, then "I Agree & Accept Agreement".
+0:36–0:44  "You're in!": the home screen, each Survey Purpose card ringed as it is named, then the Book button.
+0:44–0:48  The app's notice "Survey Bookings will be open from 15th December, 2026" is highlighted:
+           "Survey bookings — ಡಿಸೆಂಬರ್ 15 ರಿಂದ."
+0:48–0:53  End card: logo, the real Play Store listing, the "Download Jaladhaara" button and the
+           "Survey bookings open 15 Dec 2026" chip.
+
+CHECKS
+- Every take was transcribed on its own with Sarvam speech-to-text, which is built for Indian languages. Only takes
+  with every word right, and the app name said in full, were used. (One download take heard "Play Stores"; the other
+  take, which says "Play Store", was used.)
+- Two long pauses in the download line were shortened by cutting inside pure silence, so there is no audible join:
+  - after "search ಮಾಡಿ…", 2.1 s became 0.9 s;
+  - before "ಆಮೇಲೆ open", 1.1 s became 0.7 s.
+- The finished reel was transcribed again end to end, and its loudness checked (about −14 LUFS, peaks below −1 dB).
+
+OPEN BEFORE POSTING
+1. Have a Kannada speaker on the client side read the lines once. The words were checked by machine, but a native ear
+   should sign off on the wording and on how the app name sounds.
+2. The same as the other versions:
+   - no screenshots of the Play Store search or the OTP screen;
+   - the agreement tick is drawn;
+   - the 15 December date line and chip should come out once bookings are live.
+3. The step titles, the hook text and the end card are in English. They can be put into Kannada for free (a re-render,
+   no new voice) if the client prefers.
+
+COST
+Voice ₹14.20: 18 ElevenLabs v3 takes (₹10.32) plus 4 voice auditions (₹3.88). The Sarvam word checks cost about ₹1, and
+Prometrix doesn't record them. Nothing else was paid for.

@@ -1,0 +1,1 @@
+[{"shot": "day_0"}, {"box": ["d_btn", "button:has-text('Day-end collection')"]}, {"click": "button:has-text('Day-end collection')"}, {"wait": 1800}, {"shot": "day_1"}, {"box": ["d_modal", ".modal"]}]

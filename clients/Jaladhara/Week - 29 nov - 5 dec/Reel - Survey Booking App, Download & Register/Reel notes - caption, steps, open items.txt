@@ -1,0 +1,71 @@
+Jaladhaara — "Jaladhaara: Survey Booking App — Download & Register" (how-to reel)
+Instagram + Facebook Reel · 9:16 · 48.9 s
+Built in CAST Reel Lab, project 143a8a17-fb50-459a-8327-0c8d3bb20235
+Files:
+- "Jaladhaara Survey Booking - Download & Register v1.mp4"
+- "Cover - 9x16 (grid crops centre 3x4).jpg"
+Made the same way as the Jaladhaara Expert reel: same voice, same look, same kind of animation.
+
+WHAT IT IS
+A step-by-step guide for landowners: find the Survey Booking app on Google Play, install it, then sign up in 4 steps.
+Every screen is one of the 9 real phone screenshots supplied, shown in a phone and animated like a screen recording:
+- apps open out of the tapped button;
+- each tap shows a finger dot;
+- the field being talked about gets a highlight ring.
+The top of the frame names the step ("STEP 2 OF 4 · Allow location & log in") with a 4-dot progress bar.
+Roman Hinglish subtitles run through it, so it works with the sound off.
+
+CAPTION (ready to paste)
+Need a groundwater survey for your land? Download the Jaladhaara: Survey Booking App from Google Play, sign up with your
+mobile number in a few simple steps, and book a verified groundwater expert for your farm, home, business or factory.
+Survey bookings open from 15 December 2026.
+
+Suggested hashtags: #Jaladhaara #GroundwaterSurvey #Borewell #Farmers #Agriculture #WaterSurvey #Groundwater #KisanApp
+
+CTA: Search "Jaladhaara Survey Booking" on Google Play (the end card shows the real Play Store listing).
+
+STEP BY STEP
+0:00–0:07  Hook: Jaladhaara logo, "Groundwater survey?", "Book it on Jaladhaara — here's how to sign up".
+0:07–0:15  Step 1, Download: the Play Store listing; Install turns into Uninstall / Open; tap Open.
+0:15–0:24  Step 2, Allow location & log in:
+           - the app's location prompt ("Turn on GPS / Allow Location");
+           - Android's prompt ("While using the app");
+           - the login screen with the mobile-number field ringed, then "Get Verification Code".
+0:24–0:29  Step 3, Your profile: full name (email optional), then "Complete & Continue".
+0:29–0:33  Step 4, Accept the agreement: tick the box, then "I Agree & Accept Agreement".
+0:33–0:41  "You're in!": the home screen. Agriculture, Household, Commercial and Industrial are ringed as each is named,
+           then the Book button.
+0:41–0:44  The notice "Survey Bookings will be open from 15th December, 2026" is highlighted:
+           "Survey booking — 15 December se shuru."
+0:44–0:49  End card: logo, the real "Jaladhaara: Survey Booking App" listing, a "Download Jaladhaara" button and a
+           "Survey bookings open 15 Dec 2026" chip.
+
+ORDER OF THE SCREENSHOTS (your files were named by WhatsApp time, not numbered)
+Used in the order the app runs: 11.27.54 (Install) → 11.27.54 (1) (Open) → 11.27.55 (1) (the app's location prompt)
+→ 11.27.55 (Android's location prompt) → 11.27.55 (2) (login) → 11.27.55 (3) (profile) → 11.27.56 (agreement)
+→ 11.27.56 (1) (home) → 11.27.57 (home again, identical to the one before, used as the closing hold).
+The two location prompts are swapped against the send order so the app's own prompt comes first, as in the Expert reel.
+
+NARRATION
+Voice: "Nivaan", the same voice as the Expert reel and the Prometrix VIDYA film (ElevenLabs v3, real pauses and breaths).
+Two takes were recorded of every line, each transcribed to check every word; "Jaladhaara" is said correctly.
+  Apni zameen par groundwater survey karwana hai? Toh chaliye… Jaladhaara app par, aapka account banaate hain.
+  Play Store par 'Jaladhaara Survey Booking' khojiye… install kijiye… aur open.
+  Location allow kijiye… taaki aapke paas ke experts mil sakein.
+  Phir apna mobile number daaliye… aur verification code se login kijiye.
+  Apna naam bhariye… aur 'Complete and Continue'.
+  User agreement padhiye, tick kijiye… aur 'I Agree'.
+  Bas! Kheti, ghar, commercial ya industrial — apni zameen ka survey… ab yahin se book hoga.
+  Survey booking… 15 December se shuru.
+  Aaj hi download kijiye — Jaladhaara.
+
+PRIVACY
+The profile screenshot showed a real-looking mobile number (+91 96…). Its digits are blurred in the reel; "+91" and the
+VERIFIED badge stay. The name "Ramesh" and "ramesh@gmail.com" are shown as supplied.
+
+OPEN BEFORE POSTING
+1. Not shown, because no screenshot has them: typing the search in the Play Store, and entering the OTP after
+   "Get Verification Code". Send those two screenshots and they drop in.
+2. The tick in the agreement checkbox is drawn when it is tapped; the screenshot only shows it unticked.
+3. The reel says bookings open on 15 December 2026, as the app's own notice does. Once bookings are live, the date line
+   and the chip can be removed for free.

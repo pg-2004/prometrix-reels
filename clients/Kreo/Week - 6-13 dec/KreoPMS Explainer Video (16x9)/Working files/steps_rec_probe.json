@@ -1,0 +1,1 @@
+[{"shot": "pt_0_overview"}, {"click": "text=Open the visit"}, {"wait": 2000}, {"shot": "pt_1_visit"}]

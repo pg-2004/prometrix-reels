@@ -1,0 +1,50 @@
+Jaladhaara — "Two Phones, One Booking"
+Instagram + Facebook Reel · 9:16 · 30.0 s · launch week, date to be set
+Built in CAST Reel Lab (Clips + Editor), project 742f05c6-fdd4-4c27-8ab6-53a0896b7064
+Use "Jaladhaara - Two Phones, One Booking v2.mp4" (with the logo). The "(v1, no logo)" file is the earlier cut.
+
+!! READ FIRST: THE PHONE SCREENS ARE PLACEHOLDERS !!
+The script and the launch plan both require real screen recordings of the live app ("No animated or mocked-up screens").
+No real app screens were available to us: the Play Store listing isn't findable, the website renders as a web app, and the
+screens in the earlier "1st video" are AI-generated. So every phone screen in this cut is designed by us, in the plan's
+colours, as a stand-in. The names (Ravi Kumar, Mahesh Yadav), ratings, distances and the "2.4 acres" are made up.
+Before posting: make one real booking between two test accounts, screen-record both phones (as the production note says),
+and swap the five screen segments for the real recordings. They sit in the CAST timeline as separate clips, so they replace one-for-one:
+  3.0–9.0 s  landowner booking (mark land → survey type → surveyor → date → Confirm)
+  11.0–15.0 s  surveyor: notification → request → Accept
+  15.0–18.0 s  landowner: Accepted → On the way
+  22.3–24.7 s  landowner: report ready → recommended drilling point
+  26.0–30.0 s  both phones side by side (end card)
+The placeholder files are in "Screen placeholders (replace with real recordings)" for reference.
+
+CAPTION (ready to paste, from the script)
+Jaladhaara is live. Landowners: book a groundwater survey from your phone and see who's coming before they arrive. Surveyors: get listed, and the requests come to you. Same app, both sides.
+
+Suggested hashtags: #Jaladhaara #GroundwaterSurvey #Borewell #Farmers #Landowners #Hydrogeologist #AgriTech #FindWaterGetFound
+
+CTA: Install Jaladhaara
+COVER: "Cover - 9x16 (grid crops centre 3x4).jpg" (the landowner on his dry plot, "Where do I drill?")
+
+WHAT'S ON SCREEN
+The Jaladhaara app icon sits small in the top-right corner from the first frame to 0:26; the end card shows it large.
+0:00–0:03  A landowner on his dry, open plot, phone in hand, looking around.  "Where do I drill?"   Wind, birds.
+0:03–0:09  His phone (water blue): pin dropped on the plot → Borewell point survey → surveyor profile → Sat 5 Dec, morning → Confirm.  "Book a survey."  A soft tap per step.
+0:09–0:11  Hard cut. The surveyor at a roadside dhaba, lunch in front of him; his phone lights up.  "Same moment. Another phone."  Dhaba noise.
+0:11–0:15  His phone (earth ochre): notification → request opened → Accept.  "Get booked."  One ping, then the tap.
+0:15–0:18  Back on the landowner's phone: Accepted → On the way.  "He's coming."
+0:18–0:21  At the farm gate: the surveyor arrives with his equipment case; they shake hands and walk in.  Car door, footsteps, gate.
+0:21–0:22  The survey itself: he reads a groundwater survey meter wired to rods in the soil; the landowner watches. (Added: without it the reel jumped from the handshake straight to the report.)
+0:22–0:25  Evening. His phone: report ready → scrolled to the recommended drilling point.  "Not a guess. A report."
+0:25–0:26  His hand presses a wooden stake into the soil at that spot.
+0:26–0:30  Split end card: his booking complete (blue) beside the surveyor's completed job (ochre); "Find Water." in blue, "Get Found." in ochre; the Jaladhaara app icon; "Install Jaladhaara · jaladhaaraapp.in". Music enters only here.
+
+BRAND RULES KEPT
+Water blue only on his side, earth ochre only on the surveyor's; the two meet only on the final split (as the plan allows for the two-sided creative).
+The asked line is set in a serif and large; app output in a clean sans. No voice-over. One CTA.
+No claim about what a survey will find: the report shows a "recommended drilling point", the stake marks it, and no water is shown anywhere.
+The app icon on the end card is taken from the client's own earlier video.
+
+OPEN BEFORE POSTING
+1. Replace the placeholder screens with real recordings of the live app (above). This is the client's own rule.
+2. Cast: the plan asks for a real landowner and surveyor with signed consent, no stock. These two are AI-generated, fictional people (the client's earlier video also used AI people). Get the client's OK, or reshoot those four shots.
+3. A logo file in high resolution would be better than the crop from the video.

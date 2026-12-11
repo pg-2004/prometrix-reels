@@ -1,0 +1,37 @@
+{
+  "project_id": "6519392b-cbc4-456c-a820-973737783d83",
+  "assets": {
+    "ref_sheet": "ec0c070d-9b2e-483a-9f5a-2781eb6d2a90",
+    "fA": "054ed186-412a-4c4a-8c0b-e47e59ba608d",
+    "fB": "c2c0df58-5471-4b40-a401-4184f3dac18d",
+    "watermark": "11b39c3b-f2c8-40ec-bd22-15b39fea263f",
+    "fC": "1fba30be-b197-4668-8460-e9bfd38b63ce",
+    "fD": "7f364602-822a-4695-9a41-f2c8033061a1",
+    "fE": "1f60f0a6-9bec-45a1-b032-6f994faa9c75",
+    "watermark_color": "4d447215-a2f5-4792-bdff-371778e85094"
+  },
+  "clips": {
+    "cA": "4db31ace-902e-44be-984e-d402393856d1",
+    "cB": "e12b0413-8874-42be-982e-245013616d7a",
+    "cC": "c14d8cbc-a6dd-43df-b5ee-c50ed559beb5",
+    "cD": "12d4b07e-dbf6-4b18-ba55-b7bfe88dc14e",
+    "cE": "1b1e92f4-264e-4e39-ba18-8e20f4137b4e"
+  },
+  "clips_up": {},
+  "audio": {
+    "sA": "d995ffec-3422-4f8d-9a9c-e010dcfc028e",
+    "sB": "82445587-28e8-42d8-a8c9-a93aa096dcb7",
+    "music": "49e31385-376a-412c-ad7d-aa917632cfc9",
+    "sC": "b439003c-3942-4198-841d-c26af6dac609",
+    "sD": "c429f587-c809-4c02-a9a5-16508dc76110",
+    "sE": "face9752-a678-438b-83eb-c3488ca636fa"
+  },
+  "audio_dur": {
+    "sA": 5.04,
+    "sB": 6.09,
+    "music": 124.5,
+    "sC": 4.08,
+    "sD": 6.09,
+    "sE": 6.09
+  }
+}

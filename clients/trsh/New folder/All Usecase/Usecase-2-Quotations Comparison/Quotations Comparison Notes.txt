@@ -1,0 +1,7 @@
+NOTES : Please Upload the both Quotations and also select the Analyze file/data option from chat (+) and directly hit the Enter button :- It will analyze all excel file and will give a summary after the response, Then Paste this Prompt and Hit the Enter it will give you PDF of Quotations Comparison.
+
+Quotations Comparison Prompt:
+
+I have attached and analyze two files from the Purchase Department. Please review both documents and chat and then provide a detailed comparison of the attached quotations, highlighting differences in pricing, quantities, specifications, terms, and any other relevant details.
+
+Create a pdf for the same.

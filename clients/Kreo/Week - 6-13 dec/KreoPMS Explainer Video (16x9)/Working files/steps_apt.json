@@ -1,0 +1,1 @@
+[{"box": ["a_today_col", "text=THU >> xpath=ancestor::div[2]"]}, {"box": ["a_legend", "text=Dr. Neha Kapoor >> nth=0"]}, {"box": ["a_views", "button:text-is('Week')"]}]

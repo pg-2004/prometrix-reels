@@ -1,0 +1,95 @@
+{
+ "hook": {
+  "id": "18db1c97-03fc-41d8-97d5-d7c06de73272",
+  "seconds": 6.03,
+  "take": "hook_1.mp3",
+  "marks": {
+   "groundwater": 0.28,
+   "so": 2.44,
+   "jala": 3.31
+  }
+ },
+ "download": {
+  "id": "993e5514-9d43-4d61-908e-72f12fb40b77",
+  "seconds": 6.19,
+  "take": "download_2.mp3",
+  "marks": {
+   "name": 0.32,
+   "tap": 4.18,
+   "install": 4.31,
+   "open": 5.84
+  }
+ },
+ "location": {
+  "id": "ca65824f-2d02-4a54-9978-e7823e9bc1c3",
+  "seconds": 4.28,
+  "take": "location_1.mp3",
+  "marks": {
+   "allow": 0.21,
+   "so": 1.64,
+   "experts": 2.64
+  }
+ },
+ "login": {
+  "id": "d4336545-813f-416c-988e-34a8d9e29efc",
+  "seconds": 5.64,
+  "take": "login_1.mp3",
+  "marks": {
+   "mobile": 1.09,
+   "get": 2.84,
+   "verification": 3.08,
+   "login": 4.94
+  }
+ },
+ "profile": {
+  "id": "0478510f-1e7e-49ae-92b5-c0e25e32372a",
+  "seconds": 4.09,
+  "take": "profile_2t.wav",
+  "marks": {
+   "name": 0.56,
+   "complete": 2.74
+  }
+ },
+ "agree": {
+  "id": "b75ef2ff-111d-4932-b69a-fe959c84d7b4",
+  "seconds": 4.21,
+  "take": "agree_2.mp3",
+  "marks": {
+   "agreement": 0.62,
+   "tick": 1.78,
+   "iagree": 3.47
+  }
+ },
+ "home": {
+  "id": "a6a0d68d-7294-4913-8694-e024aca8ea89",
+  "seconds": 7.63,
+  "take": "home_2.mp3",
+  "marks": {
+   "thats": 0.05,
+   "agri": 1.65,
+   "house": 2.47,
+   "comm": 3.25,
+   "ind": 3.89,
+   "now": 5.11,
+   "book": 5.33
+  }
+ },
+ "notice": {
+  "id": "5a065f72-eecb-4079-bf5d-1988244125b2",
+  "seconds": 3.0,
+  "take": "notice_2.mp3",
+  "marks": {
+   "survey": 0.0,
+   "date": 1.84
+  }
+ },
+ "cta": {
+  "id": "ca0345b0-ec3f-4776-8fe7-b3a1014469b4",
+  "seconds": 1.96,
+  "take": "cta_3.mp3",
+  "marks": {
+   "download": 0.03,
+   "jala": 1.33
+  }
+ }
+}

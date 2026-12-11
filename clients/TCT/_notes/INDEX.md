@@ -1,0 +1,7 @@
+# TCT: notes from past reels
+
+Read these before starting a new reel for TCT. Newest learnings are at the bottom of each note.
+
+- [tct-teeth-whitening-reel](tct-teeth-whitening-reel.md) — Client The Caring Touch (TCT): 57 s Teeth Whitening reel made in CAST Clip Studio on 2026-11-14; where the project, prompts and brief live
+- [tct-instructions-not-included-reel](tct-instructions-not-included-reel.md) — TCT's second reel (2026-11-20): 'Instructions Not Included' Fig. 00, 62.8 s 9:16, Smiley + Blinky on a 2D paper manual; project id, assets, files, open items
+- [tct-ask-your-age-reel](tct-ask-your-age-reel.md) — 3rd TCT reel (week 6–13 Dec 2026), Ask Your Age; CAST project b826b9e3; v4 63.0 s delivered 2026-12-07 with Vanishree voice (TCT said Alisha was slow and dull); disclosure placeholders open

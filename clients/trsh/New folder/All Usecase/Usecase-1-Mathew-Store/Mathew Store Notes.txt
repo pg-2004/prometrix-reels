@@ -1,0 +1,25 @@
+NOTES : Upload the source file and this prompt only then it will ask the item name and output format so write the item name and "Item Name : A4 Paper and Use your clean format and give me excel file".
+
+MATHEW PROMPT:
+
+Create an Excel file with clean formatting, headers, totals, filters, and freeze panes where useful.
+Create a department-wise issue quantity summary from the uploaded source Excel file.
+First, ask me for the Item Name to filter, for example: A4 Paper, Pen, Toner, etc.
+Then ask me for the output format. I may provide a sample Excel file that includes the required layout, branding, headers, formatting, formulas, totals, and styling.
+
+If I provide a sample format Excel file:
+
+Use it as the reference template for the final output.
+Match the branding, title style, column structure, formatting, totals, and overall layout as closely as possible.
+Populate it with the filtered department-wise issue quantity data.
+If I do not provide a format file:
+
+Create the output in your own clean Excel format.
+The output should include:
+
+Department/Store name
+Total issue quantity
+Month-wise issue quantity, if date data is available
+Average consumption, if applicable
+Grand total row
+Departments with total issue quantity 0 should be excluded

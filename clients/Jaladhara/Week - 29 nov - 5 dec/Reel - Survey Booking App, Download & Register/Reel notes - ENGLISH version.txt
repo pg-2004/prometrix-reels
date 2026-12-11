@@ -1,0 +1,80 @@
+Jaladhaara — "Jaladhaara: Survey Booking App — Download & Register" (how-to reel), ENGLISH VERSION
+Instagram + Facebook Reel · 9:16 · 48.7 s
+Built in CAST Reel Lab, its own project: e1945c0d-dcc6-43c7-bf82-a7ec3237746c
+(the Hinglish reel's project, 143a8a17-fb50-459a-8327-0c8d3bb20235, is untouched)
+Files:
+- "Jaladhaara Survey Booking - Download & Register (English) v1.mp4"
+- Cover: the same "Cover - 9x16 (grid crops centre 3x4).jpg" as the Hinglish reel. Its text was already English
+  ("Groundwater survey? Book it on Jaladhaara — here's how to sign up"), so it serves both.
+- Working files: "Working files (English)\" (voice takes, timing table, animation page, scripts).
+  The Hinglish reel's working files are now kept as well, in "Working files\".
+
+WHAT CHANGED FROM THE HINGLISH REEL
+- The narration is in English, in the same voice: "Nivaan" (ElevenLabs v3).
+- The subtitles are in English.
+- The two big closing lines are now "Survey bookings — open 15 December." and "Download it today — Jaladhaara."
+- Everything else is the same reel:
+  - the 9 real screenshots and the phone animation, with taps, highlight rings and the drawn tick;
+  - the step titles and the 4-dot progress bar (already in English);
+  - the end card with the Play Store listing, the "Download Jaladhaara" button and the "Survey bookings open 15 Dec 2026" chip;
+  - the same kind of synthesized sound bed.
+  No AI video or image generation was used. The page was re-rendered with English text.
+- The screen actions are re-timed to the English words. Each tap lands on the word that names it, and each Survey Purpose
+  card (Agriculture, Household, Commercial, Industrial) is ringed as it is named.
+
+CAPTION (ready to paste, same as the Hinglish reel)
+Need a groundwater survey for your land? Download the Jaladhaara: Survey Booking App from Google Play, sign up with your
+mobile number in a few simple steps, and book a verified groundwater expert for your farm, home, business or factory.
+Survey bookings open from 15 December 2026.
+
+Suggested hashtags: #Jaladhaara #GroundwaterSurvey #Borewell #Farmers #Agriculture #WaterSurvey #Groundwater #KisanApp
+
+CTA: Search "Jaladhaara Survey Booking" on Google Play (the end card shows the real Play Store listing).
+
+STEP BY STEP
+0:00–0:07  Hook: Jaladhaara logo, "Groundwater survey?", "Book it on Jaladhaara — here's how to sign up".
+0:07–0:13  Step 1, Download: the Play Store listing; Install turns into Uninstall / Open; tap Open.
+0:13–0:24  Step 2, Allow location & log in:
+           - the app's location prompt;
+           - Android's prompt ("While using the app");
+           - the login screen with the mobile-number field ringed, then "Get Verification Code".
+0:24–0:28  Step 3, Your profile: full name, then "Complete & Continue".
+0:28–0:32  Step 4, Accept the agreement: tick the box, then "I Agree & Accept Agreement".
+0:32–0:41  "You're in!": the home screen, with each Survey Purpose card ringed as it is named, then the Book button.
+0:41–0:44  The app's notice "Survey Bookings will be open from 15th December, 2026" is highlighted:
+           "Survey bookings — open 15 December."
+0:44–0:49  End card: logo, the real "Jaladhaara: Survey Booking App" listing, the "Download Jaladhaara" button and the
+           "Survey bookings open 15 Dec 2026" chip.
+
+NARRATION (as spoken)
+  Need a groundwater survey for your land? So let's set up your Jaladhaara account… step by step.
+  Search 'Jaladhaara Survey Booking' on the Play Store… tap Install… then Open.
+  Now allow location… so the app can find experts near you.
+  Next, enter your mobile number… get a verification code… and log in.
+  Fill in your name… and tap 'Complete and Continue'.
+  Read the user agreement, tick the box… and tap 'I Agree'.
+  That's it! Agriculture, household, commercial or industrial — now book your land survey… right here.
+  Survey bookings… open on 15th December.
+  Download it today — Jaladhaara.
+The button names are said exactly as they appear on the screens.
+
+CHECKS
+- Two takes or more were recorded of every line. Each take was transcribed offline (faster-whisper), and only takes with
+  every word right were used.
+- "Jaladhaara" is said the Indian way, "Jal-dhaa-ra", the same as in the Hinglish reel, in all three places it is spoken.
+- One pause, after "Fill in your name…", came out about 2.4 s long. It was shortened to a natural 0.9 s by cutting
+  inside pure silence, so there is no audible join.
+
+PRIVACY (same as the Hinglish reel)
+The profile screenshot's mobile number is blurred; "+91" and the VERIFIED badge stay. The name "Ramesh" and
+"ramesh@gmail.com" are shown as supplied.
+
+OPEN BEFORE POSTING (same as the Hinglish reel)
+1. Not shown, because no screenshot has them: typing the search in the Play Store, and entering the OTP after
+   "Get Verification Code". Send those two screenshots and they drop in.
+2. The tick in the agreement checkbox is drawn when it is tapped; the screenshot only shows it unticked.
+3. The reel says bookings open on 15 December 2026, as the app's own notice does. Once bookings are live, the date line
+   and the chip can be removed for free.
+
+COST
+Voice ₹11.58 (21 ElevenLabs v3 takes, 1,445 characters). Nothing else was paid for.

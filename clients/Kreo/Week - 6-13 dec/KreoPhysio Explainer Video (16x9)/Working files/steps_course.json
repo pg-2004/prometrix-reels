@@ -1,0 +1,2 @@
+[{"click": "button[aria-label='Record the consultation']"}, {"wait": 700}, {"click": "button:has-text('Keep — patient agreed')"}, {"wait": 2500},
+ {"click": "button[aria-label='Stop recording']"}, {"wait": 3800}, {"shot": "rec_5_course"}, {"box": ["c_pathway2", ".card:has-text('Care pathway') >> nth=-1"]}]

@@ -1,0 +1,14 @@
+Flat cartoon animation on one sheet of plain warm off-white paper, seen straight on and filling the whole frame, lit flat and evenly. Locked-off camera: no zoom, no pan, no camera movement at all. The paper stays completely plain and empty: no lines, no grid, no props unless written below, and no writing of any kind anywhere — no text, letters, numbers, labels, captions, logos, watermarks, colour codes, dates or form fields. The top half of the frame stays empty paper the whole time; all action stays in the lower half, and both characters stay the same size as in the frames, never bigger.
+
+@blinky is Blinky, the eye-care mascot: a round glossy yellow ball body, thick round royal-blue glasses over big white eyes with dark pupils, a few short black hair-tick lines on top, rosy cheeks, short yellow arms with white cartoon gloves, short yellow legs and blue sneakers with white soles. He stands on the paper on the left. Voice: excited, slightly nerdy and boyish.
+
+@smiley is Smiley, the dental mascot: a flat 2D puffy ivory-cream cloud with a teal outline, big round dark-teal eyes with white highlights, peach blush cheeks, a wide smile showing two tiny front teeth, and two short stubby cloud arms. He has no legs and no feet at all: the bottom of his body is round, and he always hovers a little above the paper, even when he moves. He floats on the right. Voice: soft, warm, cute and playful.
+
+Keep each character looking exactly as in the frames and their references.
+
+[0-0.8s] Both stand still, smiling, exactly as in the first frame.
+[0.8-3.8s] Blinky takes off his round royal-blue glasses and puts on a fresh, identical new pair of round royal-blue glasses; they give one small sparkle. He gives a thumbs-up.
+[3.8-6.3s] Smiley munches happily on a small slice of red apple, crunch, cheeks puffing, then smiles. He keeps hovering, no legs.
+[6.3-7s] Both return to exactly the pose of the last frame.
+Nobody speaks: no voices, no words, no narrator.
+Sound: a small glasses click, a tiny sparkle ting, two soft apple crunches. No music.

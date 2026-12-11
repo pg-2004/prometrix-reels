@@ -1,0 +1,50 @@
+{
+  "project_id": "6c6b1854-d56d-4b97-8b73-d76fb7b3abef",
+  "assets": {
+    "f1": "e47b8f33-498f-4f6a-9c81-5311f019f0d8",
+    "f2": "0a6b6fba-fd83-4b55-aa81-5f09786404a6",
+    "m1": "7c49165b-e108-47f3-85b0-c9b4db2bd394",
+    "m2": "9979834d-1e57-4f2d-af3f-adc5d5045e5a",
+    "m3": "a2cf2ca6-d17d-4a93-8727-ff7c5793e14b",
+    "m4": "33fdc02c-9277-4a73-8755-1e4faca7902d",
+    "endcard": "e545d5cb-886a-4bc8-874f-16bca92afb52",
+    "button": "cdabfa94-1afb-4097-88b4-2a270ae98838",
+    "logo_corner": "e940cd52-8bcd-4606-9857-8c406409a0eb"
+  },
+  "clips": {
+    "h1": "c5a8c1ff-5d9f-4645-8e24-e22e995c1dcb",
+    "h2": "237da4d2-0fbf-4c65-8b23-43d589b81e7f"
+  },
+  "audio": {
+    "l1": "80312e5c-dea3-4594-be13-798caa82e53f",
+    "l2": "e6b2300a-8288-4ca3-8771-eb05ae33c0a8",
+    "l3": "641d1506-67fb-413f-9957-ac29bd2010fd",
+    "l4": "3395f3d0-6b27-46a5-bf97-d72c08a57908",
+    "l5": "7e41d86f-8905-4078-a8c6-7695f76dd3a6",
+    "bed": "7a0a7eb9-552e-46ca-9743-eb436a6f49f4",
+    "clink": "0cc2af26-665f-4e5f-ab0b-034e378dfdac",
+    "phone": "a8d95e21-1948-4afb-858a-2fd21048e644",
+    "pen": "d616008a-7a36-440a-a21b-b298e1b133ef",
+    "printer": "d763f3bb-bd79-4a23-8b98-f45e97c91abb",
+    "swell": "a4fdaeab-1526-4591-a56d-346b7c2fb973",
+    "typing": "51b3a602-b769-43ac-9fb5-c3827aff023b"
+  },
+  "audio_dur": {
+    "l1": 2.51,
+    "l2": 2.85,
+    "l3": 4.36,
+    "l4": 2.19,
+    "l5": 3.08,
+    "bed": 19.33,
+    "clink": 1.52,
+    "phone": 2.04,
+    "pen": 1.52,
+    "printer": 1.52,
+    "swell": 2.51,
+    "typing": 2.7
+  },
+  "clips_up": {
+    "montage": "0cf5cea1-72f6-4806-8e3d-e89efcc1ce29",
+    "wave": "81df0519-2e39-4c82-a839-9e87c36054b6"
+  }
+}

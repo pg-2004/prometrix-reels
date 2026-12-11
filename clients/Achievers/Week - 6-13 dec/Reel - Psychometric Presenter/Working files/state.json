@@ -1,0 +1,28 @@
+{
+  "project_id": "7b08f227-bad3-4f26-a220-0d3b1110d7ca",
+  "assets": {
+    "fA": "2f26291c-00b7-4570-ba28-5641db2bc0d4",
+    "logo": "9aaec7cb-0673-4833-8786-b0fbd07a1248",
+    "endcard": "aacccec0-9d03-4c2b-a2ac-ae63e430be53",
+    "lastA": "26e2bf64-ec4a-4758-a180-50ad8a6cc083",
+    "lastB": "0417eb5d-5be2-49c9-a77a-cee53551ca7f"
+  },
+  "clips": {
+    "cA": "1b3eebb0-9934-4e37-a6fc-a54a3d3c7fb7",
+    "cA2": "ce659147-17bc-4d61-8be5-d2dbe1fec274",
+    "cB": "89fea0cb-762b-40a4-a81c-337d7d75e397",
+    "cC": "2315ee1e-9ea3-42aa-914c-8469d7d85cc3"
+  },
+  "audio": {
+    "sA_alisha": "6e587cd4-8052-4182-b191-a2fe93ea3858",
+    "sA_vanishree": "d3a377c7-75bd-44b4-970c-98292afc00dc",
+    "bed_sample": "b1088d39-e76a-451d-872c-ca5651ff1280",
+    "bed_full": "cf3d74cd-dcb1-4407-b586-429524834235"
+  },
+  "audio_dur": {
+    "sA_alisha": 15.07,
+    "sA_vanishree": 15.07,
+    "bed_sample": 17.4,
+    "bed_full": 46.0
+  }
+}

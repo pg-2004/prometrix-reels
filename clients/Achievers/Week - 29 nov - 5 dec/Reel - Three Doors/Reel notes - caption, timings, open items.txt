@@ -1,0 +1,43 @@
+RightStep Advisors — "Three Doors" (stream-choice reel built around the "Three streams. Nothing to choose by." poster)
+Instagram + Facebook Reel · 9:16 · 24.5 s · −14 LUFS
+Built in CAST Reel Lab, project 167474f8-3f7b-487b-86ac-a1f2ad05d9c5
+Files: "RightStep Advisors - Three Doors v1.mp4", "Cover - 9x16 (grid crops centre 3x4).jpg" (the full poster frame),
+"Working files\" (poster plates, prompts, voice takes + checks, build scripts, state.json with the CAST ids)
+
+WHAT'S ON SCREEN, WHEN
+0:00–0:05  The poster comes to life: the boy (seen only from behind) looks at Science, then Humanities, then down at his bag.
+           Off-screen, the family talk over each other: "Science lo! Doctor banna hai." / "Arre nahi, Commerce… safe hai." /
+           "Arts mein kya rakha hai?"
+0:05–0:11  Narrator: "Dasvi ke baad… teen raaste." — "Three streams." appears on the wall.
+           "Salaah sab dete hain… par chunne ka aadhaar? Kisi ke paas nahi." — "Nothing to choose by." appears, word by word.
+           (These are the poster's own letters, revealed one at a time.)
+0:11–0:19  He picks up his bag and walks steadily up to the doors (he doesn't go through any one — no stream is favoured).
+           "RightStep Advisors mein, pehle career assessment… phir counsellor se baat" — the poster's subline appears.
+           "Taaki aapki stream ka ek aadhaar ho."
+0:19–0:24  End card: RightStep logo, "Choose with a basis.", "For Class 10 & 12 students", a "Book a session" button,
+           rightstep.edumilestones.com. Narrator: "RightStep Advisors. Aaj hi session book kijiye."
+Logo top-right throughout; yellow English subtitles at the bottom so it reads with the sound off.
+
+CAPTION (ready to paste)
+Class 10 ke baad teen raaste — Science, Commerce, Humanities. Ghar mein sab ke paas ek jawaab hai, par chunne ka aadhaar
+kisi ke paas nahi.
+At RightStep Advisors, it starts with a career assessment, then a one-to-one conversation with a counsellor — so the
+stream you choose has a basis, not a guess.
+For Class 10 & 12 students. Book a session — link in bio.
+#RightStepAdvisors #StreamSelection #Class10 #CareerCounselling #CareerAssessment #AfterClass10 #ScienceCommerceArts
+
+CTA: Book a session (one CTA, said and shown).
+
+VOICES
+Narrator: Sarvam "priya" (bulbul v3, pace 1.1). Family: ElevenLabs v3 — Raju (father), Kanika (mother), Danish Khan (grandfather).
+Every take was transcribed on its own and checked: no wrong words, clarity 9–10/10, "RightStep Advisors" said correctly.
+
+CLAIMS CHECK
+- No guarantee, rank or outcome language (per the campaign's NEVER list). "Choose with a basis" is the poster's own promise.
+- "For Class 10 & 12 students", "career assessment" and "counsellor" match the website and the weekly plan.
+- No real school, college or board shown.
+
+OPEN BEFORE POSTING
+1. The boy is AI-generated (from the poster, seen only from behind). Fine for an illustrative reel, but the client should know.
+2. The client should OK the wording of the family lines and the narration.
+3. Subtitles sit at about 91% of the height; on some phones Instagram's caption overlay can cover them.

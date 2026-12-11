@@ -1,0 +1,32 @@
+{
+  "project_id": "167474f8-3f7b-487b-86ac-a1f2ad05d9c5",
+  "assets": {
+    "clean": "211285ac-5791-44f0-8e56-cdd69ff39eb2",
+    "text": "3b3a2034-9b63-4f7f-80e1-624a52bacf57",
+    "logo": "70fa9a07-2064-4636-a0c3-5dac43b91637",
+    "endcard": "01a0e1cf-14d8-49ae-a316-dd266d988fc0"
+  },
+  "clips": {
+    "c1": "16fe4638-78f0-4c93-869c-0ff1c23f7931",
+    "c2": "886310dc-8078-428e-bba5-04a5f0932ceb"
+  },
+  "audio": {
+    "dad": "6042353c-0d14-48db-9431-3b52cbc21546",
+    "mom": "d38b9c0a-7259-4762-a211-03be4fbd8fae",
+    "dadaji": "3774bb13-f5df-45b9-bc1e-c39e058cebb3",
+    "n1": "0624f795-b371-4b05-9ac7-e851b8505e63",
+    "n2": "5b394f23-2e73-43f9-8593-a95d52390330",
+    "n3": "fc082256-34ed-43ce-a582-c66c97f8ac0f",
+    "n4": "997088ec-037a-4c3c-b220-077645e7c731",
+    "n5": "80c9a49c-a5f9-4fce-95a3-4560dd7a98d1",
+    "bed_sample": "2543e912-6737-4f76-a5fb-d754296805ac",
+    "bed_full": "1b48fc5d-cf99-4dad-af9c-f8d8c52a2809",
+    "steps": "2b1867fd-14ca-4266-976f-5fa3ac2d4508"
+  },
+  "clips_up": {
+    "sample_pic": "f8e57763-5e84-48ad-bc85-912f156d209f",
+    "full_pic": "cc2af71b-95ca-4280-a14a-88018fb3fb6b"
+  },
+  "full_end": 24.5,
+  "pic_end": 19.0
+}

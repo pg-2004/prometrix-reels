@@ -1,0 +1,80 @@
+Jaladhaara — "Jaladhaara: Survey Booking App — Download & Register" (how-to reel), MALAYALAM VERSION
+Instagram + Facebook Reel · 9:16 · 49.7 s
+Built in CAST Reel Lab, its own project: b4836a58-a194-4fd5-bc39-ce19a4790195
+(the Hinglish project 143a8a17… and the English project e1945c0d… are untouched)
+Files:
+- "Jaladhaara Survey Booking - Download & Register (Malayalam) v1.mp4"
+- Cover: the same "Cover - 9x16 (grid crops centre 3x4).jpg" as the other versions (its text is all English).
+- Working files: "Working files (Malayalam)\" (voice takes, Sarvam word checks, timing table, animation page, scripts).
+
+WHAT CHANGED FROM THE HINGLISH REEL
+- The narration is a native Malayalam male voice, "Ajay" (ElevenLabs v3). This is the same voice as the Expert reel's
+  Malayalam version, so the two Malayalam reels sound like one series.
+- The subtitles are in Malayalam script, with the two big closing lines:
+  "Survey bookings — ഡിസംബർ 15 മുതൽ." and "ഇന്നുതന്നെ download ചെയ്യൂ — Jaladhaara."
+  English app words (Play Store, install, Location, verification code, 'Complete and Continue', 'I Agree') stay in English,
+  the way Malayalis say them. The app name is written "Jaladhaara" so people can type it into Play Store.
+- Everything else is the same reel, as in the Expert reel's Malayalam version:
+  - the 9 screenshots, taps, highlight rings and the drawn tick;
+  - the step titles and progress bar (in English);
+  - the hook text and the end card.
+  No AI video or image generation was used. The page was re-rendered with Malayalam text.
+- The screen actions are re-timed to the Malayalam words. Each Survey Purpose card is ringed as കൃഷി, വീട്, commercial and
+  industrial are said.
+
+NARRATION (Malayalam, as spoken)
+  നിങ്ങളുടെ സ്ഥലത്ത് groundwater survey വേണോ? എങ്കിൽ, ജലധാര app-ൽ നിങ്ങളുടെ account തുടങ്ങാം.
+  Play Store-ൽ 'ജലധാര Survey Booking' search ചെയ്യൂ… install ചെയ്യൂ… എന്നിട്ട് open.
+  Location allow ചെയ്യൂ… നിങ്ങളുടെ അടുത്തുള്ള experts-നെ കണ്ടെത്താൻ.
+  പിന്നെ നിങ്ങളുടെ mobile number നൽകൂ… എന്നിട്ട് verification code ഉപയോഗിച്ച് login ചെയ്യൂ.
+  നിങ്ങളുടെ പേര് നൽകൂ… എന്നിട്ട് 'Complete and Continue' tap ചെയ്യൂ.
+  User agreement വായിച്ച്, tick ചെയ്യൂ… എന്നിട്ട് 'I Agree' tap ചെയ്യൂ.
+  കഴിഞ്ഞു! കൃഷി, വീട്, commercial, industrial — ഏതിനായാലും, survey… ഇനി ഇവിടെനിന്ന് book ചെയ്യാം.
+  Survey bookings… ഡിസംബർ പതിനഞ്ച് മുതൽ.
+  ഇന്നുതന്നെ download ചെയ്യൂ — ജലധാര.
+
+CAPTION (Malayalam + English, ready to paste)
+നിങ്ങളുടെ സ്ഥലത്ത് groundwater survey വേണോ? Google Play-ൽ നിന്ന് ജലധാര Survey Booking App download ചെയ്ത്, mobile number
+ഉപയോഗിച്ച് കുറച്ച് simple steps-ൽ sign up ചെയ്യൂ. കൃഷിക്കും വീടിനും business-നും factory-ക്കും verified groundwater expert-നെ
+book ചെയ്യാം. Survey bookings ഡിസംബർ 15, 2026 മുതൽ.
+Search "Jaladhaara Survey Booking" on Google Play today.
+#Jaladhaara #GroundwaterSurvey #Groundwater #Kerala #Borewell #Farmers #Agriculture #KeralaFarmers
+
+STEP BY STEP
+0:00–0:07  Hook: Jaladhaara logo, "Groundwater survey?", "Book it on Jaladhaara — here's how to sign up".
+0:07–0:15  Step 1, Download: the Play Store listing; Install turns into Uninstall / Open; tap Open.
+0:15–0:24  Step 2, Allow location & log in: the app's location prompt, Android's prompt, then the login screen with the
+           mobile-number field ringed and "Get Verification Code".
+0:24–0:29  Step 3, Your profile: full name, then "Complete & Continue".
+0:29–0:34  Step 4, Accept the agreement: tick the box, then "I Agree & Accept Agreement".
+0:34–0:42  "You're in!": the home screen, each Survey Purpose card ringed as it is named, then the Book button.
+0:42–0:45  The app's notice "Survey Bookings will be open from 15th December, 2026" is highlighted:
+           "Survey bookings — ഡിസംബർ 15 മുതൽ."
+0:45–0:50  End card: logo, the real Play Store listing, the "Download Jaladhaara" button and the
+           "Survey bookings open 15 Dec 2026" chip.
+
+CHECKS
+- Every take was transcribed on its own with Sarvam speech-to-text, which is built for Indian languages. Only takes
+  with every word right were used.
+- Rejected:
+  - the first two takes of the opening line, which slurred "step by step" (the phrase was then dropped; the Hinglish line
+    never had it);
+  - one take each of the download and location lines ("ജലധാർ", "ഇൻസ്റ്റോർ", "ലൊക്കേഷനെ ലോ");
+  - three takes of the home line: two where "commercial" came out as "കമർമർഷ്യൽ", and one where "ഇവിടെനിന്ന്" came out as
+    "ഇവിടെ ഒന്ന്".
+- ജലധാര is said correctly in all three places.
+
+OPEN BEFORE POSTING
+1. Have a Malayali on the client side read the lines once. The words were checked by machine, but a native ear should
+   sign off on the wording. One example: "കൃഷി, വീട്" (farm, home) is said for the Agriculture and Household cards,
+   as the Hinglish reel says "kheti, ghar".
+2. The same as the other versions:
+   - no screenshots of the Play Store search or the OTP screen;
+   - the agreement tick is drawn;
+   - the 15 December date line and chip should come out once bookings are live.
+3. The step titles, the hook text and the end card are in English, as in the Expert reel's Malayalam version. They can be
+   put into Malayalam for free (a re-render, no new voice) if the client prefers.
+
+COST
+Voice ₹14.96 (22 ElevenLabs v3 takes, 1,874 characters). The Sarvam word checks cost about ₹1, and Prometrix doesn't record
+them. Nothing else was paid for.

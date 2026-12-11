@@ -1,0 +1,13 @@
+<!-- User feedback 2026-11-27: a reel narration must be clear word by word; never squeeze pauses or rush to hit a length -->
+
+On 2026-11-27 the user said the "Ghar Wali Lines" narration wasn't good: some words weren't understandable and some were said too fast. I had squeezed every pause to 0.2 s to fit 40–45 s, and ElevenLabs v3 already rushes English lists in Hinglish.
+
+**Why:** a Hinglish reel for Indian parents only works if every word lands at first listen. The user prefers a reel a few seconds over the brief to a rushed one.
+
+**How to apply:**
+- Keep natural pauses, shortening only very long ones.
+- Prefer a native Indian voice (Sarvam bulbul v3, e.g. priya) for Hinglish. Test takes by transcribing each one *separately* with Gemini and comparing words per second; Gemini's side-by-side comparisons were too uniform to trust.
+- Write rushed English words in Devanagari.
+- Say so plainly when clarity pushes the reel past the brief's length.
+
+See [rightstep-ghar-wali-lines-reel](../clients/RightStep/_notes/rightstep-ghar-wali-lines-reel.md), [elevenlabs-v3-style-tags](../playbook/elevenlabs-v3-style-tags.md).

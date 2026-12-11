@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@500;600&display=block" rel="stylesheet">
+<style>
+:root{--blue:#1257D1;--blue7:#0D3F9E;--ink:#0A1A2F;--paper:#F4F7FC;--line:#E2EAF5;--teal:#4DC6E2;--good:#0E7C66;--red:#C4123B;--grey:#6B7A90}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--paper)}
+body{font-family:Inter,sans-serif;color:var(--ink);position:relative}
+.abs{position:absolute}
+#bg{inset:0;background:radial-gradient(1200px 800px at 50% 40%,#FFFFFF 0%,#F4F7FC 60%,#E9F0FA 100%)}
+#grid{inset:0;background-image:radial-gradient(rgba(18,87,209,.10) 1.4px,transparent 1.6px);background-size:36px 36px;
+  -webkit-mask-image:radial-gradient(900px 600px at 50% 50%,#000 0%,transparent 80%)}
+.glow{border-radius:50%;filter:blur(90px);opacity:.55}
+#g1{width:760px;height:760px;background:#BFE9F4}
+#g2{width:820px;height:820px;background:#CFDDF8}
+/* ---------- intro ---------- */
+#intro{inset:0}
+#khlogo{left:0;top:0;width:1920px;height:1080px}
+#khicon{position:absolute;width:220px;height:220px}
+#khword{position:absolute;height:220px;width:auto}
+#tag{left:0;width:1920px;top:640px;text-align:center;font:700 52px Archivo;letter-spacing:-.02em}
+.em{font-family:'Instrument Serif';font-style:italic;font-weight:400;color:var(--blue);letter-spacing:0}
+#cards{left:300px;top:390px;width:1320px;height:370px}
+.card{position:absolute;width:420px;height:170px;display:flex;align-items:center;gap:24px;background:#fff;border-radius:26px;border:1.5px solid var(--line);
+  box-shadow:0 24px 60px rgba(10,26,47,.10);padding:0 30px}
+.card .ic{width:84px;height:84px;border-radius:22px;display:flex;align-items:center;justify-content:center;flex:none}
+.card .nm{font:800 36px Archivo;letter-spacing:-.03em}
+.card .nm span{color:var(--blue)}
+.card .sb{font:500 21px Inter;color:var(--grey);margin-top:6px}
+#kd{left:0;top:0;width:1920px;height:1080px}
+.kdmark{background:var(--blue);display:flex;align-items:center;justify-content:center}
+.kdword{font-family:Archivo;font-weight:700;letter-spacing:-.03em;color:var(--ink);white-space:nowrap}
+.kdword span{color:var(--blue)}
+#title1{left:0;width:1920px;top:470px;text-align:center;font:800 104px Archivo;letter-spacing:-.04em}
+#title2{left:0;width:1920px;top:600px;text-align:center;font:400 150px 'Instrument Serif';font-style:italic;color:var(--blue)}
+.w{display:inline-block;white-space:pre}
+#wave{left:760px;top:800px;width:400px;height:90px}
+.bar{position:absolute;bottom:45px;width:10px;border-radius:6px;background:var(--blue)}
+/* ---------- explainer ---------- */
+#head{left:272px;top:58px;width:1100px;height:140px}
+#lab{font:600 22px 'IBM Plex Mono';color:var(--blue);letter-spacing:.06em;text-transform:uppercase}
+#ttl{font:800 52px Archivo;letter-spacing:-.035em;margin-top:10px;white-space:nowrap}
+#bug{right:272px;top:92px;display:flex;align-items:center;gap:14px}
+#win{left:272px;top:200px;width:1376px;height:806px;border-radius:18px;background:#fff;overflow:hidden;
+  box-shadow:0 50px 110px rgba(10,26,47,.20),0 0 0 1px rgba(10,26,47,.06);transform-origin:50% 50%}
+#bar{height:32px;background:#EEF2F8;border-bottom:1px solid var(--line);display:flex;align-items:center;padding-left:16px;gap:8px}
+#bar i{width:12px;height:12px;border-radius:50%;background:#D5DCE6;display:block}
+#url{position:absolute;left:50%;transform:translateX(-50%);top:6px;height:20px;padding:0 18px;border-radius:10px;background:#fff;
+  font:500 13px Inter;color:#5B6B82;display:flex;align-items:center}
+#vp{position:absolute;left:0;top:32px;width:1376px;height:774px;overflow:hidden;background:#fff}
+#cam{position:absolute;left:0;top:0;width:1600px;height:900px;transform-origin:0 0}
+#cam img{position:absolute;left:0;top:0;width:1600px;height:900px}
+.ring{position:absolute;border:3px solid var(--blue);border-radius:10px;box-shadow:0 0 0 6px rgba(18,87,209,.14)}
+.tap{position:absolute;border-radius:50%;border:3px solid var(--blue);background:rgba(18,87,209,.18)}
+.pulse{position:absolute;border-radius:50%;border:2.5px solid var(--red)}
+/* bubbles */
+.bub{position:absolute;background:#fff;border-radius:22px;box-shadow:0 30px 70px rgba(10,26,47,.22),0 0 0 1px rgba(10,26,47,.05);padding:22px 30px 24px}
+.blab{display:flex;align-items:center;gap:12px;font:600 17px 'IBM Plex Mono';letter-spacing:.06em;text-transform:uppercase;color:var(--grey)}
+.dot{width:12px;height:12px;border-radius:50%}
+.mini{display:flex;align-items:center;gap:3px;height:22px}
+.mini b{display:block;width:4px;border-radius:2px;background:var(--blue)}
+#kar{left:360px;top:800px;width:1200px}
+#kartext{font:600 34px Inter;line-height:1.32;margin-top:12px;letter-spacing:-.01em}
+.k{color:#B9C3D2}.k.on{color:var(--ink)}.k.cur{color:var(--blue)}
+#recb{left:380px;top:770px;width:1160px}
+.rl{font:500 28px Inter;line-height:1.35;margin-top:12px;color:var(--ink)}
+.rl small{font:600 17px 'IBM Plex Mono';color:var(--grey);letter-spacing:.05em;margin-right:12px}
+#badge{left:660px;top:430px;width:600px;text-align:center;padding:36px 40px}
+#badge .ok{width:84px;height:84px;border-radius:50%;background:var(--good);margin:0 auto 18px;display:flex;align-items:center;justify-content:center}
+#badge .bt{font:800 50px Archivo;letter-spacing:-.03em}
+#badge .bs{font:500 22px Inter;color:var(--grey);margin-top:8px}
+/* close */
+#close{inset:0}
+#c1{left:0;width:1920px;top:400px;text-align:center;font:800 78px Archivo;letter-spacing:-.035em}
+#c2{left:0;width:1920px;top:510px;text-align:center;font:400 128px 'Instrument Serif';font-style:italic;color:var(--blue)}
+#endlogo{left:0;top:0;width:1920px;height:1080px}
+</style></head>
+<body>
+<div id="bg" class="abs"></div>
+<div id="g1" class="abs glow"></div><div id="g2" class="abs glow"></div>
+<div id="grid" class="abs"></div>
+
+<!-- INTRO -->
+<div id="intro" class="abs">
+  <div id="khlogo" class="abs">
+    <svg id="khicon" viewBox="0 0 452 452">
+      <rect id="khsq" x="0" y="0" width="452" height="452" rx="100" fill="#4DC6E2"/>
+      <circle id="khring" cx="230" cy="230" r="90" fill="none" stroke="#fff" stroke-width="24" stroke-dasharray="566" stroke-dashoffset="566" transform="rotate(-90 230 230)"/>
+      <circle id="khdot" cx="327" cy="116" r="33" fill="#fff"/>
+    </svg>
+    <img id="khword" src="img/kh_word.png">
+  </div>
+  <div id="tag" class="abs"><span id="tagA">AI that doesn't just think.</span> <span id="tagB" class="em" style="font-size:66px">It acts.</span></div>
+  <div id="cards" class="abs"></div>
+  <div id="kd" class="abs"></div>
+  <div id="title1" class="abs"></div>
+  <div id="title2" class="abs"><span id="t2w" class="w">by voice.</span></div>
+  <div id="wave" class="abs"></div>
+</div>
+
+<!-- EXPLAINER -->
+<div id="exp" class="abs" style="inset:0">
+  <div id="head" class="abs"><div id="lab"></div><div id="ttl"></div></div>
+  <div id="bug" class="abs"></div>
+  <div id="win" class="abs">
+    <div id="bar"><i></i><i></i><i></i><div id="url">kreohealth.com/kreodental</div></div>
+    <div id="vp"><div id="cam"></div></div>
+  </div>
+  <div id="kar" class="bub">
+    <div class="blab"><span class="dot" style="background:var(--red)"></span>Front desk · speaking<span class="mini" id="karmini"></span></div>
+    <div id="kartext"></div>
+  </div>
+  <div id="recb" class="bub">
+    <div class="blab"><span class="dot" id="recdot" style="background:var(--red)"></span>Recording the consultation<span class="mini" id="recmini"></span></div>
+    <div class="rl" id="rl1"><small>PATIENT</small>“Lower left side mein dard hai… thanda pani lagta hai.”</div>
+    <div class="rl" id="rl2"><small>DOCTOR</small>“Thirty-six needs a root canal, then a crown.”</div>
+  </div>
+  <div id="badge" class="bub">
+    <div class="ok"><svg width="46" height="46" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div class="bt">Registered</div>
+    <div class="bs">Rohan Khanna · 41 · Today 12:15 with Dr. Neha</div>
+  </div>
+</div>
+
+<!-- CLOSE -->
+<div id="close" class="abs">
+  <div id="c1" class="abs"></div>
+  <div id="c2" class="abs"><span id="c2w" class="w">with your patient.</span></div>
+  <div id="endlogo" class="abs"></div>
+</div>
+
+<script src="warp.js"></script>
+<script>
+const TOOTH='M12 3.4c-1.5 0-2.2.7-3.7.7C6.2 4.1 4 5.6 4 9c0 2.6.9 4.4 1.6 7 .6 2.2.9 4.6 2.5 4.6 1.5 0 1.6-2.3 2-4.2.3-1.5.7-2.4 1.9-2.4s1.6.9 1.9 2.4c.4 1.9.5 4.2 2 4.2 1.6 0 1.9-2.4 2.5-4.6.7-2.6 1.6-4.4 1.6-7 0-3.4-2.2-4.9-4.3-4.9-1.5 0-2.2-.7-3.7-.7Z';
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const seg=(t,a,b)=>clamp((t-a)/(b-a));
+const io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const out=x=>1-Math.pow(1-x,3);
+const back=x=>{const c=1.70158,d=c+1;return 1+d*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const lerp=(a,b,x)=>a+(b-a)*x;
+const win=(t,a,b,fi=.35,fo=.35)=>Math.min(seg(t,a,a+fi),1-seg(t,b-fo,b));
+function kdLogo(mark,fs,extra=''){
+  return `<div style="display:flex;align-items:center;gap:${mark*.28}px">
+  <div class="kdmark" style="width:${mark}px;height:${mark}px;border-radius:${mark*.27}px"><svg width="${mark*.62}" height="${mark*.62}" viewBox="0 0 24 24"><path d="${TOOTH}" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+  <div class="kdword" style="font-size:${fs}px">Kreo<span>Dental</span></div>${extra}</div>`;
+}
+/* ---------------- TIMING (seconds) ---------------- */
+const AN=WARP.anchors; const T_END=WARP.end;
+function fwd(t){for(let i=0;i<AN.length-1;i++){const [a,b]=AN[i],[c,d]=AN[i+1];if(t>=a&&t<=c)return b+(d-b)*(t-a)/(c-a);}return t-WARP.shift;}
+function inv(t){for(let i=0;i<AN.length-1;i++){const [a,b]=AN[i],[c,d]=AN[i+1];if(t>=b&&t<=d)return d>b?a+(c-a)*(t-b)/(d-b):a;}return t+WARP.shift;}
+const VO=[ // file, start: used by the assembler
+ ['nivaan_n1_1.mp3',1.2],['nivaan_n2_2.mp3',6.6],['nivaan_n3_3.mp3',13.4],['nivaan_n4_1.mp3',19.2],['kanika_r1_2.mp3',24.0],
+ ['nivaan_n5_1.mp3',40.6],['nivaan_n6_1.mp3',48.6],['nivaan_n7_1.mp3',55.4],['nivaan_n8_1.mp3',64.0]];
+const R1=24.0;
+const KAR=[['Rohan',0],['Khanna,',.37],['41,',1.08],['male.',1.92],['Phone',2.52],['98101',3.36],['55782.',5.82],['Pain',7.92],['in',8.96],['the',9.14],
+ ['lower',9.25],['right',9.57],['back',9.9],['tooth,',10.23],['3',10.84],['days.',11.12],['Book',11.74],['him',12.34],['today,',12.47],['12:15,',13.16],
+ ['with',14.45],['Dr.',14.69],['Neha.',15.02]];
+// screens: [image, start]
+const SCREENS=[['desk_board',18.2],['reg_0_empty',21.05],['reg_1_listening',23.35],['reg_2_filled',40.05],['reg_3_filled_notoast',44.4],
+ ['consult_before',47.75],['rec_0_consent',50.05],['rec_1_recording',51.15],['rec_1b_recording',52.3],['rec_2_processing',53.65],['rec_3_ready',54.45],
+ ['rec_4_ready_scrolled',55.2],['rec_3_ready',59.35]];
+// camera keys: [t, fx, fy, zoom]   (fx,fy in the app's 1600x900 CSS space)
+const CAM=[[18.2,800,450,1],[20.0,800,450,1],[20.7,1050,160,1.45],[21.2,1050,160,1.45],[22.1,800,300,1.5],[23.0,800,300,1.5],
+ [23.9,700,160,2.0],[26.5,720,180,2.0],[28.5,800,280,1.55],[38.6,800,300,1.5],[39.4,700,160,1.9],[40.1,700,160,1.9],[41.0,800,440,1.06],
+ [43.2,800,450,1.06],[43.9,960,700,1.3],[46.6,860,560,1.12],[47.5,800,450,1],
+ [48.0,800,450,1],[49.0,800,450,1],[49.8,1300,180,1.7],[50.1,1300,180,1.7],[50.5,880,500,1.6],[51.1,880,500,1.6],[51.6,1300,200,1.6],[53.7,1320,200,1.6],
+ [54.4,800,450,1],[55.15,800,450,1],[55.9,870,560,1.65],[57.4,870,560,1.65],[58.15,1080,240,2.3],[59.2,1080,240,2.3],
+ [59.95,900,340,1.25],[63.4,900,360,1.25],[64.2,800,450,1]];
+// rings: [x,y,w,h, t0, t1, pad]
+const RINGS=[
+ [477.8,201.6,315,37.1, 42.0,44.5,6],[807.2,201.6,315,37.1, 42.15,44.5,6],[477.8,273.1,68.4,38.9, 42.3,44.5,6],[807,270,315,40, 42.45,44.5,6],
+ [477.8,461.5,644.4,37.1, 42.6,44.5,6],[807.2,533,315,33.2, 42.75,44.5,6],[477.8,600.6,315,38.9, 42.9,44.5,6],[807.2,600.6,273.6,38.9, 43.05,44.5,6],
+ [532,604.3,676.5,81, 55.6,57.9,8],[532,464.9,596.5,37.1, 56.7,57.9,8],
+ [1062.7,186.4,69.3,53.1, 58.2,59.4,7],
+ [245.8,230.4,1160,33.7, 60.0,63.4,6],[240,335,1340,140, 61.0,63.4,8]];
+// taps: [x,y,t]
+const TAPS=[[1197,26,20.75],[505.8,136,23.15],[505.8,136,39.75],[1031,815,43.75],[1383,161,49.85],[900,520,50.85],[1384,161,53.5]];
+const CUES={vo:WARP.vo,marks:WARP.marks,taps:TAPS.map(a=>fwd(a[2])),rings:RINGS.map(a=>a[4]),whoosh:[6.2,10.7,13.35,18.1,47.55,63.5,69.2],
+  pops:[1.15,2.15,4.95,9.4,11.1,16.9,44.0,45.9,59.95,68.0],end:T_END};
+window.CUES=CUES;
+/* ---------------- build ---------------- */
+const AGENTS=[
+ ['Kreo','ENT','ENT clinics','ent'],['Kreo','Sight','Eye clinics','sight'],['Kreo','Derma','Skin clinics','derma'],
+ ['Kreo','Physio','Physiotherapy','physio'],['Kreo','Dental','Dental clinics','dent'],['Kreo','PMS','Practice management','pms']];
+const KDI=4;
+const ICONS={
+ dent:`<svg width="50" height="50" viewBox="0 0 24 24"><path d="${TOOTH}" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/></svg>`,
+ derma:`<svg width="48" height="48" viewBox="0 0 24 24"><path d="M12 3c3 4 6 7.3 6 10.6A6 6 0 0 1 6 13.6C6 10.3 9 7 12 3Z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>`,
+ physio:`<svg width="50" height="50" viewBox="0 0 24 24"><circle cx="12" cy="4.6" r="2" fill="#fff"/><path d="M7 9.5l5-1.5 5 1.5M12 8v6l-3.5 6.5M12 14l3.5 6.5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+ ent:`<svg width="50" height="50" viewBox="0 0 24 24"><path d="M7 9.5a5 5 0 0 1 10 0c0 2.6-1.6 3.6-2.6 4.6-.9.9-1 1.7-1.4 3.2-.4 1.6-1.4 2.7-3 2.7a2.8 2.8 0 0 1-2.8-2.8" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><path d="M10 9.6a2 2 0 0 1 4 0c0 1.1-.8 1.5-1.4 2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>`,
+ sight:`<svg width="52" height="52" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="#fff" stroke-width="1.8"/></svg>`,
+ pms:`<svg width="48" height="48" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>`};
+$('cards').innerHTML=AGENTS.map((a,i)=>`<div class="card" id="card${i}" style="left:${(i%3)*450}px;top:${Math.floor(i/3)*200}px">
+  <div class="ic" style="background:${i==KDI?'var(--blue)':'#4DC6E2'}">${ICONS[a[3]]}</div>
+  <div><div class="nm">${a[0]}<span>${a[1]}</span></div><div class="sb">${a[2]}</div></div></div>`).join('');
+$('kd').innerHTML=`<div id="kdin" class="abs" style="left:0;top:0;width:1920px;display:flex;justify-content:center">${kdLogo(150,124)}</div>
+  <div id="kdby" class="abs" style="left:0;width:1920px;top:0;display:flex;justify-content:center;align-items:center;gap:14px;font:500 26px Inter;color:var(--grey)">by <img src="../brand/KreoHealth_logo_redrawn.png" style="height:38px"></div>`;
+const T1W=[['Run',14.34],['your',14.58],['whole',14.89],['practice',15.24]];
+$('title1').innerHTML=T1W.map((w,i)=>`<span class="w" id="t1w${i}">${w[0]}${i<3?' ':''}</span>`).join('');
+$('wave').innerHTML=Array.from({length:24},(_,i)=>`<div class="bar" id="wb${i}" style="left:${i*16.7}px"></div>`).join('');
+$('bug').innerHTML=kdLogo(46,34);
+$('cam').innerHTML=[...new Set(SCREENS.map(s=>s[0]))].map(n=>`<img id="s_${n}" src="img/${n}.jpg">`).join('')
+ +RINGS.map((r,i)=>`<div class="ring" id="r${i}"></div>`).join('')+TAPS.map((r,i)=>`<div class="tap" id="tp${i}"></div>`).join('')
+ +[0,1,2].map(i=>`<div class="pulse" id="pl${i}"></div>`).join('');
+$('kartext').innerHTML=KAR.map((k,i)=>`<span class="k" id="k${i}">${k[0]}</span>`).join(' ');
+for(const id of ['karmini','recmini']) $(id).innerHTML=Array.from({length:9},(_,i)=>`<b id="${id}${i}"></b>`).join('');
+const C1W=[['Your',.21],['hands',.48],['stay',.98],['where',1.4],['they',1.63],['belong…',1.83]];
+$('c1').innerHTML=C1W.map((w,i)=>`<span class="w" id="c1w${i}">${w[0]}${i<C1W.length-1?' ':''}</span>`).join('');
+$('endlogo').innerHTML=`<div id="elin" class="abs" style="left:0;top:430px;width:1920px;display:flex;justify-content:center">${kdLogo(130,108)}</div>
+  <div id="elby" class="abs" style="left:0;width:1920px;top:620px;display:flex;justify-content:center;align-items:center;gap:14px;font:500 26px Inter;color:var(--grey)">by <img src="../brand/KreoHealth_logo_redrawn.png" style="height:38px"></div>`;
+/* headline beats: label, tokens [text, t, em] */
+const BEATS=[
+ [18.45,39.85,'01 · Front desk',[['A new patient?',19.2],['Just say it once.',21.3,1]]],
+ [39.85,47.6,'01 · Front desk',[['The form fills itself.',41.9],['Zero typing.',45.85,1]]],
+ [47.75,54.5,'02 · In the chair',[['The doctor just talks.',48.7],['Kreo Dental writes it.',52.9,1]]],
+ [54.5,64.2,'02 · In the chair',[['Notes.',55.55],['Diagnosis.',56.65],['Chart.',58.15],['Even the plan, priced.',59.95,1]]]];
+function wordIn(el,t,t0,dur=.4,dy=26){const x=out(seg(t,t0,t0+dur));el.style.opacity=x;el.style.transform=`translateY(${(1-x)*dy}px)`;}
+/* ---------------- render ---------------- */
+function bars(prefix,n,t,amp,base=4,maxh=22){for(let i=0;i<n;i++){const e=$(prefix+i);const h=base+amp*(maxh-base)*(.5+.5*Math.sin(t*11+i*1.7)*Math.sin(t*4.3+i*.9));e.style.height=Math.max(base,h)+'px';}}
+function camAt(t){let k=CAM[0];if(t<=CAM[0][0])return k.slice(1);for(let i=0;i<CAM.length-1;i++){const a=CAM[i],b=CAM[i+1];if(t>=a[0]&&t<=b[0]){const x=io(seg(t,a[0],b[0]));return [lerp(a[1],b[1],x),lerp(a[2],b[2],x),lerp(a[3],b[3],x)];}}return CAM[CAM.length-1].slice(1);}
+function renderOld(t){
+  // background drift
+  $('g1').style.transform=`translate(${-120+Math.sin(t*.13)*80}px,${-160+Math.cos(t*.11)*60}px)`;
+  $('g2').style.transform=`translate(${1180+Math.cos(t*.09)*90}px,${480+Math.sin(t*.12)*70}px)`;
+  $('bg').style.opacity=1;
+  /* ===== INTRO 0–18.4 ===== */
+  const introOp=1-seg(t,17.9,18.45);
+  $('intro').style.opacity=introOp; $('intro').style.display=introOp<=0?'none':'block';
+  if(introOp>0){
+    // KreoHealth logo
+    const sq=back(seg(t,1.05,1.65)); const ring=io(seg(t,1.45,2.25)); const dot=back(seg(t,2.05,2.5));
+    const slide=io(seg(t,2.6,3.4));
+    const ICON=220, WW=ICON*1282/452, GAP=ICON*(20/452);
+    const total=ICON+GAP+WW; const left0=960-ICON/2, left1=960-total/2;
+    // move up + shrink at 6.2–6.9, gone 10.6–11.0
+    const up=io(seg(t,6.15,6.9)); const sc=lerp(1,.42,up); const cy=lerp(470,150,up);
+    const ix=lerp(left0,left1,slide);
+    const khOp=Math.min(seg(t,1.0,1.2),1-seg(t,10.5,10.95));
+    const L=$('khlogo'); L.style.opacity=khOp;
+    L.style.transform=`translate(${(1-sc)*960}px,${cy-470*sc - (1-sc)*0 }px) scale(${sc})`; L.style.transformOrigin='0 0';
+    const ic=$('khicon'); ic.style.left=ix+'px'; ic.style.top=(470-ICON/2)+'px';
+    ic.style.transform=`scale(${.55+.45*sq})`; ic.style.opacity=seg(t,1.05,1.3);
+    $('khring').setAttribute('stroke-dashoffset',566*(1-ring));
+    $('khdot').setAttribute('transform',`translate(327 116) scale(${dot}) translate(-327 -116)`);
+    const w=$('khword'); w.style.left=(ix+ICON+GAP)+'px'; w.style.top=(470-ICON/2)+'px';
+    const wr=out(seg(t,2.75,3.55)); w.style.clipPath=`inset(0 ${(1-wr)*100}% 0 0)`; w.style.transform=`translateX(${(1-wr)*-40}px)`;
+    // tagline
+    const tg=$('tag'); tg.style.opacity=Math.min(1,1-seg(t,6.0,6.4));
+    wordIn($('tagA'),t,3.75,.5); wordIn($('tagB'),t,4.95,.45,20);
+    if(t>6) {$('tagA').style.opacity*=1;}
+    tg.style.opacity=1-seg(t,6.0,6.4);
+    // cards
+    for(let i=0;i<6;i++){
+      const c=$('card'+i); const a=out(seg(t,6.75+i*.12,7.35+i*.12));
+      let op=a, y=(1-a)*60, s=1, ex=0;
+      const pick=io(seg(t,9.2,9.9));
+      if(i!=KDI){op*=lerp(1,.28,pick); s=lerp(1,.94,pick);} else {s=lerp(1,1.07,pick); y-=pick*14;
+        c.style.borderColor=pick>0?`rgba(18,87,209,${.9*pick})`:'var(--line)'; c.style.boxShadow=`0 24px 60px rgba(10,26,47,.10), 0 0 0 ${6*pick}px rgba(18,87,209,.12)`;}
+      const gone=io(seg(t,10.55,11.0));
+      if(i==KDI){ y+=lerp(0,-100,gone); s=lerp(s,1.25,gone); op*=1-seg(t,10.85,11.1);} else {op*=1-gone;}
+      c.style.opacity=op; c.style.transform=`translate(${ex}px,${y}px) scale(${s})`;
+    }
+    // KreoDental logo
+    const kin=back(seg(t,10.95,11.6)); const kup=io(seg(t,13.3,13.95));
+    const kdOp=seg(t,10.95,11.25);
+    const kdin=$('kdin'); kdin.style.top=lerp(400,250,kup)+'px'; kdin.style.opacity=kdOp;
+    kdin.style.transform=`scale(${lerp(.7+.3*kin,.62,kup)})`;
+    const by=$('kdby'); by.style.top=lerp(600,400,kup)+'px'; by.style.opacity=seg(t,12.0,12.5)*(1-seg(t,13.3,13.7));
+    // title
+    T1W.forEach((w,i)=>wordIn($('t1w'+i),t,w[1]-.05,.45,30));
+    const t2=out(seg(t,16.85,17.35)); const e2=$('t2w'); e2.style.opacity=t2; e2.style.transform=`translateY(${(1-t2)*30}px) scale(${.92+.08*t2})`;
+    const wv=seg(t,16.9,17.2)*(1-seg(t,17.7,18.1));
+    $('wave').style.opacity=wv; if(wv>0) bars('wb',24,t,1,6,80);
+  }
+  /* ===== EXPLAINER ===== */
+  const winIn=out(seg(t,18.1,18.9)); const winOut=io(seg(t,64.2,65.3));
+  const expOp=winIn*(1-winOut);
+  $('exp').style.display=expOp<=0?'none':'block';
+  if(expOp>0){
+    const W=$('win'); W.style.opacity=expOp; W.style.transform=`translateY(${(1-winIn)*70+winOut*30}px) scale(${1-winOut*.08})`;
+    $('bug').style.opacity=expOp*seg(t,18.6,19.1);
+    // headline
+    let lab='',html='',hop=0;
+    for(const b of BEATS){ if(t>=b[0]-.01&&t<b[1]){ hop=win(t,b[0],b[1],.35,.3); lab=b[2];
+      html=b[3].map((k,i)=>{const x=out(seg(t,k[1]-.05,k[1]+.35));return `<span class="w${k[2]?' em':''}" style="opacity:${x};transform:translateY(${(1-x)*22}px);${k[2]?'font-size:59px':''}">${k[0]}</span>`}).join(' ');}}
+    $('lab').textContent=lab; $('ttl').innerHTML=html; $('head').style.opacity=hop*(1-winOut);
+    // screens
+    let ord=[];
+    for(let i=0;i<SCREENS.length;i++){const [n,s]=SCREENS[i];const nx=i<SCREENS.length-1?SCREENS[i+1][1]:1e9;
+      const op=t<s?0:(t<nx+.3?seg(t,s,s+.28):0); ord.push([n,op,i]);}
+    const imgs={}; for(const [n,op,i] of ord){ if(op>0) imgs[n]=Math.max(imgs[n]||0,op)*1; }
+    // z-order: later screen above
+    document.querySelectorAll('#cam img').forEach(e=>{e.style.opacity=0;e.style.zIndex=0;});
+    for(const [n,op,i] of ord){ if(op>0){const e=$('s_'+n); e.style.opacity=op; e.style.zIndex=1+i;} }
+    // camera
+    const [fx,fy,z]=camAt(t); const s=.86*z; const VW=1376,VH=774;
+    let tx=VW/2-fx*s, ty=VH/2-fy*s; tx=clamp(tx,VW-1600*s,0); ty=clamp(ty,VH-900*s,0);
+    $('cam').style.transform=`translate(${tx}px,${ty}px) scale(${s})`;
+    // rings
+    RINGS.forEach((r,i)=>{const e=$('r'+i);const a=out(seg(t,r[4],r[4]+.35));const o=win(t,r[4],r[5],.2,.35);
+      if(o<=0){e.style.opacity=0;return;} const p=r[6]+(1-a)*10; const bw=3/s*1.0;
+      e.style.left=(r[0]-p)+'px'; e.style.top=(r[1]-p)+'px'; e.style.width=(r[2]+2*p)+'px'; e.style.height=(r[3]+2*p)+'px';
+      e.style.borderWidth=bw+'px'; e.style.borderRadius=(10/s)+'px'; e.style.boxShadow=`0 0 0 ${7/s}px rgba(18,87,209,.13)`; e.style.opacity=o; e.style.zIndex=50;});
+    // taps
+    TAPS.forEach((p,i)=>{const e=$('tp'+i);const x=seg(t,p[2]-.12,p[2]+.55);
+      if(x<=0||x>=1){e.style.opacity=0;return;} const R=(18+52*out(x))/s;
+      e.style.left=(p[0]-R)+'px'; e.style.top=(p[1]-R)+'px'; e.style.width=2*R+'px'; e.style.height=2*R+'px';
+      e.style.borderWidth=(3/s)+'px'; e.style.opacity=(1-x)*1.1; e.style.zIndex=60;});
+    // mic pulses while listening
+    for(let i=0;i<3;i++){const e=$('pl'+i); const on=t>23.4&&t<39.7; if(!on){e.style.opacity=0;continue;}
+      const ph=((t-23.4)/1.4+i/3)%1; const R=(16+30*ph)/s*1.4; e.style.left=(505.8-R)+'px'; e.style.top=(136-R)+'px';
+      e.style.width=2*R+'px'; e.style.height=2*R+'px'; e.style.borderWidth=(2.5/s)+'px'; e.style.opacity=(1-ph)*.9*seg(t,23.4,23.8); e.style.zIndex=55;}
+    // karaoke bubble
+    const ko=win(t,23.7,40.2,.4,.35); const kb=$('kar'); kb.style.opacity=ko; kb.style.transform=`translateY(${(1-out(seg(t,23.7,24.2)))*40}px)`;
+    if(ko>0){ KAR.forEach((k,i)=>{const e=$('k'+i);const st=R1+k[1];const nx=i<KAR.length-1?R1+KAR[i+1][1]:R1+15.6;
+        e.className='k'+(t>=st?' on':'')+(t>=st&&t<nx?' cur':'');}); bars('karmini',9,t,(t>R1&&t<R1+15.5)?1:.1,3,22);}
+    // recording bubble
+    const ro=win(t,51.2,53.75,.35,.3); const rb=$('recb'); rb.style.opacity=ro; rb.style.transform=`translateY(${(1-out(seg(t,51.2,51.6)))*40}px)`;
+    if(ro>0){ wordIn($('rl1'),t,51.35,.4,14); wordIn($('rl2'),t,52.35,.4,14); bars('recmini',9,t,1,3,22); $('recdot').style.opacity=.4+.6*(Math.sin(t*6)>0?1:0);}
+    // registered badge
+    const bo=win(t,44.0,47.25,.3,.35); const bd=$('badge'); bd.style.opacity=bo; bd.style.transform=`scale(${.85+.15*back(seg(t,44.0,44.45))})`;
+  }
+  /* ===== CLOSE ===== */
+  const cOp=seg(t,64.6,65.0);
+  $('close').style.display=cOp<=0?'none':'block'; $('close').style.opacity=cOp;
+  if(cOp>0){
+    const N8=64.0; const lift=io(seg(t,69.1,69.8));
+    C1W.forEach((w,i)=>wordIn($('c1w'+i),t,N8+w[1]+.6,.45,26));
+    $('c1').style.opacity=1-lift; $('c1').style.transform=`translateY(${-lift*40}px)`;
+    const c2=out(seg(t,N8+3.95,N8+4.5)); const e=$('c2w'); e.style.opacity=c2; e.style.transform=`translateY(${(1-c2)*30}px)`;
+    $('c2').style.opacity=1-lift; $('c2').style.transform=`translateY(${-lift*40}px)`;
+    const el=back(seg(t,69.5,70.1)); $('elin').style.opacity=seg(t,69.5,69.8); $('elin').style.transform=`scale(${.75+.25*el})`;
+    $('elby').style.opacity=seg(t,70.2,70.7);
+  }
+}
+window.render=tn=>renderOld(inv(tn)); render(0);
+</script>
+</body></html>

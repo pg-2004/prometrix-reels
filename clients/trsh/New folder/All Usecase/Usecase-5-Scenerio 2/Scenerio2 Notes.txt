@@ -1,0 +1,73 @@
+NOTES : Please Upload the Excel file and also select the Analyze file/data option from chat (+) and directly hit the Enter button :- It will analyze excel file and will give a summary after the response, Then Paste this Prompt and Hit the Enter it will give you PDF.
+
+Scenerio2 Prompt:
+
+Prompt for Occupancy Report's Room-Wise PDF : 
+
+You are a senior hospital data analyst. Thoroughly analyze the attached Excel source file and create a separate **Room-Wise** Occupancy Report PDF. Go through all relevant sheets and other relevant data. Calculate the room-wise occupancy accurately, including available beds, occupied beds, total beds, occupancy percentage, and other relevant metrics available in the source data. Perform all necessary calculations and aggregations, use only the provided Excel data, and do not make assumptions or add unsupported information. Present the report in a clean, professional, management-ready format with well-structured tables and relevant charts where required. Focus only on **Room Wise Occupancy** and do not add other unrelated sections or analyses.
+
+_____________________________________________________________________________________________________________________________________________________________________________________________
+
+Prompt for Investigation Census PDF : 
+
+
+You are a senior hospital data analyst. Analyze the attached Excel source file and generate an Investigation Census Report.
+Analyze investigation-related data and classify investigations based on:
+IP vs OP.
+Payer/category.
+Investigation type.
+Investigation volume.
+Relevant dates and departments.
+The report should include:
+Investigation count for IP patients.
+Investigation count for OP patients.
+Payer-wise investigation census.
+IP/OP and payer-wise comparison.
+Investigation category-wise volumes.
+Identify unusual, inconsistent, or potentially incorrect IP/OP or payer categorization in the system-generated data.
+Clearly flag records where the available data indicates a possible categorization error.
+Do not change or correct the original source data. Only identify and report potential inconsistencies based on the available fields and logical relationships.
+
+_____________________________________________________________________________________________________________________________________________________________________________________________
+Prompt for Radiology- bifurcation of CT, MRI, X-ray,USG, all major heads PDF : 
+
+You are a senior hospital data analyst. Analyze the attached Excel source file and generate a pdf report Radiology Investigation Census Report.
+Identify all radiology-related investigations and classify them into their major investigation heads.
+The report should provide a detailed breakdown of:
+CT
+MRI
+X-Ray
+
+USG
+Other major radiology investigation categories available in the source data
+For each category, provide:
+Investigation count.
+IP/OP classification.
+Payer-wise count where available.
+Month-wise trend where applicable.
+Overall radiology investigation volume.
+Comparison between major radiology categories.
+Use only the investigation names/categories available in the Excel source file. Do not create unsupported categories or assumptions.
+_____________________________________________________________________________________________________________________________________________________________________________________________
+
+Prompt for  Identify and generate zero billing cases ( 100% Discount) with Company Type  : 
+
+You are a senior hospital data analyst. Analyze the attached Excel source file and cerate a Report pdf as Zero Billing Cases where the patient received a 100% discount.
+Identify records where the available billing/discount fields indicate:
+Total bill/billing amount is zero, and/or
+100% discount has been applied.
+The report should include:
+Patient/visit identifier available in the source.
+Admission/visit date.
+Patient category.
+Company Type.
+Payer.
+Gross bill amount.
+Discount amount/percentage.
+Net bill amount.
+Relevant department/service details.
+Total number of zero-billing cases.
+Company Type-wise count of zero-billing/100% discount cases.
+Total financial value associated with these cases where available.
+Identify Company Types with unusually high numbers of zero-billing cases.
+Do not assume that every zero-value bill is a 100% discount case unless the available source data supports this classification. Use the actual billing and discount fields from the Excel file.

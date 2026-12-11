@@ -1,0 +1,5 @@
+[{"shot": "bill_0"}, {"box": ["b_row", "tr:has-text('Anjali Verma')"]}, {"box": ["b_checkout", "tr:has-text('Anjali Verma') >> button:has-text('Checkout')"]},
+ {"click": "tr:has-text('Anjali Verma') >> button:has-text('Checkout')"}, {"wait": 1800}, {"shot": "bill_1_checkout"},
+ {"box": ["b_modal", ".modal"]}, {"box": ["b_lines", ".modal >> text=This visit's bill >> xpath=.."]}, {"box": ["b_upi", ".modal >> button:text-is('UPI')"]},
+ {"click": ".modal >> button:text-is('UPI')"}, {"wait": 500}, {"shot": "bill_2_upi"}, {"box": ["b_pay", ".modal >> button:text-is('Payment')"]},
+ {"click": ".modal >> button:text-is('Payment')"}, {"wait": 300}, {"shot": "bill_3a_paying"}, {"wait": 1700}, {"shot": "bill_3_paid"}, {"wait": 2500}, {"shot": "bill_4_after"}]

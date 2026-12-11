@@ -1,0 +1,80 @@
+Jaladhaara — "Jaladhaara: Survey Booking App — Download & Register" (how-to reel), TAMIL VERSION
+Instagram + Facebook Reel · 9:16 · 48.2 s
+Built in CAST Reel Lab, its own project: 224345c2-3e08-4036-b79b-7cf13559ea44
+(the Hinglish, English and Malayalam projects are untouched)
+Files:
+- "Jaladhaara Survey Booking - Download & Register (Tamil) v1.mp4"
+- Cover: the same "Cover - 9x16 (grid crops centre 3x4).jpg" as the other versions (its text is all English).
+- Working files: "Working files (Tamil)\" (voice takes, voice auditions, timing table, animation page, scripts).
+
+WHAT CHANGED FROM THE HINGLISH REEL
+- The narration is a native Tamil male voice, "Muthu" (ElevenLabs v3). The library describes him as calm and informal,
+  and he is its most-used Tamil voice.
+  - Four Tamil voices were auditioned on the opening line. Muthu, Prashant V and Samarth said every word right.
+  - Maneesh said "survey" as "survive".
+  - The auditions are in "Working files (Tamil)\out\vo\aud_*.mp3" if you'd like to hear them and choose a different voice.
+- The narration is written in everyday spoken Tamil, the way people talk ("search பண்ணுங்க", "install பண்ணுங்க").
+  English app words stay in English, and the app name is written "Jaladhaara" so people can type it into Play Store.
+- The two big closing lines are "Survey bookings — டிசம்பர் 15 முதல்." and "இன்னைக்கே download பண்ணுங்க — Jaladhaara."
+- Everything else is the same reel, as in the Malayalam versions:
+  - the 9 screenshots, taps, highlight rings and the drawn tick;
+  - the step titles and progress bar (in English);
+  - the hook text and the end card.
+  No AI video or image generation was used. The page was re-rendered with Tamil text.
+- The screen actions are re-timed to the Tamil words. Each Survey Purpose card is ringed as விவசாயம், வீடு, commercial and
+  industrial are said.
+
+NARRATION (Tamil, as spoken)
+  உங்க நிலத்துல groundwater survey பண்ணணுமா? அப்போ, ஜலதாரா app-ல உங்க account-ஐ ஆரம்பிக்கலாம்.
+  Play Store-ல 'ஜலதாரா Survey Booking'-ன்னு search பண்ணுங்க… install பண்ணுங்க… அப்புறம் open.
+  Location allow பண்ணுங்க… அப்போதான் உங்க பக்கத்துல இருக்கிற experts கிடைப்பாங்க.
+  அப்புறம் உங்க mobile number-ஐ போடுங்க… verification code வெச்சு login பண்ணுங்க.
+  உங்க பேரை போடுங்க… அப்புறம் 'Complete and Continue' tap பண்ணுங்க.
+  User agreement-ஐ படிச்சு, tick பண்ணுங்க… அப்புறம் 'I Agree' tap பண்ணுங்க.
+  அவ்வளவுதான்! விவசாயம், வீடு, commercial, industrial — எதுவா இருந்தாலும், survey… இனிமே இங்கேயே book பண்ணலாம்.
+  Survey bookings… டிசம்பர் பதினைந்து முதல்.
+  இன்னைக்கே download பண்ணுங்க — ஜலதாரா.
+
+CAPTION (Tamil + English, ready to paste)
+உங்க நிலத்துல groundwater survey பண்ணணுமா? Google Play-ல இருந்து ஜலதாரா Survey Booking App-ஐ download பண்ணி, உங்க
+mobile number வெச்சு சில simple steps-ல sign up பண்ணுங்க. விவசாயம், வீடு, business, factory — எதுக்கும் verified
+groundwater expert-ஐ book பண்ணலாம். Survey bookings டிசம்பர் 15, 2026 முதல்.
+Search "Jaladhaara Survey Booking" on Google Play today.
+#Jaladhaara #GroundwaterSurvey #Groundwater #TamilNadu #Borewell #Farmers #Agriculture #TamilNaduFarmers
+
+STEP BY STEP
+0:00–0:07  Hook: Jaladhaara logo, "Groundwater survey?", "Book it on Jaladhaara — here's how to sign up".
+0:07–0:14  Step 1, Download: the Play Store listing; Install turns into Uninstall / Open; tap Open.
+0:14–0:23  Step 2, Allow location & log in: the app's location prompt, Android's prompt, then the login screen with the
+           mobile-number field ringed and "Get Verification Code".
+0:23–0:27  Step 3, Your profile: full name, then "Complete & Continue".
+0:27–0:32  Step 4, Accept the agreement: tick the box, then "I Agree & Accept Agreement".
+0:32–0:41  "You're in!": the home screen, each Survey Purpose card ringed as it is named, then the Book button.
+0:41–0:44  The app's notice "Survey Bookings will be open from 15th December, 2026" is highlighted:
+           "Survey bookings — டிசம்பர் 15 முதல்."
+0:44–0:48  End card: logo, the real Play Store listing, the "Download Jaladhaara" button and the
+           "Survey bookings open 15 Dec 2026" chip.
+
+CHECKS
+- Every take was transcribed on its own with Sarvam speech-to-text, which is built for Indian languages. Only takes
+  with every word right were used.
+- Rejected: one take of the opening line ("survey" heard as "செலவை") and one of the agreement line ("tick" heard as "திக்").
+- ஜலதாரா is said correctly in all three places.
+- Two long pauses were shortened by cutting inside pure silence, so there is no audible join:
+  - 2.5 s after "search பண்ணுங்க…" became 1.4 s;
+  - 1.1 s after "அவ்வளவுதான்!" became 0.7 s.
+
+OPEN BEFORE POSTING
+1. Have a Tamil speaker on the client side read the lines once. The words were checked by machine, but a native ear
+   should sign off on the wording. The script uses everyday spoken Tamil (Chennai-style "பண்ணுங்க", "அப்புறம்"),
+   not formal written Tamil.
+2. The same as the other versions:
+   - no screenshots of the Play Store search or the OTP screen;
+   - the agreement tick is drawn;
+   - the 15 December date line and chip should come out once bookings are live.
+3. The step titles, the hook text and the end card are in English. They can be put into Tamil for free (a re-render,
+   no new voice) if the client prefers.
+
+COST
+Voice ₹15.32: 18 ElevenLabs v3 takes (₹11.64) plus 4 voice auditions (₹3.68). The Sarvam word checks cost about ₹1, and
+Prometrix doesn't record them. Nothing else was paid for.

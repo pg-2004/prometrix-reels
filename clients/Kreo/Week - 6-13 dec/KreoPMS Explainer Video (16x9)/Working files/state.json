@@ -1,0 +1,46 @@
+{
+  "project_id": "1ca1be24-1537-454e-adf8-6e8078a10375",
+  "audio": {
+    "p3_nivaan_n1_1": "8177135a-f348-4aa7-aaae-263f31a8ac3d",
+    "p3_nivaan_p2_2": "0a52c38f-a300-417b-827b-31df8baae503",
+    "p3_nivaan_p3_1": "5a2a6684-e1e0-48d6-9c43-ee942f1c88c7",
+    "p3_nivaan_p4_1": "5acc2e8f-214f-43c6-a2b5-dc43d89ca73e",
+    "p3_nivaan_p5_1": "0709c794-98c0-4623-b73a-bee250c0f1ff",
+    "p3_kanika_r1_2": "5975d9a9-548f-487f-a854-26d025d28804",
+    "p3_nivaan_n5_1": "161d21c1-c112-42e3-a9ea-490afe4a1440",
+    "p3_nivaan_p7_4": "ab05b43d-5f35-4704-ae20-d35789c5eea4",
+    "p3_nivaan_p8_1": "c40cffce-900f-4eb7-8916-7ce0285af556",
+    "p3_nivaan_n9_2": "5222b504-e381-4ff9-8434-8374de7644a4",
+    "p3_nivaan_p10_2": "8812a548-1ac9-49e3-a785-dc1c2fe62d2b",
+    "p3_nivaan_n10_2": "32bc64d3-8bfd-49f7-a293-300150c7bd5f",
+    "p3_nivaan_n12_6": "19be4788-4063-4372-83c7-83a4fe0c26c0",
+    "p3_nivaan_p13_2": "963e66ad-e696-43bb-bb3a-a4d40c1b6497",
+    "pad": "074fc767-5930-4c69-80af-2904039e8629"
+  },
+  "audio_dur": {
+    "p3_nivaan_n1_1": 4.25,
+    "p3_nivaan_p2_2": 4.06,
+    "p3_nivaan_p3_1": 3.41,
+    "p3_nivaan_p4_1": 5.11,
+    "p3_nivaan_p5_1": 3.64,
+    "p3_kanika_r1_2": 13.34,
+    "p3_nivaan_n5_1": 5.31,
+    "p3_nivaan_p7_4": 4.48,
+    "p3_nivaan_p8_1": 5.4,
+    "p3_nivaan_n9_2": 4.48,
+    "p3_nivaan_p10_2": 3.31,
+    "p3_nivaan_n10_2": 5.68,
+    "p3_nivaan_n12_6": 6.48,
+    "p3_nivaan_p13_2": 3.96,
+    "pad": 86.39
+  },
+  "assets": {
+    "p_watermark": "e1df0976-09cc-4c61-96c8-2265ba9c04fc"
+  },
+  "clips_up": {
+    "film": "71f9239f-d577-4d65-ba7e-c40f873df6c0"
+  },
+  "clip_dur": {
+    "film": 86.4
+  }
+}

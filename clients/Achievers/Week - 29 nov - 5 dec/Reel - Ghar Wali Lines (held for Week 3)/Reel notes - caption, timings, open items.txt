@@ -1,0 +1,77 @@
+RightStep Advisor (Achievers) — "Ghar Wali Lines"
+Instagram + Facebook Reel · 9:16 · 48.3 s · held for Week 3, slot to be set
+Built in CAST Reel Lab (Clips + Editor), project 05159eed-d0db-49ca-872a-8f5b30b4e360
+Use "RightStep Advisor - Ghar Wali Lines v3.mp4" and "Cover v3 - 9x16 (grid crops centre 3x4).jpg".
+v2 and "(v1, old voice)" are earlier cuts, kept for reference.
+
+WHAT CHANGED IN v3 (same footage, voice and timings as v2)
+- The client's logo ("logo right step final.pdf") is in the top-right corner for the whole reel, and large on the end card.
+  It is used exactly as supplied, with only a soft shadow so it sits on the desk.
+- The narration subtitles are now white serif at the bottom, with no box. They are set in two balanced lines,
+  and they sit left of the counsellor's resting hand, never on it.
+  The line that carries each answer's point is bold:
+  - "Option nahi, fit dekhiye."
+  - "Pehle jaaniye, bachche ko kya pasand hai."
+  - "Sawaal stream ka nahi, fit ka hai."
+- The hook ("Ghar mein sunne wali 3 lines. / Kitna sach hai?") is bigger and white, and moved below the cards.
+  It no longer runs into the counsellor's sleeve.
+- The end card is rebuilt:
+  - the logo,
+  - "Comment mein likhiye — agla jawaab usi par.",
+  - the CTA as a button in the logo's blue (#5877D1),
+  - the website, rightstep.edumilestones.com.
+  The end card is held 0.8 s longer so all of it can be read, so the reel is now 48.3 s (it was 47.5 s).
+- The cover now carries the logo, inside the grid's centre 3:4 crop.
+- Loudness: −14 LUFS, peak −1.3 dBFS. 1448 frames, none dropped.
+
+CAPTION (ready to paste, from the script)
+Every family has its lines about streams. Some are half true, some are out of date. Comment the line you hear at home — the counsellor will answer the best ones on camera.
+
+Suggested hashtags: #RightStepAdvisor #CareerCounselling #StreamSelection #Class10 #Class12 #ScienceCommerceArts #ParentsOfTeens #CareerGuidance
+
+CTA: Comment your family's line
+COVER: "Cover v3 - 9x16 (grid crops centre 3x4).jpg"
+
+WHAT'S ON SCREEN (top-down desk, the same desk as "Ten Years, One Box"; logo top-right throughout)
+0:00–0:03  Three blank index cards; the counsellor's hand (indigo sleeve) taps each one.
+           "Ghar mein sunne wali 3 lines. Kitna sach hai?"   VO: "Teen lines jo har ghar mein boli jaati hain. Chaliye, check karte hain."
+0:03–0:16  The hand flips card 1: "Science le lo, saare options khule rahenge." An indigo stamp slams down: AADHA SACH (half true).
+           Slow push-in while the narrator explains, with subtitles at the bottom.
+0:16       Card 1 slides out to the left as card 2 slides in.
+0:16–0:28  Card 2: "Commerce matlab CA." Stamp: ADHOORA (incomplete).
+0:28       Card 2 slides out as card 3 slides in.
+0:28–0:41  Card 3: "Arts toh kamzor bachchon ke liye hai." Stamp: FIT KI BAAT HAI (it's about fit).
+0:41–0:44  The three stamped cards in a row; a blank fourth card slides in with a pen: "Aapke ghar ki line?"
+           VO: "Aapke ghar mein kaunsi line boli jaati hai?"
+0:44–0:48  End card over the dimmed cards, top to bottom:
+           - the RIGHT STEP logo;
+           - "Comment mein likhiye — agla jawaab usi par.";
+           - a blue button: "Comment your family's line";
+           - rightstep.edumilestones.com.
+
+NARRATION (exactly the script's wording)
+Voice: "Priya", an Indian Hindi stock voice from Sarvam, chosen for clarity: the slowest and clearest of four takes tested.
+Every word was checked by transcription. She is a narrator, not presented as the counsellor.
+Roman Hinglish subtitles run through every answer, so the reel reads with the sound off.
+
+SOUND
+No music. Card taps and flips, a soft stamp knock on each verdict, quiet room tone under the whole reel.
+
+BRAND RULES KEPT
+Indigo stays the footage's accent: the stamps, the card labels and the counsellor's sleeve.
+The logo's own blue is used for the CTA button. The family's line is set in a serif and large; the verdict is short and stamped. One CTA.
+No guarantee, rank or score language. No real college, board or university named. No graduation caps. Achievers Studio does not appear.
+The hands are AI-generated. No face or voice of a real counsellor was generated.
+
+DIFFERENCE FROM THE SCRIPT
+The script has the counsellor on camera, speaking in her own words. This version is hands-only with a narrator, so no AI face stands in for her. When her real footage exists, the cards, stamps, captions and end card can be laid over it.
+Length: 48.3 s, a little over the script's 40–45 s, because the narration is slower so that every word is clear and the end card is held long enough to read.
+
+OPEN BEFORE POSTING
+1. The counsellor approves the wording and checks every career it names (the script's own production note).
+2. The caption promises "the counsellor will answer the best ones on camera", so the follow-up reel needs her real shoot.
+3. Name check: the script and hashtag say "RightStep Advisor"; the website says "Right Step Advisors"; the logo says
+   "RIGHT STEP". The reel itself only shows the logo and the website, so it is right either way, but the caption and
+   hashtag should use whatever the client's Instagram handle is.
+4. The subtitles sit low (y ≈ 0.86–0.94). On some phones Instagram's caption text can cover part of them; check on a
+   phone before posting.

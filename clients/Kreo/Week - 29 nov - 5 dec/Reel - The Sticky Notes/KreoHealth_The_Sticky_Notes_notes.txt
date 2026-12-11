@@ -1,0 +1,39 @@
+V2 — 49 s, narrated (one voice: ElevenLabs v3 "George", style "warm, calm, confident narrator"), KreoHealth logo throughout.
+File: KreoHealth_The_Sticky_Notes_Reel_v2.mp4
+ 0.0  Monitor, five notes         "Every clinic has a monitor like this. / Five things someone has to remember… before tomorrow."
+ 5.0  NEW voice command: a hand raises a phone, turquoise sound-wave -> tick; on screen: "Refill the 4:30. Send tomorrow's prep. Close today's follow-ups."
+                                  "Now, you just say it. Once." / "And Kreo Health takes it from there."
+10.9  Five peels + done-green cards, one line each: the cancelled 4:30 (waitlist messaged, slot refilled) / prep sent / 14 follow-ups done / lab backlog flagged / 22 prescriptions sent
+28.6  All five cards              "All of it closed… and nobody had to chase a thing."
+34.1  Hand with sticky pad gives up  "No sticky notes. No reminders. Nobody has to remember."
+38.6  Dark card: "Nobody has to remember anymore." + "Just say it. KreoHealth gets it done — automatically."  (VO reads the second line)
+44.7  White card: KreoHealth logo, tagline "Your clinic's to-do list, on voice command.", CTA "Book a demo · kreohealth.com"  (VO + music sting)
+Logo: redrawn from the client's logo image at full resolution (KreoHealth_logo_redrawn.png); swap for the original file when sent.
+CHECK BEFORE PUBLISHING: kreohealth.com lists automation and patient messaging (incl. a voice channel) but not staff voice commands.
+The client must confirm voice-command task handling is a live feature before this goes out; if not, change the tagline,
+the on-screen quote and the narrator lines "Now, you just say it. Once." / "Just say it…" (each is its own item in the editor).
+The campaign line in the plan was "Nobody Had To Ask."; this reel uses "Nobody has to remember anymore." at the agency's request.
+
+Kreo Health — "The Sticky Notes" — v1, made in CAST Clips + Editor
+CAST project: fecc7a0d-c66c-4b3c-b314-0216fb61a1be ("Kreo Health — The Sticky Notes"), 9:16, Omni 1.2 Flash, exported 1080x1920, 20.2 s.
+
+HOW IT WAS MADE
+- Background: one generated photo of a switched-off monitor at a clinic reception desk after hours.
+- The five sticky notes are drawn exactly (real handwriting fonts, different pens, slight tilts) so every word reads:
+  "4:30 cancelled — refill!" (black marker), "Send prep instructions" (blue pen), "14 follow-ups — call" (black),
+  "Lab backlog — chase" (red), "22 prescriptions — send" (blue marker). Six frames: 5, 4, 3, 2, 1, 0 notes.
+- Each peel is an Omni Frames -> Video clip from one frame to the next, so the other notes stay pinned and readable.
+- The done-green log cards are exact image overlays in the plan's style (paper card, done-green bar, bold done-green time):
+  4:13 PM waitlist messaged / 4:19 PM slot confirmed · 4:20 PM prep instructions sent · 6:40 PM 14 follow-ups sent ·
+  7:12 PM sample backlog flagged to lab · 8:04 PM 22 prescriptions sent. Each appears the moment its note has gone, with a tick.
+- 13.7–16.5 s: a hand with a sticky pad and pen hovers over the monitor, clicks the pen shut, puts the pad down (Omni).
+- Close on ink navy #0F2B3D: "Nobody had to ask." · Kreo Health · [Book a demo at kreohealth.com]. Music enters only here.
+- Sound: after-hours room tone with a faint AC, paper peels, ticks, pen click; a short warm music sting on the close.
+
+OPEN
+- Logo: kreohealth.com loads its logo by script, so no file could be fetched; "Kreo Health" is set in a serif. Swap in the real
+  lock-up when the client sends it (the plan's checklist already asks for logo files).
+- Brand hexes are the plan's proposed set (ink navy #0F2B3D, done-green #17A35F); the plan says to confirm them against the site.
+- Timestamps match the plan's Image 1 and Image 2 logs, as the script requires.
+
+v3 (27 Nov): the KreoHealth logo badge now stays on through the two dark "Nobody has to remember anymore." cards, so the logo is on screen for the whole reel. Use v3.

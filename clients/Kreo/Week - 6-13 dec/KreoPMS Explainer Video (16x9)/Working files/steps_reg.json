@@ -1,0 +1,11 @@
+[{"box": ["desk_newpatient", "button:has-text('New patient')"]},
+ {"click": "button:has-text('New patient')"}, {"wait": 900}, {"shot": "reg_0_empty"},
+ {"box": ["reg_modal", ".modal"]}, {"box": ["reg_mic", "button[aria-label='Start voice dictation']"]},
+ {"click": "button[aria-label='Start voice dictation']"}, {"wait": 1500}, {"shot": "reg_1_listening"}, {"wait": 600}, {"shot": "reg_1b_listening"},
+ {"box": ["reg_strip", "button[aria-label='Stop recording'] >> xpath=.."]},
+ {"click": "button[aria-label='Stop recording']"}, {"wait": 150}, {"shot": "reg_2a_working"}, {"wait": 2200}, {"shot": "reg_2_filled"}, {"wait": 4500}, {"shot": "reg_3_filled_notoast"},
+ {"box": ["reg_modal_filled", ".modal"]},
+ {"box": ["f_name", "input[placeholder='Patient name']"]}, {"box": ["f_phone", "input[placeholder='10-digit mobile']"]},
+ {"box": ["f_age", "input[placeholder='Years']"]}, {"box": ["f_sex", "select >> nth=0"]},
+ {"box": ["f_reason", "input[placeholder^='e.g. Crown fitting']"]}, {"box": ["f_doctor", "select:has(option:text('Dr. Neha Kapoor'))"]},
+ {"box": ["f_time", "input[type='time']"]}, {"box": ["f_date", "input[type='date'] >> nth=1"]}, {"box": ["reg_submit", "button:has-text('Register patient & Appointment')"]}]

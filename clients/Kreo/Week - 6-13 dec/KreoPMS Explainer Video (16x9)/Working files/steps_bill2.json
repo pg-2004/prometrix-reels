@@ -1,0 +1,1 @@
+[{"box": ["b_counter", "text=Billed ₹"]}, {"box": ["b_counter_card", ".card:has-text('Billing counter') >> nth=0"]}]

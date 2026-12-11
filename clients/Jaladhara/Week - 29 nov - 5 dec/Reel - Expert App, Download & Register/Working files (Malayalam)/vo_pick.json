@@ -1,0 +1,57 @@
+{
+ "hook": {
+  "file": "hook_1.mp3",
+  "id": "6c6f8b9e-3a99-4812-8d78-646778433c09",
+  "seconds": 5.56
+ },
+ "download": {
+  "file": "download_1.mp3",
+  "id": "004d124d-1ee9-4b68-9550-b737394230cf",
+  "seconds": 4.75
+ },
+ "launch": {
+  "file": "launch_2.mp3",
+  "id": "4f0ad320-7a98-433e-9d33-88efc7a7d19f",
+  "seconds": 4.05
+ },
+ "s1": {
+  "file": "s1_1.mp3",
+  "id": "135331a6-1e05-4f5e-bf60-52f5a11d19a7",
+  "seconds": 6.03
+ },
+ "s2": {
+  "file": "s2_1.mp3",
+  "id": "b79358b4-9dc6-4492-8201-b2ef6e5e1160",
+  "seconds": 3.0
+ },
+ "s3": {
+  "file": "s3_2.mp3",
+  "id": "88535cb8-375d-41dd-8b68-27513e9e8f07",
+  "seconds": 5.15
+ },
+ "s4": {
+  "file": "s4_2.mp3",
+  "id": "13e3e107-b268-4783-b887-fe28f7ebaa17",
+  "seconds": 3.4
+ },
+ "s5": {
+  "file": "s5_1.mp3",
+  "id": "09e72b4b-daf6-43db-b24f-5b4936cff5ee",
+  "seconds": 5.88
+ },
+ "otp": {
+  "file": "otp_2.mp3",
+  "id": "e09ca682-36a6-44ea-8ab9-d3039dd0c5c7",
+  "seconds": 4.13
+ },
+ "close": {
+  "file": "close_2.mp3",
+  "id": "0d46ae9e-4ed7-4f63-8eed-a140da0db620",
+  "seconds": 3.32
+ },
+ "cta": {
+  "file": "cta_2.mp3",
+  "id": "52b9ea13-e79d-4c84-95a8-349e0c442eb4",
+  "seconds": 2.93
+ }
+}

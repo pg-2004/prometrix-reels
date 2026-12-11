@@ -1,0 +1,14 @@
+Flat cartoon animation on one sheet of plain warm off-white paper, seen straight on and filling the whole frame, lit flat and evenly. Locked-off camera: no zoom, no pan, no camera movement at all. The paper stays plain apart from the thin grey line-art clinic front already in the first frame (a glass double door, a sign with a tooth and an eye drawing, a doormat), and there is no writing of any kind anywhere — no text, letters, numbers, labels, captions, logos, watermarks, colour codes, dates or form fields. The top half of the frame stays empty paper the whole time; all action stays in the lower half, and both characters stay the same size as in the frames, never bigger.
+
+@blinky is Blinky, the eye-care mascot: a round glossy yellow ball body, thick round royal-blue glasses over big white eyes with dark pupils, a few short black hair-tick lines on top, rosy cheeks, short yellow arms with white cartoon gloves, short yellow legs and blue sneakers with white soles. He stands on the paper on the left. Voice: excited, slightly nerdy and boyish.
+
+@smiley is Smiley, the dental mascot: a flat 2D puffy ivory-cream cloud with a teal outline, big round dark-teal eyes with white highlights, peach blush cheeks, a wide smile showing two tiny front teeth, and two short stubby cloud arms. He has no legs and no feet at all: the bottom of his body is round, and he always hovers a little above the paper, even when he moves. He floats on the right. Voice: soft, warm, cute and playful.
+
+Keep each character looking exactly as in the frames and their references.
+
+[0-1s] Blinky and Smiley each take one small step aside, to the left and right of the door, so the doorway is clear.
+[1-1.8s] The glass double doors swing gently open inwards; warm light glows from inside.
+[1.8-3.4s] Both wave the viewer in, beaming. Smiley says, warm and happy: "Welcome to The Caring Touch!"
+[3.4-4s] Both hold, smiling and waving.
+Only this one line is spoken, in English with an Indian accent, lip-synced. No narrator, no other voices.
+Sound: a soft door swish, a gentle doorbell chime, then the line. No music.

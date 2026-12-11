@@ -1,0 +1,3 @@
+[{"shot": "va_0"}, {"box": ["va_stats", "text=Calls today >> xpath=ancestor::div[3]"]}, {"box": ["va_row", "tr:has-text('Karan Malhotra')"]}, {"box": ["va_details", "tr:has-text('Karan Malhotra') >> button:has-text('Details')"]},
+ {"click": "tr:has-text('Karan Malhotra') >> button:has-text('Details')"}, {"wait": 1800}, {"shot": "va_1_details"}, {"box": ["va_modal", ".modal"]},
+ {"box": ["va_summary", ".modal >> text=Karan Malhotra has bleeding gums"]}, {"box": ["va_actions", ".modal >> text=Action items >> xpath=.."]}, {"box": ["va_transcript", ".modal >> text=Transcript >> xpath=.."]}]

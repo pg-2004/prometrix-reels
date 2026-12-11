@@ -1,0 +1,122 @@
+PROMPTS SENT TO GEMINI OMNI 1.2 (9:16, 720p)
+TRSCH - Apna Parivar, Since 1955 (Instagram reel), final cut: 68 s
+
+Each prompt is built the same way: the LOOK block, then @TIRU, then the other blocks the shot lists, then the SHOT. CAST adds one line in front by itself, for example:
+Reference images (match how each looks): image 1 shows tiru, image 2 shows door.
+Shots 1-5 are Ingredients -> Video. Shot 6 is Frames -> Video, starting on shot 5's last frame.
+
+All six shots below are in the final video, in this order (0:00 to 0:55). Everything after that was added in the CAST editor, not generated from a prompt:
+- the end card image (0:55-1:02)
+- the TRSCH logo image (1:02-1:08)
+- the TRSCH logo overlay in the top-left corner (0:00-0:55)
+See TRSCH_Apna_Parivar_script.md for the full running order.
+
+
+====================================================================
+IMAGE PROMPT FOR @DOOR (CAST image generator, 9:16)
+====================================================================
+
+Vertical 9:16 image in a polished soft 3D animated family-film style (rounded shapes, warm gentle light). The front entrance of an old, well-kept hospital in Civil Lines, Delhi: three wide stone steps lead up to a white porch with a gentle arch, and under it a pair of tall wooden double doors painted deep green with brass handles. Above the arch a dark signboard reads "TIRATH RAM SHAH HOSPITAL" in white capital letters. On the left, a big old neem tree with a thick trunk; one low leafy branch reaches across the upper part of the frame near the door. Potted marigolds by the steps, soft morning sunlight, dappled leaf shadows. No people, no birds, no other text.
+
+
+====================================================================
+SHARED BLOCKS
+====================================================================
+
+--- LOOK (every shot) ---
+
+Polished 3D animated short in a soft, premium family-animated-film style: rounded shapes, soft feather and fabric textures, warm gentle lighting. Tiru and every person are rendered in this same soft 3D style. Full-frame vertical 9:16 picture with no black bars or letterboxing at any moment; faces and Tiru stay fully inside the frame. The family is a warm Punjabi family from North Delhi. Dialogue is spoken exactly as written and lip-synced: Tiru speaks Hinglish with a light Punjabi flavour, the family speaks Punjabi, all with natural North Indian accents. No on-screen text, captions, subtitles, logos or watermarks except the hospital signboard. No religious symbols or sacred imagery.
+
+
+--- @TIRU (every shot; the image is the front/three-quarter/side turnaround cut from the sticker sheet) ---
+
+@tiru is Tiru, the hospital's mascot: a small, round, cute house sparrow (the image shows the same character from the front, three-quarter and side). Warm chestnut-brown head and back with a slightly darker cap and a little tuft on top, big glossy dark-brown eyes with white highlights and small eyelashes, soft pink blush cheeks, a cream face and a round cream belly, a short golden-yellow beak, layered brown wings, short orange-yellow legs, and a dark forest-green knitted scarf with a small yellow heart on the front. Tiru gestures with the wings like hands. Voice: a sweet, bright, cheerful young cartoon voice with a light Indian accent, clear and friendly, the same voice in every scene.
+
+
+--- @DOOR (shots 1, 2, 3, 5, 6) ---
+
+@door shows the hospital's front entrance, the same door in every era: wide stone steps, a white arched porch, tall deep-green wooden double doors with brass handles, the dark signboard reading "TIRATH RAM SHAH HOSPITAL" in white capital letters, and the big old neem tree on the left whose low leafy branch reaches across near the door. Match this place.
+
+
+--- PHULKARI (shots 2, 3, 5, 6) ---
+
+The family's phulkari shawl appears in every era: deep red-orange cloth densely embroidered with golden-yellow geometric flowers.
+
+
+====================================================================
+SHOT 1: TODAY, TIRU ON THE NEEM TREE (9 s; @tiru + @door)
+====================================================================
+
+Present day, a bright sunny morning in full natural colour.
+[0-4s] Close-up: Tiru sits on the low neem branch near the hospital door, leaves swaying, and waves one wing at the camera.
+Tiru (cheerful): "Sat Sri Akal ji! Main hoon Tiru."
+[4-9s] Tiru looks fondly down at the green door; the camera tilts down from the branch to the door and the steps, with Tiru still in the top of the frame.
+Tiru (warm, a little nostalgic): "Is darwaze ko maine unnees sau pachpan se dekha hai..."
+Sound: birdsong, leaves rustling, the dialogue. No background music.
+
+
+====================================================================
+SHOT 2: 1962 (10 s; @tiru + @door + PHULKARI)
+====================================================================
+
+The year 1962, shown in black-and-white like an old family photograph come to life, with soft film grain. Everything is black-and-white except the phulkari shawl, which keeps its red-orange and gold colour. The same door and neem tree.
+[0-5s] Medium shot from beside the neem tree, Tiru on the branch in the foreground (also black-and-white). A young Punjabi couple steps out through the green door onto the porch: the husband in a neat turban with a full black beard, a kurta-pyjama and a waistcoat; the wife in a salwar kameez with a long braid, cradling their newborn daughter wrapped in the phulkari shawl.
+Tiru (gentle, storytelling): "Kujh darwaaze nahin badalde... bas peedhiyan badal jaandiyan ne."
+[5-10s] The husband bends over the baby with a proud, tender smile.
+Husband (proud, soft, warm young man's voice): "Jee aayan nu, puttar!"
+Sound: soft vintage street ambience, a distant bicycle bell, the dialogue. No background music.
+
+Note: Omni made this shot in full colour. The black-and-white look (only the phulkari in colour) was added afterwards with an ffmpeg colour grade, and the graded clip was uploaded into the CAST editor.
+
+
+====================================================================
+SHOT 3: 1994 (11 s; @tiru + @door + PHULKARI)
+====================================================================
+
+The year 1994, in warm, slightly faded colours like a 1990s photo print. The same door and neem tree.
+[0-5s] Medium shot. The wife from 1962, now in her fifties with greying hair and round glasses, holds the arm of her grown daughter Simran, about thirty and heavily pregnant, who wears the same red-orange phulkari shawl over her suit. They walk up the steps towards the green door while Tiru watches from the neem branch.
+Mother (loving, reassuring, warm middle-aged woman's voice): "Chal puttar, othe hi chalde haan... jithe tu jammi si."
+[5-11s] Tiru turns to the camera with a happy smile as the two women go in.
+Tiru (warm): "Unnees sau chauraanve. Simran ke bete Arjun ka janam bhi yahin hua."
+Sound: light 1990s street ambience, a scooter passing, the dialogue. No background music.
+
+Notes: Omni dropped "Unnees sau chauraanve"; the "1994" stamp on screen carries the year. The faded 90s look was added with an ffmpeg colour grade, like shot 2.
+
+
+====================================================================
+SHOT 4: TODAY, THE WAITING HALL (10 s; @tiru)
+====================================================================
+
+Present day, full colour: the hospital's bright, clean waiting hall with green plants and soft sunlight.
+[0-5s] Tiru perches on the back of a waiting-room bench. At the reception a kind nurse in a white uniform greets two different families, an elderly couple and a young mother with a small child, with the same warm smile and folded hands.
+Tiru (thoughtful, warm): "Ek gall dassaan? Yahan har chautha mareez subsidised ilaaj paata hai."
+[5-10s] The nurse gently guides both families inside together; Tiru turns to the camera.
+Tiru (heartfelt): "Tuhada ilaaj... kise hor de ilaaj da sahara."
+Sound: soft hospital lobby ambience, the dialogue. No background music.
+
+Note: a sign in the background came out with garbled lettering; the "1 in 4 patients get subsidised care" box in the editor sits over it.
+
+
+====================================================================
+SHOT 5: 2026, FOUR GENERATIONS (11 s; @tiru + @door + PHULKARI)
+====================================================================
+
+Present day, bright full colour. The same door and neem tree.
+[0-6s] Four generations come out through the green door together: Arjun, a man in his early thirties with a neatly trimmed beard and a navy kurta, carrying his newborn wrapped in the same red-orange phulkari shawl; his wife beside him; Simran, now in her sixties with silver hair and glasses; and the great-grandmother, very old, white-haired with round glasses and a white dupatta, smiling in a wheelchair. Tiru watches from the branch, delighted.
+[6-11s] Close on the family: the great-grandmother gently touches the baby's cheek, eyes shining.
+Great-grandmother (emotional, soft, elderly woman's voice): "Saadi chauthi peedhi... jee aayan nu, puttar!"
+Sound: birdsong, soft happy murmurs, the dialogue. No background music.
+
+
+====================================================================
+SHOT 6: TIRU JOINS THE FAMILY (9 s; Frames -> Video: first frame = shot 5's last frame; @tiru + @door + PHULKARI)
+====================================================================
+
+Present day, bright full colour, continuing straight on from the first frame: the great-grandmother in her wheelchair holding the baby wrapped in the red-orange phulkari shawl, Arjun leaning in beside her.
+[0-4s] The camera slowly pulls back to show the whole family on the top step at the green door: Arjun in his navy kurta, his wife in a rust-brown suit with a dupatta, Simran with silver hair and glasses in a cream suit, and the great-grandmother in white with a white dupatta in her wheelchair, holding the baby. Tiru, the tiny sparrow sitting on the neem branch at the top of the first frame, no bigger than a person's hand, flies down from that branch, leaving it empty, and lands on top of the stone pillar of the porch railing beside them. There is only ever one Tiru. Arjun looks up at Tiru, laughs and waves.
+Arjun (cheerful, friendly young man's voice): "Sat Sri Akal, Tiru!"
+[4-9s] Close-up of Tiru on top of the pillar, the family smiling softly out of focus behind; Tiru faces the camera.
+Tiru (joyful): "Tirath Ram Shah Hospital... 1955 ton, apna parivaar!"
+Sound: birdsong, a happy chirp, the dialogue. No background music.
+
+Note: this is the third take. The first (plain Ingredients) made Tiru person-sized and changed the family's clothes; the second showed two Tirus, because shot 5's last frame already had Tiru on the branch.
