@@ -93,7 +93,7 @@ How to read the notes:
   - no coloured boxes on footage;
   - big real logo in a top corner;
   - end card: huge serif name, CTA button at the bottom.
-- **Voice:** ElevenLabs `eleven_v3`.
+- **Voice:** ElevenLabs `eleven_v3`. Every client's voice, with its ID, is in [playbook/voices.md](playbook/voices.md); the ID gives the same voice again, no old audio needed.
   - Style tags of a few words only (long ones get read aloud).
   - 2 takes per line, transcribed. Reject wrong words.
   - Never squeeze pauses to hit a length.

@@ -1,5 +1,6 @@
 # Playbook notes
 
+- [voices](voices.md) — every client's voice with its ElevenLabs ID, model and style tag; spare voices already auditioned
 - [video-director-method](video-director-method.md) — The user's canonical video-making playbook (pasted 2026-11-30): brief → approach → story → on-screen style → voice → AI footage → real screens → sound → honesty → workflow. Follow it on every reel/ad/explainer.
 - [reel-craft-user-style](reel-craft-user-style.md) — How the user wants reels to look (learned 2026-11-28 from their edits to Pradhan, LexAI and Konkan): minimal text, big serif at the bottom, yellow subtitles, no boxes, subject clear, big logo
 - [ad-script-craft](ad-script-craft.md) — Researched 2026-12-01 at the user's request: how to write great short-form ad/reel scripts (Google ABCD, Meta Reels findings, sketch 'game' + rule of three, Indian slice-of-life humour, making AI video feel human). Use for every script.

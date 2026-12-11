@@ -1,0 +1,63 @@
+# Voices: the registry
+
+**The same voice in the next reel comes from the voice ID, not from old audio files.**
+
+An ElevenLabs voice is an ID. Call `text-to-speech/<ID>` with the same model (`eleven_v3`), the same short style tag and the same language, and you get the same voice, on any machine, for anyone with CAST's `.env`. Both of us use the same ElevenLabs key, so we share:
+- the cloned voices, such as Dr Pradhan's;
+- the stock voices;
+- the library voices.
+
+Old takes are only needed to **reuse an exact recording** that was already approved. Those takes are also uploaded in each reel's CAST project as audio assets.
+
+How to call a voice:
+- **Stock voices and workspace clones** work in the CAST editor's voiceover.
+- **Library voices** (most of the Indian ones below) work only through the direct ElevenLabs API: copy a reel's `vo.py`, whose `VOICES` dict holds the IDs.
+- **Sarvam voices** are speaker names, not IDs (`bulbul:v3`). Sarvam TTS has no Prometrix billing row, so it isn't billed.
+
+When you pick a new voice for a client, **add it here** and in the client's note.
+
+## By client: the voices to keep using
+
+| Client | Role | Voice | ID | Model / settings | Note |
+|---|---|---|---|---|---|
+| Dr Pradhan | Dr Pradhan himself | **Pradhan** (his clone) | `DWhzI4BxthACocpV8wdY` | v3, style "calm, warm, reassuring"; speech-to-speech `eleven_multilingual_sts_v2` for lip-sync | he must approve every word |
+| Dr Pradhan | worried father / older man | **Danish Khan – Calm** (library) | `xZp4zaaBzoWhWxxrcAij` | v3, Hindi | Bill was rejected for this role |
+| Dr Pradhan | grave Hindi narrator | **Bill** (stock) | `pqHfZKP75CvOlQylNhV4` | v3, style "slow, deep, emotional storyteller" | The Drawer v4 |
+| TCT | narrator (Indian English) | **Vanishree** (library) | `TmPeb2hSxdVrThJLywkg` | v3, en | owner's pick over Alisha |
+| TCT | Blinky (mascot) | **Teddy** (library) | `XjGYkUkzth8BPs29fmcV` | v3; dub over Omni's mouth, mute Omni's speech | Omni changes a mascot's voice between clips |
+| TCT | alternative narrators | Alisha / Riya Rao | `ftDdhfYtmfGP0tFlBYA1` / `vYENaCJHl4vFKNDYPr8y` | v3, en | Alisha is slow with `[cheerful]` |
+| Konkan | energetic Hindi narrator | **Bunty** (library) | `nwj0s2LU9bDWRKND5yzA` | v3, Hindi | E-Metro reels |
+| Axiona | energetic narrator | **Ishan** (library) | `N09NFwYJJG9VSSgdLQbT` | v3, `[excited]` | same series as the DHA reel |
+| Axiona | narrator (DHA reel) | Irina (library) | `o6qTxWUeRyzRYZyUNDVJ` | v3 | |
+| Achievers Studio | male / female pair | **Nivaan A** / **Kanika** (library) | `UksqaCE9jifDW7sC50OM` / `C2S5J6WvmHnrQWjUu6Rg` | v3, stability 0.0, inline tags | host reel = Kanika via speech-to-speech |
+| Kreo | narrator / receptionist | **Nivaan A** / **Kanika** | as above | v3 | explainers; Sticky Notes reel used George `JBFqnCBsd6RMkjVDRZzb` |
+| Prometrix / VIDYA | narrator | **Nivaan A** | `UksqaCE9jifDW7sC50OM` | v3, stability 0.0, `[sighs]` `[short pause]` `[warmly]` | VIDYA explainer, staff-room reel |
+| Prometrix / LexAI | voices | Sarvam **Amit**, **Priya** | (Sarvam speakers) | bulbul | not billed (no row) |
+| Jaladhara | Hinglish narrator | **Nivaan A** | `UksqaCE9jifDW7sC50OM` | v3; write जलधारा in Devanagari | |
+| Jaladhara | Malayalam | **Ajay** | `yK5OyHRDkLof80lsqkUP` | v3, `language_code` "ml" | only one who said ജലധാര right |
+| Jaladhara | Tamil | **Muthu** | `gJvkwI7wGFW2czmyfJhp` | v3, "ta" | |
+| Jaladhara | Telugu | **Dhruva S** | `RmsECPYd2k7yLIMTl1cR` | v3, "te" | others clipped the brand name |
+| Jaladhara | Kannada | **Kumaran** | `skuB5EKxDUgzOfSsFjqK` | v3, "kn" | |
+| Jaladhara | Marathi | **Swapnil J** | `sY45IbgHsqwL3lqU9fLk` | v3, "mr" | |
+| Jaladhara | English, Odia | see `clients/Jaladhara/_notes/jaladhaara-survey-howto-reel.md` | | | |
+| RightStep | Hinglish narrator | Sarvam **priya** | (Sarvam speaker) | bulbul v3, pace 1.1 (direct API) | clearest; stock Sarah `EXAVITQu4vr4xnSDxMaL` was v1 |
+| RightStep | presenter (psychometric) | **Omni's own voice** | (none) | made with the clip | can't be called by ID. For the same voice later, chain clips from the last frame (it held), or pick an ElevenLabs voice and speech-to-speech every clip into it |
+
+## Spare voices already auditioned (word-perfect)
+
+- **Hindi, older men:** Raju `zT03pEAEi0VHKciJODfn`, Nazir `iLpGCYkFnnGoa4bBSlqm`, Danish Khan tense `x3I60lc1eeBSTsQ7sT6I`.
+- **Hindi, energetic:** Jeevan `kgtHcFiFHhJ3FFuaGsN7`, Leo `TNHbwIMY5QmLqZdvjhNn`. Rejected: Rian `dtb2DcRUiZX01F9bvBi0` (glitch), Viraj `bajNon13EdhNMndG3z05` (British).
+- **Tamil:** Prashant V `yIFUVClxedWzoMYhk15k`, Samarth `0Xr3l2lRTBCHqKRYOVtZ`. Rejected: Maneesh `pTM0m0egrCpo5i9b1gpo` (wrong word).
+- **Kannada:** Ishvak `LHMvGhXWZPfzCiDpiEc1`, Subbanna `hk5MOeftFsp844OxemT5`, Srivatsa `K9wMnqOxfnDmtKBIH8oT`.
+- **Marathi:** Vinayak `rXW8MF4nX2gHMvBmCDnr`, Raghav `1CmdrvPq0GFHIvBb1M4Z`, Shrey `C9v09R5AIM6tOX6Fn06I`, Sharad `8fqGzH80bdkm2UseeV9f`.
+- **Telugu (clipped the brand):** Maddy `byBvnAtc0165IHbm4c7a`, Srinu `ge94MQm6fYaUCnxz1us6`, Sai Datta `g2tKE8zoQNVS5flc4PQY`.
+
+To find more: `GET /v1/shared-voices?language=hi&gender=male&age=old` (change language, gender and age as needed).
+
+## Rules that keep a voice sounding the same
+
+- Use the same model (`eleven_v3`) and the same **short** style tag. Long tags get read aloud.
+- Use the same language code for non-Hindi Indic voices.
+- Write Hindi in Devanagari, and the brand name the way it should be said.
+- Make 2 takes per line and transcribe each one (`tools/stt.py`, `tools/stt_sarvam.py`).
+- Omni's own voices aren't stable between separate clips. For a recurring character, dub with one ElevenLabs voice.
