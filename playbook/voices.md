@@ -41,6 +41,7 @@ When you pick a new voice for a client, **add it here** and in the client's note
 | Jaladhara | Marathi | **Swapnil J** | `sY45IbgHsqwL3lqU9fLk` | v3, "mr" | |
 | Jaladhara | English, Odia | see `clients/Jaladhara/_notes/jaladhaara-survey-howto-reel.md` | | | |
 | RightStep | Hinglish narrator | Sarvam **priya** | (Sarvam speaker) | bulbul v3, pace 1.1 (direct API) | clearest; stock Sarah `EXAVITQu4vr4xnSDxMaL` was v1 |
+| To Clean | warm female narrator (Hinglish) | **Kanika** (library) | `C2S5J6WvmHnrQWjUu6Rg` | v3, stability 0.0, `[warmly]`; write "To Clean" as two words | owner picked her over Nivaan, 14 Dec |
 | RightStep | presenter (psychometric) | **Omni's own voice** | (none) | made with the clip | can't be called by ID. For the same voice later, chain clips from the last frame (it held), or pick an ElevenLabs voice and speech-to-speech every clip into it |
 
 ## Spare voices already auditioned (word-perfect)
