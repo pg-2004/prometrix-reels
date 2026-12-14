@@ -1,0 +1,76 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=block" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;font-family:Poppins}
+#panel{position:absolute;overflow:hidden;background:radial-gradient(120% 110% at 62% 40%,#12335a 0%,#0a1d38 55%,#061225 100%);box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 2px rgba(77,208,225,.28) inset}
+#eye{position:absolute;left:0;top:0;transform-origin:0 0}
+#milk{position:absolute;inset:0;background:radial-gradient(90% 90% at 50% 50%,#efe5c6,#d9c897);opacity:0}
+#full{position:absolute;inset:0;background:#000;display:none;overflow:hidden}
+.pic{position:absolute;left:0;top:-100px;width:1920px;height:1280px;transform-origin:50% 50%}
+#glow{position:absolute;inset:0;mix-blend-mode:screen}
+#wash,#dark,#veil{position:absolute;inset:0;opacity:0}
+#wash{background:#cdb67a;mix-blend-mode:color}#veil{background:#e6d9b4}
+#dark{background:radial-gradient(75% 85% at 50% 52%,rgba(0,0,0,.55),#000 95%)}
+.num{position:absolute;width:420px;text-align:center;font:600 104px Poppins;color:#fff;letter-spacing:-2px;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.42) 0,rgba(0,0,0,0) 16%,rgba(0,0,0,0) 62%,rgba(0,0,0,.72) 100%)}
+</style></head><body>
+<div id="panel"><svg id="eye" width="760" height="720" viewBox="0 0 760 720"><defs>
+<radialGradient id="vit" cx="45%" cy="45%" r="60%"><stop offset="0" stop-color="#2c5f8f" stop-opacity=".75"/><stop offset=".75" stop-color="#17395f" stop-opacity=".85"/><stop offset="1" stop-color="#0e2744"/></radialGradient>
+<linearGradient id="ret" x1="0" x2="1"><stop offset="0" stop-color="#f2a37b" stop-opacity="0"/><stop offset=".45" stop-color="#f08a63"/><stop offset="1" stop-color="#e0583f"/></linearGradient>
+<linearGradient id="iris" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#8a5a34"/><stop offset="1" stop-color="#4b2d18"/></linearGradient>
+<linearGradient id="clear" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#d9fbff" stop-opacity=".95"/><stop offset=".5" stop-color="#5fd2e6" stop-opacity=".55"/><stop offset="1" stop-color="#b6f3ff" stop-opacity=".8"/></linearGradient>
+<radialGradient id="cloud" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#d8c188"/><stop offset=".6" stop-color="#eadfba"/><stop offset="1" stop-color="#f6f0da"/></radialGradient>
+<filter id="b6" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter><filter id="b14" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="noise" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="4"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 .97  0 0 0 0 .86  0 0 0 2.2 -.75"/></filter>
+<clipPath id="lc"><path id="lcp"/></clipPath><clipPath id="inside"><circle cx="420" cy="310" r="212"/></clipPath></defs>
+<g id="body">
+<path d="M600 372 C650 380 700 400 770 408 L770 470 C700 462 640 440 588 426Z" fill="#e9c9a8"/><path d="M606 384 C660 392 710 410 770 418 L770 458 C705 450 645 430 596 416Z" fill="#d99a6c"/>
+<circle cx="420" cy="310" r="232" fill="#f4efe6"/><circle cx="420" cy="310" r="216" fill="#7c2f2b"/><circle cx="420" cy="310" r="209" fill="url(#vit)"/>
+<path d="M420 101 A209 209 0 0 1 420 519" fill="none" stroke="url(#ret)" stroke-width="15"/>
+<path d="M256 152 C150 205 150 415 256 468 C226 420 214 365 214 310 C214 255 226 200 256 152Z" fill="#a9e6f5" fill-opacity=".34" stroke="#d6f7ff" stroke-width="5"/>
+<path d="M262 160 C248 190 244 215 246 244 L272 246 C276 210 284 186 296 166Z" fill="url(#iris)"/><path d="M262 460 C248 430 244 405 246 376 L272 374 C276 410 284 434 296 454Z" fill="url(#iris)"/></g>
+<g id="rays"></g><g id="blob" clip-path="url(#inside)"><ellipse cx="520" cy="310" rx="110" ry="130" fill="#efe1b0" filter="url(#b14)" opacity=".35"/></g>
+<g id="lensg"><path id="halo" fill="#7fe9ff" filter="url(#b14)"/><path id="lens" fill="url(#clear)" stroke="#e9fdff" stroke-width="4"/><g clip-path="url(#lc)"><g id="cl"><rect x="250" y="190" width="130" height="240" fill="url(#cloud)"/><rect x="250" y="190" width="130" height="240" filter="url(#noise)" opacity=".8"/></g></g><path id="rim" fill="none" stroke="#f3ead0" stroke-width="4"/><path d="M296 246 C284 280 282 320 288 350" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".7"/></g>
+<circle id="spot" cx="628" cy="310" r="9" fill="#fff4c2" filter="url(#b6)"/><circle id="spot2" cx="628" cy="310" r="6" fill="#fff"/>
+<g id="lab" font-family="Poppins"><path id="lead" d="M312 416 L312 612" stroke="#fff" stroke-width="3" fill="none"/><circle cx="312" cy="416" r="6" fill="#fff"/><text id="l1" x="312" y="662" fill="#fff" font-size="46" font-weight="600" text-anchor="middle">Natural lens</text><text id="l2" x="312" y="662" fill="#ffd400" font-size="46" font-weight="600" text-anchor="middle">Cataract</text></g>
+</svg><div id="milk"></div></div>
+<div id="full"><img class="pic" id="p1" src="../frames_src/pic_room.png"><img class="pic" id="p2" src="../frames_src/pic_road.png"><img class="pic" id="p2b" src="../frames_src/pic_road.png"><img class="pic" id="p4" src="../frames_src/pic_colours.png"><img class="pic" id="p5" src="../frames_src/pic_glasses.png">
+<div id="shade"></div><canvas id="glow" width="1920" height="1080"></canvas><div id="wash"></div><div id="dark"></div><div id="veil"></div>
+<div class="num" id="n1" style="left:136px;top:372px">−1.25</div><div class="num" id="n2" style="left:746px;top:372px">−1.75</div><div class="num" id="n3" style="left:1360px;top:372px">−2.50</div>
+<svg id="lid" width="1920" height="1080" style="position:absolute;inset:0"><path id="up" fill="#040608"/><path id="dn" fill="#040608"/></svg></div>
+<script>
+const $=i=>document.getElementById(i),C=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),R=(t,a,b)=>C((t-a)/(b-a)),E=x=>x*x*(3-2*x),O=x=>1-Math.pow(1-x,3),M=(a,b,x)=>a+(b-a)*x;
+const W=44,H=104,LX=312,LY=310,lp=`M${LX} ${LY-H} C${LX+W*1.35} ${LY-H*.55} ${LX+W*1.35} ${LY+H*.55} ${LX} ${LY+H} C${LX-W*1.05} ${LY+H*.55} ${LX-W*1.05} ${LY-H*.55} ${LX} ${LY-H}Z`;
+['lcp','lens','halo','rim'].forEach(i=>$(i).setAttribute('d',lp));
+const NS='http://www.w3.org/2000/svg',rays=[-52,-26,0,26,52].map((dy,i)=>['g','c'].map(k=>{const p=document.createElementNS(NS,'path');p.setAttribute('fill','none');p.setAttribute('stroke-linecap','round');p.setAttribute('stroke',k=='g'?'#ffd76a':'#fff3c4');p.setAttribute('stroke-width',k=='g'?9:3.4);if(k=='g')p.setAttribute('filter','url(#b6)');$('rays').appendChild(p);return p}));
+// beside the doctor: t = seconds in the clip d_cat1
+function panel(t){const A=4.22,inn=O(R(t,A,A+.5)),ex=E(R(t,9.2,9.72));const x0=1120+(1-inn)*90,y0=58,w0=760,h0=752,x=M(x0,0,ex),y=M(y0,0,ex),w=M(w0,1920,ex),h=M(h0,1080,ex);
+ const P=$('panel').style;P.display=t<A?'none':'block';P.left=x+'px';P.top=y+'px';P.width=w+'px';P.height=h+'px';P.opacity=inn;P.borderRadius=M(34,0,ex)+'px';
+ const z=M(1,11,ex*ex),cx=M(380,LX,E(R(ex,0,.5))),cy=M(352,LY,E(R(ex,0,.5)));$('eye').style.transform=`translate(${w/2-cx*z}px,${h/2-cy*z}px) scale(${z})`;
+ $('milk').style.opacity=E(R(ex,.55,1));
+ const cloud=E(R(t,8.05,9.15)),lens=E(R(t,4.9,5.5)),ray=E(R(t,5.2,6.0));
+ $('body').style.opacity=E(R(t,A+.1,A+.6));$('lensg').style.opacity=lens;const pu=.5+.5*Math.sin((t-5)*4.2);$('halo').style.opacity=(1-cloud)*(.25+.35*pu)*E(R(t,5.3,5.8));
+ $('cl').style.opacity=cloud;$('rim').style.opacity=cloud;$('blob').style.opacity=cloud;
+ rays.forEach((g,i)=>{const dy=[-52,-26,0,26,52][i],ye=310+[58,-34,20,-70,40][i]*cloud,d=`M0 ${310+dy} L176 ${310+dy} L300 ${310+dy*.72} L${M(628,612,cloud)} ${ye}`,L=690;g.forEach((p,k)=>{p.setAttribute('d',d);p.setAttribute('stroke-dasharray',`${L*ray} ${L*2}`);p.style.opacity=(k?1:.55)*M(1,.42,cloud)})});
+ $('spot').style.opacity=$('spot2').style.opacity=E(R(t,5.85,6.1))*(1-cloud);$('spot').setAttribute('r',16+6*pu);
+ $('lab').style.opacity=E(R(t,5.45,5.8))*(1-E(R(ex,0,.25)));const sw=E(R(t,8.5,8.8));$('l1').style.opacity=1-sw;$('l2').style.opacity=sw}
+// what the patient sees: t = seconds from the start of the full-screen part
+const S=[0,2.02,4.28,5.70,7.67];
+function glare(g,d){const c=$('glow').getContext('2d');c.clearRect(0,0,1920,1080);if(g<=0)return;c.globalCompositeOperation='lighter';
+ const spot=(x,y,r,k,col)=>{let q=c.createRadialGradient(x,y,0,x,y,r);q.addColorStop(0,`rgba(255,255,255,${k})`);q.addColorStop(.12,`rgba(${col},${k*.75})`);q.addColorStop(.45,`rgba(${col},${k*.2})`);q.addColorStop(1,`rgba(${col},0)`);c.fillStyle=q;c.fillRect(x-r,y-r,2*r,2*r)};
+ const star=(x,y,r,k,n,o)=>{for(let i=0;i<n;i++){const a=o+i*Math.PI*2/n,l=r*(.55+.45*Math.abs(Math.sin(i*2.7+1)));c.save();c.translate(x,y);c.rotate(a);const q=c.createLinearGradient(0,0,l,0);q.addColorStop(0,`rgba(255,250,235,${k})`);q.addColorStop(1,'rgba(255,240,205,0)');c.fillStyle=q;c.beginPath();c.moveTo(0,-5);c.lineTo(l,0);c.lineTo(0,5);c.fill();c.restore()}};
+ for(const x of [1074,1174]){spot(x,594,M(60,760,g),.95*g,'255,246,224');star(x,594,M(80,900,g),.55*g,14,.1+x)}
+ for(const [x,y,s] of [[650,14,1],[1206,204,.8],[784,344,.5],[1070,354,.5],[1395,0,.3]]){spot(x,y,M(40,330,g)*s,.7*g,'255,196,110');star(x,y,M(40,300,g)*s,.3*g,10,x)}}
+function full(t){$('full').style.display='block';const n=t<S[1]?1:t<S[2]?2:t<S[3]?4:5,k=n==1?0:n==2?1:n==4?2:3,u=R(t,S[k],S[k+1]);
+ ['p1','p2','p2b','p4','p5'].forEach(i=>$(i).style.display='none');let bl=0,br=1,sa=1,wash=0,dark=0,veil=0,g=0;const sc=M(1.03,1.09,u);
+ if(n==1){const b=E(R(t,.95,1.5));bl=15*b;br=1+.06*b;veil=M(1,0,E(R(t,0,.42)))+.16*b;if(t<.42)bl=24*(1-E(R(t,0,.42)))}
+ if(n==2){g=E(R(t,2.15,2.75))*(1-.55*E(R(t,3.2,3.55)));dark=.93*E(R(t,3.2,3.75));bl=2.5*g+5*E(R(t,3.2,3.7));veil=.10*g*(1-dark);br=1-.35*E(R(t,3.2,3.7))}
+ if(n==4){const b=E(R(t,4.62,5.2));sa=1-.72*b;wash=.42*b;veil=.24*b;bl=1.6*b;br=1-.03*b}
+ const p=$(n==1?'p1':n==2?'p2':n==4?'p4':'p5');p.style.display='block';p.style.transform=`scale(${sc})`;p.style.filter=`blur(${bl}px) brightness(${br}) saturate(${sa})`;
+ glare(g);$('glow').style.transform=`scale(${sc})`;$('wash').style.opacity=wash;$('dark').style.opacity=dark;$('veil').style.opacity=veil;
+ [['n1',5.95],['n2',6.40],['n3',6.80]].forEach(([i,a])=>{const o=O(R(t,a,a+.28));$(i).style.opacity=n==5?o:0;$(i).style.transform=`translateY(${(1-o)*36}px)`});
+ let c=0;for(const s of [S[1],S[2],S[3]])c=Math.max(c,1-Math.abs(t-s)/.15);c=E(C(c));const y=560*c;       // a blink between the pictures
+ $('up').setAttribute('d',`M0 -10 H1920 V${y*.75} Q960 ${y*1.25+20*c} 0 ${y*.75}Z`);$('dn').setAttribute('d',`M0 1090 H1920 V${1080-y*.75} Q960 ${1080-y*1.25-20*c} 0 ${1080-y*.75}Z`);$('lid').style.opacity=c>0?1:0}
+window.render=(m,t)=>{if(m=='panel'){$('full').style.display='none';panel(t)}else{$('panel').style.display='none';full(t)}};
+window.ready=Promise.all([document.fonts.load('600 46px Poppins'),...[...document.images].map(i=>i.decode())]).then(()=>1);
+</script></body></html>

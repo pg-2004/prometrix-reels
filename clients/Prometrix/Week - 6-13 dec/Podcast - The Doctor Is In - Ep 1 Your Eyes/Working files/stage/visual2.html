@@ -1,0 +1,93 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=block" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;font-family:Poppins;color:#fff}
+.m{position:absolute;inset:0;display:none}
+/* part 1: the myth, on the empty wall under the sign */
+#say{position:absolute;left:1270px;top:474px;width:440px;text-align:center;font:400 62px/1 "Times New Roman",serif;text-shadow:0 3px 18px rgba(0,0,0,.8)}
+#cut{position:absolute;left:1292px;top:508px;height:6px;width:396px;border-radius:3px;background:#4ddcf0;transform-origin:0 50%;box-shadow:0 0 16px rgba(77,220,240,.7)}
+#word{position:absolute;left:1270px;top:558px;width:440px;text-align:center;font:600 46px/1 Poppins;letter-spacing:14px;text-indent:14px;color:#4ddcf0;text-shadow:0 3px 18px rgba(0,0,0,.8)}
+/* part 2: the checklist beside the doctor */
+#panel{position:absolute;left:1120px;top:58px;width:760px;height:752px;border-radius:34px;overflow:hidden;background:radial-gradient(120% 110% at 62% 30%,#12335a 0%,#0a1d38 55%,#061225 100%);box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 2px rgba(77,208,225,.28) inset}
+#head{position:absolute;left:48px;top:40px;font:600 46px/1.1 Poppins}#rule{position:absolute;left:48px;top:112px;height:3px;width:664px;background:linear-gradient(90deg,#4ddcf0,rgba(77,220,240,.1));transform-origin:0 50%}
+.row{position:absolute;left:48px;width:664px;height:106px;display:flex;align-items:center;gap:28px}
+.row svg{flex:none;width:76px;height:76px}.row b{display:block;font:600 41px/1.15 Poppins}.row span{display:block;font:400 30px/1.25 Poppins;color:#b9d3e6}
+/* part 3: LASIK and Femto LASIK, full screen */
+#bg{position:absolute;inset:0;background:radial-gradient(90% 100% at 55% 45%,#123a63 0%,#0a1f3c 52%,#050f20 100%)}
+#A,#B{position:absolute;inset:0}svg text{font-family:Poppins;fill:#fff}text.s{fill:#b9d3e6}text.y{fill:#ffd76a}
+</style></head><body>
+<div class="m" id="myth"><div id="say">Pehle pakne do</div><div id="cut"></div><div id="word">MYTH</div></div>
+<div class="m" id="list"><div id="panel"><div id="head">LASIK se pehle</div><div id="rule"></div></div></div>
+<div class="m" id="femto"><div id="bg"></div>
+<svg id="A" viewBox="0 0 1920 1080"><defs>
+<radialGradient id="vit" cx="45%" cy="45%" r="60%"><stop offset="0" stop-color="#2c5f8f" stop-opacity=".75"/><stop offset=".75" stop-color="#17395f" stop-opacity=".85"/><stop offset="1" stop-color="#0e2744"/></radialGradient>
+<linearGradient id="ret" x1="0" x2="1"><stop offset="0" stop-color="#f2a37b" stop-opacity="0"/><stop offset=".45" stop-color="#f08a63"/><stop offset="1" stop-color="#e0583f"/></linearGradient>
+<linearGradient id="iris" x1="0" x2="1"><stop offset="0" stop-color="#8a5a34"/><stop offset="1" stop-color="#4b2d18"/></linearGradient>
+<linearGradient id="clear" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#d9fbff" stop-opacity=".9"/><stop offset=".5" stop-color="#5fd2e6" stop-opacity=".45"/><stop offset="1" stop-color="#b6f3ff" stop-opacity=".7"/></linearGradient>
+<linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#8f7bff" stop-opacity=".1"/><stop offset="1" stop-color="#c9bcff"/></linearGradient>
+<linearGradient id="steel" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f4f8fb"/><stop offset=".5" stop-color="#a9b8c6"/><stop offset="1" stop-color="#e2eaf1"/></linearGradient>
+<linearGradient id="skin" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#bff2fb" stop-opacity=".95"/><stop offset="1" stop-color="#5cc4da" stop-opacity=".75"/></linearGradient>
+<filter id="b5" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter><filter id="b12" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="12"/></filter></defs>
+<g id="eye"><path d="M600 372 C650 380 700 400 800 412 L800 474 C700 462 640 440 588 426Z" fill="#e9c9a8"/><path d="M606 384 C660 392 710 410 800 422 L800 462 C705 450 645 430 596 416Z" fill="#d99a6c"/>
+<circle cx="420" cy="310" r="232" fill="#f4efe6"/><circle cx="420" cy="310" r="216" fill="#7c2f2b"/><circle cx="420" cy="310" r="209" fill="url(#vit)"/><path d="M420 101 A209 209 0 0 1 420 519" fill="none" stroke="url(#ret)" stroke-width="15"/>
+<path id="cglow" fill="#4ddcf0" filter="url(#b12)"/><path id="cornea" stroke-width="6"/><path id="old" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="9 9"/>
+<path d="M262 160 C248 190 244 215 246 244 L272 246 C276 210 284 186 296 166Z" fill="url(#iris)"/><path d="M262 460 C248 430 244 405 246 376 L272 374 C276 410 284 434 296 454Z" fill="url(#iris)"/>
+<path d="M312 214 C366 253 366 367 312 406 C268 367 268 253 312 214Z" fill="url(#clear)" stroke="#e9fdff" stroke-width="3" opacity=".9"/>
+<g id="rays"></g><g id="las"><rect id="lb" x="-520" y="262" width="700" height="96" fill="url(#beam)" filter="url(#b5)"/><g id="dots"></g></g>
+<circle id="sp" cy="310" fill="#fff4c2" filter="url(#b5)"/><circle id="sp2" cy="310" r="6" fill="#fff"/></g>
+<g id="labA"><path id="ld" fill="none" stroke="#fff" stroke-width="3"/><circle id="ldc" r="7" fill="#fff"/><text x="96" y="222" font-size="66" font-weight="600">Cornea</text><text class="s" x="98" y="272" font-size="36">aankh ki saamne wali layer</text></g>
+<g id="labR"><path d="M1452 522 L1590 400" stroke="#ffd76a" stroke-width="3" fill="none"/><text x="1500" y="330" font-size="46" font-weight="600" class="y">Sahi jagah</text><text x="1500" y="380" font-size="46" font-weight="600" class="y">focus</text></g>
+</svg>
+<svg id="B" viewBox="0 0 1920 1080"><text id="stepT" x="960" y="128" font-size="50" font-weight="600" text-anchor="middle">Pehla step</text><g id="c1"></g><g id="c2"></g></svg></div>
+<script>
+const $=i=>document.getElementById(i),C=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),R=(t,a,b)=>C((t-a)/(b-a)),E=x=>x*x*(3-2*x),O=x=>1-Math.pow(1-x,3),M=(a,b,x)=>a+(b-a)*x,NS='http://www.w3.org/2000/svg';
+const el=(p,n,a)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e};
+const only=i=>['myth','list','femto'].forEach(k=>$(k).style.display=k==i?'block':'none');
+// t = seconds in d_myth: he says "pakne dena" 1.4 to 2.1, "myth" 2.46, "Purane zamane" 3.6
+function myth(t){only('myth');const a=O(R(t,1.25,1.75)),c=E(R(t,2.4,2.8)),w=O(R(t,2.62,3.0)),out=1-E(R(t,4.75,5.1));
+ $('say').style.opacity=a*M(1,.6,c)*out;$('say').style.transform=`translateY(${(1-a)*22}px)`;$('cut').style.transform=`scaleX(${c})`;$('cut').style.opacity=c>0?out:0;$('word').style.opacity=w*out;$('word').style.transform=`scale(${M(1.25,1,w)})`}
+// the checklist: T = [panel in, then when each line appears]
+const ok='<circle cx="38" cy="38" r="35" fill="rgba(77,220,240,.16)" stroke="#4ddcf0" stroke-width="3.5"/><path d="M23 39 L34 50 L54 28" fill="none" stroke="#4ddcf0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>',
+ no='<circle cx="38" cy="38" r="35" fill="rgba(255,122,105,.16)" stroke="#ff7a69" stroke-width="3.5"/><path d="M26 26 L50 50 M50 26 L26 50" stroke="#ff7a69" stroke-width="6" stroke-linecap="round"/>',
+ go='<circle cx="38" cy="38" r="35" fill="rgba(255,212,0,.13)" stroke="#ffd400" stroke-width="3.5"/><path d="M22 38 H52 M41 27 L53 38 L41 49" fill="none" stroke="#ffd400" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>',
+ hm='<circle cx="38" cy="38" r="35" fill="rgba(255,212,0,.13)" stroke="#ffd400" stroke-width="3.5"/><path d="M38 20 V43" stroke="#ffd400" stroke-width="7" stroke-linecap="round"/><circle cx="38" cy="55" r="4.5" fill="#ffd400"/>';
+const L=[[ok,'Umar 18 saal','kam se kam'],[ok,'Number stable','kam se kam 1 saal se'],[no,'Pregnancy, breastfeeding','mein nahi karte'],[go,'Cornea patla ho','toh doosre options'],[hm,'Dry eyes','LASIK ke baad common problem']];
+const rows=L.map((r,i)=>{const d=document.createElement('div');d.className='row';d.style.top=(140+i*118)+'px';d.innerHTML=`<svg viewBox="0 0 76 76">${r[0]}</svg><div><b>${r[1]}</b><span>${r[2]}</span></div>`;$('panel').appendChild(d);return d});
+function list(t,T){only('list');const a=O(R(t,T[0],T[0]+.5));$('panel').style.opacity=a;$('panel').style.transform=`translateX(${(1-a)*90}px)`;$('rule').style.transform=`scaleX(${E(R(t,T[0]+.25,T[0]+.8))})`;
+ rows.forEach((r,i)=>{const s=T[i+1],o=O(R(t,s,s+.4)),nx=T[i+2]??1e9,dim=E(R(t,nx,nx+.4));r.style.opacity=o*M(1,.55,dim);r.style.transform=`translateX(${(1-o)*36}px)`})}
+// full screen: t = seconds from its first frame; the voice starts at V
+const V=.3,DY=[-68,-34,0,34,68];
+const corn=m=>{const x=M(146,180,m);return `M256 152 C${x} 205 ${x} 415 256 468 C226 420 ${M(212,222,m)} 365 ${M(212,222,m)} 310 C${M(212,222,m)} 255 226 200 256 152Z`},edge=(m,dy)=>{const x=M(146,180,m),u=(dy+158)/316;return Math.pow(1-u,3)*256+3*(1-u)*(1-u)*u*x+3*(1-u)*u*u*x+u*u*u*256};
+const rays=DY.map(()=>['g','c'].map(k=>el($('rays'),'path',{fill:'none','stroke-linecap':'round','stroke-linejoin':'round',stroke:k=='g'?'#ffd76a':'#fff3c4','stroke-width':k=='g'?8:3,...(k=='g'?{filter:'url(#b5)'}:{})})));
+const dots=[...Array(14)].map(()=>el($('dots'),'circle',{r:4,fill:'#efeaff'}));
+const K=2.0,EX=180,EY=-96;                                                     // the eye drawing, scaled up
+function card(g,x,title){el(g,'rect',{x,y:176,width:840,height:700,rx:34,fill:'#081a33','fill-opacity':.75,stroke:'#4ddcf0','stroke-opacity':.3,'stroke-width':2});const tt=el(g,'text',{x:x+420,y:268,'font-size':60,'font-weight':600,'text-anchor':'middle'});tt.textContent=title;
+ const cx=x+420,cy=955,R0=440,TH=62,a1=-.62,a2=.62,P=(r,a)=>`${cx+r*Math.sin(a)} ${cy-r*Math.cos(a)}`,arc=(r1,r2,a,b)=>`M${P(r1,a)} A${r1} ${r1} 0 0 1 ${P(r1,b)} L${P(r2,b)} A${r2} ${r2} 0 0 0 ${P(r2,a)}Z`;
+ const clip=el(g,'clipPath',{id:'k'+x});el(clip,'rect',{x:x+4,y:300,width:832,height:470});const h=el(g,'g',{'clip-path':`url(#k${x})`});
+ el(h,'ellipse',{cx,cy:cy-226,rx:236,ry:38,fill:'#6b4325'});el(h,'ellipse',{cx,cy:cy-226,rx:92,ry:16,fill:'#05090f'});el(h,'path',{d:arc(R0-22,R0-TH,-.9,.9),fill:'url(#skin)','fill-opacity':.55,stroke:'#d6f7ff','stroke-width':3});
+ el(h,'path',{d:arc(R0,R0-22,-.9,a1),fill:'url(#skin)','fill-opacity':.55});el(h,'path',{d:arc(R0,R0-22,a2,.9),fill:'url(#skin)','fill-opacity':.55});
+ const line=el(h,'path',{d:`M${P(R0-22,a1)} A${R0-22} ${R0-22} 0 0 1 ${P(R0-22,a2)}`,fill:'none',stroke:'#4ddcf0','stroke-width':6}),flap=el(h,'path',{d:arc(R0,R0-22,a1,a2),fill:'url(#skin)',stroke:'#eafcff','stroke-width':3}),tool=el(h,'g',{});
+ const cap=el(g,'text',{x:x+420,y:828,'font-size':44,'font-weight':600,'text-anchor':'middle'});
+ return{g,h,flap,line,tool,cap,tt,pt:(r,a)=>[cx+r*Math.sin(a),cy-r*Math.cos(a)],hinge:[cx+R0*Math.sin(a2),cy-R0*Math.cos(a2)],len:(R0-22)*(a2-a1),a1,a2,R0}}
+const k1=card($('c1'),100,'LASIK'),k2=card($('c2'),980,'Femto LASIK');k1.cap.innerHTML='Blade <tspan fill="#b9d3e6" font-weight="400">use ho sakta hai</tspan>';k2.cap.innerHTML='Yeh step bhi <tspan fill="#4ddcf0">laser se</tspan>';
+el(k1.tool,'path',{d:'M0 0 L-58 -13 L-250 -30 L-250 4 L-58 5Z',fill:'url(#steel)',stroke:'#fff','stroke-width':1.5});el(k1.tool,'rect',{x:-330,y:-36,width:92,height:46,rx:8,fill:'#5d6d7c'});
+const b1=el(k2.tool,'path',{fill:'#8f7bff','fill-opacity':.4,filter:'url(#b5)'}),b2=el(k2.tool,'path',{fill:'none',stroke:'#e3dcff','stroke-width':4}),bs=el(k2.tool,'circle',{r:15,fill:'#fff',filter:'url(#b5)'}),pd=[...Array(40)].map((_,i)=>{const a=M(k2.a1,k2.a2,i/39),[x,y]=k2.pt(k2.R0-22,a);return el(k2.h,'circle',{cx:x,cy:y,r:4.5,fill:'#e9e4ff'})});
+function cutcard(k,p,lift,blade){k.line.setAttribute('stroke-dasharray',`${k.len*p} ${k.len*2}`);k.line.style.opacity=blade?.9*(p>0):0;k.flap.setAttribute('transform',`rotate(${24*lift} ${k.hinge[0]} ${k.hinge[1]})`);
+ const a=M(k.a1,k.a2*.93,p),[x,y]=k.pt(k.R0-22,a);if(blade){const d=a*180/Math.PI;k.tool.setAttribute('transform',`translate(${x},${y}) rotate(${d*.8})`)}
+ else{b1.setAttribute('d',`M${x-26} 290 L${x+26} 290 L${x+4} ${y} L${x-4} ${y}Z`);b2.setAttribute('d',`M${x} 290 L${x} ${y}`);bs.setAttribute('cx',x);bs.setAttribute('cy',y);pd.forEach((c,i)=>c.style.opacity=i/39<=p?1:0)}}
+function femto(t){only('femto');const v=t-V,b=E(R(v,7.42,7.95));$('bg').style.opacity=1;$('A').style.opacity=E(R(t,0,.35))*(1-b);$('B').style.opacity=b;
+ // A: the cornea gets a new shape, so the light lands on the retina
+ const z=M(1.05,1,O(R(t,0,1.4)))+.05*b,s=K*z;$('eye').setAttribute('transform',`translate(${960-(960-EX-0)*1+ (1-z)*900},${EY+(1-z)*600+20}) scale(${s})`);
+ const m=E(R(v,4.15,5.35)),f=E(R(v,5.6,6.75)),hi=E(R(v,1.4,1.9)),pu=.5+.5*Math.sin(t*4.2);
+ $('cornea').setAttribute('d',corn(m));$('cglow').setAttribute('d',corn(m));$('cornea').setAttribute('fill','#a9e6f5');$('cornea').setAttribute('fill-opacity',M(.34,.6,hi));$('cornea').setAttribute('stroke',hi>.5?'#4ddcf0':'#d6f7ff');$('cglow').style.opacity=hi*(.35+.3*pu)*(1-.6*f);
+ $('old').setAttribute('d',`M256 152 C146 205 146 415 256 468`);$('old').style.opacity=.75*E(R(v,4.2,4.6))*(1-.6*f);
+ const ray=E(R(t,.35,1.1)),fx=M(530,628,f);rays.forEach((g,i)=>{const dy=DY[i],ex=edge(m,dy),yl=dy*.74,k=(628-fx)/(fx-312),d=`M-120 ${310+dy} L${ex} ${310+dy} L312 ${310+yl} L${fx} 310 L628 ${310-yl*k*1.5}`;g.forEach((p,j)=>{p.setAttribute('d',d);p.setAttribute('stroke-dasharray',`${820*ray} 1700`);p.style.opacity=(j?1:.5)*M(.8,1,f)})});
+ const las=E(R(v,3.85,4.1))*(1-E(R(v,5.3,5.55)));$('las').style.opacity=las;$('lb').setAttribute('width',520+edge(m,0));dots.forEach((c,i)=>{const u=(i*.618+t*2.4)%1;c.setAttribute('cx',M(-420,edge(m,0)-4,u));c.setAttribute('cy',268+(i*37%84));c.style.opacity=.4+.6*u});
+ const sp=E(R(v,6.5,6.9));$('sp').setAttribute('cx',fx);$('sp2').setAttribute('cx',fx);$('sp').setAttribute('r',M(9,18+6*pu,sp));$('sp').style.opacity=ray;$('sp2').style.opacity=ray;
+ const la=O(R(v,1.5,1.95))*(1-E(R(v,5.3,5.7)));$('labA').style.opacity=la;const lx=M(574,596,m);$('ld').setAttribute('d',`M330 296 L330 330 L${lx} 330`);$('ldc').setAttribute('cx',lx);$('ldc').setAttribute('cy',330);$('labR').style.opacity=O(R(v,6.45,6.85));
+ // B: the first step, side by side
+ const in2=E(R(v,9.95,10.4));$('stepT').style.opacity=b;$('c1').style.opacity=M(1,.5,in2*(1-E(R(v,12.75,13.1))));$('c2').style.opacity=M(.22,1,in2);
+ const p1=E(R(v,8.35,9.55)),l1=E(R(v,9.5,10.1));cutcard(k1,p1,l1,true);k1.tool.style.opacity=E(R(v,7.9,8.3))*(1-E(R(v,9.5,9.8)));k1.cap.style.opacity=O(R(v,8.75,9.15));
+ const p2=R(v,10.9,12.4),l2=E(R(v,12.4,13.0));cutcard(k2,p2,l2,false);k2.tool.style.opacity=E(R(v,10.7,10.9))*(1-E(R(v,12.35,12.5)));k2.cap.style.opacity=O(R(v,11.85,12.25))}
+window.render=(m,t,T)=>({myth,list,femto})[m](t,T);window.ready=Promise.all([document.fonts.load('600 46px Poppins'),document.fonts.load('400 34px Poppins')]).then(()=>1);
+</script></body></html>

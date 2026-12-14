@@ -63,3 +63,28 @@ Found 2026-12-11 on [edu-reel1-admission-guidance](../clients/Edu-consultancy/_n
 - **An Extend can run out of time mid-sentence.** Extend 1 stopped before "process". Start the next Extend's script with the missing word; the join was seamless.
 - **The last Extend clip holds the whole take** (29.03 s here). Put only that one on the timeline.
 - **Prompted "cuts" inside a take came out as smooth camera eases**, and a push-in re-centred a presenter framed left of centre. Lay out the editor graphics on the actual clip, not the plan.
+
+Found 2026-12-12 on [doctor-is-in-podcast](../clients/Prometrix/_notes/doctor-is-in-podcast.md) (two real men in one room, from one front-facing image):
+- **Never let a real person turn sideways when you only have front photos.** The prompt said the doctor "looks across at" the host; Omni turned him to full profile for 7 of 10 seconds and invented a different man's side face. Say instead: "his face stays turned towards the camera or very slightly to the side, both eyes and both cheeks always visible; he looks across with his eyes only".
+- **Check faces up close, not on a contact sheet.** The changed face passed a whole-frame check and the owner caught it. Crop the face every half second next to the original before showing any clip.
+- **A locked camera makes a free repair possible.** In a two-shot where nothing moves between the people, one half can come from another moment of the same clip, joined along the still middle. Cutting to a crop of the other person hides the bad stretch.
+- **Omni garbles small logos (mugs) after a second or two.** If the object never moves, put the original still back over it with a soft mask.
+- **First frame + face photos works, checked with 7 real clips.** In Frames mode, name the photos in the prompt ("his face must match @doctor_front when he faces the camera and @doctor_turned when he turns"), and say they are for the face only and must never be shown. The face then held at 45°, where one front photo alone had failed.
+- **Start each new shot from a good frame of that person's earlier shot** (sign and mugs patched sharp from the still). Nobody jumps back to a starting pose, and a two-person talk cuts together like one recording. **Don't chain more than two or three:** see the 14 December lesson below.
+- **For a silent listening beat, never mention that someone is talking.** "The host is introducing him" made the guest speak an invented introduction. "Complete silence. Nobody speaks. His lips stay closed" worked.
+- **A clip can hide a jump even when told "no cut"** (arms crossed, then hands in the lap one frame later). Step through the first 2 s frame by frame.
+- **A real doctor's full name in a spoken line was not blocked** this time.
+- **Hindi grammar sneaks in:** "doctors se" came out as "doctoron se".
+- **Chained shots get darker.** When each shot starts from the last frame of the one before, Omni deepens the shadows every time: after seven shots the red in dark areas was half of the first shot's. Match every clip back to the first one with a curve learnt on the parts of the room that never move (`clean.py <clip> <camera> <reference clip>` in the podcast's working files).
+- **A two-person take can add nonsense after the last line.** The words were exact, then the host mumbled for 1.3 s. Transcribe the whole clip, not only the lines you wanted, and end the shot on the last real word.
+- **For a listening cutaway, prompt 1.5 to 2 s of silence at the start of that person's own answer.** It costs about ₹12 and gives a reaction shot in the right light and pose.
+- **Ask for a gesture that a graphic can join.** "Thumb and finger making a small round lens shape" came out perfectly beside the eye diagram.
+
+Found 2026-12-14 on [doctor-is-in-podcast](../clients/Prometrix/_notes/doctor-is-in-podcast.md) (part 3, nine takes):
+- **Long chains of shots spoil the picture, not only the brightness.** After six or seven shots that each start from the last frame of the one before, the chair turned greenish with a rough pattern and the blue gown went dull. Keep two or three early clean frames per camera and start every shot from one of those. Shots made this way matched the first minute with no visible repair.
+- **Free repair for shots that are already spoiled:** `clean2.py` in the podcast's working files. It learns a full colour map from a clean shot of the same camera (room, clothes and skin), and puts the clean chair and pot back wherever nobody covers them. A curve per colour channel was not enough.
+- **Give a talking take only as many seconds as its words need.** A 15 s and a 12 s take each dropped one phrase and said another twice. An 8 s take with 25 words, and a 5 s one, came back exact. Count about 3 words a second, plus half a second at each end.
+- **A dropped phrase is cheap to save:** record it alone as a 4 s clip (₹28) and play it over the other person listening, or over a graphic.
+- **Clothes need their length in words.** "Plain black polo" became short-sleeved halfway through a take. "Long-sleeved, the sleeves reach all the way down to his wrists in every frame" held.
+- **Two takes from the same camera can be joined** with a dissolve of 3 or 4 frames when a graphic beside the person stays still.
+- **Cut the speech-to-speech input in a pause, never on a word's first sound.** A take cut exactly where "number" began came back as "aur lambar": the clone turned the cut-off "na" into a stray syllable. Starting later dropped the "na" ("umar kam se kam"). Fixed for free by splicing 85 ms of the take's own "na" back in, level-matched (`fix_number.py`). Check such joins in context: transcribe the sentence before plus the joined one, not the joined line alone.

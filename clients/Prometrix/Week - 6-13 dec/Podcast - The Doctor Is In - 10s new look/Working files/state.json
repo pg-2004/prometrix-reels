@@ -1,0 +1,29 @@
+{
+  "project_id": "e8237c68-ba06-4c9f-bd0e-70adb3826ed3",
+  "voices": {
+    "neeraj": "KdfEN0xgjjcg8qq0f1dq",
+    "piyush": "DmyjitqsScyrzYza7Rx5"
+  },
+  "assets": {
+    "set_3x2": "adccf288-df0a-4acf-aad0-c6d7e6c3ac86",
+    "doctor_front": "6f1242e4-bb7b-4cd4-be1f-3d4d99f48847",
+    "doctor_turned": "25cdc915-6201-445d-b836-71e1fe6dd314",
+    "doctor_side": "f2a1953e-fd89-4c26-94cf-6bbe511e6f98",
+    "host_front": "e7b5932a-4c17-4249-ab65-14e06269dde8",
+    "host_turned": "0ea6aff7-4f24-498d-9808-4db67d09e91e",
+    "host_side": "eb9d8aaa-9850-4ae7-8a37-91979dbccda9",
+    "two_shot": "987dffc4-5a32-47fc-81a5-4685d4c3e960",
+    "start_two": "20c30328-46ad-48fc-8e2b-677b19517752",
+    "name_bar": "17d62906-ebe6-43d5-bb58-a91bfd292eee",
+    "subtitle_shade": "19c15433-180d-41c1-822c-1a02a1121334"
+  },
+  "clips": {
+    "talk10": "aacf7027-cac2-4b72-917e-70c3029b8a1d"
+  },
+  "audio": {
+    "host": "11f6dc8c-5576-48f6-ab4d-f52fedadc931",
+    "doc": "7321a0c0-f00b-41b8-aea7-9a1d9a8356dd",
+    "theme8": "96d3b1f2-5592-48b1-be73-1efba719a33b",
+    "room60": "764f6841-fe83-4245-9b56-d249a15be3ed"
+  }
+}

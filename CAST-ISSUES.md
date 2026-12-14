@@ -13,7 +13,7 @@ Format:
 
 ## Known, still open
 
-## 2026-11-20: export loses frames  [open]
+## 2026-11-20: export loses frames  [fixed 2026-12-12, not committed yet]
 - Where: Reel Lab export (`reel_render`).
 - What happened: trims at whole seconds come out a frame short, and later video drifts from its audio.
 - Workaround used: see `playbook/reel-export-trim-bug.md`.
@@ -22,3 +22,14 @@ Format:
 - Where: Reel Lab Editor (`editor.js`) and export (`reel_render.py`).
 - What happened: an overlay or text item can only appear at its start time and vanish at its end. There is no pop, fade or slide, so a sample reel's animated pills and chips can't be matched (Edu Consultancy Reel 1).
 - Workaround used: a synthesized pop sound on each pill or chip as it appears. Suggested fix (from the Edu PLAN): a "pop in" option, a quick fade plus a scale from 85% to 100%, using ASS `\fad` and `\t` in `reel_render.py` and the same effect in the `editor.js` preview. About half a day of work.
+
+## 2026-12-12: the editor exports at most 3 minutes  [fixed 2026-12-12, not committed yet: now 10 min, 150 clips, 500 texts, 150 audio]
+- Where: `backend/services/reel_timeline.py`, `MAX_EXPORT_SECONDS = 180`.
+- What happened: "The Doctor Is In" episodes are 4 to 5 minutes, so one project can't export a whole episode.
+- Workaround planned: build the episode as two projects and join the two exports.
+
+## 2026-12-14: export stalls on a slow connection, because it downloads every source again  [open]
+- Where: `backend/services/reel_render.py`, `render_project` (`_fetch_to` for every clip, image and audio, 4 at a time, into a new temp folder).
+- What happened: "The Doctor Is In" (174.5 s, 34 shots, 39 audio items, about 60 sources and 300 MB) sat at 1% for 20 minutes while S3 gave 37 KB/s. The same files were on this machine, uploaded minutes before. The export then has to upload its result to S3, and the person has to download it again.
+- Workaround used: `local_render.py` in the podcast's working files runs CAST's own export code (`build_ffmpeg_args`, `_stack_sources`, `run_ffmpeg`, `finish_audio`) on the local copies. Nothing in CAST or its database changes. It took 1.5 to 2.5 minutes, and its file matched CAST's server export of the same timeline frame for frame (PSNR infinite, same loudness).
+- Suggested fix: keep a local cache of uploaded sources by S3 key (uploads already pass through the backend), and read from it before fetching. Show "downloading sources n of N" instead of 1%.
