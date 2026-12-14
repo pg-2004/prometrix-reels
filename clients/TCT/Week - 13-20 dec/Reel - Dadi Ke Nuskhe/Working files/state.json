@@ -1,0 +1,55 @@
+{
+  "project_id": "650b356a-97a1-4ca4-837d-fc37637ec428",
+  "assets": {
+    "base": "a4414159-94f5-4b2b-ad45-5f007ec9d26c",
+    "refsheet": "60e940e8-a06f-4d30-a17b-50bb80da9a0c",
+    "clinic_a": "b1835c30-f896-41c1-9484-e513a8a3c655",
+    "clinic_b": "09bfbf53-03b7-4645-86b1-59129e73d769",
+    "clinic_c": "9a8826f5-3737-41ad-9f3e-adb4d165a59d",
+    "clinic_d": "e6f48e87-9b8a-484c-9cc2-879e50e5d7a3",
+    "clinic_first": "18d68a6c-246e-4477-9fab-5f77a35cde82",
+    "base_door": "8f56f413-4b99-4c8f-9cae-ddf77dac6fb6",
+    "logo": "0e74a10f-e5bd-423b-a416-6a0560da8f37"
+  },
+  "clips": {
+    "hook": "91072d29-490a-4607-90d1-7a3e54c1f80d",
+    "tara_intro": "c0d66fba-0e82-40a1-a2f2-708bee773447",
+    "tara_rose_a": "4a5bc4b3-db74-449d-bec7-ac700c86d2b1",
+    "tara_rose_b": "5d23962b-9716-4f1f-8ed7-e2ecc022c541",
+    "tara_clove_a": "2d5513ed-e29e-48f6-8416-909e57ecedb6",
+    "tara_clove_b": "f3987c7c-dd7f-4355-8eef-bac33d410060",
+    "tara_salt_a": "0b8df5ed-1787-4bea-99d6-691664b2cd9c",
+    "tara_salt_b": "906dc24e-c389-4796-8333-c13b3f32393d",
+    "tara_close": "2d671420-2d23-4eac-80fd-2e7095cee902",
+    "welcome": "962fa70c-b798-487a-a8d2-1192f21cb3b7"
+  },
+  "audio": {
+    "v_hook": "94553532-6b75-4f8f-882f-f2dd10568a39",
+    "v_tara_intro": "ea8af4dd-7d9d-4064-845a-aff903b99d55",
+    "v_tara_rose_a": "2e263193-b74a-42bb-86bd-c2a1917ee7b7",
+    "v_tara_rose_b": "bf8aa0c9-a207-4ae7-bd27-fe5b6ab6ae39",
+    "v_tara_clove_a": "70f032a1-1ca4-4053-9e4d-7bab6d19d57e",
+    "v_tara_clove_b": "3578b61e-dbc3-4ae8-a781-caa57ecaf2c6",
+    "v_tara_salt_a": "3b08595a-bdce-482c-940d-fdac86d44cb0",
+    "v_tara_salt_b": "94f326e1-4a86-4065-9927-c2882b9262ca",
+    "v_tara_close": "3304d680-9dd3-44dc-b84d-fa6b46d9b8b0",
+    "v_welcome": "b744499b-ff1a-44b9-83ba-14bf7f31a24d",
+    "bed": "8521078a-b4e9-41b1-91e3-44acd7f15dc6"
+  },
+  "audio_dur": {
+    "v_hook": 10.0,
+    "v_tara_intro": 7.5,
+    "v_tara_rose_a": 9.0,
+    "v_tara_rose_b": 5.67,
+    "v_tara_clove_a": 9.67,
+    "v_tara_clove_b": 6.83,
+    "v_tara_salt_a": 9.83,
+    "v_tara_salt_b": 6.83,
+    "v_tara_close": 5.33,
+    "v_welcome": 7.0,
+    "bed": 81.97
+  },
+  "clips_up": {
+    "pic_full": "5f511e36-5ef5-4ab0-b6dd-76a6a2edb026"
+  }
+}

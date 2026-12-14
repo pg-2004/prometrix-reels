@@ -18,6 +18,12 @@ Format:
 - What happened: trims at whole seconds come out a frame short, and later video drifts from its audio.
 - Workaround used: see `playbook/reel-export-trim-bug.md`.
 
+## 2026-12-12: speech-to-speech cost report rejected (HTTP 422)  [open]
+- Where: `services/credit_service.record_tts` → `https://prometrix.ai/api/v1/cost-computation/report`, called with `model_name="eleven_multilingual_sts_v2"` (the reels' `sts.py`).
+- What happened: each speech-to-speech call printed "credit: report to Prometrix failed … 422 Unprocessable Entity". The audio was made, but the cost was not recorded centrally. Two calls on TCT "Nuskhe" (project 650b356a, 12 Dec).
+- Also: `sts.py` / alignment calls that go straight to ElevenLabs (e.g. `/v1/forced-alignment`) have no cost report at all.
+- Workaround used: none. The costs are listed by hand in the reel's notes so the owner can reconcile the wallet. Likely fix: add the STS model (and forced alignment) to the cost-computation model list, or map STS to a known TTS model name.
+
 ## 2026-12-11: no pop-in animation for text and image overlays  [open]
 - Where: Reel Lab Editor (`editor.js`) and export (`reel_render.py`).
 - What happened: an overlay or text item can only appear at its start time and vanish at its end. There is no pop, fade or slide, so a sample reel's animated pills and chips can't be matched (Edu Consultancy Reel 1).
