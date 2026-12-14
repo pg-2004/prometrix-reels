@@ -8,7 +8,10 @@ PICK = {"w1_open": "w1_open_1", "p1_welcome": "p1_welcome_2", "d1_thanks": "d1_t
         "p_sach": "p_sach_2", "d_common": "d_common_2", "w_wahin_d": "w_wahin_d_1", "w_wahin_p": "w_wahin_p_2", "p_number": "p_number_1", "d_cat1": "d_cat1_1", "d_cat2": "d_cat2_1", "p_pakne": "p_pakne_2",
         # part 3 (d_vis3 is read by the clone over the visual, so its tone is matched first: tone.py)
         "d_myth": "d_myth_v_1", "d_aajkal": "d_aajkal_1", "w_decide2_d": "w_decide2_d_2", "w_decide2_p": "w_decide2_p_2", "p_lasik": "p_lasik_2", "d_lasik1_a": "d_lasik1_a_2", "d_umar": "d_umar_2",
-        "d_lasik1_b": "d_lasik1_b_1", "d_lasik2": "d_lasik2_1", "p_femto": "p_femto_2", "d_vis3": "d_vis3_tone"}
+        "d_lasik1_b": "d_lasik1_b_1", "d_lasik2": "d_lasik2_1", "p_femto": "p_femto_2", "d_vis3": "d_vis3_tone",
+        # part 4
+        "d_kaunsa": "d_kaunsa_1", "p_retina": "p_retina_2", "d_retina1": "d_retina1_2", "d_retina2": "d_retina2_1", "w_tabbhi_p": "w_tabbhi_p2_1", "w_tabbhi_d": "w_tabbhi_d2_1",
+        "d_symptoms": "d_symptoms_1", "p_close": "p_close_2", "w_thanks_p": "w_thanks_p_1", "w_thanks_d": "w_thanks_d_2", "d_vis4": "d_vis4_tone", "p_bye": "p_bye_tone"}
 def load(f): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True, stdin=subprocess.DEVNULL).stdout, np.float32).astype(float)
 def save(f, x):
     with wave.open(str(f), "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x, -1, 1) * 32767).astype("<i2").tobytes())

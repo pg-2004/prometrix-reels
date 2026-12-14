@@ -1,4 +1,4 @@
-"""Builds The Doctor Is In (part 1: 0 to 52 s, part 2: 52 to 112 s, part 3: 112 to 174.5 s) in CAST's editor (every clip, voice, text and music item is separate there) and exports it.
+"""Builds The Doctor Is In (part 1: 0 to 52 s, part 2: 52 to 112 s, part 3: 112 to 174.5 s, part 4: 174.5 to 244.5 s, the end) in CAST's editor (every clip, voice, text and music item is separate there) and exports it.
 Run ONE at a time (state.json).   Order: up -> save -> render <name>
   python tl.py up             -> uploads the clips, voices, music and images that aren't in the project yet
   python tl.py save | render <name>"""
@@ -48,6 +48,18 @@ SHOTS = [
     ("d_lasik2_vis", None, "B", 12, 220, None, []),
     ("p_femto_hd", None, "C", 26, 115, None, []),
     ("femto", None, "V", 0, 415, None, []),
+    # part 4: retina, the close and the end card
+    ("d_kaunsa_hd", None, "B", 14, 125, None, []),
+    ("beat3", None, "C", 0, 25, None, []),
+    ("p_retina_hd", None, "C", 24, 265, None, []),
+    ("d_retina1_vis", None, "B", 10, 185, None, []),               # the retina drawing beside him, then it fills the screen
+    ("retina_full", None, "V", 0, 250, None, []),
+    ("d_retina2_vis", None, "B", 14, 190, None, []),
+    ("w_tabbhi_hd", None, "A", 18, 130, None, []),
+    ("d_symptoms_vis", None, "B", 14, 280, None, []),
+    ("p_close_vis", None, "C", 0, 265, None, []),
+    ("w_thanks_hd", None, "A", 12, 130, None, []),
+    ("endcard5", None, "V", 0, 255, None, []),                   # no "Reg. No."; big Prometrix logo; The Caring Touch logo (owner, 14 Dec)
 ]
 P3 = 22                                                             # the first shot of part 3
 # shot (counted from P3), seconds after that shot starts, voice, its in and out, subtitles (voice seconds)
@@ -66,6 +78,23 @@ LINES = [
     (10, 0, "p_femto", 26 / 24, 4.9, [(1.2, 2.5, "Okay, yeh important hai."), (2.74, 4.85, "LASIK aur Femto LASIK mein farak kya hai?")]),
     (11, 0.3, "d_vis3", 0.0, 13.2, [(0.0, 2.05, "LASIK mein laser se cornea,"), (2.1, 3.9, "yaani aankh ki saamne wali layer,"), (3.93, 5.45, "ko naya shape dete hain,"), (5.54, 7.4, "taaki light sahi jagah focus ho."),
                                     (7.54, 10.1, "Uske pehle step mein blade use ho sakta hai."), (10.25, 13.2, "Femto LASIK mein woh step bhi laser se hota hai.")]),
+    # part 4 (shots 12 to 22 counted from P3)
+    (12, 0, "d_kaunsa", 14 / 24, 4.75, [(0.83, 2.3, "Kaunsa aapke liye sahi hai,"), (2.79, 4.52, "yeh jaanch ke baad hi pata chalta hai.")]),
+    (13, 0.9 - 4 / 24, "p_retina", 0.9, 9.833, [(0.95, 2.1, "Ab retina pe aate hain,"), (2.2, 4.21, "jiske baare mein log kam baat karte hain."), (4.94, 6.27, "Agar kisi ko diabetes hai,"),
+                                               (6.84, 8.92, "toh uski aankhon pe kya asar pad sakta hai?")]),
+    (15, 0, "d_retina1", 10 / 24, 6.583, [(0.56, 2.35, "Retina, yaani aankh ka parda."), (3.14, 6.22, "Diabetes is parde ki blood vessels ko damage kar sakti hai.")]),
+    (16, 0.3, "d_vis4", 0.0, 7.5, [(0.0, 2.24, "Isko diabetic retinopathy kehte hain."), (2.38, 3.25, "*Dhundhla dikhna,"), (3.3, 4.47, "*andhera sa lagna,"), (4.5, 5.75, "*ya kaale dhabbe"),
+                                   (5.8, 7.45, "*aur lines tairti hui dikhna…")]),
+    (17, 0, "d_retina2", 14 / 24, 6.917, [(0.72, 2.22, "Toh der mat kijiye, dikhaiye."), (2.74, 4.86, "Sugar aur blood pressure control mein rakhiye,"), (5.33, 6.62, "aur smoking se door rahiye.")]),
+    (18, 0, "w_tabbhi_p", 18 / 24, 3.74, [(0.88, 3.62, "Aur agar abhi sab theek dikh raha ho, tab bhi?")]),
+    (18, 3.76 - 18 / 24, "w_tabbhi_d", 3.76, 5.083, [(3.87, 4.54, "Haan, tab bhi.")]),
+    (19, 0, "d_symptoms", 14 / 24, 9.917, [(0.75, 2.45, "Shuru mein diabetic retinopathy ke"), (2.45, 4.06, "aksar koi symptoms nahi hote."), (4.81, 5.97, "Isliye diabetes hai,"),
+                                         (6.29, 7.95, "toh saal mein kam se kam ek baar"), (7.95, 9.5, "aankhon ki poori jaanch karwaiye.")]),
+    (20, 0, "p_close", 0.0, 8.833, [(0.48, 1.35, "Toh yaad rakhiye."), (1.58, 3.94, "Number baar-baar badle, toh jaanch karwaiye."), (4.34, 5.97, "LASIK se pehle, poori jaanch."),
+                                    (6.31, 8.55, "Aur diabetes hai, toh aankhon ko mat bhooliye.")]),
+    (21, 0, "w_thanks_p", 0.5, 2.74, [(0.75, 2.6, "Dr. Neeraj, thank you so much for coming.")]),
+    (21, 2.76 - 0.5, "w_thanks_d", 2.76, 4.833, [(2.92, 3.69, "Thank you, Piyush.")]),
+    (22, 0.8, "p_bye", 0.0, 5.36, []),                                 # over the end card, which shows the line "Milte hain agle episode mein…"
 ]
 SRC0 = {"signs": 0.5}                                              # the visual's first frame belongs to this second of the voice take
 
@@ -86,29 +115,35 @@ def build():
             a, b = span or (s0, s0 + n / 30)
             aud.append({"id": f"a{k:02d}_{v}", "asset_id": s["audio"][v], "start": round(t, 3), "trim_in": round(a, 3), "trim_out": round(b, 3), "volume": 0.96, "fade_in": 0.02, "fade_out": 0.06})
         for j, (a, b, w) in enumerate(subs):                       # a * marks a sign on the full-screen visual: bigger
-            txt.append(text(f"sub{k:02d}{j}", w.lstrip("*"), t + a - s0, t + b - s0, 0.5, 0.95 if w[0] == "*" else 0.965, 0.1 if w[0] == "*" else 0.06, w=0.94, align="bottom", text_align="center", stroke=0.002, track=1))
-        left = cam != "B"                                          # on the doctor's camera the lamp is top left, so the label goes right
+            txt.append(text(f"sub{k:02d}{j}", w.lstrip("*"), t + a - s0, t + b - s0, 0.5, 0.95 if w[0] == "*" else 0.965, 0.1 if w[0] == "*" else 0.06, w=0.84, align="bottom", text_align="center", stroke=0.002, track=1))
+        left = cam != "B" and pic not in ("p_close_vis", "endcard5")                 # on the doctor's camera the lamp is top left, so the label goes right; so does it over the left checklist
         txt.append(text(f"ai{k:02d}", "AI-generated video", t, e, 0.262 if left else 0.738, 0.022, 0.022, font="poppins", text_align="left" if left else "right", track=4))
         t = e
     for k, (i, off, v, a, b, subs) in enumerate(LINES):
         t0 = at[P3 + i] + off
         aud.append({"id": f"a3_{k:02d}_{v}", "asset_id": s["audio"][v], "start": round(t0, 3), "trim_in": round(a, 3), "trim_out": round(b, 3), "volume": 0.96, "fade_in": 0.02, "fade_out": 0.06})
-        for j, (x, y, w) in enumerate(subs): txt.append(text(f"sub3_{k:02d}{j}", w, t0 + x - a, t0 + y - a, 0.5, 0.965, 0.06, w=0.94, align="bottom", text_align="center", stroke=0.002, track=1))
+        for j, (x, y, w) in enumerate(subs):                   # a * marks a big line on a full-screen visual
+            txt.append(text(f"sub3_{k:02d}{j}", w.lstrip("*"), t0 + x - a, t0 + y - a, 0.5, 0.95 if w[0] == "*" else 0.965, 0.1 if w[0] == "*" else 0.06, w=0.84, align="bottom", text_align="center", stroke=0.002, track=1))
     h, he, d = 7.2, 215 / 24, at[4] + 0.25                          # the names: Piyush as he says his (off before the wide), the doctor when he first speaks
     txt += [text("host", "Piyush", h, he, 0.79, 0.79, 0.066, w=0.4, track=2), text("host2", "Host, The Doctor Is In", h, he, 0.79, 0.85, 0.031, w=0.4, font="poppins", track=3),
             text("doc", "Dr. Neeraj Manchanda", d, at[5], 0.333, 0.79, 0.066, track=2), text("doc2", "MBBS, DO, DNB (Ophthalmology)", d, at[5], 0.333, 0.85, 0.031, font="poppins", track=3)]
     bar = [{"id": f"o_{n}", "asset_id": s["assets"]["name_bar"], "full": False, "start": round(a, 2), "end": round(b, 2), "x": x, "y": 0.815, "w": 0.03, "opacity": 1.0, "track": 5} for n, a, b, x in (("host", h, he, 0.582), ("doc", d, at[5], 0.075))]
     bar.append({"id": "o_shade", "asset_id": s["assets"]["subtitle_shade"], "full": False, "start": 2.92, "end": round(at[10], 2), "x": 0.5, "y": 0.5, "w": 1.0, "opacity": 1.0, "track": 0})     # a soft shade so the subtitles read
-    end, p1, p3 = at[10], at[11], at[P3]                                      # the last chord of part 1 lands on its closing wide shot, which ends at p1
+    end, p1, p3, p4, ec = at[10], at[11], at[P3], at[P3 + 12], at[P3 + 22]                                      # the last chord of part 1 lands on its closing wide shot, which ends at p1
     q = {x[0]: at[k] for k, x in enumerate(SHOTS)}                  # where part 2's shots start
-    bar.append({"id": "o_shade2", "asset_id": s["assets"]["subtitle_shade"], "full": False, "start": round(p1, 2), "end": round(t, 2), "x": 0.5, "y": 0.5, "w": 1.0, "opacity": 1.0, "track": 0})
+    bar.append({"id": "o_prometrix_wm", "asset_id": s["assets"]["prometrix_P_badge"], "full": False, "start": 0.0, "end": round(ec, 2),     # the house colour P (playbook/prometrix-watermark-client-reels.md) on a white badge, so it reads on the dark studio,
+                "x": 0.957, "y": 0.932, "w": 0.032, "opacity": 0.92, "track": 6})                                                        # up to the end card, which carries the big logo
+    bar.append({"id": "o_shade2", "asset_id": s["assets"]["subtitle_shade"], "full": False, "start": round(p1, 2), "end": round(ec, 2), "x": 0.5, "y": 0.5, "w": 1.0, "opacity": 1.0, "track": 0})
     txt.append(text("topic", "Topic: Cataract", q["p_number_c"], q["d_cat1_vis2"], 0.738, 0.034, 0.032, font="poppins", text_align="right", color="#4DDCF0", track=2))
+    txt.append(text("topic3", "Topic: Retina", at[P3 + 14], at[P3 + 15], 0.738, 0.034, 0.032, font="poppins", text_align="right", color="#4DDCF0", track=2))
     txt.append(text("topic2", "Topic: LASIK", at[P3 + 5], at[P3 + 6], 0.738, 0.034, 0.032, font="poppins", text_align="right", color="#4DDCF0", track=2))
     chord = q["d_cat2_c"] + 0.1                                    # the soft bed under the visual resolves as the doctor is back
-    for key, a, b, v, fi, fo in (("open_music", 0.0, 6.0, 0.55, 0, 0.5), ("theme8", 2.2, 2.2 + 24.3, 0.20, 0.3, 1.0), ("outro2", end - 5.454, p1, 0.22, 0.8, 0.5), ("room60", 0.0, p1, 1.0, 0, 0),
-                                 ("room60", p1, p3, 1.0, 0, 0), ("room63", p3, t, 1.0, 0, 0), ("beat", q["beat1_c"], q["beat1_c"] + 1.5, 0.35, 0, 0.2), ("bed5", chord - 13.636, chord + 2.3, 0.13, 0.8, 0.8),
-                                 ("beat", q["beat2"], q["beat2"] + 1.5, 0.35, 0, 0.2), ("bed5", t - 1.5 - 13.636, t, 0.13, 0.8, 0.6)):       # the second bed sits under the LASIK drawing and resolves with it
-        aud.append({"id": f"a_{key}" + ("_2" if key == "room60" and a else "_p3" if key in ("beat", "bed5") and a >= p3 else ""), "asset_id": s["audio"][key], "start": round(a, 3), "trim_in": 0.0, "trim_out": round(b - a, 3), "volume": v, "fade_in": fi, "fade_out": fo})
+    for n, (key, a, b, v, fi, fo) in enumerate((("open_music", 0.0, 6.0, 0.55, 0, 0.5), ("theme8", 2.2, 2.2 + 24.3, 0.20, 0.3, 1.0), ("outro2", end - 5.454, p1, 0.22, 0.8, 0.5), ("room60", 0.0, p1, 1.0, 0, 0),
+                                 ("room60", p1, p3, 1.0, 0, 0), ("room63", p3, p4, 1.0, 0, 0), ("room72", p4, t, 1.0, 0, 0), ("beat", q["beat1_c"], q["beat1_c"] + 1.5, 0.35, 0, 0.2), ("bed5", chord - 13.636, chord + 2.3, 0.13, 0.8, 0.8),
+                                 ("beat", q["beat2"], q["beat2"] + 1.5, 0.35, 0, 0.2), ("bed5", p4 - 1.5 - 13.636, p4, 0.13, 0.8, 0.6),       # the second bed sits under the LASIK drawing and resolves with it
+                                 ("beat", q["beat3"], q["beat3"] + 1.5, 0.35, 0, 0.2), ("bed5", q["d_retina2_vis"] + 0.1 - 13.636, q["d_retina2_vis"] + 2.4, 0.13, 0.8, 0.8),
+                                 ("outro4", ec + 6.2 - 10.909, t, 0.2, 1.0, 1.2))):    # the closing theme: its last chord lands as he finishes "…ek naye doctor ke saath"
+        aud.append({"id": f"a_{key}_{n}", "asset_id": s["audio"][key], "start": round(a, 3), "trim_in": 0.0, "trim_out": round(b - a, 3), "volume": v, "fade_in": fi, "fade_out": fo})
     print("shots start at", [round(x, 2) for x in at], "end", round(t, 3), "frames", round(t * 30))
     return {"version": 2, "video": video, "text": txt, "audio": aud, "overlay": bar, "captions": {"enabled": False}}
 
@@ -119,9 +154,9 @@ if __name__ == "__main__":
         if c == "up":
             for k in dict.fromkeys(x[0] for x in SHOTS):
                 if k not in s["clips_up"]: d = h.post(f"{BASE}/clips/upload", files={"file": (f"{k}.mp4", (OUT / f"{k}.mp4").read_bytes(), "video/mp4")}).json()["data"]; s["clips_up"][k] = d["id"]; save_state(); print("clip", k, d["id"], d.get("duration_seconds"))
-            for k in [v for x in SHOTS if x[1] for v in ((x[1],) if isinstance(x[1], str) else x[1])] + [x[2] for x in LINES] + ["open_music", "theme8", "outro2", "room60", "room63", "beat", "bed5"]:
+            for k in [v for x in SHOTS if x[1] for v in ((x[1],) if isinstance(x[1], str) else x[1])] + [x[2] for x in LINES] + ["open_music", "theme8", "outro2", "outro4", "room60", "room63", "room72", "beat", "bed5"]:
                 if k not in s["audio"]: d = h.post(f"{BASE}/assets/audio", files={"file": (f"{k}.wav", (OUT / "lvl" / f"{k}.wav").read_bytes(), "audio/wav")}).json()["data"]; s["audio"][k] = d["id"]; save_state(); print("audio", k, d["id"])
-            for k in ("name_bar", "subtitle_shade"):
+            for k in ("name_bar", "subtitle_shade", "prometrix_P_color", "prometrix_P_badge"):
                 if k not in s["assets"]: d = h.post(f"{BASE}/assets", files={"file": (f"{k}.png", (HERE / f"frames_src/{k}.png").read_bytes(), "image/png")}).json()["data"]; s["assets"][k] = d["id"]; save_state(); print("image", k, d["id"])
         elif c == "save":
             r = h.put(f"{BASE}/timeline", json={"timeline": build()}); print(r.status_code, r.json()["data"].get("duration_seconds") if r.status_code == 200 else r.text[:700])

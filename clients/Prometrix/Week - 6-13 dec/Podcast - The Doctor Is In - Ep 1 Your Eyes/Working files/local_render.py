@@ -15,7 +15,7 @@ s = json.loads((HERE / "state.json").read_text()); B = f"http://localhost:3001/a
 st = httpx.get(f"{B}/studio", timeout=60).json()["data"]; raw = httpx.get(f"{B}/timeline", timeout=60).json()["data"]; raw = raw.get("timeline", raw)
 clips = {c["id"]: c for c in st["clips"]}; assets = {a["id"]: a for a in st["assets"]}
 local = {v: HERE / "out" / f"{k}.mp4" for k, v in s["clips_up"].items()} | {v: HERE / "out" / "lvl" / f"{k}.wav" for k, v in s["audio"].items()} | \
-        {s["assets"][k]: HERE / "frames_src" / f"{k}.png" for k in ("name_bar", "subtitle_shade")}
+        {s["assets"][k]: HERE / "frames_src" / f"{k}.png" for k in ("name_bar", "subtitle_shade", "prometrix_P_color", "prometrix_P_badge")}
 timeline = normalize_timeline(raw, clips, assets); placed, total = layout_video(timeline["video"]); width, height = output_size("16:9", "1080p")
 for part in ("video", "audio", "text", "overlay"): print(part, len(raw.get(part) or []), "->", len(timeline[part]))
 with tempfile.TemporaryDirectory(prefix="local-render-") as tmp:

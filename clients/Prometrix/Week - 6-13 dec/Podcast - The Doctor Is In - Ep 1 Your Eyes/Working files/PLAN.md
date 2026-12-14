@@ -1,6 +1,6 @@
 # The Doctor Is In, Episode 1: Dr. Neeraj Manchanda on your eyes
 
-**Status:** plan v9, 14 Dec 2026. **The first 174.5 seconds are done** (script lines up to "Femto LASIK mein woh step bhi laser se hota hai") and sit in CAST's editor with every clip, voice, text and music item separate. The next line is the doctor's "Kaunsa aapke liye sahi hai, yeh jaanch ke baad hi pata chalta hai." The rest waits for a budget.
+**Status:** plan v10, 14 Dec 2026. **The whole episode is done: 4:04.5**, every script line in order, ending on the end card. It sits in CAST's editor with every clip, voice, text and music item separate. Before publishing: Dr. Neeraj's approval and his registration number (section 8). The reels come next.
 **Changed from v2 (owner's feedback):** no family story. The film opens in the podcast room, Piyush welcomes the doctor, and the talk moves naturally to the topic. Every question is built so it can also be cut out as a reel.
 
 - **Show:** "The Doctor Is In", by Prometrix, for Prometrix
@@ -270,7 +270,29 @@ Done: 62.5 seconds, 1,875 frames, −14.9 LUFS, peak −1.2 dBFS. Every voice wi
 - CAST's server export stalled at 1% on a slow connection (it downloads every file from S3 again). `local_render.py` runs CAST's own export code on the local copies; its file matched the server export frame for frame.
 - Part 3's shots start from the early clean frames (`camB_turned`, `camC_turned`, `camA_wide`…), not from the last frame of the shot before.
 
-**How to repeat it:** `studio.py clip` (prompts in `prompts/`) -> `check.sh` (words) -> `faces.py` (face against the photos) -> `jumps.py` (hidden jumps) -> `sts.py` + `sync.py` (voice) -> `clean2.py` (1080p, colours matched, sharp sign, mugs and chair; `clean.py` is the older version) -> `level.py`, `music.py` -> `visual.py`, `visual2.py`, `trans.py` (diagram, signs, checklist, LASIK, heartbeat) -> `tl.py up | save | render` (or `local_render.py <name>` when S3 is slow) -> `piclag.py` (every picture on its cut). Part 3 also used `tts.py` + `tone.py` (voice over a drawing) and `fix_number.py`.
+### Part 4, 174.5 to 244.5 s (70 s, 2,100 frames): the end
+
+| # | Camera | What happens | Seconds |
+|---|---|---|---|
+| 35 `d_kaunsa` | B | "Kaunsa aapke liye sahi hai, yeh jaanch ke baad hi pata chalta hai." | 4.2 |
+| 36 `beat3` | B to C | Heartbeat wipe to the next topic | 0.8 |
+| 37 `p_retina` | C | "Ab retina pe aate hain… kya asar pad sakta hai?" Label "Topic: Retina" | 8.8 |
+| 38 `d_retina1_vis` | B | "Retina, yaani aankh ka parda. Diabetes is parde ki blood vessels ko damage kar sakti hai." Beside him the eye, its retina lit, then a view into the retina: the blood vessels draw in, then bleeds and spots appear; the picture fills the screen | 6.2 |
+| 39 `retina_full` | visual | Visual 4, his cloned voice: "Isko diabetic retinopathy kehte hain. Dhundhla dikhna, andhera sa lagna, ya kaale dhabbe aur lines tairti hui dikhna…" A park seen by the patient goes blurred, then dark, then dark spots and threads drift across (picture `frames_src/pic_park.png`, page `stage/visual3.html`) | 8.3 |
+| 40 `d_retina2_vis` | B | "Toh der mat kijiye, dikhaiye. Sugar aur blood pressure control mein rakhiye, aur smoking se door rahiye." Checklist "Diabetes hai toh" | 6.3 |
+| 41 `w_tabbhi` | A | "Aur agar abhi sab theek dikh raha ho, tab bhi?" / "Haan, tab bhi." | 4.3 |
+| 42 `d_symptoms_vis` | B | "Shuru mein diabetic retinopathy ke aksar koi symptoms nahi hote. Isliye… saal mein kam se kam ek baar aankhon ki poori jaanch karwaiye." Card "Diabetes hai?" | 9.3 |
+| 43 `p_close_vis` | C | Piyush turns to the camera: "Toh yaad rakhiye…" A numbered list "Yaad rakhiye" fills in as he counts on his fingers | 8.8 |
+| 44 `w_thanks` | A | "Dr. Neeraj, thank you so much for coming." / "Thank you, Piyush." The closing theme starts | 4.3 |
+| 45 `endcard5` | card | A big Prometrix logo top left; below it, centred top to bottom, the show's logo, Episode 1, The Caring Touch's logo beside the doctor's name, qualifications and "The Caring Touch, New Delhi", host, "Milte hain agle episode mein…", a "Follow Prometrix.ai" button and the notes from section 7 (no registration number: owner, 14 Dec). Piyush's cloned voice: "Yeh tha The Doctor Is In, by Prometrix. Milte hain agle episode mein, ek naye doctor ke saath." | 8.5 |
+
+- **Eight takes, no retakes,** each given only the seconds its words need, each from an early clean frame.
+- **Owner's changes after the first cut (14 Dec):** the "Reg. No." line came off the end card; The Caring Touch's logo went on it; the Prometrix watermark (colour P on a white badge, bottom right, up to the end card) and a big Prometrix logo on the end card and cover. Subtitles are a little narrower (w 0.84) so long lines end before the watermark.
+- **Piyush's last line is his cloned voice over the end card,** not a new wide shot: that kept the part inside the budget. On camera it would cost about ₹49.
+- In both wide shots the doctor turns a little past his 45° photo while he listens; his face still agrees with his side photo.
+- The two-shot's sound was first split in the wrong place: "tab bhi?" is Piyush's, after a 0.4 s pause. His pitch (138 Hz) and his moving lips settled it; the split moved to 3.76 s.
+
+**How to repeat it:** `studio.py clip` (prompts in `prompts/`) -> `check.sh` (words) -> `faces.py` (face against the photos) -> `jumps.py` (hidden jumps) -> `sts.py` + `sync.py` (voice) -> `clean2.py` (1080p, colours matched, sharp sign, mugs and chair; `clean.py` is the older version) -> `level.py`, `music.py` -> `visual.py`, `visual2.py`, `visual3.py`, `trans.py` (diagram, signs, checklist, LASIK, heartbeat) -> `tl.py up | save | render` (or `local_render.py <name>` when S3 is slow) -> `piclag.py` (every picture on its cut). Part 3 also used `tts.py` + `tone.py` (voice over a drawing) and `fix_number.py`.
 
 **Checks on every clip** (from the CAST session's experience):
 - Transcribe it **before** speech-to-speech: the conversion keeps wrong words.
@@ -279,7 +301,7 @@ Done: 62.5 seconds, 1,875 frames, −14.9 LUFS, peak −1.2 dBFS. Every voice wi
 - Every clip opens in the same pose, so always cut to the other person, or to a visual, between two clips of the same person.
 - Stay at 720p, the model's own size. Follow `playbook/reel-export-trim-bug.md`, or the lips drift from the voice over many clips.
 
-## 6. Cost (estimate)
+## 6. Cost
 
 | Item | ₹ |
 |---|---|
@@ -288,18 +310,17 @@ Done: 62.5 seconds, 1,875 frames, −14.9 LUFS, peak −1.2 dBFS. Every voice wi
 | Spent: shots 2 to 8, of ₹480 approved (one ₹70 retake) | 420 |
 | Spent: part 2, 68 seconds of Omni (no retakes) and four pictures | 482 |
 | Spent: part 3, of ₹535 approved: 75 seconds of Omni, including one rejected take (₹77) and two short fixes (₹56) | 525 |
-| **Spent so far** | **1,659.50** |
-| The rest of the episode: about 63 seconds of Omni | about 440 |
-| The two reel-only questions: about 46 seconds | about 320 |
-| Retakes, about a quarter | about 190 |
-| **Full job, everything included (estimate)** | **about 2,600** |
+| Spent: part 4, of ₹480 approved: 59 seconds of Omni (no retakes) and one picture | 414.50 |
+| **The whole episode** | **2,074** |
+| Next, if wanted: the two reel-only questions, about 46 seconds | about 320 (estimate) |
+
 
 The HTML visuals, intro and edit are free. Speech-to-speech doesn't show in the shared wallet, because it has no price row there. It is not free: it uses our ElevenLabs credits.
 
 ## 7. On-screen notes, on the episode and on every reel
 
 - With his name, when he first speaks: **Dr. Neeraj Manchanda, MBBS, DO, DNB (Ophthalmology)**. No registration number there (owner's choice).
-- End card and caption: "Reg. No. [FROM DOCTOR]". NMC asks for it on posts by doctors and clinics, so it must be there if he or the clinic shares the video.
+- Caption: "Reg. No. [FROM DOCTOR]". NMC asks for it on posts by doctors and clinics, so it must be there if he or the clinic shares the video. Not on the end card (owner, 14 Dec).
 - "Health awareness only. This is not a diagnosis."
 - A small "AI-generated video" in the top-left corner throughout. End card: "Made with AI, with Dr. Neeraj Manchanda's permission."
 - "The Caring Touch is a client of Prometrix."
@@ -308,7 +329,7 @@ On reels these go small on the last second and in the caption.
 
 The clinic's name is said once, in the welcome, as where he works. Nothing more about it: the NMC lets doctors give awareness talks "without promoting their employer organization" (8.2 iii).
 
-Leave out: the clinic's logo, address and services, "book now", phone numbers, "best", "painless", success rates, patient numbers, and paid boosting of any post.
+Leave out: the clinic's address and services (its logo is on the end card at the owner's request, 14 Dec; Dr. Neeraj to agree), "book now", phone numbers, "best", "painless", success rates, patient numbers, and paid boosting of any post.
 
 ## 8. Open items
 
@@ -321,4 +342,4 @@ Leave out: the clinic's logo, address and services, "book now", phone numbers, "
 
 ## 9. Order of work
 
-First 174.5 seconds (done) → owner checks them → rest of the episode → Dr. Neeraj approves → reels → deliver.
+The episode (done, 14 Dec) → owner checks them → rest of the episode → Dr. Neeraj approves → reels → deliver.

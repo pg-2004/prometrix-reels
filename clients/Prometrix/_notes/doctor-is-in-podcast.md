@@ -1,4 +1,4 @@
-<!-- "The Doctor Is In" podcast series (started 2026-12-12): format the owner wants, host Piyush, Ep 1 Dr. Neeraj Manchanda on eyes; plan v9, first 174.5 seconds done in the CAST editor, rest waiting for a budget -->
+<!-- "The Doctor Is In" podcast series (started 2026-12-12): format the owner wants, host Piyush, Ep 1 Dr. Neeraj Manchanda on eyes; plan v10, the whole episode (4:04.5) done in the CAST editor 2026-12-14; waiting for Dr. Neeraj's approval and reg. no.; reels next -->
 
 # The Doctor Is In: podcast series
 
@@ -39,3 +39,11 @@ Started 2026-12-12. A Prometrix show where someone from Prometrix talks to a doc
 - **His voice over a full-screen drawing needs no Omni.** The clone reads the line (`tts.py`), `tone.py` gives it the sound of his other lines. 14 seconds of the episode for no video cost.
 - **A checklist beside the doctor** that fills in as he speaks holds a five-point answer together, also across two takes.
 - **Part 2's colours were repaired for free** after I saw a greenish chair and a dull gown in its last shots (see the Omni lessons, "chained shots").
+
+**Part 4, the end, done 2026-12-14 (₹414.50 of ₹480: 59 s of Omni, eight takes, no retakes, one picture).** The episode is 4:04.5 and complete. Episode total ₹2,074.
+- **Eight of eight takes were usable first time** once each take got only the seconds its words need (about 3 words a second plus half a second at each end) and started from an early clean frame. Part 3 needed three extra takes without that.
+- **Find out who says a short phrase before splitting a two-shot's sound.** "tab bhi?" sat after a 0.4 s pause and was the host's, not the doctor's. The pitch (138 Hz against 97 Hz) and which mouth moved settled it.
+- **The farewell line went over the end card in the host's cloned voice** instead of a new wide shot, to stay inside the budget. Free; on camera it would be about ₹49.
+- **The end card redraws the show's logo in SVG** (stethoscope, "The Doctor", "Is In" box, heartbeat) because no sharp logo file exists. Ask the owner for the real logo file for later episodes.
+- **Owner's changes to the finished cut, 14 Dec:** take the "Reg. No." line off the end card; put The Caring Touch's logo on it; add the Prometrix watermark; present Prometrix more strongly. Done: a big Prometrix lockup (colour P badge + "Prometrix.ai") top left of the end card and the cover, the clinic's logo beside the doctor's name, and the watermark through the episode. His verdict on these isn't known yet.
+- **The caption keeps "Reg. No. [to be added]"** for when he or the clinic shares it (NMC).

@@ -33,4 +33,4 @@ def make(bars, drums):
 def save(f, o):
     with wave.open(f, "wb") as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(o, -1, 1) * 32767).astype("<i2").tobytes())
 if __name__ == "__main__":
-    save("out/lvl/theme8.wav", make(8, True)); save("out/lvl/outro2.wav", make(2, True)); print("bar", round(BAR, 4), "theme8 button at", round(8 * BAR, 2), "outro2 button at", round(2 * BAR, 2))
+    save("out/lvl/theme8.wav", make(8, True)); save("out/lvl/outro2.wav", make(2, True)); save("out/lvl/outro4.wav", make(4, True)); print("bar", round(BAR, 4), "theme8 button at", round(8 * BAR, 2), "outro2 button at", round(2 * BAR, 2))

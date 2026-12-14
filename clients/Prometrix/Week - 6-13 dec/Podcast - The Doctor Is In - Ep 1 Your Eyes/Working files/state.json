@@ -35,7 +35,10 @@
     "frames_src/pic_colours": "d2fd3020-ad56-4441-9598-2fd090369fa2",
     "frames_src/pic_glasses": "bd6f062b-d70a-445a-9bbc-91e08f24c1d7",
     "camC_6": "b5e5ca2e-23a7-4416-b70c-ecc4db1b7cb4",
-    "camB_6": "5ece2c5d-a414-4f99-8a10-29b4c39e1837"
+    "camB_6": "5ece2c5d-a414-4f99-8a10-29b4c39e1837",
+    "pic_park": "41256ced-a3e0-42dc-a942-5c4a075271e7",
+    "prometrix_P_color": "24716f51-c848-4f08-8448-eec6ef6b1449",
+    "prometrix_P_badge": "065b50da-6bf0-45e8-a9a2-057819f97477"
   },
   "clips": {
     "p1_welcome": "086f10f5-6ec5-4bc8-857c-adc5644cb742",
@@ -68,7 +71,13 @@
     "p_femto": "7caeaa1f-6bef-43ed-8b75-df42bb32deef",
     "d_umar": "1bcd1a0c-2605-4f01-8265-782bd51bc4ef",
     "d_kaunsa": "a4db2f03-1007-40ad-89f1-425a21b1eb0c",
-    "p_retina": "0db9d03d-453e-4ca0-addc-12cb71bbdf55"
+    "p_retina": "0db9d03d-453e-4ca0-addc-12cb71bbdf55",
+    "d_retina1": "0a32fb4e-01c1-4389-b77a-46414160a9cc",
+    "d_retina2": "f6b0bd2e-2b97-4583-af1a-f15382d706fb",
+    "w_tabbhi": "0187a209-f7d5-40d8-bc62-5f33856f5018",
+    "d_symptoms": "26a17938-92da-4807-92ae-fa69da8eeb00",
+    "p_close": "baa2377f-635d-4fb5-9faa-954fc58c0a0b",
+    "w_thanks": "65498fc6-4310-4db0-9ba3-ff396f499137"
   },
   "audio": {
     "d1_thanks": "e180f87d-a499-4810-9dcb-d831ed81597f",
@@ -110,7 +119,21 @@
     "p_femto": "85d38609-a99e-4259-81db-50cf8a7851e7",
     "d_vis3": "b5cea872-ed2e-4d61-b448-0e9ebfe864d9",
     "room63": "c5aa6f0b-c500-4e2a-8396-46e6165dc4eb",
-    "d_lasik1_b2": "b8b9cf0d-a94d-4840-a01b-e50f38820387"
+    "d_lasik1_b2": "b8b9cf0d-a94d-4840-a01b-e50f38820387",
+    "d_kaunsa": "f607c4c8-d23f-4aef-ad93-f82d8bd1feb3",
+    "p_retina": "73905511-342d-4141-8848-aa9764e0c267",
+    "d_retina1": "2f36c242-6717-4126-b669-3692e496a239",
+    "d_vis4": "1f2b8488-3396-401b-b698-c2df9793092b",
+    "d_retina2": "285d8f12-3ad9-4d59-9fb8-b727fe9dabf1",
+    "w_tabbhi_p": "967ec692-76cc-44de-a07a-a94917e31d40",
+    "w_tabbhi_d": "ab3f35e1-2ec2-4a90-bb7e-5acdc1fa6e96",
+    "d_symptoms": "7136291a-7bb2-4650-b64f-9815f6c48ae1",
+    "p_close": "a086b35d-99d8-4086-9d5b-4d559f3f09d3",
+    "w_thanks_p": "70f8b9a5-9e4c-4102-b4e2-a02fb45dd485",
+    "w_thanks_d": "42043bf0-eaef-4919-8d58-4920d45b2ca5",
+    "p_bye": "754482e6-1b0e-4112-877f-c246100c5db4",
+    "outro4": "368f9375-bc2e-4bbe-a313-a798602c63e7",
+    "room72": "27d37c95-82c4-4511-bada-1b631825daf4"
   },
   "clips_up": {
     "w1_open_lit": "83c8559b-7512-4fd6-aa64-b8f7b4e7d56a",
@@ -147,6 +170,20 @@
     "d_list1_vis": "e3cd7d59-b8f6-486d-a827-7f733cf2b678",
     "p_femto_hd": "8b1a90f1-cea0-4391-8c8a-a877b0a996d9",
     "d_lasik2_vis": "daa30dbb-be95-4347-a2d5-302aff0a56f9",
-    "femto": "1a9674f9-b3f3-4d83-a51d-7acdfef1adcf"
+    "femto": "1a9674f9-b3f3-4d83-a51d-7acdfef1adcf",
+    "d_kaunsa_hd": "b2fb9d4c-8e43-4664-8add-ad840a7e5736",
+    "beat3": "db9fb975-b10e-41d9-91a2-4c8e04f94b32",
+    "p_retina_hd": "df41bc14-9835-4db8-991c-e1be18c2c97a",
+    "d_retina1_vis": "95ae6037-4f24-46aa-80ee-79720a4d152d",
+    "retina_full": "585001a8-5476-425a-a59a-da92a1312d0a",
+    "d_retina2_vis": "ebc5b169-a4d5-4b85-b5de-af876a7ed97c",
+    "w_tabbhi_hd": "a3e86931-a928-4b2e-ae33-cec7b1ab7367",
+    "d_symptoms_vis": "c7b62887-d812-4c52-82fe-bb614340a068",
+    "p_close_vis": "df9f0bfb-3de8-47b8-ae36-8b57d666d14f",
+    "w_thanks_hd": "b04507d2-89ea-4e43-8c9c-01f1706dcd24",
+    "endcard": "2ab16ba5-6237-4c7e-9f29-5719f13c0659",
+    "endcard2": "3fa175fc-5108-4a45-99f4-f2b8ad302946",
+    "endcard4": "4fe4412a-7a4b-4cb5-b2bf-9af9f562c1e4",
+    "endcard5": "cbce8b2c-e609-450a-a257-e25d6ece6f17"
   }
 }

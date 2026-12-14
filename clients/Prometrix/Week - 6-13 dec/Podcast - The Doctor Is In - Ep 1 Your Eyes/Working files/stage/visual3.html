@@ -1,0 +1,145 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=block" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;font-family:Poppins;color:#fff}
+.m{position:absolute;inset:0;display:none}
+.card{position:absolute;overflow:hidden;border-radius:34px;background:radial-gradient(120% 110% at 62% 30%,#12335a 0%,#0a1d38 55%,#061225 100%);box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 2px rgba(77,208,225,.28) inset}
+#fund{position:absolute;inset:0;width:100%;height:100%}
+#eye{position:absolute;left:0;top:0;width:760px;height:752px}
+svg text{font-family:Poppins;fill:#fff}
+.head{position:absolute;left:48px;top:40px;font:600 46px/1.1 Poppins}.rule{position:absolute;left:48px;top:112px;height:3px;width:664px;background:linear-gradient(90deg,#4ddcf0,rgba(77,220,240,.1));transform-origin:0 50%}
+.row{position:absolute;left:48px;width:680px;height:106px;display:flex;align-items:center;gap:28px}
+.row svg{flex:none;width:76px;height:76px}.row b{display:block;font:600 41px/1.15 Poppins}.row span{display:block;font:400 30px/1.25 Poppins;color:#b9d3e6}
+#pic{position:absolute;left:0;top:-100px;width:1920px;height:1280px;transform-origin:50% 50%}
+#dark{position:absolute;inset:0}#float{position:absolute;inset:0}
+#ttl{position:absolute;left:0;right:0;top:96px;text-align:center;font:600 84px/1 Poppins;letter-spacing:-1px;text-shadow:0 6px 30px rgba(0,0,0,.7)}
+#ttl small{display:block;margin-top:18px;font:500 34px/1 Poppins;color:#ffd76a;letter-spacing:0}
+#lid{position:absolute;inset:0}
+/* end card */
+#end{background:radial-gradient(90% 100% at 50% 38%,#123a63 0%,#0a1f3c 55%,#050f20 100%)}
+.ec{position:absolute;left:0;right:0;text-align:center}
+#pmx{position:absolute;left:56px;top:44px;display:flex;align-items:center;gap:26px}
+#pmx .bd{width:132px;height:132px;border-radius:30px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 40px rgba(0,0,0,.35)}#pmx .bd img{height:104px}
+#pmx .wm{font:700 84px/1 Poppins;letter-spacing:-2px}#pmx .wm i{font-style:normal;color:#2bb3d1}#pmx .pr{font:600 24px/1 Poppins;letter-spacing:10px;color:#cfe3f2;margin-top:12px}
+#logo{position:absolute;left:700px;top:196px;width:520px;height:267px}
+#ep{top:484px;font:500 28px/1 Poppins;color:#4ddcf0;letter-spacing:6px}
+#gst{position:absolute;left:50%;top:540px;transform:translateX(-50%);display:flex;align-items:center;gap:40px;white-space:nowrap}
+#tct{width:210px;height:186px;border-radius:26px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 40px rgba(0,0,0,.35)}#tct img{height:150px}
+#guest{font:400 84px/1 "Times New Roman",Times,serif;text-shadow:0 6px 30px rgba(0,0,0,.5)}
+#qual{margin-top:14px;font:400 30px/1.3 Poppins;color:#cfe3f2}#clin{margin-top:6px;font:500 30px/1.3 Poppins;color:#4ddcf0}
+#host{top:758px;font:400 26px/1.3 Poppins;color:#9fb9cc}
+#see{top:816px;font:italic 400 44px/1 "Times New Roman",Times,serif;color:#ffd76a}
+#btn{position:absolute;left:50%;top:880px;transform:translateX(-50%);padding:18px 52px;border-radius:60px;background:#4ddcf0;color:#062038;font:600 32px/1 Poppins;white-space:nowrap;box-shadow:0 10px 40px rgba(77,220,240,.35)}
+#notes{bottom:22px;font:400 20px/1.5 Poppins;color:#9fb9cc}
+</style></head><body>
+<!-- the retina beside the doctor, then full screen -->
+<div class="m" id="ret"><div class="card" id="rcard">
+ <svg id="fund" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><defs>
+  <radialGradient id="fg" cx="52%" cy="50%" r="52%"><stop offset="0" stop-color="#f08a4a"/><stop offset=".55" stop-color="#d9622f"/><stop offset=".86" stop-color="#a8391c"/><stop offset="1" stop-color="#5a1608"/></radialGradient>
+  <radialGradient id="disc" cx="45%" cy="45%" r="55%"><stop offset="0" stop-color="#fff6d8"/><stop offset=".6" stop-color="#f6d79a"/><stop offset="1" stop-color="#e9a86a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="mac" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7a2410" stop-opacity=".85"/><stop offset="1" stop-color="#b8461f" stop-opacity="0"/></radialGradient>
+  <radialGradient id="hem" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#5c0b05"/><stop offset=".7" stop-color="#7d140a" stop-opacity=".9"/><stop offset="1" stop-color="#8c1a0c" stop-opacity="0"/></radialGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="b3" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+  <clipPath id="fc"><circle cx="500" cy="500" r="470"/></clipPath></defs>
+  <rect width="1000" height="1000" fill="#050a12"/>
+  <g clip-path="url(#fc)"><circle cx="500" cy="500" r="470" fill="url(#fg)"/><circle cx="610" cy="505" r="95" fill="url(#mac)"/><g id="ves"></g><circle cx="320" cy="490" r="62" fill="url(#disc)"/><g id="dmg"></g></g>
+  <g id="fl"><path id="fll" fill="none" stroke="#fff" stroke-width="3"/><circle id="fld" r="7" fill="#fff"/><text id="flt" font-size="44" font-weight="600"></text><text id="fls" font-size="30" fill="#ffd76a"></text></g>
+ </svg>
+ <svg id="eye" viewBox="0 0 760 752"><defs>
+  <radialGradient id="vit" cx="45%" cy="45%" r="60%"><stop offset="0" stop-color="#2c5f8f" stop-opacity=".75"/><stop offset=".75" stop-color="#17395f" stop-opacity=".85"/><stop offset="1" stop-color="#0e2744"/></radialGradient>
+  <linearGradient id="iris" x1="0" x2="1"><stop offset="0" stop-color="#8a5a34"/><stop offset="1" stop-color="#4b2d18"/></linearGradient>
+  <filter id="b8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter></defs>
+  <g id="eyeg" transform="translate(-30,90)">
+   <path d="M600 372 C650 380 700 400 800 412 L800 474 C700 462 640 440 588 426Z" fill="#e9c9a8"/><path d="M606 384 C660 392 710 410 800 422 L800 462 C705 450 645 430 596 416Z" fill="#d99a6c"/>
+   <circle cx="420" cy="310" r="232" fill="#f4efe6"/><circle cx="420" cy="310" r="216" fill="#7c2f2b"/><circle cx="420" cy="310" r="209" fill="url(#vit)"/>
+   <path id="rglow" d="M420 101 A209 209 0 0 1 420 519" fill="none" stroke="#ff9a5c" stroke-width="34" filter="url(#b8)"/>
+   <path id="rarc" d="M420 101 A209 209 0 0 1 420 519" fill="none" stroke="#f08a63" stroke-width="15"/>
+   <path d="M256 152 C150 205 150 415 256 468 C226 420 214 365 214 310 C214 255 226 200 256 152Z" fill="#a9e6f5" fill-opacity=".34" stroke="#d6f7ff" stroke-width="5"/>
+   <path d="M262 160 C248 190 244 215 246 244 L272 246 C276 210 284 186 296 166Z" fill="url(#iris)"/><path d="M262 460 C248 430 244 405 246 376 L272 374 C276 410 284 434 296 454Z" fill="url(#iris)"/>
+   <path d="M312 214 C366 253 366 367 312 406 C268 367 268 253 312 214Z" fill="#9fe6f3" fill-opacity=".5" stroke="#e9fdff" stroke-width="3"/>
+  </g>
+  <g id="elab"><path d="M590 300 L640 220 L700 220" fill="none" stroke="#fff" stroke-width="3"/><circle cx="590" cy="300" r="7" fill="#fff"/><text x="470" y="140" font-size="58" font-weight="600">Retina</text><text x="470" y="186" font-size="32" fill="#ffd76a">aankh ka parda</text></g>
+ </svg></div></div>
+<!-- what the patient sees -->
+<div class="m" id="pv"><img id="pic" src="../frames_src/pic_park.png"><canvas id="dark" width="1920" height="1080"></canvas><canvas id="float" width="1920" height="1080"></canvas>
+ <svg id="lid" width="1920" height="1080"><path id="up" fill="#040608"/><path id="dn" fill="#040608"/></svg></div>
+<div class="m" id="ttlw"><div id="ttl">Diabetic retinopathy<small>retina ki blood vessels ko damage</small></div></div>
+<!-- a checklist beside a speaker -->
+<div class="m" id="lst"><div class="card" id="lcard"><div class="head" id="lhead"></div><div class="rule" id="lrule"></div></div></div>
+<!-- end card -->
+<div class="m" id="end">
+ <div id="pmx"><div class="bd"><img src="../frames_src/prometrix_P_color.png"></div><div><div class="wm">Prometrix<i>.ai</i></div><div class="pr">PRESENTS</div></div></div>
+ <svg id="logo" viewBox="0 0 800 410">
+  <g fill="none" stroke="#4ddcf0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+   <path id="steth" d="M70 60 C40 60 30 90 32 140 C36 210 80 250 130 250 C180 250 222 210 226 140 C228 90 218 60 188 60 M130 250 C130 330 160 352 214 352"/>
+   <path id="box" d="M214 262 H500 Q526 262 526 288 V352 Q526 378 500 378 H240 Q214 378 214 352 Z"/>
+   <path id="beat" d="M526 320 H580 L596 296 L612 344 L630 252 L650 372 L668 300 L684 320 H760"/></g>
+  <circle cx="70" cy="60" r="12" fill="#fff"/><circle cx="188" cy="60" r="12" fill="#fff"/>
+  <text x="258" y="92" font-size="76" font-weight="500">The</text><text x="252" y="226" font-size="150" font-weight="700" letter-spacing="-3">Doctor</text>
+  <text x="252" y="358" font-size="104" font-weight="700" style="fill:#4ddcf0">Is In</text></svg>
+ <div class="ec" id="ep">EPISODE 1 · AANKHEIN</div>
+ <div id="gst"><div id="tct"><img src="../frames_src/tct_logo.png"></div><div><div id="guest">Dr. Neeraj Manchanda</div><div id="qual">MBBS, DO, DNB (Ophthalmology)</div><div id="clin">The Caring Touch, New Delhi</div></div></div>
+ <div class="ec" id="host">Host: Piyush, Prometrix</div>
+ <div class="ec" id="see">Milte hain agle episode mein, ek naye doctor ke saath.</div>
+ <div id="btn">Follow Prometrix.ai</div>
+ <div class="ec" id="notes">Health awareness only. This is not a diagnosis.  ·  AI-generated video, made with Dr. Neeraj Manchanda's permission.  ·  The Caring Touch is a client of Prometrix.</div>
+</div>
+<script>
+const $=i=>document.getElementById(i),C=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),R=(t,a,b)=>C((t-a)/(b-a)),E=x=>x*x*(3-2*x),O=x=>1-Math.pow(1-x,3),M=(a,b,x)=>a+(b-a)*x,NS='http://www.w3.org/2000/svg';
+const el=(p,n,a)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e};
+const only=(...ids)=>['ret','pv','ttlw','lst','end'].forEach(k=>$(k).style.display=ids.includes(k)?'block':'none');
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+// the blood vessels: arcades from the disc around the macula, and branches to the nose side
+const V=[];function vessel(pts,w){const d=`M${pts[0]} `+pts.slice(1).map(p=>`L${p}`).join(' ');V.push({d,w})}
+function branch(x,y,a,len,w,depth){const pts=[[x,y]];let cx=x,cy=y,ang=a;for(let i=0;i<9;i++){ang+=(rnd()-.5)*.35;cx+=Math.cos(ang)*len/9;cy+=Math.sin(ang)*len/9;pts.push([cx,cy])}
+ vessel(pts.map(p=>p.map(v=>v.toFixed(1)).join(' ')),w);if(depth>0)for(const k of [3,6]){const p=pts[k];branch(p[0],p[1],ang+(rnd()<.5?-1:1)*(.5+rnd()*.4),len*.55,w*.62,depth-1)}}
+for(const [a,c] of [[-.35,-1],[.35,1]]){const pts=[];for(let i=0;i<=24;i++){const u=i/24,ang=-Math.PI*.95*u*c;pts.push([(320+Math.cos(a*c+ang*0)*0+u*520).toFixed(1),(490+c*(70+180*Math.sin(Math.PI*Math.min(1,u*1.15))) ).toFixed(1)])}vessel(pts.map(p=>p.join(' ')),11);
+ for(const k of [6,12,18]){const p=pts[k].map(Number);branch(p[0],p[1],c*1.2+(k>12?-.3*c:0),170,6,1)}}
+for(const a of [Math.PI*.8,Math.PI,Math.PI*1.2,Math.PI*1.45,Math.PI*.55])branch(320,490,a,260,7,1);
+const VES=V.map(v=>{const g=el($('ves'),'g',{});const a=el(g,'path',{d:v.d,fill:'none',stroke:'#7d1409','stroke-width':v.w,'stroke-linecap':'round','stroke-linejoin':'round',filter:'url(#soft)'});const b=el(g,'path',{d:v.d,fill:'none',stroke:'#b02c16','stroke-width':v.w*.45,'stroke-linecap':'round','stroke-linejoin':'round','stroke-opacity':.8});const L=a.getTotalLength();return{a,b,L}});
+// damage: blot bleeds, small red dots and yellow fat deposits near the vessels and the macula
+const DM=[];for(let i=0;i<26;i++){const kind=i%3,ang=rnd()*Math.PI*2,r=90+rnd()*270,x=600+Math.cos(ang)*r*1.05,y=500+Math.sin(ang)*r*.9;
+ const g=kind==0?el($('dmg'),'ellipse',{cx:x,cy:y,rx:9+rnd()*14,ry:7+rnd()*10,fill:'url(#hem)'}):kind==1?el($('dmg'),'circle',{cx:x,cy:y,r:3.5+rnd()*2.5,fill:'#6a0c05'}):el($('dmg'),'circle',{cx:x,cy:y,r:4+rnd()*6,fill:'#ffe9a6',filter:'url(#soft)'});DM.push({g,at:rnd(),x,y})}
+function label(x,y,lx,ly,t1,t2,o){$('fll').setAttribute('d',`M${x} ${y} L${lx} ${ly} L${lx+60} ${ly}`);$('fld').setAttribute('cx',x);$('fld').setAttribute('cy',y);$('flt').setAttribute('x',lx+70);$('flt').setAttribute('y',ly+14);$('flt').textContent=t1;$('fls').setAttribute('x',lx+72);$('fls').setAttribute('y',ly+52);$('fls').textContent=t2;$('fl').style.opacity=o}
+// t = seconds in d_retina1: "Retina, yaani aankh ka parda" 0.56-2.35, "Diabetes … blood vessels" 3.14-4.5, "damage kar sakti hai" 5.0-6.2
+function fundus(t,full){const vd=E(R(t,3.2,4.4)),dg=R(t,4.95,6.1);VES.forEach((v,i)=>{const p=C(vd*1.25-i*.012);[v.a,v.b].forEach(s=>{s.setAttribute('stroke-dasharray',`${v.L*p} ${v.L}`);s.style.opacity=p>0.01?1:0})});
+ DM.forEach(d=>{const o=E(R(dg,d.at*.8,d.at*.8+.2));d.g.style.opacity=o;d.g.setAttribute('transform',`translate(${d.x} ${d.y}) scale(${M(.2,1,o)}) translate(${-d.x} ${-d.y})`)});
+ if(full){$('fl').style.opacity=0;return}
+ if(t<4.9)label(452,318,560,200,'Blood vessels','',O(R(t,3.9,4.3)));else label(548,430,600,250,'Damage','diabetes se',O(R(t,5.05,5.4)))}
+function retina(t){only('ret');const A=.45,inn=O(R(t,A,A+.5)),ex=E(R(t,6.0,6.55)),z=E(R(t,2.85,3.55));
+ const x=M(1120+(1-inn)*90,0,ex),y=M(58,0,ex),w=M(760,1920,ex),h=M(752,1080,ex),c=$('rcard').style;c.left=x+'px';c.top=y+'px';c.width=w+'px';c.height=h+'px';c.opacity=t<A?0:inn;c.borderRadius=M(34,0,ex)+'px';
+ $('eye').style.opacity=1-z;$('eyeg').setAttribute('transform',`translate(-30,90) translate(560 300) scale(${M(1,3.2,z)}) translate(-560 -300)`);
+ const pu=.5+.5*Math.sin(t*5);$('rglow').style.opacity=E(R(t,.9,1.3))*(.45+.4*pu);$('rarc').setAttribute('stroke-width',M(15,24,E(R(t,.9,1.3))));$('elab').style.opacity=O(R(t,1.05,1.45));
+ $('fund').style.opacity=z;$('fund').style.transform=`scale(${M(1.6,1,z)})`;fundus(t,ex>0)}
+// full screen: t = seconds from its first frame, the voice starts at .3
+const FL=[];for(let i=0;i<34;i++)FL.push({x:rnd()*1920,y:rnd()*1080,r:10+rnd()*34,vx:(rnd()-.5)*70,vy:12+rnd()*40,ph:rnd()*6,line:i%3==0,len:120+rnd()*200,at:rnd()*.6});
+function rfull(t){const v=t-.3,b=R(v,2.2,2.45),fund=v<2.33;only(...(fund?['ret','ttlw']:['pv']));
+ if(fund){const c=$('rcard').style;c.left='0px';c.top='0px';c.width='1920px';c.height='1080px';c.opacity=1;c.borderRadius='0px';$('eye').style.opacity=0;$('fund').style.opacity=1;$('fund').style.transform=`scale(${M(1,1.12,E(R(t,0,2.6)))})`;fundus(9,true);
+  $('ttlw').style.opacity=O(R(v,.35,.85));$('ttl').style.transform=`translateY(${(1-O(R(v,.35,.85)))*30}px)`;return}
+ const bl=E(R(v,2.4,3.0)),dk=E(R(v,3.3,4.2)),fl=R(v,4.45,5.4),sc=M(1.03,1.1,R(v,2.3,8));
+ $('pic').style.transform=`scale(${sc})`;$('pic').style.filter=`blur(${M(0,13,bl)*(1-.55*fl)}px) brightness(${1-.12*bl-.3*dk}) saturate(${1-.25*dk})`;
+ const c=$('dark').getContext('2d');c.clearRect(0,0,1920,1080);if(dk>0){for(const [x,y,r] of [[420,330,520],[1460,720,560],[980,170,380],[260,900,420],[1620,250,360]]){const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,`rgba(6,6,10,${.72*dk})`);g.addColorStop(1,'rgba(6,6,10,0)');c.fillStyle=g;c.fillRect(x-r,y-r,2*r,2*r)}}
+ const f=$('float').getContext('2d');f.clearRect(0,0,1920,1080);f.filter='blur(3px)';FL.forEach(p=>{const o=E(R(fl,p.at,p.at+.4));if(o<=0)return;const tt=v-4.45,x=(p.x+p.vx*tt+40*Math.sin(tt*.9+p.ph)+1920)%1920,y=(p.y+p.vy*tt+1080)%1080;
+  f.globalAlpha=o*(p.line?.6:.78);f.fillStyle='#0b0b0e';f.strokeStyle='#0b0b0e';if(p.line){f.lineWidth=3+p.r/16;f.lineCap='round';f.beginPath();f.moveTo(x,y);const w=s=>28*Math.sin(s*2.2+tt*.8+p.ph);f.bezierCurveTo(x+p.len*.33,y+w(1),x+p.len*.66,y-w(2),x+p.len,y+w(3)*.6);f.stroke()}else{f.beginPath();f.arc(x,y,p.r,0,7);f.fill()}});f.globalAlpha=1;
+ const bk=1-Math.abs(b*2-1),yy=560*E(bk);$('up').setAttribute('d',`M0 -10 H1920 V${yy*.75} Q960 ${yy*1.25} 0 ${yy*.75}Z`);$('dn').setAttribute('d',`M0 1090 H1920 V${1080-yy*.75} Q960 ${1080-yy*1.25} 0 ${1080-yy*.75}Z`);$('lid').style.opacity=v<2.45?1:0}
+// checklists: Q[name] = side, title, rows [icon, bold, small, when]
+const IC={ok:'<circle cx="38" cy="38" r="35" fill="rgba(77,220,240,.16)" stroke="#4ddcf0" stroke-width="3.5"/><path d="M23 39 L34 50 L54 28" fill="none" stroke="#4ddcf0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>',
+ no:'<circle cx="38" cy="38" r="35" fill="rgba(255,122,105,.16)" stroke="#ff7a69" stroke-width="3.5"/><path d="M26 26 L50 50 M50 26 L26 50" stroke="#ff7a69" stroke-width="6" stroke-linecap="round"/>',
+ hm:'<circle cx="38" cy="38" r="35" fill="rgba(255,212,0,.13)" stroke="#ffd400" stroke-width="3.5"/><path d="M38 20 V43" stroke="#ffd400" stroke-width="7" stroke-linecap="round"/><circle cx="38" cy="55" r="4.5" fill="#ffd400"/>',
+ cal:'<circle cx="38" cy="38" r="35" fill="rgba(77,220,240,.16)" stroke="#4ddcf0" stroke-width="3.5"/><rect x="22" y="25" width="32" height="29" rx="4" fill="none" stroke="#4ddcf0" stroke-width="4"/><path d="M22 34 H54 M30 19 V29 M46 19 V29" stroke="#4ddcf0" stroke-width="4" stroke-linecap="round"/>'};
+const num=n=>`<circle cx="38" cy="38" r="35" fill="rgba(77,220,240,.16)" stroke="#4ddcf0" stroke-width="3.5"/><text x="38" y="52" text-anchor="middle" font-size="40" font-weight="700" style="fill:#4ddcf0">${n}</text>`;
+const Q={dont:['right','Diabetes hai toh',[['hm','Der mat kijiye','dikhaiye',.85],['ok','Sugar','control mein rakhiye',2.75],['ok','Blood pressure','control mein rakhiye',3.45],['no','Smoking','se door rahiye',5.4]],.5],
+ yearly:['right','Diabetes hai?',[['hm','Shuru mein','aksar koi symptoms nahi',2.5],['cal','Saal mein kam se kam 1 baar','aankhon ki poori jaanch',6.3]],.6],
+ recap:['left','Yaad rakhiye',[[num(1),'Number baar-baar badle','toh jaanch karwaiye',1.6],[num(2),'LASIK se pehle','poori jaanch',4.35],[num(3),'Diabetes hai','toh aankhon ko mat bhooliye',6.33]],.55]};
+let built=null,rows=[];
+function list(t,k){only('lst');const [side,title,R0,A]=Q[k];if(built!=k){built=k;$('lhead').textContent=title;rows.forEach(r=>r.remove());rows=R0.map((r,i)=>{const d=document.createElement('div');d.className='row';d.style.top=(140+i*118)+'px';d.innerHTML=`<svg viewBox="0 0 76 76">${IC[r[0]]||r[0]}</svg><div><b${r[1].length>22?' style="font-size:35px"':''}>${r[1]}</b><span>${r[2]}</span></div>`;$('lcard').appendChild(d);return d})}
+ const c=$('lcard').style,h=140+R0.length*118+34,inn=O(R(t,A,A+.5)),dx=(1-inn)*90*(side=='right'?1:-1);c.width=(side=='right'?760:860)+'px';c.height=h+'px';c.top=(side=='right'?58:28)+'px';c.left=((side=='right'?1120:30)+dx)+'px';c.opacity=inn;$('lrule').style.transform=`scaleX(${E(R(t,A+.25,A+.8))})`;
+ rows.forEach((r,i)=>{const s=R0[i][3],o=O(R(t,s,s+.4)),nx=i+1<R0.length?R0[i+1][3]:1e9,dim=E(R(t,nx,nx+.4));r.style.opacity=o*M(1,.55,dim);r.style.transform=`translateX(${(1-o)*36}px)`})}
+// end card: t = seconds from its first frame; his voice "Yeh tha…" from .8, "Milte hain…" from about 3.5
+function end(t){only('end');const s=(a,d=.6)=>O(R(t,a,a+d));const lg=s(.15,.7);const pm=s(0,.6);$('pmx').style.opacity=pm;$('pmx').style.transform=`translateX(${(1-pm)*-30}px)`;const tc=s(1.1);$('gst').style.opacity=tc;$('gst').style.transform=`translateX(-50%) translateY(${(1-tc)*20}px)`;$('logo').style.opacity=lg;$('logo').style.transform=`scale(${M(.94,1,lg)})`;
+ for(const [i,a] of [['steth',.25],['box',.55],['beat',.8]]){const p=$(i),L=p.getTotalLength();p.style.strokeDasharray=`${L*E(R(t,a,a+.7))} ${L}`}
+ [['ep',.9],['qual',1.35],['clin',1.5],['host',1.7],['see',3.4],['notes',1.9]].forEach(([i,a])=>{$(i).style.opacity=s(a);$(i).style.transform=`translateY(${(1-s(a))*20}px)`});
+ const b=s(4.2,.45);$('btn').style.opacity=b;$('btn').style.transform=`translateX(-50%) scale(${M(.85,1,b)})`}
+window.render=(m,t,k)=>({retina,rfull,list,end})[m](t,k);window.ready=Promise.all([document.fonts.load('600 46px Poppins'),document.fonts.load('700 46px Poppins'),document.fonts.load('400 34px Poppins'),...[...document.images].map(i=>i.decode())]).then(()=>1);
+</script></body></html>
