@@ -69,3 +69,13 @@ The brief tags each fact: **[SITE]** is safe to use, **[CONFIRM]** must not be u
   - OMSB runs Oman's exam; Oman's MoH issues the licence.
 - **Lesson:** v3 can say "DOH" as the word "doh" even when the per-take check says it spelled the letters. Write it as "D.O.H." and ask Gemini a direct letters-or-word question for each acronym take.
 - **Series idea:** one deep-dive per authority in the DHA reel's format.
+
+**"5 questions doctors ask us" reel (2026-12-14), the third reel (weekly plan 14–20 Dec):**
+- Reel Lab project `75d2b483-3683-4c57-a758-feb46c5c7812`. Files are in `clients/Axiona/Week - 14-20 dec/Reel - 5 Questions/` (made by the teammate). `Working files` holds `q5.py` (picture, timed from `vo.json`), `bed5.py`, `vo.py`, `check.py`, `tl.py`, `cover.py`, `kit.py` (copied from Which Licence, paths via `cast_paths.py`) and `cast_export.py`.
+- Full v1: 49.2 s, Ishan voice, about ₹7. Navy and gold motion graphics. Each question has a gold n/5 pill, a white serif question and a gold answer that snaps in as Ishan starts it; a five-dot progress rail fills up. The end-card CTA, WhatsApp button, link and guidance note are CAST text items.
+- **The teammate wanted a voice-over** even though the plan said "readable on mute". With Ishan reading every answer, each question needs about 7.5 s, so the reel runs 49 s instead of the plan's 25–30 s.
+- They changed the hook to "Five questions doctors ask us before starting their career in the Gulf… answered fast!"
+- The answers are our drafts; Axiona must approve them. Open: the number, the booking link, "free".
+- **Lessons:**
+  - A 30 fps uploaded picture exports exactly when its length is a whole number of frames (`FULL_END = round(x * 30) / 30`, trim end + 0.001). A 20.92 s sample lost its last frame.
+  - `tools/stt_sarvam.py` rejects audio over 30 s: split the export's sound into halves for the transcript check.
