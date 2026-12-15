@@ -1,0 +1,23 @@
+{
+  "project_id": "5cbf56ec-1305-41d9-8c9c-d24580d7a77e",
+  "assets": {
+    "ref_prev": "9fc6edc5-718b-4c70-bdfc-3e5c52e9ee4b",
+    "watermark_color": "b0c26e29-384c-49d7-9095-22d500028f77",
+    "fA": "39ef9ddf-297d-46eb-82b2-46ee05b8baf7",
+    "fB": "ec9670e0-4fea-4c26-88f4-b5d02da93f62"
+  },
+  "clips": {
+    "cA": "cdb4cd89-2fc1-440b-910a-d780134e8ea6",
+    "cB": "1116dc45-77bd-4585-94fe-d0fb88f38439"
+  },
+  "audio": {
+    "sA": "8ed5aec4-7f94-4e54-8abe-b525ffc9544c",
+    "sB": "ea4b2600-79ff-4d84-9ca5-c5e010c112c2",
+    "music": "0986a2a7-c3a2-4491-bc1d-1cf589646a79"
+  },
+  "audio_dur": {
+    "sA": 4.08,
+    "sB": 6.09,
+    "music": 124.5
+  }
+}

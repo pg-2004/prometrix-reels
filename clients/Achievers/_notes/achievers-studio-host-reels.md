@@ -31,3 +31,9 @@ On 2026-12-09 the user said Achievers Studio didn't like the "Cooker Ki Seeti" r
 - Put the Prometrix white "P" (`brand/prometrix_P_watermark_white.png`, CAST asset img4) on as an **editor overlay**, so the user can delete it without remaking the video.
 - Placement: full reel, x 0.885, y 0.918, w 0.075, opacity 0.8.
 - It's faint over the white armchairs.
+
+**Second host reel, "Booking itni aasaan" (2026-12-15).** The owner said "go" on a booking-steps angle (the website's "How it works"). Files are in `clients/Achievers/Week - 20-27 dec/Reel - Booking Itni Aasaan/`; project 5cbf56ec. Opening sample v1 (shots A–B, 8.3 s, about ₹73) delivered; waiting for feedback before shots C–E (about ₹117 more, cap ₹200).
+- **New outfit, same host:** gpt-image with last week's fA as the only reference, and the prompt "change only her clothes". This kept the face and set exactly and swapped in their black-blazer look. It's cheap variety for a feed that repeats one host.
+- Omni gave both lines word for word on the first try, with natural pace. Ask for "at a natural pace" and give the clip about 1 s of slack (a 13-word line fit a 6 s clip with speech at 0.48–4.96 s).
+- The line says "WhatsApp" rather than "form", because their website may not be live yet.
+- The New Year idea "Naye saal, naya podcast" is held for the owner to bring up next week.
