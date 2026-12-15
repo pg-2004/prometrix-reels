@@ -39,3 +39,4 @@ On 2026-12-09 the user said Achievers Studio didn't like the "Cooker Ki Seeti" r
 - The New Year idea "Naye saal, naya podcast" is held for the owner to bring up next week.
 - The cutaway was new (boom mic + a plain collar-mic transmitter on the side table, which fits the Gold package's Hollyland mics) so the feed doesn't repeat last week's mugs shot. Saying "no writing of any kind anywhere" kept the props blank.
 - Omni's off-screen voice in a cutaway was at a normal pace this time (a 7-word line filled 0–3.85 s of a 4 s clip) after asking for "a natural, lively pace".
+- **v2 (same day, owner's request):** the brand logo top-left, 0.3 s transitions (crossfade, slide left, slide left, crossfade) and an animated 3.5 s end card. `full v2 - logo, transitions, end card (26s).mp4`, ₹0 extra. v1 (the client's own plain style) is kept. Method: [animated-end-card-clip](../../../playbook/animated-end-card-clip.md).

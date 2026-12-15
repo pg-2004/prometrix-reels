@@ -1,3 +1,31 @@
+# v2: brand logo, transitions, animated end card (15 Dec 2026)
+
+The owner asked for the brand logo, a little animation and transitions. v1 (plain cuts, no logo, the client's own style) is kept beside it, so either can be posted.
+
+**File:** `full v2 - logo, transitions, end card (26s).mp4`: 1080×1920, 30 fps, 779 frames (25.97 s), −14.4 LUFS, peak −1.2 dBFS. The whole reel was transcribed: word for word, one voice.
+
+**What changed:**
+- **Logo:** the Achievers.Studio wordmark (the website's mic + ACHIEVERS.STUDIO, `Working files/brand/achievers_studio_logo_tight.png`) is a CAST editor overlay, top-left (x 0.27, y 0.075, w 0.46), from 0 s until the end card. The overlay can be moved or deleted in the Editor tab.
+- **Transitions:**
+  - A→B: crossfade, 0.3 s.
+  - B→C and C→D: slide left, 0.3 s. The steps move along like cards.
+  - D→E: crossfade, 0.3 s.
+  - Voice starts were set so that no transition ever has two voices at once. Each voice starts at its shot's new start; the breaths before sB and sD are trimmed.
+- **End card, 3.5 s (`Working files/endcard.py`, uploaded as a clip):**
+  - It starts on the next frame of her namaste, so the cut into it doesn't show.
+  - The frame blurs into the brand's deep blue (#062B73).
+  - The logo pops in, a yellow bar wipes under it, then "YOUR STORY. OUR STUDIO." (Anton) and "PODCAST STUDIO ON RENT" appear, and a yellow **BOOK YOUR SLOT** button pops in.
+  - The tagline is from the website. No phone number is shown, because it is still unconfirmed.
+- The music now runs under the end card and fades out over 1.5 s.
+- **Cost:** ₹0 extra. Nothing new was generated; it was all made in the editor and locally.
+- **Rebuild:** `python endcard.py`, then `tl.py up-clip out/endcard.mp4 endcard`, `tl.py save v2` and `tl.py render full_v2`.
+
+**For the client:**
+- Their own reels have no logo or text. v2 is the owner's call.
+- The logo is the website wordmark. Send the yellow-ring badge file if they prefer it.
+
+---
+
 # Achievers Studio: "Booking itni aasaan", full v1 (15 Dec 2026)
 
 **File:** `full v1 (22.7s).mp4`: 9:16, 1080×1920, 30 fps, 680 frames (22.67 s), −14.3 LUFS, peak −1.3 dBFS.

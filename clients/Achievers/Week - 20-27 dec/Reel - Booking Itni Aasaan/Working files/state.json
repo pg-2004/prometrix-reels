@@ -7,7 +7,8 @@
     "fB": "ec9670e0-4fea-4c26-88f4-b5d02da93f62",
     "fC": "9b092bed-16cd-4f45-bcc5-c45dafb3f858",
     "fD": "5426c2c0-a5a0-447c-93fa-bb2cc49561a9",
-    "fE": "3aa54a2d-1331-4da3-b3e8-d2af2bb00cef"
+    "fE": "3aa54a2d-1331-4da3-b3e8-d2af2bb00cef",
+    "logo": "78958fa6-72d3-4f9a-a07e-2735629f22a2"
   },
   "clips": {
     "cA": "cdb4cd89-2fc1-440b-910a-d780134e8ea6",
@@ -31,5 +32,8 @@
     "sC": 4.08,
     "sD": 5.04,
     "sE": 7.11
+  },
+  "clips_up": {
+    "endcard": "aca9532e-012b-442f-a4e4-6d8768b84ad6"
   }
 }
