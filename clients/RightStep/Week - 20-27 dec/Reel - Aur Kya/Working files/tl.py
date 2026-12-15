@@ -12,7 +12,7 @@ HERE = Path(__file__).parent; ST = HERE / "state.json"; API = "http://localhost:
 s = json.loads(ST.read_text())
 def save_state(): ST.write_text(json.dumps(s, indent=2))
 def base(): return f"{API}/{s['project_id']}"
-BED_VOL = 0.22
+BED_VOL = 0.18
 LOGO = {"x": 0.875, "y": 0.088, "w": 0.2}
 
 
@@ -54,17 +54,40 @@ SAMPLES = {
                         [("Zyaadatar students ki list,\nbas yahin khatam ho jaati hai.", 4.45, 7.6, 0.066)]},
 }
 
+# FULL v1 (presenter). Picture = pic2.py "full": shots start 0 / 3.9 / 7.7333 / 15.3, card 21.8667 -> 24.8667 (746 frames).
+# Speech times are each clip's silencedetect onsets + the shot offset (pB: 7.3833, pC: 14.88).
+OB, OC, CARD = 7.7333 - 0.35, 15.3 - 0.42, 21.8667
+
+
+def number(n, label, a, b):
+    """a number beat: the figure big in bold serif, its label under it (bottom band)."""
+    return [(n, a, b, 0.15, 0.80, "times_bold"), (label, a, b, 0.07, 0.885)]
+
+
+SAMPLES["full"] = {
+    "pic": "full", "end": 24.8667, "bed": "bed_full", "voices": [], "logo_end": CARD,
+    "subs": hook_subs([0.53, 1.33, 2.34, 3.08], 3.9, y=0.945) +
+            [("Zyaadatar students ki list,\nbas yahin khatam ho jaati hai.", 4.45, 7.70, 0.066),
+             ("Jabki asal mein…", OB + 0.53, OB + 1.80, 0.075)] +
+            number("20", "Career Clusters", OB + 1.85, OB + 3.62) +
+            number("160+", "Career Paths", OB + 3.62, OB + 5.71) +
+            number("3000+", "Occupations", OB + 5.71, 15.3) +
+            [("Inmein se aapke liye\nkaunsa sahi hai?", OC + 0.62, OC + 3.3, 0.072),
+             ("Right Step ke saath, aaj hi\ncareer assessment start kijiye.", OC + 3.45, CARD, 0.066)],
+}
+
 
 def build_sample(name):
     c = SAMPLES[name]; end = c["end"]; bed = c.get("bed", "bed_sample")
     return {"version": 2,
             "video": [{"id": "v_pic", "clip_id": s["clips_up"][c["pic"]], "trim_in": 0.0, "trim_out": round(end + 0.001, 3),
                        "volume": 1.0, "muted": False, "transition": {"type": "cut", "duration": 0}}],
-            "text": [text(i, sub[0], sub[1], sub[2], em=sub[3], y=(sub[4] if len(sub) > 4 else 0.885)) for i, sub in enumerate(c["subs"])],
+            "text": [text(i, sub[0], sub[1], sub[2], em=sub[3], y=(sub[4] if len(sub) > 4 else 0.885),
+                          font=(sub[5] if len(sub) > 5 else "times")) for i, sub in enumerate(c["subs"])],
             "audio": [voice(k, t0) for k, t0 in c["voices"]] +
                      [{"id": "a_bed", "asset_id": s["audio"][bed], "start": 0.0, "trim_in": 0.0, "trim_out": end,
                        "volume": BED_VOL, "fade_in": 0.3, "fade_out": 0.8}],
-            "overlay": [{"id": "o_logo", "asset_id": s["assets"]["logo"], "start": 0.0, "end": end, "full": False,
+            "overlay": [{"id": "o_logo", "asset_id": s["assets"]["logo"], "start": 0.0, "end": c.get("logo_end", end), "full": False,
                          "x": LOGO["x"], "y": LOGO["y"], "w": LOGO["w"], "opacity": 1.0, "track": 0}],
             "captions": {"enabled": False}}
 

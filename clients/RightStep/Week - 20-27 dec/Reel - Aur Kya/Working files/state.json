@@ -6,15 +6,20 @@
     "fA": "d004bd6c-66b2-4d70-9a44-d70e11eb7db4",
     "fA9": "a3031ae3-39a5-4560-aabc-c672140d3d8f",
     "fB9": "e83ef152-1b4d-4897-9323-ed1e459765c8",
-    "pfA": "2429171b-e0aa-4ace-b26e-40529599432c"
+    "pfA": "2429171b-e0aa-4ace-b26e-40529599432c",
+    "lastPA": "5c7a591c-c9d6-4a95-bb33-b23ec2276a64",
+    "lastPB": "8779d9ba-741f-4abf-8512-59d6555d69f4"
   },
   "clips": {
     "cA": "cbfdd193-d189-4b07-a5ed-da1976f36bff",
-    "pA": "e13ed578-fd4f-4dfc-a9aa-912d4bf16f00"
+    "pA": "e13ed578-fd4f-4dfc-a9aa-912d4bf16f00",
+    "pB": "b12fbb42-713b-442a-acca-425badb769e2",
+    "pC": "1fad6db8-c338-4e6c-b7bd-10f552fc819b"
   },
   "clips_up": {
     "sample": "6d369fe5-1020-48d9-b93f-3917b4ed044f",
-    "psample": "40082738-6804-4e95-afe0-f1cc0bd0e38e"
+    "psample": "40082738-6804-4e95-afe0-f1cc0bd0e38e",
+    "full": "959ea621-fadd-4ab4-b348-413b5f796980"
   },
   "audio": {
     "bed_sample": "19fc0324-b610-4b8d-a396-b2a55ff91f58",
@@ -25,7 +30,8 @@
     "n2_2": "87905807-859d-4c57-8ee4-ec259f7a2a2e",
     "jee_n1_1": "757d5f42-ac85-459c-90dd-a41e67e17923",
     "jee_n2_2": "78bced84-a3e8-4c0a-84a6-cef870510069",
-    "bed_psample": "eca52622-f667-4555-9faf-bf12b9b46f3b"
+    "bed_psample": "eca52622-f667-4555-9faf-bf12b9b46f3b",
+    "bed_full": "3c1d075e-4569-47bc-8999-d22c050beec4"
   },
   "audio_dur": {
     "bed_sample": 10.6,
@@ -36,6 +42,7 @@
     "n2_2": 3.0,
     "jee_n1_1": 6.72,
     "jee_n2_2": 2.64,
-    "bed_psample": 10.6
+    "bed_psample": 10.6,
+    "bed_full": 25.2
   }
 }
