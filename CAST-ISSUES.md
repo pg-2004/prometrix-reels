@@ -18,6 +18,11 @@ Format:
 - What happened: trims at whole seconds come out a frame short, and later video drifts from its audio.
 - Workaround used: see `playbook/reel-export-trim-bug.md`.
 
+## 2026-12-15: Sarvam TTS cost report rejected (HTTP 409)  [open]
+- Where: `services/credit_service.record_tts` → `https://prometrix.ai/api/v1/cost-computation/report`, called with `model_name="bulbul:v3"` (a reel's `vo.py`, Sarvam "priya" by direct API).
+- What happened: every Sarvam call printed "credit: report to Prometrix failed for model='bulbul:v3': 409 Conflict". The ElevenLabs `eleven_v3` reports in the same run went through. The local log (`generated_audio/cast_credit_tx.log`) records each Sarvam call at ₹0.00. 18 calls on RightStep "aur kya?" (project 02188b66).
+- Workaround used: none needed for the reel: the audio was made. Sarvam is listed at ₹0 in the reel's notes. Likely fix: add `bulbul:v3` to the cost-computation model list with its real price, or check why the server answers 409 (a duplicate request id?).
+
 ## 2026-12-12: speech-to-speech cost report rejected (HTTP 422)  [open]
 - Where: `services/credit_service.record_tts` → `https://prometrix.ai/api/v1/cost-computation/report`, called with `model_name="eleven_multilingual_sts_v2"` (the reels' `sts.py`).
 - What happened: each speech-to-speech call printed "credit: report to Prometrix failed … 422 Unprocessable Entity". The audio was made, but the cost was not recorded centrally. Two calls on TCT "Nuskhe" (project 650b356a, 12 Dec). Again on 15 Dec: 10 calls on Achievers "Booking itni aasaan" (project 5cbf56ec).
