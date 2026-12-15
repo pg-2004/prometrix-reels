@@ -33,10 +33,11 @@ def voice(k, t0, fade_out=0.0):
             "volume": 1.0, "fade_in": 0.0, "fade_out": fade_out}
 
 
-def hook_subs(on, off):
-    """the hook builds word by word as it is said, then "…aur kya?" replaces it. on = speech onsets of the 4 words."""
+def hook_subs(on, off, y=0.885):
+    """the hook builds word by word as it is said, then "…aur kya?" replaces it. on = speech onsets of the 4 words.
+    y: the presenter's punch-in puts her clasped hands at y≈0.85-0.91, so her hook subtitles sit lower (0.945)."""
     steps = ["Doctor…", "Doctor… Engineer…", "Doctor… Engineer… CA…"]
-    return [(txt, on[i], on[i + 1], 0.07) for i, txt in enumerate(steps)] + [("…aur kya?", on[3], off, 0.095)]
+    return [(txt, on[i], on[i + 1], 0.07, y) for i, txt in enumerate(steps)] + [("…aur kya?", on[3], off, 0.095, y)]
 
 
 # opening sample, two voices. (voice key, start s). Speech onsets measured with silencedetect.
@@ -47,17 +48,21 @@ SAMPLES = {
     "sampleB": {"pic": "sample", "end": 8.4,
                 "voices": [("jee_n1_1", 0.30), ("jee_n2_2", 5.00)],
                 "subs": hook_subs([0.30, 1.67, 2.92, 4.16], 4.95) + [("Zyaadatar students ki list,\nyahin ruk jaati hai.", 5.05, 8.0, 0.068)]},
+    # v2, presenter (PLAN v2): her own Omni voice is in the picture clip. Onsets from silencedetect on pA.
+    "psample": {"pic": "psample", "end": 8.0, "bed": "bed_psample", "voices": [],
+                "subs": hook_subs([0.53, 1.33, 2.34, 3.08], 4.2, y=0.945) +
+                        [("Zyaadatar students ki list,\nbas yahin khatam ho jaati hai.", 4.45, 7.6, 0.066)]},
 }
 
 
 def build_sample(name):
-    c = SAMPLES[name]; end = c["end"]
+    c = SAMPLES[name]; end = c["end"]; bed = c.get("bed", "bed_sample")
     return {"version": 2,
             "video": [{"id": "v_pic", "clip_id": s["clips_up"][c["pic"]], "trim_in": 0.0, "trim_out": round(end + 0.001, 3),
                        "volume": 1.0, "muted": False, "transition": {"type": "cut", "duration": 0}}],
-            "text": [text(i, t, a, b, em=em) for i, (t, a, b, em) in enumerate(c["subs"])],
+            "text": [text(i, sub[0], sub[1], sub[2], em=sub[3], y=(sub[4] if len(sub) > 4 else 0.885)) for i, sub in enumerate(c["subs"])],
             "audio": [voice(k, t0) for k, t0 in c["voices"]] +
-                     [{"id": "a_bed", "asset_id": s["audio"]["bed_sample"], "start": 0.0, "trim_in": 0.0, "trim_out": end,
+                     [{"id": "a_bed", "asset_id": s["audio"][bed], "start": 0.0, "trim_in": 0.0, "trim_out": end,
                        "volume": BED_VOL, "fade_in": 0.3, "fade_out": 0.8}],
             "overlay": [{"id": "o_logo", "asset_id": s["assets"]["logo"], "start": 0.0, "end": end, "full": False,
                          "x": LOGO["x"], "y": LOGO["y"], "w": LOGO["w"], "opacity": 1.0, "track": 0}],
