@@ -27,3 +27,5 @@ Edu Consultancy was onboarded on 2026-12-11. The folder is `C:\Users\Admin\Deskt
 - Instagram fetching through the web-fetch agent and mirrors was denied by the classifier. The public profile works in Claude in Chrome (close the login popup).
 
 Follow the client's own format, as with [achievers-studio-host-reels](../../../clients/Achievers/_notes/achievers-studio-host-reels.md) and [rightstep-psychometric-presenter-reel](../../../clients/RightStep/_notes/rightstep-psychometric-presenter-reel.md). See also [video-director-method](../../../playbook/video-director-method.md).
+
+**Status (2026-12-15):** Reel 2 "Ask before you pay" is made by the teammate: 34.7 s, about ₹260, with the same presenter. See [edu-reel2-ask-before-you-pay](edu-reel2-ask-before-you-pay.md). It carries "Some scenes made with AI" on its end card. Still open: the AI-presenter OK, the number and "100% free", and a music bed.

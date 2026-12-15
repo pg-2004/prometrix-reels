@@ -1,0 +1,3 @@
+== EDU_Reel2_opening_v1.mp4  [en]  19 words in 8.12s = 2.34 w/s
+   Before you pay any admission fee, ask these four questions. 1. Is the college and this exact course approved?
+   Before@0.00 you@0.72 pay@0.94 any@1.12 admission@1.38 fee,@1.74 ask@2.48 these@2.62 four@2.88 questions.@3.12 1.@4.40 Is@5.16 the@5.38 college@5.64 and@5.94 this@6.42 exact@6.72 course@7.14 approved?@7.56

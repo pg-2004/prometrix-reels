@@ -1,0 +1,58 @@
+{
+  "project_id": "8514b9a8-827b-42f9-a4f7-36ab8a526d22",
+  "project_name": "Edu Consultancy - Ask before you pay (9:16)",
+  "assets": {
+    "first_frame": "f5a18168-24a7-46a1-9cac-03f3914c1adb",
+    "logo_box": "38ca938b-b10a-4afa-88db-8d0f50317a38",
+    "hook": "f3252609-dc02-4755-a328-803404be3f39",
+    "q1": "605f4f26-0527-486a-99a6-50f110b9ece7",
+    "snd_pop": "a535a2a3-87fc-456c-8a7d-9f0900f09902",
+    "q2": "1fa7784a-8c58-4aba-97cc-860d0140f8a6",
+    "q3": "d9fbc952-4743-4fbe-b18e-7348e9a617c0",
+    "q4": "9193c9a6-9b78-4e67-955c-b01dd48b2801",
+    "check_with_you": "4c2affdb-877e-4051-8517-3b5232a9ee2b",
+    "free": "aaed5ba8-761a-4eb9-b78c-553d885a1537",
+    "cta": "695b90dc-2e63-4477-aa76-f836fabc8424",
+    "end_card": "370dd686-9d13-4cf4-958d-5366e5a82474",
+    "snd_chime": "4d3859a8-f301-466d-894e-c19ac252c59e"
+  },
+  "clips": {
+    "clip1": "4826a60b-df0d-4645-997a-766ffbb4d99c",
+    "ext1": "e18513ed-4ae9-4f86-bc86-3557f9d9ee39",
+    "ext2": "8a5c2c44-95cf-4595-b748-b13975d15602",
+    "clipB": "80334520-7ecf-4b3a-9b87-8bc19c5a5c64",
+    "clipB2": "5cd8012f-d844-4779-a475-0c96bbde2a0c",
+    "clipB3": "a1f5f578-77ae-4a20-8435-5ea5589bb78c",
+    "clipB4": "aec9ad3b-8bfc-4663-a4ee-248d5c58a9ce"
+  },
+  "clip1_note": "10.03 s, 24 fps. Said \"exact course\" twice (7.68/8.24 s); timeline cuts 7.542-8.791 (see tl.py CUTS). Extend from this clip, do not regenerate.",
+  "exports": {
+    "opening_v1": "EDU_Reel2_opening_v1.mp4 (263 frames, 8.75 s, -14.5 LUFS, peak -1.5 dBFS)",
+    "full_v1": "EDU_Reel2_full_v1.mp4 (1042 frames, 34.73 s, -14.6 LUFS, peak -1.2 dBFS)",
+    "full_v2_watermark": "EDU_Reel2_full_v2_watermark.mp4 (1042 frames, colour P)"
+  },
+  "cost_inr": {
+    "clip1": 70,
+    "ext1": 70,
+    "ext2": 63,
+    "clipB4": 56,
+    "total": 259,
+    "blocked_not_billed": [
+      "clipB",
+      "clipB2",
+      "clipB3"
+    ]
+  },
+  "closing_key": "clipB4",
+  "closing_cut": [
+    0.583,
+    6.5
+  ],
+  "closing_words": {
+    "free": 1.7,
+    "call": 3.7
+  },
+  "closing_volume": 1.25,
+  "blocked_free": "clipB 80334520, clipB2 5cd8012f, clipB3 a1f5f578: blocked by Google's safety filter, not billed (CAST bills only ready clips)",
+  "clips_note": "Timeline uses ext2 (whole 29.03 s take) cut at 7.625-8.791 and 24.333-25.625, then clipB4 0.583-6.5 (vol 1.25), then end_card. clipB/B2/B3 blocked."
+}
