@@ -14,7 +14,7 @@ The RightStep logo is top right throughout. Her own Omni voice; a soft music bed
 
 ## Checks
 - **Words:** transcribed from the export with Sarvam STT. All correct; "CA" is said as two letters.
-- **Voice:** median pitch is 239 Hz, against 250 Hz across the Psychometric reel (which is measured with its music under it). The same voice by ear-type, warm and medium.
+- **Voice:** median pitch is 239 Hz, against 250 Hz across the Psychometric reel (which is measured with its music under it). That is close; the owner should confirm by ear that she sounds like the same woman.
 - **Hands:** one, two, then three clean fingers; no extra fingers in the frames checked.
 - **Text:** never on her face or hands.
 
