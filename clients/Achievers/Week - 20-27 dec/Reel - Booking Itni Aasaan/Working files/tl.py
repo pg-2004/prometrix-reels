@@ -12,7 +12,9 @@ s = json.loads(ST.read_text()); BASE = f"http://localhost:3001/api/reel-lab/proj
 def save_state(): ST.write_text(json.dumps(s, indent=2))
 
 # (clip key, voice key, first 24 fps frame, length in 30 fps output frames: a multiple of 5 so nominal = real)
-SHOTS = {"sample": [("cA", "sA", 10, 105), ("cB", "sB", 8, 145)]}   # cA speech 0.60-3.83 s, cB 0.48-4.96 s (silencedetect)
+# speech (silencedetect): cA 0.60-3.83, cB 0.48-4.96, cC 0.00-3.85, cD 0.50-3.56, cE 0.45-6.81 s
+SHOTS = {"sample": [("cA", "sA", 10, 105), ("cB", "sB", 8, 145)],
+         "full": [("cA", "sA", 10, 105), ("cB", "sB", 8, 145), ("cC", "sC", 0, 115, 0.06), ("cD", "sD", 8, 115), ("cE", "sE", 8, 200)]}
 MUSIC_KEY, MUSIC_VOL = "music", 0.16
 WATERMARK = dict(x=0.923, y=0.9635, w=0.060, opacity=0.8)   # colour Prometrix P (Kreo mark), 2026-12-11; the white P was replaced
 
