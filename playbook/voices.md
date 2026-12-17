@@ -27,6 +27,7 @@ When you pick a new voice for a client, **add it here** and in the client's note
 | TCT | Blinky (mascot) | **Teddy** (library) | `XjGYkUkzth8BPs29fmcV` | v3; dub over Omni's mouth, mute Omni's speech | Omni changes a mascot's voice between clips |
 | TCT | alternative narrators | Alisha / Riya Rao | `ftDdhfYtmfGP0tFlBYA1` / `vYENaCJHl4vFKNDYPr8y` | v3, en | Alisha is slow with `[cheerful]` |
 | Konkan | energetic Hindi narrator | **Bunty** (library) | `nwj0s2LU9bDWRKND5yzA` | v3, Hindi | E-Metro reels |
+| Konkan | calm female Hindi narrator | **Kanika** (library) | `C2S5J6WvmHnrQWjUu6Rg` | v3, Hindi, **stability 0.5, no tag** | NDuro 2.0 "Poora bazaar" reel; teammate picked her over Bunty, Jeevan (`kgtHcFiFHhJ3FFuaGsN7`) and Nivaan, 17 Dec |
 | Axiona | energetic narrator | **Ishan** (library) | `N09NFwYJJG9VSSgdLQbT` | v3, `[excited]` | same series as the DHA reel |
 | Axiona | narrator (DHA reel) | Irina (library) | `o6qTxWUeRyzRYZyUNDVJ` | v3 | |
 | Achievers Studio | male / female pair | **Nivaan A** / **Kanika** (library) | `UksqaCE9jifDW7sC50OM` / `C2S5J6WvmHnrQWjUu6Rg` | v3, stability 0.0, inline tags | host reel = Kanika via speech-to-speech |

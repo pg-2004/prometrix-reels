@@ -1,0 +1,68 @@
+{
+  "project_id": "bb9128a9-79d8-4e30-b4ee-3957c83471cf",
+  "assets": {
+    "nduro_ref": "8170ed12-7561-4821-bd90-6402fec7458f",
+    "logo_pill": "19a39c96-730a-4fcf-9a76-acd604025f22",
+    "fBoot": "f8649f52-0e59-4b9a-b427-7f319dcf20c7",
+    "fHook": "51631d69-ef3e-47ba-963e-dcc5ccfdeb73",
+    "fOpen": "357e0434-6933-4c98-b5de-a9ef833a88f0",
+    "fPacked": "a9bff208-8af8-44f4-876b-a71558577e0b",
+    "fPacked2": "0b5cbb9a-8d91-47bd-a835-df7746650e0e",
+    "fHill": "7739449a-d8d1-4c65-acdc-f6494f6823f1",
+    "fJunc": "3b08c8b4-3c5c-4c4d-a2cd-86422200db6f",
+    "fCharge": "083d8b43-29ef-4b6a-99df-7acabbec75b5",
+    "fRide": "cff5ad43-03d5-45c4-80d0-b46203c9c19f"
+  },
+  "clips": {
+    "cHook": "ed65e91a-27fd-43dc-adfa-033e6414faa5",
+    "cBoot": "29f2b073-0e9f-4ba5-9e66-c7a040be7fd4",
+    "cPack": "7989d127-af14-4caa-abff-c6750e9ea3e0",
+    "cShut": "d5b5256b-8537-4e6a-9873-549a86aa3694",
+    "cHill": "6865411c-beba-41c6-bc30-3668ce3eac94",
+    "cJunc": "5174b2ac-76f5-4c27-aba2-5b6840ab3070",
+    "cCharge": "1875650c-02e3-49dc-bf53-ff8dfafd30c5",
+    "cRide": "7a33b0b4-164c-4288-8988-4f3ce7b9eecc"
+  },
+  "audio": {
+    "v_name": "bdc429f0-3ef2-48f3-ae10-953194570301",
+    "v_boot": "4c32f40f-97cb-46d3-919a-90f7707bb3d3",
+    "bed_sample": "17eac1eb-c8b4-4b50-bb3f-8b4ee6cdece5",
+    "bunty_v_a": "1845970a-e2c4-4975-bdd8-c2fcfc5d9f8c",
+    "bunty_v_b": "e03e0c63-cfa5-4198-ae71-864d45a4d315",
+    "jeevan_v_a": "1abc2b51-2ed7-4ed1-919b-ddff2332dc32",
+    "jeevan_v_b": "51c92740-f63f-49ea-8931-70a79b155884",
+    "kanika_v_a": "9aa4f94b-23b1-4111-bb86-226a24880edc",
+    "kanika_v_b": "4e6f28d9-8e29-4a3a-bbd6-5d205b705b1e",
+    "nivaan_v_a": "d61472b6-ce62-4b87-ae90-18a7f2b4f6ab",
+    "nivaan_v_b": "afcc3f95-1a45-44fe-a5e7-ded6d5b36ef3",
+    "kanika_v_c": "0fc4ed01-a3b0-46e3-9862-5d27357a7acc",
+    "kanika_v_d": "a752da31-65a6-4d22-86f8-6ff5c2a15cdf",
+    "kanika_v_e": "9935d0fc-148b-404a-843c-51be11069dbf",
+    "kanika_v_f": "cdd4e95a-65a4-4ea2-b671-10b4900fee4a",
+    "kanika_v_g": "af7b758d-e7da-48c9-ae45-09990169334b",
+    "bed_full": "c8359cdb-544d-443e-9d77-d54d4ffbbafb"
+  },
+  "audio_dur": {
+    "v_name": 2.72,
+    "v_boot": 1.76,
+    "bed_sample": 11.8,
+    "bunty_v_a": 3.84,
+    "bunty_v_b": 1.92,
+    "jeevan_v_a": 3.84,
+    "jeevan_v_b": 1.84,
+    "kanika_v_a": 4.08,
+    "kanika_v_b": 1.52,
+    "nivaan_v_a": 3.76,
+    "nivaan_v_b": 1.6,
+    "kanika_v_c": 3.28,
+    "kanika_v_d": 2.48,
+    "kanika_v_e": 4.08,
+    "kanika_v_f": 2.08,
+    "kanika_v_g": 4.0,
+    "bed_full": 33.0
+  },
+  "clips_up": {
+    "pic_sample": "d1ff6fb3-2e77-42b3-912b-7368de588585",
+    "pic_full": "f369d246-5160-400c-8d63-43b27b822fa4"
+  }
+}
