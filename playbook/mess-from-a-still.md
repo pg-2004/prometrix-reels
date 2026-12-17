@@ -19,3 +19,8 @@ Found on the ToClean welcome reel ([to-clean-client](../clients/To%20Clean/_note
 - **A product photo with misprints on its label:** keep the product name sharp and blur only the small print, by position, not the whole label.
 - **One poster series, one camera:** when a client's posters show the same bottle in the same place (four scents), crop them label on label and cut on the beat. The bottle stays still and the world around it changes.
 - **Gemini as a critic is useful on a downscaled export**: "list visual faults with times, and the weakest moment". Check each point at full size before acting on it.
+
+**Found 2026-12-16 on ToClean reel 2 (the shower filter):**
+- **A how-to demo can be gpt-image stills chained from one another** instead of an Omni clip: each still is an edit of the one before ("Keep this exact photo… change one thing: …"), so camera, wall and hands stay put. Three steps cut on a metal click each, with a small push-in per still, read clearly as an install, for ₹4.50 instead of about ₹42. Use it when the budget is tight or the hands' motion (screwing, twisting) is hard for Omni.
+- **"Explain a number" with a drawn exploded view:** on "eleven-layer", the real product photo goes soft and dim and 11 drawn discs fly out of it into a numbered stack, then fold back in (`layers_on()` in that reel's `pic.py`). Keep the drawing neutral and unnamed unless the client gives the real parts. Fade the discs out before the photo sharpens again, or a ghost of the stack shows on the sharp photo.
+- **Check fonts for ₹.** Young Serif (the ToClean serif) has no ₹ glyph; Poppins does.

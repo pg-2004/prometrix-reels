@@ -35,3 +35,24 @@ ToClean sells home-cleaning products at toclean.in (Shopify). The owner asked fo
 - The cleaning shots start from the messy stills (`mess1/2/3.png`), so the places match the hook exactly. The puppy came back in the mop shot without being reused from a reference: Omni kept him from the first frame.
 - The floor-cleaner posters are lined up label on label (`poster()` in `pic.py`). The poster text left of the bottle is replaced with the wall colour, and the lavender poster's caption strip with a mirrored table.
 - On this machine the internet was slow on 14 Dec: one export took 26 minutes and the polling connection dropped. The export carries on inside CAST; `tl.py render <name> --wait` reattaches to it.
+
+**Floor cleaners already have their own reel** (the teammate said so on 16 Dec 2026). Don't plan another floor-cleaner reel. Next reels go to the other products: shower filter, 3-in-1 spray combo, 5 L handwash, 5 L glass cleaner refill.
+
+**From toclean.in, read 16 Dec 2026** (sale price / MRP, and the directions each product page gives):
+- 11-Layer Shower Filter "for Hard Water": ₹999 / ₹1,799, "up to 50,000 litres" a cartridge. Directions: run the water 30–60 s before the first shower; a 4-step install guide. The page also claims less hair fall and skin dryness: don't use that.
+- 3-in-1 Home Cleaning Combo (Tap & Shower, Tiles, Multipurpose): ₹749 / ₹1,299.
+- Multipurpose: wipe with a microfiber cloth, no rinse needed on non-food surfaces. Tiles and Tap & Shower: leave on 2–3 min, then scrub or rinse.
+- Germ Guard Handwash 5 L ₹789 / ₹899. Rose 5 L ₹696 / ₹1,000. Directions: a coin-sized drop, rub for 20 s, rinse.
+- Glass Cleaner refill 5 L ₹699 / ₹1,000. Directions: pour into a spray bottle, spray, wipe until dry. There is no photo of it in `Source images/`.
+- Not proven, don't use: 99.9% germs, 2X, "100% streak-free", anti-dust.
+
+**Reel 2, shower filter, "Bas beech mein"** in `Week - 14-20 dec/Reel - Bas Beech Mein/` (the owner chose the shower filter on 16 Dec and asked for a better idea than v1; the plan is in `Working files/PLAN.md`).
+- 2026-12-16: "go" for the first 10 s only. Opening sample v1: hook (a crusted shower head sputtering, AI) → the same bathroom, dry then a weak shower (AI) → the client's real `Filter.png`, logo, "11-Layer Shower Filter". 10.3 s, ₹97.56 of a ₹150 cap. CAST project `59a48438-b8a2-4a66-a5ed-9a617115d59e`.
+- Voice Kanika, `[curious]` worked for the hook question ("Shower pe yeh safed parat?"). "eleven-layer" written in English letters is said right.
+- The client's `Filter.png` (chrome filter with adapters and tape, no print on it) is the best product picture: clean, 9:16 already, no misprints. The box photos carry hair-fall and skin claims, and the photo of a man has garbled box text: don't use them.
+- Sample v2 (16 Dec), after the teammate's notes: the shower was too low in the wide shot (now about 2.1 m, ceiling to floor in view), and "eleven-layer" now shows an animated exploded stack of 11 numbered layers drawn in code on the real filter photo. ₹127.06 spent of ₹150. **Open item for the client: the real list of the 11 layers** (the reel shows them unnamed until then).
+- **Full v1 delivered 2026-12-16:** 28.6 s, 858 frames, −14.0 LUFS, plus a copy with the colour Prometrix P. ₹135.78 of ₹150. Notes, caption and open items in `Bas Beech Mein - notes.md`.
+- To stay in the cap, the install demo is three gpt-image stills chained from one another (head off → filter on → same head back), cut on clicks with push-ins. Each edit kept the camera, wall and hands; the filter came out close to the real one from a description alone (chrome, ribs above and below a smooth band, plain). The closing shower is a fourth still.
+- Young Serif has no ₹ sign: the price PNG takes ₹ from Poppins (`words.py`).
+- Open items for the client: the real list of the 11 layers, whether adapters and tape are in the box, whether the filter carries the print.
+
