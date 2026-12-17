@@ -13,7 +13,7 @@ Writes to <out_dir>:
   full_answer.png           the whole answer, for proof
 Nothing typed except the prompt; a fresh temp profile, so logged out and no memory.
 """
-import asyncio, base64, json, os, sys, tempfile, time
+import asyncio, base64, json, os, re, sys, tempfile, time
 from playwright.async_api import async_playwright
 
 PROMPT = sys.argv[1]
@@ -151,7 +151,10 @@ async def main():
         json.dump(scroll_log, open(os.path.join(OUT, "scroll_log.json"), "w"))
 
         open(os.path.join(OUT, "answer.txt"), "w", encoding="utf-8").write(last)
-        open(os.path.join(OUT, "answer.html"), "w", encoding="utf-8").write(await page.evaluate("window.__msg.outerHTML"))
+        # ChatGPT's map embeds a Mapbox token; GitHub push protection rejects it, so blank it.
+        html = await page.evaluate("window.__msg.outerHTML")
+        html = re.sub(r"\b(pk|sk|tk)\.eyJ[A-Za-z0-9_\-\.]+", r"\1.[REDACTED]", html)
+        open(os.path.join(OUT, "answer.html"), "w", encoding="utf-8").write(html)
         try:
             await page.locator("body").evaluate("() => window.__sc.scrollTop = 0")
             mh = await page.evaluate("window.__msg.getBoundingClientRect().height")

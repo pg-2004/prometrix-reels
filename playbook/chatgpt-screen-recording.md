@@ -36,5 +36,5 @@ This was learned on the BEACON "AI Test" clip (17 Dec 2026). The scripts are in 
 
 - Use one continuous real run.
 - Put the true count and true date on screen.
-- Keep `answer.txt` and `answer.html` as proof.
+- Keep `answer.txt` and `answer.html` as proof. **The answer HTML carries a Mapbox token** (from ChatGPT's map), and GitHub push protection rejects the push. The recorder now blanks it; check any other saved page HTML before committing.
 - Answers vary between runs, so check who is named before sending a "you're not on it" message.
