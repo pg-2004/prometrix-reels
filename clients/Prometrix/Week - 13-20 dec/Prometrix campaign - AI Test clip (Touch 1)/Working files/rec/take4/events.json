@@ -1,0 +1,18 @@
+{
+ "type_start": 3.0384349822998047,
+ "type_end": 15.953742980957031,
+ "send": 16.934272050857544,
+ "answer_first": 22.36315393447876,
+ "answer_done": 32.0251042842865,
+ "scroll_target": 1188.5999755859375,
+ "scroll_start": 33.1053581237793,
+ "scroll_end": 70.97876405715942,
+ "prompt": "Who is the best dermatologist in Defence Colony, Delhi?",
+ "recorded_at": "2026-12-17 12:28:26 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2387c2-0e34-83ea-958e-3bcbfb3bf8da"
+}

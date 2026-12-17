@@ -1,4 +1,4 @@
-# Prometrix campaign: BEACON "AI Test" clip (Touch 1), plan v1
+# Prometrix campaign: BEACON "AI Test" clip (Touch 1), plan v1 + owner's decisions (v2)
 
 Started 2026-12-17. The brief is from the owner's two screenshots and the source files in `C:\Users\Admin\Desktop\Prometrix campaign\`:
 - `BEACON Group B Scripts.docx`: section "Touch 1 video script: the AI Test clip";
@@ -72,3 +72,14 @@ Variants use the same timeline:
 4. **Short clinic name:** many sheet names are long or messy ("Dr Deepti  Cosmoderma Skin Clinic"). "{Clinic} isn't one of them." needs a short form under 40 characters. Add a column, or I shorten them and the team checks.
 5. **BEACON logo file:** if one exists, send it; otherwise I set "BEACON" in orange bold, as in the doc's cards.
 6. **"Missing" check:** if the clinic is named anywhere in the answer, even below the fold, it is the good-news variant, never "isn't one of them".
+
+---
+
+## v2: owner's decisions, 17 Dec 2026 (these override v1 above)
+
+- **Today's clip:** Cohort **C1 Skin & aesthetic**, locality **Defence Colony**. Values must be real and the clip must look real.
+- **Recording:** I record it myself (or build a replica). Done as a real recording: a fresh, logged-out Chrome at phone size, frame by frame.
+- **Aspect:** "WhatsApp template aspect ratio". Meta sets no single ratio; **4:5 (1080×1350)** chosen (see the notes file).
+- **"Your clinic isn't one of them."** instead of {Clinic}: **one video per group × locality**, because it is a WhatsApp template that needs approval once.
+
+Result: `../AI Test - Skin - Defence Colony (4x5).mp4` and `../AI Test - Skin - Defence Colony - notes.md`. The notes hold the on-screen timing, the exclusion list, the template text and the open items.
