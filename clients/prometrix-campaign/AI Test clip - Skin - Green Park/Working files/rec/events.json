@@ -1,0 +1,19 @@
+{
+ "type_start": 3.097327470779419,
+ "type_end": 16.222240686416626,
+ "send": 17.19628930091858,
+ "answer_first": 23.83497977256775,
+ "answer_done": 34.544758319854736,
+ "scroll_target": 822.5999755859375,
+ "scroll_start": 35.65223813056946,
+ "scroll_end": 66.69945907592773,
+ "prompt": "Who is the best dermatologist in Green Park, Delhi?",
+ "recorded_at": "2026-12-17 15:27:36 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b23b1c4-56f4-83ea-8778-48eb97362b2e",
+ "sent_layout": 17.8477
+}

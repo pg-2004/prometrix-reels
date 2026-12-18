@@ -1,0 +1,10 @@
+[{"shot": "consult_before"}, {"box": ["c_record", "button[aria-label='Record the consultation']"]}, {"box": ["c_map", ".skin-card"]},
+ {"click": "button[aria-label='Record the consultation']"}, {"wait": 700}, {"shot": "rec_0_consent"}, {"box": ["c_keep", "button:has-text('Keep — patient agreed')"]},
+ {"click": "button:has-text('Keep — patient agreed')"}, {"wait": 4200}, {"shot": "rec_1_recording"}, {"wait": 1000}, {"shot": "rec_1b_recording"},
+ {"box": ["c_stop", "button[aria-label='Stop recording']"]},
+ {"click": "button[aria-label='Stop recording']"}, {"wait": 250}, {"shot": "rec_2_processing"}, {"wait": 3500}, {"shot": "rec_3_ready"},
+ {"box": ["c_chips", "text=From the recording >> xpath=.."]}, {"box": ["c_rx1", "text=Rx advice: Gentle face wash twice a day"]}, {"box": ["c_rx3", "text=Rx advice: Do not squeeze the pimples"]},
+ {"box": ["c_treat", "text=Treatment discussed >> xpath=.."]}, {"box": ["c_peel", "text=Chemical peel"]},
+ {"eval": "(() => { const h=[...document.querySelectorAll('label,div,span')].find(e=>e.textContent.trim()==='Clinical signs & symptoms'); if(!h) return 'none'; h.scrollIntoView({block:'start'}); const els=[...document.querySelectorAll('*')].filter(e=>e.scrollHeight>e.clientHeight+40 && /auto|scroll/.test(getComputedStyle(e).overflowY)); els.forEach(e=>e.scrollTop+=0); return 'ok '+els.length; })()"},
+ {"wait": 600}, {"shot": "rec_4_notes"},
+ {"box": ["c_notes_card", ".card:has-text('Clinical notes') >> nth=-1"]}, {"box": ["c_diag", "text=Final diagnosis >> xpath=ancestor::div[1]"]}, {"box": ["c_exam", "text=Examination & notes >> xpath=ancestor::div[1]"]}]

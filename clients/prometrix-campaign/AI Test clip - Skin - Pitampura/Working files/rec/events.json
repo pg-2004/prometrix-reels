@@ -1,0 +1,19 @@
+{
+ "type_start": 3.259657144546509,
+ "type_end": 16.108035802841187,
+ "send": 17.0934841632843,
+ "answer_first": 28.24129319190979,
+ "answer_done": 37.33722758293152,
+ "scroll_target": 1256.5999755859375,
+ "scroll_start": 38.67700147628784,
+ "scroll_end": 110.28753614425659,
+ "prompt": "Who is the best dermatologist in Pitampura, Delhi?",
+ "recorded_at": "2026-12-17 15:36:29 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b23b3ac-cdb4-83ea-8bab-30bd21063e30",
+ "sent_layout": 18.7453
+}

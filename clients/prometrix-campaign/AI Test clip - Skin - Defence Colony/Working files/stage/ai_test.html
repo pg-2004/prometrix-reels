@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>AI Test stage</title>
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style></head>
+<body><canvas id="c"></canvas>
+<script>
+// Draws one output frame from plan.json: a real recorded ChatGPT frame (or the stitched strip of
+// real frames), the orange outline boxes, the BEACON top bar and the end card. Nothing of
+// ChatGPT's answer is redrawn or retyped.
+const NAVY = 'rgba(31,58,95,', ORANGE = '#E07A1F', PAGE = '#FCFCFC', DPR_SRC = 3;
+const q = new URLSearchParams(location.search);
+const BASE = q.get('base');                // folder with frames/, canvas.png, plan json
+let P, cv = document.getElementById('c'), ctx = cv.getContext('2d');
+const cache = new Map();
+function img(src) {
+  if (cache.has(src)) return cache.get(src);
+  const im = new Image(); im.src = BASE + '/' + src;
+  const p = im.decode().then(() => im);
+  cache.set(src, p);
+  if (cache.size > 40) cache.delete(cache.keys().next().value);
+  return p;
+}
+async function init() {
+  P = await (await fetch(BASE + '/' + q.get('plan'))).json();
+  cv.width = P.W; cv.height = P.H;
+  window.strip = await img(P.strip); cache.delete(P.strip);
+  return P.plan.length;
+}
+function rr(x, y, w, h, r) { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); }
+
+function barState(i) {           // text now, previous text, seconds since it changed
+  const cur = P.plan[i].bar; let j = i;
+  while (j > 0 && P.plan[j - 1].bar === cur) j--;
+  const prev = j > 0 ? P.plan[j - 1].bar : cur;
+  return { cur, prev, since: (i - j) / P.FPS, first: j === 0 };
+}
+
+async function draw(i) {
+  const f = P.plan[i], W = P.W, H = P.H, k = f.k;
+  ctx.globalAlpha = 1; ctx.fillStyle = PAGE; ctx.fillRect(0, 0, W, H);
+  // ---- the real screen -------------------------------------------------------------------
+  if (f.mode === 'frame') {
+    const a = await img(P.frames_dir + '/' + f.f0);
+    const dx = (0 - f.X0) * k, dy = (f.s - f.Y0) * k;
+    ctx.imageSmoothingQuality = 'high';
+    ctx.drawImage(a, dx, dy, 390 * k, 844 * k);
+    if (f.f1 && f.a > 0) {
+      const b = await img(P.frames_dir + '/' + f.f1);
+      ctx.globalAlpha = f.a; ctx.drawImage(b, dx, dy, 390 * k, 844 * k); ctx.globalAlpha = 1;
+    }
+  } else {
+    const s = window.strip;
+    ctx.imageSmoothingQuality = 'high';
+    ctx.drawImage(s, (0 - f.X0) * k, (0 - f.Y0) * k, 390 * k, s.height / DPR_SRC * k);
+  }
+  // ---- orange outline boxes, numbered --------------------------------------------------
+  const lw = Math.max(3.5, Math.min(6, 2.0 * k));
+  for (const bx of f.boxes) {
+    const b = P.names.find(n => n.n === bx.n);
+    const p = bx.p, e = 1 - Math.pow(1 - p, 3);
+    let x0 = (b.x0 - f.X0) * k, x1 = (b.x1 - f.X0) * k, y0 = (b.y0 - f.Y0) * k, y1 = (b.y1 - f.Y0) * k;
+    const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, sc = 1 + 0.18 * (1 - e);
+    ctx.save(); ctx.translate(cx, cy); ctx.scale(sc, sc); ctx.translate(-cx, -cy);
+    ctx.globalAlpha = e;
+    ctx.lineWidth = lw; ctx.strokeStyle = ORANGE;
+    rr(x0, y0, x1 - x0, y1 - y0, Math.min(14, (y1 - y0) / 3)); ctx.stroke();
+    const r = Math.max(17, Math.min(24, (y1 - y0) * 0.42));
+    const bxx = x1 + r + Math.max(8, lw * 2);
+    ctx.fillStyle = ORANGE; ctx.beginPath(); ctx.arc(bxx, cy, r, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#fff'; ctx.font = `bold ${Math.round(r * 1.15)}px Arial`;
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(String(b.n), bxx, cy + 1);
+    ctx.restore();
+  }
+  // ---- top bar: Arial bold, white on navy 80%, top 15% -----------------------------------
+  const st = barState(i), BH = P.BAR_H;
+  const fade = Math.min(1, st.since / 0.25);
+  const vis = t => (t ? 1 : 0);
+  const barA = st.first ? vis(st.cur) : vis(st.prev) + (vis(st.cur) - vis(st.prev)) * fade;
+  if (barA > 0) {
+    ctx.globalAlpha = barA;
+    ctx.fillStyle = NAVY + '0.8)'; ctx.fillRect(0, 0, W, BH);
+    ctx.fillStyle = 'rgba(255,255,255,0.85)'; ctx.font = '26px Arial';
+    ctx.textAlign = 'left'; ctx.textBaseline = 'top'; ctx.fillText(P.recorded, 36, 28);
+    ctx.font = 'bold 54px Arial'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillStyle = '#fff';
+    const ty = BH * 0.62;
+    const changed = !st.first && st.prev !== st.cur;
+    if (st.cur) { ctx.globalAlpha = changed ? fade : 1; ctx.fillText(st.cur, W / 2, ty); }
+    if (changed && st.prev && fade < 1) { ctx.globalAlpha = 1 - fade; ctx.fillText(st.prev, W / 2, ty); }
+    ctx.globalAlpha = 1;
+  }
+  // ---- result panel beside the whole list (our graphic, BEACON navy; ChatGPT's page untouched) --
+  if (f.panel >= 0) drawPanel(f.panel);
+  // ---- end card: wipes up from the bottom; lines arrive one after another --------------------
+  if (f.end > 0) drawEnd(f.end, f.end_t);
+  // ---- hook card: the first frame (WhatsApp's thumbnail); slides up on a beat ----------------
+  if (f.hook > 0) drawHook(f.hook, f.hook_t);
+  return true;
+}
+
+const ease = x => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x); };
+const outBack = x => { x = Math.min(1, Math.max(0, x)); const c = 1.70158; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+function fadeUp(t0, now, fn) {           // a line that fades and rises 18 px from t0
+  const p = ease((now - t0) / 0.35); if (p <= 0) return;
+  ctx.save(); ctx.globalAlpha *= p; ctx.translate(0, 18 * (1 - p)); fn(); ctx.restore();
+}
+function brand(cx, y, size) {
+  ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+  ctx.font = `bold ${size}px Arial`; ctx.letterSpacing = `${Math.round(size * 0.12)}px`; ctx.fillStyle = ORANGE;
+  ctx.fillText('BEACON', cx + size * 0.06, y);
+  ctx.letterSpacing = '0px'; ctx.font = `${Math.round(size * 0.42)}px Arial`; ctx.fillStyle = 'rgba(255,255,255,0.78)';
+  ctx.fillText('by Prometrix', cx, y + size * 0.62);
+}
+function drawHook(v, t) {
+  const W = P.W, H = P.H, dy = -(1 - v) * H;
+  ctx.save(); ctx.translate(0, dy);
+  ctx.fillStyle = NAVY + '1)'; ctx.fillRect(0, 0, W, H);
+  // soft orange glow so the thumbnail isn't flat
+  const g = ctx.createRadialGradient(W * 0.5, H * 0.42, 10, W * 0.5, H * 0.42, W * 0.75);
+  g.addColorStop(0, 'rgba(224,122,31,0.22)'); g.addColorStop(1, 'rgba(224,122,31,0)');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  const tall = H / W > 1.5, cy = H * (tall ? 0.42 : 0.44);
+  const z = (tall ? 1.18 : 1) * (1 + 0.03 * Math.min(1, t / 1.8));   // a slow push, nothing jumps
+  ctx.translate(W / 2, cy); ctx.scale(z, z); ctx.translate(-W / 2, -cy);
+  ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+  ctx.font = 'bold 32px Arial'; ctx.letterSpacing = '5px'; ctx.fillStyle = ORANGE;
+  ctx.fillText(P.hook_label, W / 2 + 2, cy - 190); ctx.letterSpacing = '0px';
+  ctx.fillStyle = '#fff'; ctx.font = 'bold 92px Arial';
+  const L = wrap('Is your clinic on ChatGPT\u2019s list?', W - 150);
+  L.forEach((s, j) => ctx.fillText(s, W / 2, cy - 70 + j * 106));
+  ctx.font = '36px Arial'; ctx.fillStyle = 'rgba(255,255,255,0.82)';
+  ctx.fillText('We asked it. Here\u2019s what it said.', W / 2, cy - 70 + L.length * 106 + 40);
+  ctx.restore(); ctx.save(); ctx.translate(0, dy);
+  brand(W / 2, H - (tall ? 170 : 120), tall ? 64 : 54);
+  ctx.restore();
+}
+function drawPanel(t) {
+  const W = P.W, H = P.H, BH = P.BAR_H, x = P.panel.x, w = P.panel.w;
+  const p = ease(t / 0.45); if (p <= 0) return;
+  const h = Math.min(640, (H - BH) * 0.62), y = BH + (H - BH - h) / 2;
+  ctx.save(); ctx.globalAlpha = p; ctx.translate(40 * (1 - p), 0);
+  ctx.shadowColor = 'rgba(31,58,95,0.30)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 12;
+  ctx.fillStyle = NAVY + '1)'; rr(x, y, w, h, 30); ctx.fill();
+  ctx.shadowColor = 'transparent';
+  const cx = x + w / 2;
+  ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+  ctx.fillStyle = 'rgba(255,255,255,0.85)'; ctx.font = `bold ${Math.round(w * 0.068)}px Arial`;
+  ctx.fillText('ChatGPT recommended', cx, y + h * 0.15);
+  const pn = outBack((t - 0.15) / 0.5);
+  ctx.save(); ctx.translate(cx, y + h * 0.40); ctx.scale(pn, pn);
+  ctx.fillStyle = ORANGE; ctx.font = `bold ${Math.round(h * 0.30)}px Arial`; ctx.fillText(String(P.n), 0, 0);
+  ctx.restore();
+  ctx.fillStyle = '#fff'; ctx.font = `${Math.round(w * 0.066)}px Arial`;
+  ctx.fillText(P.specialty_plural, cx, y + h * 0.50);
+  ctx.strokeStyle = 'rgba(255,255,255,0.22)'; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.moveTo(x + w * 0.12, y + h * 0.60); ctx.lineTo(x + w * 0.88, y + h * 0.60); ctx.stroke();
+  const q = ease((t - 0.7) / 0.4);
+  ctx.globalAlpha = p * q;
+  ctx.fillStyle = '#fff'; ctx.font = `bold ${Math.round(w * 0.074)}px Arial`;
+  ctx.fillText('Your clinic', cx, y + h * 0.73);
+  const r = h * 0.055, iy = y + h * 0.855;
+  ctx.font = `bold ${Math.round(w * 0.07)}px Arial`; const label = 'Not on the list', lw2 = ctx.measureText(label).width;
+  const ix = cx - (lw2 + r * 2 + 16) / 2 + r;
+  ctx.fillStyle = ORANGE; ctx.beginPath(); ctx.arc(ix, iy - r * 0.35, r, 0, Math.PI * 2); ctx.fill();
+  ctx.strokeStyle = '#fff'; ctx.lineWidth = Math.max(3, r * 0.22); ctx.lineCap = 'round';
+  const d = r * 0.42; ctx.beginPath();
+  ctx.moveTo(ix - d, iy - r * 0.35 - d); ctx.lineTo(ix + d, iy - r * 0.35 + d);
+  ctx.moveTo(ix + d, iy - r * 0.35 - d); ctx.lineTo(ix - d, iy - r * 0.35 + d); ctx.stroke();
+  ctx.fillStyle = ORANGE; ctx.textAlign = 'left'; ctx.fillText(label, ix + r + 16, iy);
+  ctx.restore();
+}
+function drawEnd(v, t) {
+  const W = P.W, H = P.H, tall = H / W > 1.5, sc = tall ? 1.24 : 1;   // larger on 9:16
+  ctx.save();
+  ctx.fillStyle = NAVY + '1)'; ctx.fillRect(0, H * (1 - v), W, H * v + 1);
+  if (t < -0.05) { ctx.restore(); return; }
+  const g = ctx.createRadialGradient(W * 0.5, H * 0.8, 10, W * 0.5, H * 0.8, W * 0.8);
+  g.addColorStop(0, 'rgba(224,122,31,0.16)'); g.addColorStop(1, 'rgba(224,122,31,0)');
+  ctx.globalAlpha = ease(t / 0.4); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1;
+  // block layout, centred between the logo and the button
+  const top = H * (tall ? 0.13 : 0.17);
+  fadeUp(0.0, t, () => brand(W / 2, top, Math.round(58 * sc)));
+  ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+  ctx.font = `bold ${Math.round(58 * sc)}px Arial`;
+  const L1 = wrap('More patients now ask AI before they ask a friend.', W - (tall ? 110 : 150));
+  const y1 = top + H * (tall ? 0.17 : 0.15);
+  fadeUp(0.25, t, () => { ctx.fillStyle = '#fff'; ctx.font = `bold ${Math.round(58 * sc)}px Arial`; L1.forEach((s, j) => ctx.fillText(s, W / 2, y1 + j * 70 * sc)); });
+  const y2 = y1 + L1.length * 70 * sc + 30 * sc;
+  fadeUp(0.55, t, () => { ctx.fillStyle = ORANGE; ctx.font = `bold ${Math.round(52 * sc)}px Arial`; ctx.fillText('Where does your clinic stand?', W / 2, y2); });
+  // the free report and what it covers (from the brief: Google, AI assistants, social media, website)
+  const y3 = y2 + 92 * sc;
+  fadeUp(0.85, t, () => { ctx.fillStyle = '#fff'; ctx.font = `bold ${Math.round(36 * sc)}px Arial`; ctx.fillText('Your FREE 1-page visibility report:', W / 2, y3); });
+  const items = ['Google Maps & Search', 'AI assistants (ChatGPT, Gemini)', 'Social media', 'Website'];
+  ctx.font = `${Math.round(34 * sc)}px Arial`;
+  const colW = Math.max(...items.map(s => ctx.measureText(s).width)) + 60 * sc;
+  const x0 = W / 2 - colW / 2;
+  items.forEach((s, j) => fadeUp(1.05 + j * 0.14, t, () => {
+    const yy = y3 + (66 + j * 54) * sc;
+    ctx.fillStyle = ORANGE; ctx.beginPath(); ctx.arc(x0 + 16 * sc, yy - 11 * sc, 16 * sc, 0, Math.PI * 2); ctx.fill();
+    ctx.strokeStyle = '#fff'; ctx.lineWidth = 4 * sc; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+    ctx.beginPath(); ctx.moveTo(x0 + 8 * sc, yy - 11 * sc); ctx.lineTo(x0 + 14 * sc, yy - 5 * sc); ctx.lineTo(x0 + 25 * sc, yy - 18 * sc); ctx.stroke();
+    ctx.fillStyle = '#fff'; ctx.textAlign = 'left'; ctx.font = `${Math.round(34 * sc)}px Arial`; ctx.fillText(s, x0 + 46 * sc, yy);
+    ctx.textAlign = 'center';
+  }));
+  // the one action: a button at the bottom, gently pulsing
+  const by = H - (tall ? 330 : 230) * sc, bw = 560 * sc, bh = 112 * sc;
+  const bp = outBack((t - 1.8) / 0.5);
+  if (bp > 0) {
+    const pulse = t > 2.4 ? 1 + 0.035 * Math.sin((t - 2.4) * Math.PI * 2 / 1.3) : 1;
+    ctx.save(); ctx.translate(W / 2, by); ctx.scale(bp * pulse, bp * pulse);
+    ctx.shadowColor = 'rgba(224,122,31,0.55)'; ctx.shadowBlur = 36;
+    ctx.fillStyle = ORANGE; rr(-bw / 2, -bh / 2, bw, bh, bh / 2); ctx.fill(); ctx.shadowColor = 'transparent';
+    ctx.fillStyle = '#fff'; ctx.font = `bold ${Math.round(54 * sc)}px Arial`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('Reply YES', 0, 2);
+    ctx.restore();
+  }
+  fadeUp(2.1, t, () => { ctx.fillStyle = 'rgba(255,255,255,0.72)'; ctx.font = `${Math.round(30 * sc)}px Arial`; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic'; ctx.fillText('Free  \u00b7  No obligation', W / 2, by + bh / 2 + 62 * sc); });
+  ctx.restore();
+}
+function wrap(text, maxW) {
+  const words = text.split(' '), lines = []; let cur = '';
+  for (const w of words) {
+    const t = cur ? cur + ' ' + w : w;
+    if (ctx.measureText(t).width > maxW && cur) { lines.push(cur); cur = w; } else cur = t;
+  }
+  if (cur) lines.push(cur); return lines;
+}
+window.init = init; window.draw = draw;
+</script></body></html>

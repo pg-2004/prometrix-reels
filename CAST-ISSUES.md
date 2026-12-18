@@ -13,6 +13,11 @@ Format:
 
 ## Known, still open
 
+## 2026-12-17: Reel Lab can't make a 4:5 project (WhatsApp)  [open]
+- Where: `routes/reel_projects.py` `_resolve_choice` (create and PATCH) checks `aspect_ratio` against the video model's shapes (`services/video_models.py`: 9:16, 16:9, 1:1). The renderer itself (`reel_render.output_size`) would handle "4:5" (1080×1350).
+- What happened: the BEACON WhatsApp clip is 4:5 (WhatsApp/Meta template cards are 1080×1350), but its Reel Lab project could only be 9:16 (project bbca4bbf).
+- Workaround used: the CAST project holds the 9:16 version; the 4:5 WhatsApp file is made outside CAST with the same picture stage and CAST's exported music track. Likely fix: allow editor-only shapes (4:5, and maybe 3:4) for `studio` projects that upload their own clips, independent of the generation model's shapes.
+
 ## 2026-11-20: export loses frames  [fixed 2026-12-12, not committed yet]
 - Where: Reel Lab export (`reel_render`).
 - What happened: trims at whole seconds come out a frame short, and later video drifts from its audio.
@@ -44,3 +49,6 @@ Format:
 - What happened: "The Doctor Is In" (174.5 s, 34 shots, 39 audio items, about 60 sources and 300 MB) sat at 1% for 20 minutes while S3 gave 37 KB/s. The same files were on this machine, uploaded minutes before. The export then has to upload its result to S3, and the person has to download it again.
 - Workaround used: `local_render.py` in the podcast's working files runs CAST's own export code (`build_ffmpeg_args`, `_stack_sources`, `run_ffmpeg`, `finish_audio`) on the local copies. Nothing in CAST or its database changes. It took 1.5 to 2.5 minutes, and its file matched CAST's server export of the same timeline frame for frame (PSNR infinite, same loudness).
 - Suggested fix: keep a local cache of uploaded sources by S3 key (uploads already pass through the backend), and read from it before fetching. Show "downloading sources n of N" instead of 1%.
+
+## 2026-12-17: Reel Lab export re-normalises a music-only mix, so the audio volume slider does nothing [open]
+When a Reel Lab timeline's only sound is one music item, the export measures the mix and brings it back to -14 LUFS (`reel_render.finish_audio`), so a music volume of 0.25 exports as loud as 1.0. Found making the Prometrix campaign clips (the owner wanted the music at 25 %). Workaround: the final re-encode in `clients/prometrix-campaign/_pipeline/cast_run.py` applies `volume=0.25` after CAST's export. Wanted: a way to keep a quiet mix (for example normalise only when the volume is 1.0, or a "keep my levels" switch on export).

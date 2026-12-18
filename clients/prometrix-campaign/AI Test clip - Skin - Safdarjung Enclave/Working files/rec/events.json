@@ -1,0 +1,19 @@
+{
+ "type_start": 3.1461424827575684,
+ "type_end": 18.582299947738647,
+ "send": 19.548677682876587,
+ "answer_first": 24.557044744491577,
+ "answer_done": 37.4515483379364,
+ "scroll_target": 1180.5999755859375,
+ "scroll_start": 38.644325971603394,
+ "scroll_end": 103.88814401626587,
+ "prompt": "Who is the best dermatologist in Safdarjung Enclave, Delhi?",
+ "recorded_at": "2026-12-17 15:43:39 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b23b55f-9964-83ea-96ee-120c4c5aaad3",
+ "sent_layout": 19.9321
+}

@@ -1,0 +1,19 @@
+{
+ "type_start": 3.1391489505767822,
+ "type_end": 16.82875347137451,
+ "send": 17.80583119392395,
+ "answer_first": 24.962587594985962,
+ "answer_done": 36.86314654350281,
+ "scroll_target": 993.5999755859375,
+ "scroll_start": 38.00396776199341,
+ "scroll_end": 89.26935982704163,
+ "prompt": "Who is the best dermatologist in Punjabi Bagh, Delhi?",
+ "recorded_at": "2026-12-17 15:38:36 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b23b43f-6c0c-83ea-a1ba-0b3d3a9f9aa5",
+ "sent_layout": 18.1953
+}

@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0787670612335205,
+ "type_end": 14.855912685394287,
+ "send": 15.84019422531128,
+ "answer_first": 20.10468602180481,
+ "answer_done": 32.66574311256409,
+ "scroll_target": 955.5999755859375,
+ "scroll_start": 33.79757905006409,
+ "scroll_end": 84.29448676109314,
+ "prompt": "Who is the best dermatologist in Saket, Delhi?",
+ "recorded_at": "2026-12-17 15:45:40 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b23b5ec-1c70-83ea-b1f1-df940765f278",
+ "sent_layout": 16.1915
+}

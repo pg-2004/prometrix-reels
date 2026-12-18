@@ -1,0 +1,15 @@
+{
+  "project_id": "bbca4bbf-75e3-4e47-bbac-449d5e07f264",
+  "clips_up": {
+    "v2_9x16": "837bbfbc-684d-478a-8b95-87678baf4bdd"
+  },
+  "audio": {
+    "music": "eee35435-c05d-44af-868e-776864bb0e85"
+  },
+  "audio_dur": {
+    "music": 124.5
+  },
+  "renders": {
+    "cast_v2_9x16": "https://cast-agent-0011.s3.ap-south-1.amazonaws.com/cast-agent-reels/reel-lab/bbca4bbf-75e3-4e47-bbac-449d5e07f264/renders/67a6fc7d38976764d816ac74527ac381.mp4"
+  }
+}

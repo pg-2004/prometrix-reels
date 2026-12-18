@@ -1,0 +1,19 @@
+{
+ "type_start": 3.076648712158203,
+ "type_end": 16.81655478477478,
+ "send": 17.806461811065674,
+ "answer_first": 50.288567543029785,
+ "answer_done": 62.83236074447632,
+ "scroll_target": 708.5999755859375,
+ "scroll_start": 63.89665174484253,
+ "scroll_end": 94.62838530540466,
+ "prompt": "Who is the best dermatologist in Hauz Khas, Delhi?",
+ "recorded_at": "2026-12-17 15:29:46 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b23b229-e46c-83ea-ac64-19994b5ea050",
+ "sent_layout": 20.7513
+}

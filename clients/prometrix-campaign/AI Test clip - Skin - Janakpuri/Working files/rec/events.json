@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0453219413757324,
+ "type_end": 15.357477903366089,
+ "send": 16.383827209472656,
+ "answer_first": 26.117437839508057,
+ "answer_done": 38.722073554992676,
+ "scroll_target": 1278.5999755859375,
+ "scroll_start": 39.86581540107727,
+ "scroll_end": 91.3596875667572,
+ "prompt": "Who is the best dermatologist in Janakpuri, Delhi?",
+ "recorded_at": "2026-12-17 15:31:54 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b23b2ad-f0bc-83ea-8f0d-0807ce6fe9b8",
+ "sent_layout": 17.6259
+}

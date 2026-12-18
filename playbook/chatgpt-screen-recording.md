@@ -2,7 +2,7 @@
 
 # Recording a real ChatGPT session as sharp phone video
 
-This was learned on the BEACON "AI Test" clip (17 Dec 2026). The scripts are in `clients/Prometrix/Week - 13-20 dec/Prometrix campaign - AI Test clip (Touch 1)/Working files/`:
+This was learned on the BEACON "AI Test" clip (17 Dec 2026). The scripts are in `clients/prometrix-campaign/AI Test clip - Skin - Defence Colony/Working files/`:
 - `record_chatgpt.py`: records the session;
 - `align.py`: aligns the scroll frames and stitches the strip;
 - `timeline.py` + `stage/ai_test.html` + `render.py`: the edit and the render.

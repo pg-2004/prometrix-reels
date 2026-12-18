@@ -1,0 +1,50 @@
+"""Which C1 targets of a locality must NOT get that locality's clip: the ones ChatGPT's recorded answer names.
+Reads the doctor sheet from the owner's machine (never copied into git; phone numbers are not printed) and the
+recorded answer. Writes 'Who must NOT get this template.md' (send #, clinic only) into the reel folder.
+  python exclusions.py "<Locality>" [...]"""
+import re, sys, zipfile, xml.etree.ElementTree as ET
+from pathlib import Path
+XLSX = "C:/Users/Admin/Desktop/Prometrix campaign/Delhi_Doctor_Cohorts_WA_Voice_December.xlsx"
+M = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
+z = zipfile.ZipFile(XLSX)
+ss = ["".join(t.text or "" for t in si.iter(M + "t")) for si in ET.fromstring(z.read("xl/sharedStrings.xml")).findall(M + "si")]
+rows = []
+for r in ET.fromstring(z.read("xl/worksheets/sheet3.xml")).iter(M + "row"):
+    d = {}
+    for c in r.findall(M + "c"):
+        v = c.find(M + "v")
+        if v is not None:
+            d[re.match(r"[A-Z]+", c.get("r")).group()] = ss[int(v.text)] if c.get("t") == "s" else v.text
+    rows.append(d)
+rows = [r for r in rows if re.fullmatch(r"\d+(\.0)?", str(r.get("A", "")))]
+for r in rows: r["A"] = str(int(float(r["A"])))
+norm = lambda s: re.sub(r"[^a-z0-9 ]", " ", s.lower())
+STOP = {"dr", "drs", "dr.", "md", "clinic", "skin", "hair", "the", "and", "of", "centre", "center", "hospital", "delhi", "dermatology", "dermatologist"}
+for loc in sys.argv[1:]:
+    reel = Path(__file__).parent.parent / f"AI Test clip - Skin - {loc}"
+    ans = (reel / "Working files" / "rec" / "answer.txt").read_text(encoding="utf-8")
+    names = [n.strip() for n in re.findall(r"^\d+\.[ \t]*\n?[ \t]*(Dr\.?[^\n]*?|[A-Z][^\n]*?)[ \t]*$", ans, re.M) if not re.fullmatch(r"[\d.]+", n.strip())]                     # the numbered doctors
+    clinics = [c.strip() for c in re.findall(r"^Clinic:\s*(.+)$", ans, re.M)]
+    mine = [r for r in rows if r.get("N", "").strip().lower() == loc.lower()]
+    hits = []
+    stop = STOP | set(norm(loc).split()) | {'gk', 'ii', 'new', 'south', 'west', 'east', 'north', 'block', 'floor'}
+    for r in mine:
+        hay = " " + norm(f"{r.get('E','')} {r.get('G','')}") + " "
+        why = []
+        for n in names:
+            toks = [t for t in norm(n).split() if t not in stop and len(t) > 2]
+            if toks and all(f" {t} " in hay for t in toks):
+                why.append(n)
+        for c in clinics:
+            toks = [t for t in norm(c).split() if t not in stop and len(t) > 2]
+            if len(toks) >= 2 and all(f" {t} " in hay for t in toks[:2]):
+                why.append("clinic: " + c)
+        if why:
+            hits.append((r["A"], r.get("G") or r.get("E"), "; ".join(sorted(set(why)))))
+    lines = [f"# {loc}: who must NOT get this clip", "",
+             f"ChatGPT's recorded answer (rec/answer.txt) names: {', '.join(names) or '(none parsed)'}.", "",
+             f"C1 targets in {loc}: {len(mine)}. Matched by name or clinic: {len(hits)}.", "",
+             "| Send # | Clinic | Matched on |", "|---|---|---|"] + [f"| {a} | {b} | {c} |" for a, b, c in hits]
+    lines += ["", f"So {len(mine) - len(hits)} of {len(mine)} can get it. Matching is by name tokens: a person should eyeball the list before sending, and the answer changes between runs (see the notes)."]
+    (reel / "Who must NOT get this template.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(loc, "targets", len(mine), "named", len(hits), "|", names)

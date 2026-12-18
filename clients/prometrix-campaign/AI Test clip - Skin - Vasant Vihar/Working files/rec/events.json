@@ -1,0 +1,19 @@
+{
+ "type_start": 3.140122652053833,
+ "type_end": 17.01961898803711,
+ "send": 18.06275987625122,
+ "answer_first": 22.092288970947266,
+ "answer_done": 39.72319722175598,
+ "scroll_target": 1065.5999755859375,
+ "scroll_start": 40.84681057929993,
+ "scroll_end": 95.1840455532074,
+ "prompt": "Who is the best dermatologist in Vasant Vihar, Delhi?",
+ "recorded_at": "2026-12-17 15:50:10 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b23b6ee-74a8-83ea-8ba8-0d918a26fcf6",
+ "sent_layout": 18.492
+}

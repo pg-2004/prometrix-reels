@@ -1,0 +1,19 @@
+{
+ "type_start": 3.126530885696411,
+ "type_end": 17.6217622756958,
+ "send": 18.57068681716919,
+ "answer_first": 24.203603267669678,
+ "answer_done": 37.3793625831604,
+ "scroll_target": 1159.5999755859375,
+ "scroll_start": 38.49677801132202,
+ "scroll_end": 99.45102858543396,
+ "prompt": "Who is the best dermatologist in South Extension, Delhi?",
+ "recorded_at": "2026-12-17 15:47:57 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b23b666-95f8-83ea-ac3c-640e35a38fc8",
+ "sent_layout": 18.87
+}
