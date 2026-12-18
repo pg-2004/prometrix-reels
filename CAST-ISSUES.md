@@ -13,14 +13,24 @@ Format:
 
 ## Known, still open
 
+## 2026-12-17: Reel Lab can't make a 4:5 project (WhatsApp)  [open]
+- Where: `routes/reel_projects.py` `_resolve_choice` (create and PATCH) checks `aspect_ratio` against the video model's shapes (`services/video_models.py`: 9:16, 16:9, 1:1). The renderer itself (`reel_render.output_size`) would handle "4:5" (1080×1350).
+- What happened: the BEACON WhatsApp clip is 4:5 (WhatsApp/Meta template cards are 1080×1350), but its Reel Lab project could only be 9:16 (project bbca4bbf).
+- Workaround used: the CAST project holds the 9:16 version; the 4:5 WhatsApp file is made outside CAST with the same picture stage and CAST's exported music track. Likely fix: allow editor-only shapes (4:5, and maybe 3:4) for `studio` projects that upload their own clips, independent of the generation model's shapes.
+
 ## 2026-11-20: export loses frames  [fixed 2026-12-12, not committed yet]
 - Where: Reel Lab export (`reel_render`).
 - What happened: trims at whole seconds come out a frame short, and later video drifts from its audio.
 - Workaround used: see `playbook/reel-export-trim-bug.md`.
 
+## 2026-12-15: Sarvam TTS cost report rejected (HTTP 409)  [open]
+- Where: `services/credit_service.record_tts` → `https://prometrix.ai/api/v1/cost-computation/report`, called with `model_name="bulbul:v3"` (a reel's `vo.py`, Sarvam "priya" by direct API).
+- What happened: every Sarvam call printed "credit: report to Prometrix failed for model='bulbul:v3': 409 Conflict". The ElevenLabs `eleven_v3` reports in the same run went through. The local log (`generated_audio/cast_credit_tx.log`) records each Sarvam call at ₹0.00. 18 calls on RightStep "aur kya?" (project 02188b66).
+- Workaround used: none needed for the reel: the audio was made. Sarvam is listed at ₹0 in the reel's notes. Likely fix: add `bulbul:v3` to the cost-computation model list with its real price, or check why the server answers 409 (a duplicate request id?).
+
 ## 2026-12-12: speech-to-speech cost report rejected (HTTP 422)  [open]
 - Where: `services/credit_service.record_tts` → `https://prometrix.ai/api/v1/cost-computation/report`, called with `model_name="eleven_multilingual_sts_v2"` (the reels' `sts.py`).
-- What happened: each speech-to-speech call printed "credit: report to Prometrix failed … 422 Unprocessable Entity". The audio was made, but the cost was not recorded centrally. Two calls on TCT "Nuskhe" (project 650b356a, 12 Dec). Four more on Dr Pradhan "The First Visit" (project 8d3572ae, 18 Dec): logged at ₹0 in `cast_credit_tx.log`.
+- What happened: each speech-to-speech call printed "credit: report to Prometrix failed … 422 Unprocessable Entity". The audio was made, but the cost was not recorded centrally. Two calls on TCT "Nuskhe" (project 650b356a, 12 Dec). Again on 15 Dec: 10 calls on Achievers "Booking itni aasaan" (project 5cbf56ec).
 - Also: `sts.py` / alignment calls that go straight to ElevenLabs (e.g. `/v1/forced-alignment`) have no cost report at all.
 - Workaround used: none. The costs are listed by hand in the reel's notes so the owner can reconcile the wallet. Likely fix: add the STS model (and forced alignment) to the cost-computation model list, or map STS to a known TTS model name.
 
@@ -39,3 +49,6 @@ Format:
 - What happened: "The Doctor Is In" (174.5 s, 34 shots, 39 audio items, about 60 sources and 300 MB) sat at 1% for 20 minutes while S3 gave 37 KB/s. The same files were on this machine, uploaded minutes before. The export then has to upload its result to S3, and the person has to download it again.
 - Workaround used: `local_render.py` in the podcast's working files runs CAST's own export code (`build_ffmpeg_args`, `_stack_sources`, `run_ffmpeg`, `finish_audio`) on the local copies. Nothing in CAST or its database changes. It took 1.5 to 2.5 minutes, and its file matched CAST's server export of the same timeline frame for frame (PSNR infinite, same loudness).
 - Suggested fix: keep a local cache of uploaded sources by S3 key (uploads already pass through the backend), and read from it before fetching. Show "downloading sources n of N" instead of 1%.
+
+## 2026-12-17: Reel Lab export re-normalises a music-only mix, so the audio volume slider does nothing [open]
+When a Reel Lab timeline's only sound is one music item, the export measures the mix and brings it back to -14 LUFS (`reel_render.finish_audio`), so a music volume of 0.25 exports as loud as 1.0. Found making the Prometrix campaign clips (the owner wanted the music at 25 %). Workaround: the final re-encode in `clients/prometrix-campaign/_pipeline/cast_run.py` applies `volume=0.25` after CAST's export. Wanted: a way to keep a quiet mix (for example normalise only when the volume is 1.0, or a "keep my levels" switch on export).

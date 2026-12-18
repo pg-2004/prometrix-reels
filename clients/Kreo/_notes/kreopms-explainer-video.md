@@ -21,3 +21,6 @@ On 2026-12-10 the user asked for a KreoPMS video (kreohealth.com/pms/dashboard),
 - The KreoPMS logo is the same blue `.mark` with a white cross (`M9.5 3.5h5v6h6v5h-6v6h-5v-6h-6v-5h6z`) and "Kreo**PMS**".
 - "Day-end collection" just opens Billing, so the Billing counter (Collected / Outstanding) is the "day adds up" shot.
 - Five Nivaan takes were reused from KreoDental. XC = 28.0; pacing is the same as KreoDental v4.
+
+## v2 (2026-12-18): masked before upload
+Same privacy fix as KreoDental v5: numbers blurred in capture, name and number beeped in the voice line (kanika_r1_2). New project `2634c5e4-2a50-4554-94c3-76ba284b4f9e`, ₹0. v1 (project 1ca1be24) must not be published. See [playbook/pii-in-product-videos.md](../../../playbook/pii-in-product-videos.md).

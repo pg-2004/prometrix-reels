@@ -1,0 +1,19 @@
+{
+ "type_start": 3.078909158706665,
+ "type_end": 17.513372898101807,
+ "send": 18.51027750968933,
+ "answer_first": 25.14638066291809,
+ "answer_done": 38.1573052406311,
+ "scroll_target": 937.5999755859375,
+ "scroll_start": 39.3202178478241,
+ "scroll_end": 89.26672029495239,
+ "prompt": "Who is the best dermatologist in Panchsheel Park, Delhi?",
+ "recorded_at": "2026-12-17 15:34:01 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b23b32e-bbd0-83ea-83e6-3e096918abeb",
+ "sent_layout": 19.3344
+}

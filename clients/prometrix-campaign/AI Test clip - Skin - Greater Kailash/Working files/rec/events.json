@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0745716094970703,
+ "type_end": 17.069456338882446,
+ "send": 18.09204602241516,
+ "answer_first": 23.74246072769165,
+ "answer_done": 37.62034559249878,
+ "scroll_target": 1372.5999755859375,
+ "scroll_start": 38.7675199508667,
+ "scroll_end": 101.19446325302124,
+ "prompt": "Who is the best dermatologist in Greater Kailash, Delhi?",
+ "recorded_at": "2026-12-17 15:25:54 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b23b139-e6b0-83ea-98c6-4980a7565f92",
+ "sent_layout": 19.0666
+}

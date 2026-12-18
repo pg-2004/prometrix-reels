@@ -21,3 +21,6 @@ The user asked for "the same video for KreoPhysio" right after [kreopms-explaine
 - New takes: q2_1, q6_1, q7_2, Kanika r1_1. Whisper writes "Kreo Physio" as "Cryo Physio", but the Gemini check says the brand is said right.
 
 **Open:** Movement AI needs a real consented posture photo.
+
+## v2 (2026-12-18): masked before upload
+Same privacy fix: numbers blurred in capture, name and number beeped in the voice line (kanika_r1_1). New project `42a67029-fbdb-4b54-83af-d93c342058d2`, ₹0. v1 (project 42f6e5e7) must not be published. See [playbook/pii-in-product-videos.md](../../../playbook/pii-in-product-videos.md).

@@ -20,12 +20,14 @@ async def main():
             for t in sys.argv[2:]:
                 await pg.evaluate(f"render({float(t)})"); await pg.screenshot(path=str(HERE / "out" / f"st_{t}.png"))
         else:
-            secs, name = float(sys.argv[2]), sys.argv[3]; n = round(secs * 30)
+            if sys.argv[1] == "range": n0, n1, name = round(float(sys.argv[2]) * 30), round(float(sys.argv[3]) * 30), sys.argv[4]   # frames of one stretch only
+            else: secs, name = float(sys.argv[2]), sys.argv[3]; n0, n1 = 0, round(secs * 30)
+            n = n1 - n0
             ff = subprocess.Popen([FF, "-v", "error", "-y", "-f", "image2pipe", "-framerate", "30", "-c:v", "png", "-i", "-",
                                    "-c:v", "libx264", "-preset", "slow", "-crf", "14", "-pix_fmt", "yuv420p", "-movflags", "+faststart",
                                    str(HERE / "out" / f"{name}.mp4")], stdin=subprocess.PIPE)
             for i in range(n):
-                await pg.evaluate(f"render({i / 30})"); ff.stdin.write(await pg.screenshot(type="png"))
+                await pg.evaluate(f"render({(n0 + i) / 30})"); ff.stdin.write(await pg.screenshot(type="png"))
                 if i % 150 == 0: print("frame", i, "/", n, flush=True)
             ff.stdin.close(); ff.wait(); print("wrote", name, n)
         await b.close()

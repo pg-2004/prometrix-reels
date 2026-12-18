@@ -31,3 +31,12 @@ On 2026-12-09 the user said Achievers Studio didn't like the "Cooker Ki Seeti" r
 - Put the Prometrix white "P" (`brand/prometrix_P_watermark_white.png`, CAST asset img4) on as an **editor overlay**, so the user can delete it without remaking the video.
 - Placement: full reel, x 0.885, y 0.918, w 0.075, opacity 0.8.
 - It's faint over the white armchairs.
+
+**Second host reel, "Booking itni aasaan" (2026-12-15).** The owner said "go" on a booking-steps angle (the website's "How it works"). Files are in `clients/Achievers/Week - 20-27 dec/Reel - Booking Itni Aasaan/`; project 5cbf56ec. Opening sample v1 (shots A–B, 8.3 s) delivered; the owner said go, and **full v1 was delivered the same day**: `full v1 (22.7s).mp4`, 680 frames, −14.3 LUFS, about ₹189.50 (5 images + Omni 26 s; speech-to-speech unbilled). Takes: sA_1, sB_1, sC_1, sD_1, sE_2.
+- **New outfit, same host:** gpt-image with last week's fA as the only reference, and the prompt "change only her clothes". This kept the face and set exactly and swapped in their black-blazer look. It's cheap variety for a feed that repeats one host.
+- Omni gave both lines word for word on the first try, with natural pace. Ask for "at a natural pace" and give the clip about 1 s of slack (a 13-word line fit a 6 s clip with speech at 0.48–4.96 s).
+- The line says "WhatsApp" rather than "form", because their website may not be live yet.
+- The New Year idea "Naye saal, naya podcast" is held for the owner to bring up next week.
+- The cutaway was new (boom mic + a plain collar-mic transmitter on the side table, which fits the Gold package's Hollyland mics) so the feed doesn't repeat last week's mugs shot. Saying "no writing of any kind anywhere" kept the props blank.
+- Omni's off-screen voice in a cutaway was at a normal pace this time (a 7-word line filled 0–3.85 s of a 4 s clip) after asking for "a natural, lively pace".
+- **v2 (same day, owner's request):** the brand logo top-left, 0.3 s transitions (crossfade, slide left, slide left, crossfade) and an animated 3.5 s end card. `full v2 - logo, transitions, end card (26s).mp4`, ₹0 extra. v1 (the client's own plain style) is kept. Method: [animated-end-card-clip](../../../playbook/animated-end-card-clip.md).

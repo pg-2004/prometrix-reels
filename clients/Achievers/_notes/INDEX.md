@@ -3,4 +3,4 @@
 Read these before starting a new reel for Achievers. Newest learnings are at the bottom of each note.
 
 - [achievers-studio-reel](achievers-studio-reel.md) — Achievers Studio podcast-studio reel, project fc4cf0e1: 2026-12-05 opening sample v1 delivered (Nivaan + Kanika, 17.5 s, ₹76.46); waiting for voice pick + go; IG images are AI
-- [achievers-studio-host-reels](achievers-studio-host-reels.md) — Achievers Studio rejected the creative Cooker reel (2026-12-09); they want reels exactly like their own: one AI woman host in their set speaking Hindi to camera, no text
+- [achievers-studio-host-reels](achievers-studio-host-reels.md) — Achievers Studio rejected the creative Cooker reel (2026-12-09); they want reels exactly like their own: one AI woman host in their set speaking Hindi to camera, no text. 2nd host reel "Booking itni aasaan" (project 5cbf56ec): full v1 delivered 2026-12-15 (22.7 s, ~₹189.50) + v2 with logo, transitions, animated end card

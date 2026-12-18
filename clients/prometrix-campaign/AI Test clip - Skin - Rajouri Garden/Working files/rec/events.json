@@ -1,0 +1,19 @@
+{
+ "type_start": 3.066465377807617,
+ "type_end": 17.27549910545349,
+ "send": 18.229429006576538,
+ "answer_first": 22.080229997634888,
+ "answer_done": 36.93075227737427,
+ "scroll_target": 1688.60009765625,
+ "scroll_start": 38.055689096450806,
+ "scroll_end": 124.64075875282288,
+ "prompt": "Who is the best dermatologist in Rajouri Garden, Delhi?",
+ "recorded_at": "2026-12-17 15:41:19 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b23b4be-29e0-83ea-9814-2bef0f557864",
+ "sent_layout": 18.5892
+}

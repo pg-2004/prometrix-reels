@@ -64,6 +64,11 @@ How to read the notes:
 - Each reel lives in its own folder: `clients/<Client>/Week - <dates>/Reel - <Name>/`.
   - Deliverables sit at the reel folder's top level: the MP4, `cover.jpg`, `cover 3x4-safe.jpg` and a notes file. See `clients/Dr. Pradhan/Week - 6-13 dec/Reel - Who Holds The Controls/Who Holds The Controls - notes.md` as the template.
   - Everything used to make it goes in `Working files/`: `PLAN.md`, scripts, `state.json` with the CAST project/asset/clip ids, prompts, first frames, captures.
+- **Final reel library (do this for every final reel):** when a reel is final, also copy it into `C:\Users\Admin\Desktop\CLIENT\Videos\<Client>\Week <d Mon> - <d Mon>\` (for example `Week 20 Dec - 27 Dec`) and write its Instagram caption beside it.
+  - **One final video per reel.** No samples, no older versions, no working files. If a reel replaces an earlier one (for example the 8 Dec Konkan restaurant reel replaced the 3 Dec passenger reel), only the newest goes in. If there is a watermarked version, that is the final; name it without "+ Prometrix watermark".
+  - **File name:** `<Client> - <Reel name>.mp4`, with no version or aspect-ratio tags. Several outputs of one job get a short bracket, like `(Tamil)`.
+  - **Caption file:** same name with `.txt`, UTF-8. It holds the caption to paste (keywords worked in, in the client's language or Hinglish), 8–12 hashtags, a KEYWORDS line, and a CHECK BEFORE POSTING list (open placeholders such as registration numbers, unconfirmed phone numbers, AI-people sign-off). Add "Some scenes in this video were made with AI." where AI footage is used. Reuse the caption already in the reel's notes file if there is one. Examples are in any week folder under `Videos\`.
+  - Week = the week the reel is planned for, Sunday to Sunday. Copy, never move. This folder is on the owner's machine only (not in git); the teammate sends the final file to the owner.
 - **One reel, one person at a time.** Two people editing the same `state.json` or the same CAST timeline will clash.
 - **After every reel, write down what was learned:**
   - add a note, or a section to an existing one, in `clients/<Client>/_notes/`, and add a line to its `INDEX.md`;
