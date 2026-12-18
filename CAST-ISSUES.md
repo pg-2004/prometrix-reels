@@ -20,7 +20,7 @@ Format:
 
 ## 2026-12-12: speech-to-speech cost report rejected (HTTP 422)  [open]
 - Where: `services/credit_service.record_tts` → `https://prometrix.ai/api/v1/cost-computation/report`, called with `model_name="eleven_multilingual_sts_v2"` (the reels' `sts.py`).
-- What happened: each speech-to-speech call printed "credit: report to Prometrix failed … 422 Unprocessable Entity". The audio was made, but the cost was not recorded centrally. Two calls on TCT "Nuskhe" (project 650b356a, 12 Dec).
+- What happened: each speech-to-speech call printed "credit: report to Prometrix failed … 422 Unprocessable Entity". The audio was made, but the cost was not recorded centrally. Two calls on TCT "Nuskhe" (project 650b356a, 12 Dec). Four more on Dr Pradhan "The First Visit" (project 8d3572ae, 18 Dec): logged at ₹0 in `cast_credit_tx.log`.
 - Also: `sts.py` / alignment calls that go straight to ElevenLabs (e.g. `/v1/forced-alignment`) have no cost report at all.
 - Workaround used: none. The costs are listed by hand in the reel's notes so the owner can reconcile the wallet. Likely fix: add the STS model (and forced alignment) to the cost-computation model list, or map STS to a known TTS model name.
 

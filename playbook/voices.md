@@ -21,10 +21,13 @@ When you pick a new voice for a client, **add it here** and in the client's note
 | Client | Role | Voice | ID | Model / settings | Note |
 |---|---|---|---|---|---|
 | Dr Pradhan | Dr Pradhan himself | **Pradhan** (his clone) | `DWhzI4BxthACocpV8wdY` | v3, style "calm, warm, reassuring"; speech-to-speech `eleven_multilingual_sts_v2` for lip-sync | he must approve every word |
-| Dr Pradhan | worried father / older man | **Danish Khan – Calm** (library) | `xZp4zaaBzoWhWxxrcAij` | v3, Hindi | Bill was rejected for this role |
+| Dr Pradhan | worried father / older man | **Danish Khan – Calm** (library) | `xZp4zaaBzoWhWxxrcAij` | v3, Hindi | Bill was rejected for this role; The First Visit used it by speech-to-speech over Omni's lip-synced clip |
+| Dr Pradhan | son, about 32 (Hindi) | **Nivaan A** (library) | `UksqaCE9jifDW7sC50OM` | speech-to-speech over Omni's clip | The First Visit, 18 Dec |
 | Dr Pradhan | grave Hindi narrator | **Bill** (stock) | `pqHfZKP75CvOlQylNhV4` | v3, style "slow, deep, emotional storyteller" | The Drawer v4 |
 | TCT | narrator (Indian English) | **Vanishree** (library) | `TmPeb2hSxdVrThJLywkg` | v3, en | owner's pick over Alisha |
 | TCT | Blinky (mascot) | **Teddy** (library) | `XjGYkUkzth8BPs29fmcV` | v3; dub over Omni's mouth, mute Omni's speech | Omni changes a mascot's voice between clips |
+| TCT | Dr. Tara (animated doctor, Hindi) | **Kanika** (library) | `C2S5J6WvmHnrQWjUu6Rg` | speech-to-speech over Omni's clip (`eleven_multilingual_sts_v2`, stability 0.5) | Nuskhe and Patients Ke Sawaal reels; keeps lip-sync |
+| TCT | Smiley (mascot, Hindi) | **Bholu** (library) | `5krdMTA5HonvWAlY2vSx` | speech-to-speech over Omni's clip | Patients Ke Sawaal, 18 Dec; Kiran `ss0PMu3rEfIwrYgOOl5S` was the other option |
 | TCT | alternative narrators | Alisha / Riya Rao | `ftDdhfYtmfGP0tFlBYA1` / `vYENaCJHl4vFKNDYPr8y` | v3, en | Alisha is slow with `[cheerful]` |
 | Konkan | energetic Hindi narrator | **Bunty** (library) | `nwj0s2LU9bDWRKND5yzA` | v3, Hindi | E-Metro reels |
 | Konkan | calm female Hindi narrator | **Kanika** (library) | `C2S5J6WvmHnrQWjUu6Rg` | v3, Hindi, **stability 0.5, no tag** | NDuro 2.0 "Poora bazaar" reel; teammate picked her over Bunty, Jeevan (`kgtHcFiFHhJ3FFuaGsN7`) and Nivaan, 17 Dec |

@@ -12,7 +12,7 @@ Last updated 11 Dec 2026.
 - **What he does:** robotic surgery for prostate, kidney and bladder cancer (uro-oncology), plus kidney transplants.
 - **Where:** **Shalby International Hospital, Gurugram.** The weekly plan PDF still says "Dwarka". That is out of date: he moved (see `Week - 23-29 nov\Dr. Pradhan's New Practice Location.png`). Always write Gurugram.
 - **Website:** dradityapradhanurologist.com. It is the only source for claims.
-- **Campaign line:** "Cancer nikalna hai. Zindagi nahin." (Remove the cancer, not the life.)
+- **Campaign line:** "Cancer nikalna hai. Zindagi nahin." (Remove the cancer, not the life.) **A one-time slogan, not for every reel** (the teammate, 18 Dec 2026): Drawer and Controls used it; don't add it to a new reel unless asked.
 - **Goal of every reel:** OPD consult bookings. The CTA is one button: **Book an OPD consult**.
 - **Audience:** men aged 50+ and their sons and daughters. Hindi first, the way he speaks in OPD, with English words only where Hindi has none.
 
@@ -106,7 +106,7 @@ These rules come from the edits the owner made to the first reels:
 ## 7. How to work (the method)
 
 1. **Brief:** goal (feel / know / do), length (about 25–48 s, 9:16), language, and the budget for paid generations. Ask the owner only for what is missing.
-2. **Plan:** write `PLAN.md` with the idea, timed beats (HOOK 0–3 s → TURN → PROOF → PROMISE → black card with the campaign line → end card + CTA), on-screen text, voice lines, AI vs real, and cost. **Wait for "go".**
+2. **Plan:** write `PLAN.md` with the idea, timed beats (HOOK 0–3 s → TURN → PROOF → PROMISE → end card + CTA; no campaign-line card unless asked), on-screen text, voice lines, AI vs real, and cost. **Wait for "go".**
 3. **Opening sample** (about 15 s) first → full v1 → QC → deliver.
 4. **QC:**
    - a 15–20 frame contact sheet;
