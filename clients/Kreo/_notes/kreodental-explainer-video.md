@@ -43,3 +43,6 @@ On 2026-12-10 the user **rejected** the AI-footage hook ([kreodental-hook-reel](
 - Fix: **one pacing rule for every line.** `pace.py` with SPEED=1.0, MAXSIL 0.45, KEEP 0.34 into `out/vo_p3`. `warp.py` now warps the intro too (lead 0.8 s; gap = max(0.4, 0.4 + 0.5·(g − 0.4))). Upload keys use `p3_`.
 - Intro 18.1 → 14.7 s; explainer 55.2 → 62.1 s.
 - **Lesson:** never speed up only part of a film; the user notices the mismatch. And a `[softly]` tag on the last line changes Nivaan's tone; keep `[warmly]` like the rest (n8_5).
+
+## v5 (2026-12-18): masked after YouTube removal
+YouTube removed v4 on 2026-12-17 (non-public personal information: phone numbers next to names, medical tag, a spoken name and number). v5 = every phone number blurred in the capture, the name and ten digit words beeped in the voice line, new Reel Lab project `36ceaa73-4936-45ff-beab-dc856537eb3a`, ₹0. Names left visible (fictional). Full method: [playbook/pii-in-product-videos.md](../../../playbook/pii-in-product-videos.md); reel notes: `explainer v5 - notes.md`. **Never publish v3/v4.**

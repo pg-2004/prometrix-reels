@@ -214,7 +214,8 @@ $('bug').innerHTML=kdLogo(46,34);
 $('cam').innerHTML=[...new Set(SCREENS.map(s=>s[0]))].map(n=>`<img id="s_${n}" src="img/${n}.jpg">`).join('')
  +RINGS.map((r,i)=>`<div class="ring" id="r${i}"></div>`).join('')+TAPS.map((r,i)=>`<div class="tap" id="tp${i}"></div>`).join('')
  +[0,1,2].map(i=>`<div class="pulse" id="pl${i}"></div>`).join('');
-$('kartext').innerHTML=KAR.map((k,i)=>`<span class="k" id="k${i}">${k[0]}</span>`).join(' ');
+// privacy (18 Dec 2026): any word with 4+ digits (the dictated phone number) is blurred; the voice beeps it too
+$('kartext').innerHTML=KAR.map((k,i)=>`<span class="k" id="k${i}"${/\d{4,}/.test(k[0])?' style="display:inline-block;filter:blur(10px)"':''}>${k[0]}</span>`).join(' ');
 for(const id of ['karmini','recmini']) $(id).innerHTML=Array.from({length:9},(_,i)=>`<b id="${id}${i}"></b>`).join('');
 const C1W=[['Your',.21],['hands',.47],['stay',.88],['where',1.24],['they',1.46],['belong…',1.6]];
 $('c1').innerHTML=C1W.map((w,i)=>`<span class="w" id="c1w${i}">${w[0]}${i<C1W.length-1?' ':''}</span>`).join('');

@@ -12,6 +12,7 @@ from playwright.sync_api import sync_playwright
 HERE = Path(__file__).parent; CAP = HERE / "cap"; CAP.mkdir(exist_ok=True)
 APP = "http://127.0.0.1:5182/pms/"
 sys.path.insert(0, str(HERE)); import fixtures  # noqa: E402
+from privacy_mask import snap  # noqa: E402  phone numbers / emails on screen are blurred in the saved PNG (YouTube PII removal, 17 Dec 2026)
 
 # hide what only a developer sees: the dev role switcher and the React Query devtools badge
 CLEAN = """(() => { const st = document.createElement('style');
@@ -58,7 +59,7 @@ def run(path, name=None, w=1600, h=900, wait=1500, steps=None, log_only=False):
                 r = pg.evaluate(st["eval"])
                 if r is not None: print("EVAL", json.dumps(r, ensure_ascii=False)[:1500], flush=True)
             elif "scroll" in st: pg.evaluate(f"document.querySelector({json.dumps(st['scroll'][0])}).scrollTop = {st['scroll'][1]}")
-            elif "shot" in st: pg.screenshot(path=str(CAP / f"{st['shot']}.png"))
+            elif "shot" in st: snap(pg, CAP / f"{st['shot']}.png")
             elif "select" in st:  # [selector-of-select-containing, regex for the option text]
                 sel = pg.locator(st["select"][0]).first
                 opts = sel.evaluate("s => [...s.options].map(o => [o.value, o.text])")
@@ -69,7 +70,7 @@ def run(path, name=None, w=1600, h=900, wait=1500, steps=None, log_only=False):
                 except Exception: bb = None
                 boxes[st["box"][0]] = [round(bb["x"], 1), round(bb["y"], 1), round(bb["width"], 1), round(bb["height"], 1)] if bb else None
                 bf.write_text(json.dumps(boxes, indent=1))
-        if name and not log_only: pg.screenshot(path=str(CAP / f"{name}.png"))
+        if name and not log_only: snap(pg, CAP / f"{name}.png")
         b.close()
     for s in seen: print(*s)
     return seen
