@@ -1,4 +1,4 @@
-# KreoDerma explainer (16:9), plan v1 (18 Dec 2026): AWAITING OWNER'S "GO"
+# KreoDerma explainer (16:9), plan v1 (18 Dec 2026): BUILT as v1 (see ../KreoDerma explainer v1 - notes.md). Owner said "create"; cap Rs 15 used, spent Rs 8.12; no skin photos, no CTA number
 
 Same recipe as KreoDental v5, KreoPMS v2 and KreoPhysio v2: no AI footage. KreoHealth logo intro, then **real KreoDerma screens** (the public build at kreohealth.com/kreoderma/, which exists and is titled "KreoDerma — Practice Management") animated in the HTML stage, voiced, assembled in a **new** CAST Reel Lab project. Follow [playbook/html-stage-videos.md](../../../../playbook/html-stage-videos.md) and, from the first capture, [playbook/pii-in-product-videos.md](../../../../playbook/pii-in-product-videos.md).
 
