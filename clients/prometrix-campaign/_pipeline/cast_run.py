@@ -10,16 +10,17 @@ Run ONE locality at a time (the CAST wallet and Reel Lab are shared)."""
 import json, subprocess, sys, time
 from pathlib import Path
 import httpx
+from cohort import C, folder
 
 HERE = Path(__file__).parent
 LOC = sys.argv[1]
-REEL = HERE.parent / f"AI Test clip - Skin - {LOC}"
+REEL = HERE.parent / folder(LOC)
 WF = REEL / "Working files"; OUT = WF / "out"; ST = WF / "state.json"
 API = "http://localhost:3001/api/reel-lab/projects"
 FF = "D:/My Agent/CAST/backend/venv/Lib/site-packages/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v7.1.exe"
 BRAND = HERE.parent.parent.parent / "brand"
 MUSIC = HERE / "music" / "music_628139.mp3"
-MUSIC_VOL = 0.25      # owner, 17 Dec 2026: "if this volume is 100 make it 25", for all videos.
+MUSIC_VOL = C["music"]      # skin 0.25; dental 0.0625 (see cohort.py).  Originally: owner, 17 Dec 2026: "if this volume is 100 make it 25", for all videos.
 # CAST's export re-normalises the whole mix to -14 LUFS, so with music as the only sound its volume slider changes
 # nothing in the export (CAST-ISSUES.md). The 25 % is applied again in the final re-encode below.
 s = json.loads(ST.read_text()) if ST.exists() else {}
@@ -48,7 +49,7 @@ def build():
 with httpx.Client(timeout=300) as h:
     if "--render-only" not in sys.argv:
         if not s.get("project_id"):       # a re-run continues the same project; it never makes a second one
-            r = h.post(API, json={"title": f"Prometrix campaign \u2014 BEACON AI Test \u00b7 Skin \u00b7 {LOC}", "mode": "studio",
+            r = h.post(API, json={"title": f"Prometrix campaign \u2014 BEACON AI Test \u00b7 {C['folder']} \u00b7 {LOC}", "mode": "studio",
                                   "video_provider": "veo", "video_model": "gemini-omni-1.2-flash", "aspect_ratio": "9:16"})
             r.raise_for_status(); s["project_id"] = r.json()["data"]["id"]; save_state()
         BASE = f"{API}/{s['project_id']}"
@@ -79,7 +80,7 @@ with httpx.Client(timeout=300) as h:
             if d.get("final_video_url"):
                 (OUT / "cast_9x16.mp4").write_bytes(httpx.get(d["final_video_url"], timeout=300).content)
             break
-src, name = OUT / "cast_9x16.mp4", REEL / f"AI Test v3 - Skin - {LOC} (9x16 WhatsApp).mp4"
+src, name = OUT / "cast_9x16.mp4", REEL / f"AI Test v3 - {C['folder']} - {LOC} (9x16 WhatsApp).mp4"
 subprocess.run([FF, "-loglevel", "error", "-y", "-i", str(src), "-c:v", "libx264", "-profile:v", "main", "-bf", "0", "-preset", "slow",
                 "-crf", "19", "-pix_fmt", "yuv420p", "-af", f"volume={MUSIC_VOL}", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(name)], check=True)
 print("wrote", name.name, round(name.stat().st_size / 1e6, 1), "MB")

@@ -1,0 +1,18 @@
+{
+ "type_start": 3.0473313331604004,
+ "type_end": 15.362107992172241,
+ "send": 16.334773540496826,
+ "answer_first": 19.511954307556152,
+ "answer_done": 30.884464740753174,
+ "scroll_target": 1356.5999755859375,
+ "scroll_start": 31.94413161277771,
+ "scroll_end": 74.9613425731659,
+ "prompt": "Who is the best dentist in Safdarjung Enclave, Delhi?",
+ "recorded_at": "2026-12-19 16:05:07 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b265d84-1310-83ea-91a2-843518a4e168"
+}

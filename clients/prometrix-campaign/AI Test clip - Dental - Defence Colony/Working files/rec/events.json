@@ -1,0 +1,18 @@
+{
+ "type_start": 3.1453514099121094,
+ "type_end": 15.707719087600708,
+ "send": 16.71056056022644,
+ "answer_first": 20.144678831100464,
+ "answer_done": 33.127909421920776,
+ "scroll_target": 1570.5999755859375,
+ "scroll_start": 34.22559857368469,
+ "scroll_end": 88.39176177978516,
+ "prompt": "Who is the best dentist in Defence Colony, Delhi?",
+ "recorded_at": "2026-12-19 17:41:51 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b267421-e688-83ea-8d9b-197e71eda589"
+}

@@ -1,0 +1,19 @@
+{
+ "type_start": 3.1576120853424072,
+ "type_end": 16.237409591674805,
+ "send": 17.243085622787476,
+ "answer_first": 20.942923069000244,
+ "answer_done": 36.116053104400635,
+ "scroll_target": 1326.5999755859375,
+ "scroll_start": 37.29205894470215,
+ "scroll_end": 99.99182462692261,
+ "prompt": "Who is the best dentist in Greater Kailash, Delhi?",
+ "recorded_at": "2026-12-19 15:50:17 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2659ef-46a4-83ea-a1a4-e8b51ee52dba",
+ "sent_layout": 17.9091
+}

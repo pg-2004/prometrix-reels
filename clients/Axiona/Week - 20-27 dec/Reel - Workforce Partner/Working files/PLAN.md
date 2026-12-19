@@ -1,6 +1,6 @@
 # Axiona Consulting: "Workforce Partner" reel
 
-**Status (19 Dec 2026, evening):** **full v1 delivered** (41.8 s), with the stand-in voice: see `../Axiona Consulting - Workforce Partner - notes.md`. Waiting on her voice note (to clone), her name/role, the contact, and the likeness OK.
+**Status (19 Dec 2026, evening):** **full v2 delivered** (41.6 s: "Axiona Consulting", the round badge, subtitles with gold keywords). v1 was 41.8 s, with the stand-in voice: see `../Axiona Consulting - Workforce Partner - notes.md`. Waiting on her voice note (to clone), her name/role, the contact, and the likeness OK.
 **Earlier status:** "go" given. Name: **Axiona Consulting**. No budget cap. Female voice.
 **Direction changed (user, 19 Dec):** the woman in the client's photo is **the presenter of the whole reel**: she stands in her office and explains everything to camera. "She is the command of the video." The clockwork opening was rejected, and the photo is not just one beat.
 - **Presenter sample (10.4 s) done:** `Axiona Consulting - Workforce Partner - presenter sample (10.4s, STAND-IN voice).mp4` in the reel folder. Reel Lab project `62a788ea-d6be-41ea-bdb6-57e8832e9940` (ids in `state.json`).

@@ -1,0 +1,19 @@
+{
+ "type_start": 3.008446455001831,
+ "type_end": 13.496175289154053,
+ "send": 14.47444748878479,
+ "answer_first": 17.669912576675415,
+ "answer_done": 29.082773447036743,
+ "scroll_target": 1196.5999755859375,
+ "scroll_start": 30.162489652633667,
+ "scroll_end": 67.8426034450531,
+ "prompt": "Who is the best dentist in Green Park, Delhi?",
+ "recorded_at": "2026-12-19 15:51:58 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b265a75-af18-83ea-9d20-8216b8960f0d",
+ "sent_layout": 14.6785
+}

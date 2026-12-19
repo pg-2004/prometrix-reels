@@ -4,12 +4,13 @@ recorded answer. Writes 'Who must NOT get this template.md' (send #, clinic only
   python exclusions.py "<Locality>" [...]"""
 import re, sys, zipfile, xml.etree.ElementTree as ET
 from pathlib import Path
+from cohort import C, folder
 XLSX = "C:/Users/Admin/Desktop/Prometrix campaign/Delhi_Doctor_Cohorts_WA_Voice_December.xlsx"
 M = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
 z = zipfile.ZipFile(XLSX)
 ss = ["".join(t.text or "" for t in si.iter(M + "t")) for si in ET.fromstring(z.read("xl/sharedStrings.xml")).findall(M + "si")]
 rows = []
-for r in ET.fromstring(z.read("xl/worksheets/sheet3.xml")).iter(M + "row"):
+for r in ET.fromstring(z.read("xl/worksheets/sheet%d.xml" % C["sheet"] + "")).iter(M + "row"):
     d = {}
     for c in r.findall(M + "c"):
         v = c.find(M + "v")
@@ -19,9 +20,9 @@ for r in ET.fromstring(z.read("xl/worksheets/sheet3.xml")).iter(M + "row"):
 rows = [r for r in rows if re.fullmatch(r"\d+(\.0)?", str(r.get("A", "")))]
 for r in rows: r["A"] = str(int(float(r["A"])))
 norm = lambda s: re.sub(r"[^a-z0-9 ]", " ", s.lower())
-STOP = {"dr", "drs", "dr.", "md", "clinic", "skin", "hair", "the", "and", "of", "centre", "center", "hospital", "delhi", "dermatology", "dermatologist"}
+STOP = {"dr", "drs", "dr.", "md", "clinic", "skin", "hair", "the", "and", "of", "centre", "center", "hospital", "delhi", "dermatology", "dermatologist", "dental", "dentist", "dentists", "dentistry", "care", "smile", "smiles", "multispeciality", "speciality", "implant", "implants", "orthodontic"}
 for loc in sys.argv[1:]:
-    reel = Path(__file__).parent.parent / f"AI Test clip - Skin - {loc}"
+    reel = Path(__file__).parent.parent / folder(loc)
     ans = (reel / "Working files" / "rec" / "answer.txt").read_text(encoding="utf-8")
     names = [n.strip() for n in re.findall(r"^\d+\.[ \t]*\n?[ \t]*(Dr\.?[^\n]*?|[A-Z][^\n]*?)[ \t]*$", ans, re.M) if not re.fullmatch(r"[\d.]+", n.strip())]                     # the numbered doctors
     clinics = [c.strip() for c in re.findall(r"^Clinic:\s*(.+)$", ans, re.M)]
@@ -43,7 +44,7 @@ for loc in sys.argv[1:]:
             hits.append((r["A"], r.get("G") or r.get("E"), "; ".join(sorted(set(why)))))
     lines = [f"# {loc}: who must NOT get this clip", "",
              f"ChatGPT's recorded answer (rec/answer.txt) names: {', '.join(names) or '(none parsed)'}.", "",
-             f"C1 targets in {loc}: {len(mine)}. Matched by name or clinic: {len(hits)}.", "",
+             f"{C['tab']} targets in {loc}: {len(mine)}. Matched by name or clinic: {len(hits)}.", "",
              "| Send # | Clinic | Matched on |", "|---|---|---|"] + [f"| {a} | {b} | {c} |" for a, b, c in hits]
     lines += ["", f"So {len(mine) - len(hits)} of {len(mine)} can get it. Matching is by name tokens: a person should eyeball the list before sending, and the answer changes between runs (see the notes)."]
     (reel / "Who must NOT get this template.md").write_text("\n".join(lines) + "\n", encoding="utf-8")

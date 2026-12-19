@@ -1,0 +1,19 @@
+{
+ "type_start": 2.9972739219665527,
+ "type_end": 13.262852668762207,
+ "send": 14.192481756210327,
+ "answer_first": 17.338478088378906,
+ "answer_done": 27.983850717544556,
+ "scroll_target": 842.5999755859375,
+ "scroll_start": 29.050861597061157,
+ "scroll_end": 56.110878705978394,
+ "prompt": "Who is the best dentist in Pitampura, Delhi?",
+ "recorded_at": "2026-12-19 15:59:38 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b265c4d-1b10-83ea-8fd0-ea18190bca51",
+ "sent_layout": 14.5137
+}

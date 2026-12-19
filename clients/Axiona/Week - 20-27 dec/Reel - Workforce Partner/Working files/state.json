@@ -35,7 +35,8 @@
     "p4": "46db3686-59de-49f0-b10b-d077a7eb5915",
     "p5": "2bd2ec11-02b9-411f-bc9b-d0c7e7c86fd4",
     "bed_full2": "e6631caa-1841-43a9-89ca-d27f2a0b374e",
-    "bed_full3": "13cc79f8-1bf8-4b6d-a394-bf4dda3be59b"
+    "bed_full3": "13cc79f8-1bf8-4b6d-a394-bf4dda3be59b",
+    "p2b": "67e338db-6cf7-4f21-9e8a-d2ee9c825839"
   },
   "audio_dur": {
     "bed_sample": 10.5,
@@ -50,6 +51,7 @@
     "p4": 10.06,
     "p5": 6.09,
     "bed_full2": 41.77,
-    "bed_full3": 41.57
+    "bed_full3": 41.57,
+    "p2b": 8.07
   }
 }

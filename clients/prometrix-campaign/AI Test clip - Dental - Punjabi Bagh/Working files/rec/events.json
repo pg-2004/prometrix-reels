@@ -1,0 +1,19 @@
+{
+ "type_start": 3.059142827987671,
+ "type_end": 13.932408809661865,
+ "send": 14.876188278198242,
+ "answer_first": 18.62449884414673,
+ "answer_done": 29.77386450767517,
+ "scroll_target": 1490.5999755859375,
+ "scroll_start": 30.845736265182495,
+ "scroll_end": 78.72438192367554,
+ "prompt": "Who is the best dentist in Punjabi Bagh, Delhi?",
+ "recorded_at": "2026-12-19 16:01:30 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b265ca6-b424-83ea-ba1c-f67b1d3303b7",
+ "sent_layout": 15.0576
+}

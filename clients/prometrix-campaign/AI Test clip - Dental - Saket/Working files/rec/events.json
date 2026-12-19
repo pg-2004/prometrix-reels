@@ -1,0 +1,18 @@
+{
+ "type_start": 3.003899097442627,
+ "type_end": 12.209340572357178,
+ "send": 13.18984341621399,
+ "answer_first": 15.916550874710083,
+ "answer_done": 28.238420009613037,
+ "scroll_target": 1092.5999755859375,
+ "scroll_start": 29.324084520339966,
+ "scroll_end": 63.89449691772461,
+ "prompt": "Who is the best dentist in Saket, Delhi?",
+ "recorded_at": "2026-12-19 16:06:44 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b265def-c61c-83ea-8973-9a076a4cee77"
+}

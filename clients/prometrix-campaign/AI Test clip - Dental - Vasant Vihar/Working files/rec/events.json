@@ -1,0 +1,18 @@
+{
+ "type_start": 3.0154991149902344,
+ "type_end": 13.968706846237183,
+ "send": 14.936696290969849,
+ "answer_first": 17.032957553863525,
+ "answer_done": 29.32231593132019,
+ "scroll_target": 1047.5999755859375,
+ "scroll_start": 30.373114347457886,
+ "scroll_end": 63.809701681137085,
+ "prompt": "Who is the best dentist in Vasant Vihar, Delhi?",
+ "recorded_at": "2026-12-19 16:09:58 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b265eb2-20c4-83ea-a7b8-fe7ca588d8cd"
+}

@@ -2,12 +2,14 @@
 (written to the reel's Working files/qc and as '<reel> contact sheet.jpg' next to the video).
   python qc.py   (CAST venv python; PIL + the bundled ffmpeg)"""
 import re, subprocess, sys
+import os
 from pathlib import Path
+from cohort import C
 from PIL import Image, ImageDraw
 FF = "D:/My Agent/CAST/backend/venv/Lib/site-packages/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v7.1.exe"
 ROOT = Path(__file__).parent.parent
 rows = []
-for reel in sorted(ROOT.glob("AI Test clip - Skin - *")):
+for reel in sorted(ROOT.glob(f"AI Test clip - {C['folder']} - *")):
     vids = list(reel.glob("AI Test v3 - *.mp4"))
     if not vids:
         continue

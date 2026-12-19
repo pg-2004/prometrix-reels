@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0662407875061035,
+ "type_end": 13.441022396087646,
+ "send": 14.380833387374878,
+ "answer_first": 19.047672748565674,
+ "answer_done": 33.2441143989563,
+ "scroll_target": 1436.5999755859375,
+ "scroll_start": 34.319313287734985,
+ "scroll_end": 79.08173656463623,
+ "prompt": "Who is the best dentist in Janakpuri, Delhi?",
+ "recorded_at": "2026-12-19 15:56:21 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b265b71-74ac-83ea-9b71-5731c06e96c0",
+ "sent_layout": 14.5428
+}

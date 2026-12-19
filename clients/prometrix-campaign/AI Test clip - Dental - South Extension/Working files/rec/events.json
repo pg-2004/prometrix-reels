@@ -1,0 +1,18 @@
+{
+ "type_start": 3.040137529373169,
+ "type_end": 14.68654203414917,
+ "send": 15.627882719039917,
+ "answer_first": 18.268328428268433,
+ "answer_done": 27.95183801651001,
+ "scroll_target": 1117.5999755859375,
+ "scroll_start": 29.02480411529541,
+ "scroll_end": 63.67761015892029,
+ "prompt": "Who is the best dentist in South Extension, Delhi?",
+ "recorded_at": "2026-12-19 16:08:21 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b265e51-3414-83ea-aaac-aabdb98150ff"
+}

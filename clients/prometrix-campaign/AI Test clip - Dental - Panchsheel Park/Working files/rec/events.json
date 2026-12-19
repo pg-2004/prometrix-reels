@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0114333629608154,
+ "type_end": 14.637830972671509,
+ "send": 15.60974907875061,
+ "answer_first": 18.705342531204224,
+ "answer_done": 30.481712341308594,
+ "scroll_target": 1355.5999755859375,
+ "scroll_start": 31.56264019012451,
+ "scroll_end": 74.54515266418457,
+ "prompt": "Who is the best dentist in Panchsheel Park, Delhi?",
+ "recorded_at": "2026-12-19 15:58:09 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b265be1-d990-83ea-97d1-f7afa4fa1acd",
+ "sent_layout": 15.863
+}

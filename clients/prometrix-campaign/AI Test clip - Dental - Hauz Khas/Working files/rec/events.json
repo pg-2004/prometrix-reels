@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0138485431671143,
+ "type_end": 13.448030948638916,
+ "send": 14.376908779144287,
+ "answer_first": 18.101322174072266,
+ "answer_done": 29.987343549728394,
+ "scroll_target": 2762.3125,
+ "scroll_start": 31.060347318649292,
+ "scroll_end": 117.9193856716156,
+ "prompt": "Who is the best dentist in Hauz Khas, Delhi?",
+ "recorded_at": "2026-12-19 15:54:29 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b265aef-0858-83ea-a7a7-a3c39f7806f3",
+ "sent_layout": 14.5985
+}

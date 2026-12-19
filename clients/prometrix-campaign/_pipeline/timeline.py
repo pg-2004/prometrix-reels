@@ -11,8 +11,9 @@ D = sys.argv[1]
 LOCALITY = sys.argv[2]
 OW, OH = 1080, 1920                       # 9:16: the only shape Reel Lab can make (all words are CAST text items)
 FPS = 30
-SPECIALTY_PLURAL = sys.argv[3] if len(sys.argv) > 3 else "dermatologists"   # "skin practices" when ChatGPT also names clinics
-HOOK_LABEL = f"{LOCALITY.upper()} \u00b7 SKIN CLINICS"
+from cohort import C
+SPECIALTY_PLURAL = sys.argv[3] if len(sys.argv) > 3 else C["plural"]   # "skin practices" when ChatGPT also names clinics
+HOOK_LABEL = f"{LOCALITY.upper()} \u00b7 {C['hook']}"
 ASKED = "We asked ChatGPT\u2026"
 # music beats (music/beats.npy: 92 BPM track, half-beats every 0.325 s from 0.186 s); key cuts snap to them
 BEAT0, BEAT = 0.186, 0.325

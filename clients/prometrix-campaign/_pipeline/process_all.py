@@ -2,13 +2,12 @@
 Run with the CAST venv python (has numpy, PIL, httpx); the stage render is run with the Playwright env."""
 import subprocess, sys
 from pathlib import Path
+from cohort import C, LOCS, folder
 HERE = Path(__file__).parent
 CAST_PY = "D:/My Agent/CAST/backend/venv/Scripts/python.exe"
 PW_PY = "C:/Users/Admin/Desktop/CLIENT/_tools/pwenv/Scripts/python.exe"
-LOCS = ["Greater Kailash", "Green Park", "Hauz Khas", "Janakpuri", "Panchsheel Park", "Pitampura", "Punjabi Bagh",
-        "Rajouri Garden", "Safdarjung Enclave", "Saket", "South Extension", "Vasant Vihar"]
 for loc in (sys.argv[1:] or LOCS):
-    reel = HERE.parent / f"AI Test clip - Skin - {loc}"
+    reel = HERE.parent / folder(loc)
     wf = reel / "Working files"
     if list(reel.glob("*WhatsApp*.mp4")):
         print("done already:", loc); continue

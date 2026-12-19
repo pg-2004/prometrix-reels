@@ -1,0 +1,19 @@
+{
+ "type_start": 3.016547441482544,
+ "type_end": 14.462706327438354,
+ "send": 15.391332864761353,
+ "answer_first": 18.535661935806274,
+ "answer_done": 30.603386402130127,
+ "scroll_target": 1358.5999755859375,
+ "scroll_start": 31.689234972000122,
+ "scroll_end": 75.780104637146,
+ "prompt": "Who is the best dentist in Rajouri Garden, Delhi?",
+ "recorded_at": "2026-12-19 16:03:19 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b265d16-8e38-83ea-85ee-16af1ad30139",
+ "sent_layout": 15.5877
+}
