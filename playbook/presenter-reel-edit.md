@@ -18,3 +18,12 @@ Learned on RightStep "aur kya?" (2026-12-15, [rightstep-aur-kya-reel](../clients
 **Numbers spoken by Omni:** write them in the line as Hindi words ("bees", "ek sau saath", "teen hazaar"), and add a sentence saying they are said in Hindi words with the value in brackets. All three came out right first time. Show the figure itself on screen (bold serif, em 0.15, label under it at 0.07).
 
 See [animated-end-card-clip](animated-end-card-clip.md), [reel-craft-user-style](reel-craft-user-style.md), [omni-prompting-lessons](omni-prompting-lessons.md).
+
+## A presenter reel from one client photo (Axiona Consulting, 2026-12-19)
+When a client sends a person's photo for a reel, that person **presents the whole reel** (the user's correction: "she is the command of the video").
+- **Start every clip from the original photo**, not from the last frame of the clip before. Chaining drifts the face, and a real person's likeness matters more than continuity. The framing change at each cut hides the pose reset.
+- **Voice:** Omni speaks the line with the lip movement, then speech-to-speech (`sts.py`) converts it into one voice, keeping the timing. Measured in the export, the offset was 0 ms on all five clips. For a real person the final must be **their own clone**: until then, use a marked stand-in and don't post it.
+- **Hands vs text:** tight framing (1.22×) pushes waist-level gestures into the bottom text band. Use wide while they gesture and tight when they nod. For a long list (six services), ease them into a **framed portrait inset** (70 %, under the logo) and put the list in the clean band below.
+- **Sound:** a drum hit on a word's first syllable masks it. Place hits about 0.16 s before the word.
+- **Animation:** CAST text can't animate (CAST-ISSUES, 11 Dec entry). When the user asks for animation and transitions, bake the text and logo into the picture: `fx.py` in the reel's Working files has rise, glow, numeral pop with a rule, caps reveal, light sweep, a button pop with sheen, and gold-edged diagonal wipes. The cost: the words can't be edited in the CAST editor.
+- Render speed: frame-by-frame PIL at 1080×1920 takes about 0.7 s per frame (about 15 min for 42 s). Check stills first, and run full renders in the background.

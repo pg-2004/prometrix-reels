@@ -79,3 +79,26 @@ The brief tags each fact: **[SITE]** is safe to use, **[CONFIRM]** must not be u
 - **Lessons:**
   - A 30 fps uploaded picture exports exactly when its length is a whole number of frames (`FULL_END = round(x * 30) / 30`, trim end + 0.001). A 20.92 s sample lost its last frame.
   - `tools/stt_sarvam.py` rejects audio over 30 s: split the export's sound into halves for the transcript check.
+
+**Axiona Consulting "Workforce Partner" reel (2026-12-19), a new business line:**
+- **Brand:** Axiona **Consulting**: B2B workforce management (manpower deployment, replacement hiring, contract workforce, attendance/payroll, onboarding, statutory compliance).
+  - The logo is a gold A with a figure and star, "Empower • Manage • Grow", on navy (sampled navy #001740, gold #EEB534). The cut-out is in the reel's `Working files/brand/`.
+  - Nothing about it is on the web, so the client's pasted brief is the only source.
+  - The client asked for "lowest cost". We say "at a cost that works for your business" instead (no superlatives).
+- Reel Lab project `62a788ea-d6be-41ea-bdb6-57e8832e9940`. Files in `clients/Axiona/Week - 20-27 dec/Reel - Workforce Partner/`.
+- **The woman in the client's photo is the presenter of the whole reel** (the user's correction after I made a gold-clockwork opening).
+  - Five Omni Frames clips from her cleaned photo (`fP.png`, the "SO…" print painted out). Every clip starts from the original photo, which keeps her likeness.
+  - Omni's speech was converted to Riya Rao by speech-to-speech as a **stand-in**: not for posting until her own clone replaces it.
+- Royal look: grade plus navy vignette, gold-edged diagonal wipes, a gold-framed portrait inset for the six services (it keeps the list off her hands), and an animated end card.
+  - The text and logo are **baked and animated** in `pic.py`/`fx.py`, because CAST text can't animate. The user asked for "good animation and transitions".
+- Full v1: 41.8 s, ₹383.94 (incl. ₹70 for the rejected clockwork clip).
+- Open: her voice note, her name/role, the CTA contact, the likeness OK, a written OK for "dedicated expert".
+- **Lessons:**
+  - A drum hit on a word's first syllable masks it ("Staff"). Put hits about 0.16 s before the word.
+  - Omni's finger counts run one ahead of the words.
+  - Tight framing pushes her hands into the text band. Use wide while she gestures, and tight when she nods.
+- **Correction (client, 19 Dec): the name is "Axiona CONSULTING", not "Consultancy"** (the first logo file said Consultancy).
+  - The official logo is now the **round badge**: navy disc, gold ring, gold A with figure and star, "AXIONA / CONSULTING / Empower • Manage • Grow". Source: `Working files/source/axiona_consulting_logo_round.jpg`; cut-out: `brand/badge_round.png`.
+  - Use the badge top-left (about 0.2 wide) and big on the end card.
+  - Clip p2 was regenerated (p2b) so she *says* "Axiona Consulting". Swapping only the word in the audio would have broken the lip-sync on "-cy".
+- **Client asked for "subtitles with the main words highlighted" (19 Dec):** everything she says is subtitled phrase by phrase (one line each, white serif at y 0.885). Each main word turns gold with a small pop as it's spoken. Word times come from ElevenLabs forced alignment (`align.py`).

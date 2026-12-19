@@ -38,6 +38,7 @@ Format:
 - Where: Reel Lab Editor (`editor.js`) and export (`reel_render.py`).
 - What happened: an overlay or text item can only appear at its start time and vanish at its end. There is no pop, fade or slide, so a sample reel's animated pills and chips can't be matched (Edu Consultancy Reel 1).
 - Workaround used: a synthesized pop sound on each pill or chip as it appears. Suggested fix (from the Edu PLAN): a "pop in" option, a quick fade plus a scale from 85% to 100%, using ASS `\fad` and `\t` in `reel_render.py` and the same effect in the `editor.js` preview. About half a day of work.
+- Again on 19 Dec (Axiona Consulting "Workforce Partner", project 62a788ea): the user asked for "good animation and transitions". Every text and the logo were baked into the uploaded picture with animation (`fx.py`: rise, glow, numeral pop with a gold rule, caps reveal, light sweep, button pop with sheen; gold-edged diagonal wipes between clips). Cost of the workaround: the words can't be edited in the CAST editor any more; a change means editing `pic.py` and re-rendering.
 
 ## 2026-12-12: the editor exports at most 3 minutes  [fixed 2026-12-12, not committed yet: now 10 min, 150 clips, 500 texts, 150 audio]
 - Where: `backend/services/reel_timeline.py`, `MAX_EXPORT_SECONDS = 180`.
