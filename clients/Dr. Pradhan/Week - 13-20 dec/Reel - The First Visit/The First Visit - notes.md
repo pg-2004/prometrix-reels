@@ -1,8 +1,19 @@
-# Dr Aditya Pradhan: "The First Visit" (Pehli Mulaqat) reel, full v2 (18 Dec 2026)
+# Dr Aditya Pradhan: "The First Visit" (Pehli Mulaqat) reel, full v3 (19 Dec 2026)
 
-**File:** `The First Visit - full v2 (40.0s).mp4`. 9:16, 1080×1920, 40.0 s, 1,201 frames, −14.9 LUFS, peak −1.4 dBFS.
+**Files:**
+- `The First Visit - full v3 (40.0s) + Prometrix watermark.mp4`: **the final**, with the colour Prometrix "P" in the bottom-right corner.
+- `The First Visit - full v3 (40.0s).mp4`: the same, with no watermark.
 
-**Changes since v1:** the black "Cancer nikalna hai. Zindagi nahin." card and its voice line are gone. The teammate said it was a one-time slogan, not for every reel. To keep the reel at 40 s, the consult shot is 9 s (was 8), the car 8 s (was 7) and the end card 9.5 s (was 9), all from the same clips. No new generation.
+Both are 9:16, 1080×1920, 40.0 s, 1,201 frames, −14.9 LUFS, peak −1.4 dBFS.
+
+**Changes in v3 (edits made in the CAST editor on 18 Dec, kept as they are):**
+- All Hinglish (Latin-letter) subtitle lines are removed. Only the yellow English subtitles remain, bigger (em 0.06, full width).
+- The consult subtitle is English only, black, at the bottom, and ends at 19.9 s.
+- The end card: the spoken line's subtitles are removed, the role line is bigger, the button moved up to y 0.86, and the small line now runs to two bigger lines.
+- The watermark was added with `tools/add_watermark.py` (overlay `o_prometrix_wm`, the Kreo corner).
+- Known: from 18 to 20 s, the last word of the full-width consult subtitle ("down.") touches the watermark.
+
+**Changes in v2:** the black "Cancer nikalna hai. Zindagi nahin." card and its voice line are gone. The teammate said it was a one-time slogan, not for every reel. To keep the reel at 40 s, the consult shot is 9 s (was 8), the car 8 s (was 7) and the end card 9.5 s (was 9), all from the same clips. No new generation.
 
 **Covers:**
 - `cover.jpg`: full 9:16, the father and son on the sofa, with "Pehli mulaqat mein… hota kya hai?" at the top and his name at the bottom.
@@ -27,7 +38,7 @@ Hashtags: #UroOncology #Urology #ProstateCancer #KidneyCancer #BladderCancer #Se
 ## What's on screen
 | Time | Picture | Voice | On screen |
 |---|---|---|---|
-| 0–7 s | A father and son on a sofa at home, both faces visible; the father holds a report envelope. AI (Omni), lip-synced. | Son (Nivaan): "पापा, अपॉइंटमेंट ले लूँ?" Father (Danish Khan): "वहाँ जाते ही… ऑपरेशन बोल देंगे।" | *Papa, appointment le loon?* / *Papa, should I book the appointment?* · *Wahan jaate hi… operation bol denge.* / *The moment we go, they'll say operation.* |
+| 0–7 s | A father and son on a sofa at home, both faces visible; the father holds a report envelope. AI (Omni), lip-synced. (v3: on-screen text is the yellow English line only.) | Son (Nivaan): "पापा, अपॉइंटमेंट ले लूँ?" Father (Danish Khan): "वहाँ जाते ही… ऑपरेशन बोल देंगे।" | *Papa, appointment le loon?* / *Papa, should I book the appointment?* · *Wahan jaate hi… operation bol denge.* / *The moment we go, they'll say operation.* |
 | 7–14 s | **Dr Pradhan, seated, speaks to camera.** His real website photo, animated by AI; lips match the words. | His clone: "पहली मुलाक़ात में… हम आपकी सारी रिपोर्ट्स देखते हैं, और आपको सब समझाते हैं।" | Small, top left: *Dr Aditya Pradhan · Robotic Uro-Oncologist*. Subtitles. |
 | 14–23 s | A consultation office, filmed from behind the desk. The father and son listen and nod. In the foreground only a hand (white shirt sleeve) draws a simple kidney outline. AI. | His clone (voice-over): "क्या है, कितना है, और आगे क्या-क्या रास्ते हैं… सब बैठकर।" | Ink and teal subtitles on the grey wall at the top, clear of faces and the drawing. |
 | 23–31 s | In the car afterwards. The father is calmer, and the son's hand is on his shoulder. AI, lip-synced. | Father: "चलो… अब समझ आया।" | *Chalo… ab samajh aaya.* / *Okay… now I understand.* |
@@ -80,7 +91,7 @@ On top of that, 8 speech-to-speech calls (son, father ×2, Dr Pradhan) were made
     - `sts.py`: speech-to-speech, now takes a voice argument
     - `make_local.py`: end card
     - `bed.py`: sound bed
-    - `tl.py`: CAST timeline, `save sample|full`
+    - `tl.py`: CAST timeline, `save sample|full`. **Doesn't include the 18 Dec editor edits**; those are in `timeline_edited_live.json`
     - `cast_export.py`: local export, because CAST's own export fails with ffmpeg 9 on the teammate's machine
     - `cover.py`: covers
   - media in `out\` and `qc\` is not in git.

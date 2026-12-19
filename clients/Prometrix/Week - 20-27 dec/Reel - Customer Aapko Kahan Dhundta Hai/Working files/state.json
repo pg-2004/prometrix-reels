@@ -1,0 +1,47 @@
+{
+  "project_id": "4534b938-181a-4564-b457-6ab1e6535eea",
+  "assets": {
+    "logo": "46aa5f37-66e1-4ee7-bfd4-8b2f48e84539",
+    "button": "87a26422-8fb1-4aa3-8139-f8111bd89065"
+  },
+  "audio": {
+    "kanika_b1_1": "c9b24401-124d-4a7e-91e4-94dfdd4b8404",
+    "kanika_b2_2": "475979cb-17e9-443b-b8c0-496cf298a954",
+    "kanika_b3_1": "cad08a3c-1147-4520-a855-421f24f95f27",
+    "pad_sample": "62fbccf7-d098-4caa-9338-8a9ed0c563cd",
+    "sfx_sample": "5deb8c1b-b7c6-431b-80ca-6a8ebd654baa",
+    "kanika_b4_2": "9dd9a891-4067-4877-a588-24dba9d92f4a",
+    "kanika_b5_1": "42475a79-30c1-493f-a0dd-3d4a9a0c12e7",
+    "kanika_b6_1": "fb524272-5be0-4df2-892b-0c8b72918778",
+    "kanika_b7_1": "032502a0-db16-4ae7-b4de-840af29c9f59",
+    "kanika_b8_2": "a6289c82-3a51-4b47-953c-096c185b5af9",
+    "kanika_b9_2": "cfbae9b8-56d0-4847-920c-bf291e71dd52",
+    "kanika_b10_1": "533a0e37-eb56-41e9-996a-8be6e82fab42",
+    "kanika_b11_2": "a3f1752d-580d-4d08-bb03-0999747a6533",
+    "pad_full": "3231aa02-c8e2-45a0-9178-a0466e5dfd00",
+    "sfx_full": "a886e4f7-9294-4397-831a-d346cb461da0"
+  },
+  "dur": {
+    "kanika_b1_1": 2.48,
+    "kanika_b2_2": 8.72,
+    "kanika_b3_1": 6.0,
+    "pad_sample": 19.6,
+    "sfx_sample": 19.6,
+    "stage_sample": 19.5,
+    "kanika_b4_2": 8.32,
+    "kanika_b5_1": 5.44,
+    "kanika_b6_1": 3.44,
+    "kanika_b7_1": 4.0,
+    "kanika_b8_2": 4.56,
+    "kanika_b9_2": 3.28,
+    "kanika_b10_1": 4.32,
+    "kanika_b11_2": 2.48,
+    "pad_full": 60.6,
+    "sfx_full": 60.6,
+    "stage_full": 60.5
+  },
+  "clips_up": {
+    "stage_sample": "936e01a4-bbda-48f8-8bb7-43e1ca2d0ac0",
+    "stage_full": "865704ba-fe1f-4513-99f0-07d1917c2481"
+  }
+}

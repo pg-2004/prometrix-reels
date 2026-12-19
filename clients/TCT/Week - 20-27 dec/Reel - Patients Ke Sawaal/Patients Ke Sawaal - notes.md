@@ -3,6 +3,11 @@
 **File:** `Patients Ke Sawaal - v1.mp4`. 9:16, 1080×1920, 73.23 s, 2,197 frames, −14.0 LUFS, peak −1.8 dBFS.
 `Patients Ke Sawaal - v1 (Prometrix P).mp4` is the same video with the colour Prometrix "P" in the bottom-right corner.
 
+**v2 (19 Dec 2026), the final:** `Patients Ke Sawaal - v2 (your edits) + Prometrix P.mp4`, 2,197 frames, −14.0 LUFS, peak −1.8 dBFS.
+The teammate's edits in the CAST editor: English-only subtitles in black (Hinglish lines removed), logo small top-left, "Animated
+character" label removed, doctor placeholders taken out of the disclosure. The colour P (`o_prometrix_wm`) sits bottom-right for the
+whole reel; on the end card it moves up (`o_prometrix_wm_end`, y 0.905) so it doesn't cover "Animation made with AI."
+
 **Covers:**
 - `cover.jpg`: full 9:16, a clinic frame (Dr. Tara with the SAWAAL 1 card and its stamp), the logo and the title.
 - `cover 3x4-safe.jpg`: logo, Tara, title and the three SAWAAL pills, all inside Instagram's 3:4 grid crop.

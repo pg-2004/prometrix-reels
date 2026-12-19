@@ -37,6 +37,7 @@ When you pick a new voice for a client, **add it here** and in the client's note
 | Achievers Studio | male / female pair | **Nivaan A** / **Kanika** (library) | `UksqaCE9jifDW7sC50OM` / `C2S5J6WvmHnrQWjUu6Rg` | v3, stability 0.0, inline tags | host reel = Kanika via speech-to-speech |
 | Kreo | narrator / receptionist | **Nivaan A** / **Kanika** | as above | v3 | explainers; Sticky Notes reel used George `JBFqnCBsd6RMkjVDRZzb` |
 | Prometrix / VIDYA | narrator | **Nivaan A** | `UksqaCE9jifDW7sC50OM` | v3, stability 0.0, `[sighs]` `[short pause]` `[warmly]` | VIDYA explainer, staff-room reel |
+| Prometrix / DM ad | narrator (Hinglish) | **Kanika** (library) | `C2S5J6WvmHnrQWjUu6Rg` | v3, stability 0.0, `[warmly]` | "Customer aapko kahan dhundta hai?" ad; teammate picked her as warmer than Nivaan A, 19 Dec |
 | Prometrix / LexAI | voices | Sarvam **Amit**, **Priya** | (Sarvam speakers) | bulbul | not billed (no row) |
 | Jaladhara | Hinglish narrator | **Nivaan A** | `UksqaCE9jifDW7sC50OM` | v3; write जलधारा in Devanagari | |
 | Jaladhara | Malayalam | **Ajay** | `yK5OyHRDkLof80lsqkUP` | v3, `language_code` "ml" | only one who said ജലധാര right |

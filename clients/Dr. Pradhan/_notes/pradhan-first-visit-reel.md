@@ -18,6 +18,8 @@ Made on 2026-12-18 by the teammate's Claude. It is the third reel in the "family
 - **Subtitles on the consult shot:** the hand and paper fill the bottom, so the subtitles go on the grey wall at the top (y ≈ 0.09), in ink and teal, smaller (em 0.042) so they stay above their heads.
 - **The 3:4-safe cover:** move the photo down 260 px so the title clears their faces.
 
+**Edits in the CAST editor (18 Dec), the final v3:** every Hinglish (Latin-letter) subtitle line was deleted. Only the yellow English lines stayed, made bigger (em 0.06, w 1.0). The consult line moved to the bottom in black; the end card's spoken-line subtitles went; its role line got bigger and the button moved up. **For the next Dr Pradhan reel, start with English subtitles only, big, at the bottom.** The final file carries the colour P watermark.
+
 **Machine notes (teammate):** CAST's export fails with ffmpeg 9, so use `cast_export.py`, which is copied from the TCT Nuskhe reel. CAST caps item volume at 2.0, so the father's files are boosted 6 dB. Lessons for every client are in [omni-prompting-lessons](../../../playbook/omni-prompting-lessons.md) (2026-12-18).
 
 **Result:** full v2 is 40.0 s, 1,201 frames, −14.9 LUFS, peak −1.4 dBFS, with every voice line word-perfect. The logged cost is ₹247.72 (Omni ₹238 for 34 s, images ₹6, clone ₹3.72). 8 speech-to-speech calls are unlogged, because of the 422 CAST issue.

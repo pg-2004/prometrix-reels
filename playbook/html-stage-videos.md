@@ -75,3 +75,12 @@ The VIDYA explainer's build files were lost. Its full script and storyboard surv
 - Long list lines sound choppy. A conversational question works better ("And the phone? It's covered too…").
 - Every feature shown must really exist in the app. Flag website claims the app doesn't have (VIDYA's "AI doubt resolution").
 - The real screens are the proof: show the actual flow (tap → result), not a mock-up.
+
+## Lessons from the Prometrix DM ad (9:16, 19 Dec 2026)
+
+See `clients/Prometrix/_notes/dm-ad-customer-kahan-dhundta.md`.
+
+- **9:16 phone stages: zoom once, then scroll inside the screen.** Moving the phone to follow content pushes it under the top-left logo. Fix the phone top at about y 200 at 1.2×, and scroll the screen's content instead. Add a white status-bar strip that fades in when the content scrolls, so nothing slides under the notch.
+- **Keep the screen's active content in the top ~1000 px** of a 1212 px screen. Below that, a navy bottom fade gives the CAST serif lines a clean band.
+- **Build a grid of every screen from stills.** `render.py thumbs` renders each screen at its final state and screenshots `#screen`, with the fades and labels hidden, into `stage/img/g*.png`. Run it before the video render.
+- **Transcribing a mix:** start the window at least a second before the line. A window cut right at the first syllable made Sarvam hear "Prometrix" as "Pro Matrix", while the same mix with lead-in read correctly.

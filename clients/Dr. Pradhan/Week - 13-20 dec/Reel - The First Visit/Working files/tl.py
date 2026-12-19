@@ -3,7 +3,10 @@
   python tl.py upload-bed <wav> <key>
   python tl.py upload-pic <mp4> <key>
   python tl.py save sample|full
-  python tl.py render <name>"""
+  python tl.py render <name>
+WARNING (19 Dec): the live CAST timeline has edits made in the CAST editor on 18 Dec (Hinglish lines removed, English
+subtitles bigger, end card changed) plus the watermark overlay. 'save full' would overwrite them. The edited timeline is
+saved in timeline_edited_live.json; build from that, or re-make the edits, and re-run tools/add_watermark.py."""
 import json, subprocess, sys, time
 from pathlib import Path
 import httpx
