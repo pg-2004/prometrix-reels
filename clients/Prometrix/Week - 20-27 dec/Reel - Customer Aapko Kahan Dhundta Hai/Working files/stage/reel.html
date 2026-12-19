@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Prometrix DM ad, 9:16 stage. render(t) draws frame t (seconds). Demo business "Sharma Dental Care" is fictional.
+     Logo and the bottom serif lines are NOT drawn here: they are CAST editor items, so the owner can restyle them. -->
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#081226;font-family:'Plus Jakarta Sans',sans-serif}
+#stage{position:absolute;inset:0;overflow:hidden}
+#bg{position:absolute;inset:0;background:linear-gradient(180deg,#0a1530 0%,#081226 55%,#060e1f 100%)}
+#glow{position:absolute;width:1300px;height:1300px;border-radius:50%;background:radial-gradient(circle,rgba(34,170,205,.22) 0%,rgba(34,170,205,0) 62%)}
+#glow2{position:absolute;width:1000px;height:1000px;border-radius:50%;background:radial-gradient(circle,rgba(60,90,220,.16) 0%,rgba(60,90,220,0) 60%)}
+#dots{position:absolute;inset:-40px;background-image:radial-gradient(rgba(255,255,255,.07) 1.6px,transparent 1.8px);background-size:34px 34px}
+#fadeT{position:absolute;left:0;right:0;top:0;height:250px;background:linear-gradient(180deg,#0a1530 0%,#0a1530 30%,rgba(10,21,48,0) 100%)}
+#fadeB{position:absolute;left:0;right:0;top:1400px;bottom:0;background:linear-gradient(180deg,rgba(7,15,34,0) 0%,#070f22 34%,#060e1f 100%)}
+#label{position:absolute;right:58px;top:74px;text-align:right;color:#fff}
+#label .ag{font-weight:800;font-size:34px;letter-spacing:3px;color:#3cc4e6}
+#label .what{font-weight:500;font-size:25px;opacity:.78;margin-top:4px}
+#demo{position:absolute;left:0;right:0;top:1588px;text-align:center;color:rgba(255,255,255,.38);font-size:20px;font-weight:500;letter-spacing:.5px}
+#phone{position:absolute;left:240px;top:300px;transform-origin:0 0;width:600px;height:1240px;border-radius:74px;background:#03060c;
+  box-shadow:0 40px 120px rgba(0,0,0,.55),0 0 0 2px rgba(255,255,255,.08),inset 0 0 0 2px rgba(255,255,255,.05)}
+#screen{position:absolute;left:14px;top:14px;width:572px;height:1212px;border-radius:60px;overflow:hidden;background:#fff}
+.scr{position:absolute;inset:0;background:#fff;color:#1b2330}
+.sbar{position:absolute;left:0;right:0;top:0;height:66px;background:#fff;z-index:8;opacity:0;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.inner{position:absolute;left:0;top:0;width:100%;height:1400px}
+.notch{position:absolute;left:50%;top:14px;width:150px;height:38px;margin-left:-75px;border-radius:20px;background:#03060c;z-index:9}
+.status{height:64px;display:flex;justify-content:space-between;align-items:flex-end;padding:0 44px 6px;font-size:20px;font-weight:700;color:#1b2330}
+.pill{margin:18px 26px 0;height:76px;border-radius:38px;background:#f1f3f7;display:flex;align-items:center;padding:0 26px;gap:16px;font-size:27px;color:#1b2330;font-weight:500}
+.pill .caret{display:inline-block;width:2px;height:30px;background:#2a7de1;vertical-align:middle;margin-left:2px}
+.map{margin:22px 26px 0;height:250px;border-radius:26px;overflow:hidden;position:relative;background:#e9eef2}
+.card{margin:14px 26px 0;border-radius:22px;padding:20px 22px;background:#fff;border:1.5px solid #e6e9ef;position:relative}
+.card .nm{font-weight:700;font-size:26px;color:#1b2330}
+.card .sub{font-size:20px;color:#5b6575;margin-top:6px}
+.open{color:#1a9b55;font-weight:600}
+.tap{position:absolute;border-radius:50%;border:4px solid rgba(42,125,225,.9);pointer-events:none}
+/* profile */
+.cover{height:290px;position:relative;overflow:hidden;background:linear-gradient(135deg,#bfe6f0,#e8f6fa 60%,#d4ecf3)}
+.pname{font-weight:800;font-size:33px;margin:22px 28px 0}
+.psub{font-size:21px;color:#5b6575;margin:8px 28px 0}
+.acts{display:flex;gap:0;justify-content:space-around;margin:22px 20px 0}
+.act{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:18px;color:#2a63c9;font-weight:600}
+.act .c{width:62px;height:62px;border-radius:50%;background:#eaf1fd;display:flex;align-items:center;justify-content:center}
+.box{position:absolute;left:24px;right:24px;border-radius:24px;background:#fff;border:1.5px solid #e3e7ee;box-shadow:0 10px 30px rgba(20,40,80,.08);padding:20px 24px}
+.box h4{font-size:24px;font-weight:700;color:#1b2330;display:flex;justify-content:space-between;align-items:center}
+.box h4 small{font-size:17px;font-weight:600;color:#1aa3c8;letter-spacing:.5px}
+.row{display:flex;align-items:center;gap:14px;font-size:24px;color:#2b3443;margin-top:14px}
+.chk{width:34px;height:34px;border-radius:50%;border:2.5px solid #c9d0db;display:flex;align-items:center;justify-content:center;flex:none}
+.chk svg{width:20px;height:20px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:20px;background:#eef7fb;color:#16708c;font-size:21px;font-weight:600;margin:12px 8px 0 0}
+.tag{display:inline-block;padding:5px 12px;border-radius:12px;background:#e7f7ee;color:#1a8a4d;font-size:16px;font-weight:700}
+/* web results */
+.res{margin:0 28px;padding:20px 0;border-bottom:1px solid #eef0f4;position:relative}
+.res .url{display:flex;align-items:center;gap:12px;font-size:17px;color:#4d5666}
+.res .fav{width:30px;height:30px;border-radius:50%;background:#e3e8ef;flex:none}
+.res .tt{font-size:25px;color:#1a4fb5;font-weight:600;margin-top:10px}
+.bar{height:12px;border-radius:6px;background:#eceff4;margin-top:10px}
+/* S4 website */
+.url{margin:8px 40px 0;height:46px;border-radius:23px;background:#f1f3f7;font-size:19px;color:#4d5666;display:flex;align-items:center;justify-content:center}
+.sitehd{display:flex;align-items:center;gap:14px;margin:18px 28px 0;font-weight:800;font-size:25px}
+.sitehd .lg{width:46px;height:46px;border-radius:14px;background:#1aa3c8;display:flex;align-items:center;justify-content:center}
+.sitehd .hb{margin-left:auto;font-size:30px;color:#5b6575}
+.hero{margin:18px 24px 0;height:330px;border-radius:28px;background:linear-gradient(135deg,#1690b8,#45c2e3);color:#fff;padding:36px 32px;position:relative}
+.hero .h1{font-size:42px;font-weight:800;line-height:1.12}.hero .h2{font-size:21px;opacity:.9;margin-top:12px}
+.hero .cta{position:absolute;left:32px;bottom:32px;padding:16px 28px;border-radius:30px;background:#fff;color:#11698a;font-weight:800;font-size:22px}
+.sec{margin:26px 28px 0;font-size:25px;font-weight:800}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 24px 0}
+.svc div{height:104px;border-radius:20px;background:#f3f8fb;border:1.5px solid #e3edf3;display:flex;align-items:center;gap:12px;padding:0 18px;font-size:22px;font-weight:700}
+.svc i{font-style:normal;font-size:30px}
+.hours{margin:16px 24px 0;border-radius:20px;border:1.5px solid #e3e7ee;padding:20px 22px;display:flex;justify-content:space-between;align-items:center;font-size:21px}
+.hours span{color:#1a9b55;font-weight:600}.hours .call{padding:12px 22px;border-radius:24px;background:#1aa3c8;color:#fff;font-weight:700}
+/* S5 reel */
+.reel{position:absolute;inset:0;background:linear-gradient(170deg,#0f4458 0%,#0b2533 55%,#060d14 100%);color:#fff}
+.prog{position:absolute;left:28px;right:28px;top:70px;height:5px;border-radius:3px;background:rgba(255,255,255,.25)}.prog i{display:block;height:100%;border-radius:3px;background:#fff;width:0}
+.rtag{position:absolute;left:40px;top:150px;padding:8px 16px;border-radius:16px;background:#3cc4e6;color:#04303f;font-weight:800;font-size:19px}
+.rtitle{position:absolute;left:40px;right:40px;top:205px;font-size:44px;font-weight:800;line-height:1.12}
+.ritem{position:absolute;left:40px;font-size:27px;font-weight:600;padding:12px 18px;border-radius:16px;background:rgba(255,255,255,.1)}
+.ricons{position:absolute;right:26px;top:560px;display:flex;flex-direction:column;gap:30px}.ricons svg{width:46px;height:46px;fill:none;stroke:#fff;stroke-width:1.8}
+.rbottom{position:absolute;left:32px;right:100px;top:760px}
+.acct{display:flex;align-items:center;gap:12px;font-size:21px}.acct .av{width:44px;height:44px;border-radius:50%;background:#3cc4e6;border:2px solid #fff}
+.fol{border:1.5px solid #fff;border-radius:10px;padding:3px 12px;font-size:17px;font-weight:700}
+.cap{font-size:21px;line-height:1.35;margin-top:14px}.hash{color:#8fdcf2;font-weight:600}
+/* S6/S8 feed */
+.appbar{height:66px;background:#fff;display:flex;align-items:center;padding:0 28px;font-size:27px;font-weight:800;border-bottom:1px solid #e3e7ee}
+.fpost{margin:16px 18px 0;border-radius:24px;background:#fff;overflow:hidden;box-shadow:0 4px 16px rgba(20,40,80,.06)}
+.fh{display:flex;gap:14px;align-items:center;padding:20px 22px 0;font-size:22px}.fh span{font-size:18px;color:#6b7585;font-weight:500}
+.fh .av,.acct .av{flex:none}.fh .av{width:54px;height:54px;border-radius:50%;background:#1aa3c8}
+.ft{padding:14px 22px 16px;font-size:22px;color:#2b3443;line-height:1.35}
+.fimg{height:290px;background:linear-gradient(135deg,#0f4458,#1aa3c8);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.fimg div{font-size:56px;font-weight:800;letter-spacing:2px;line-height:1.05}.fimg span{font-size:26px;margin-top:8px;opacity:.9}
+.fa{display:flex;justify-content:space-around;padding:18px 0;font-size:20px;color:#4d5666;font-weight:600}
+.adcta{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;font-size:19px;color:#4d5666;background:#f6f8fb}
+.adcta b{padding:11px 22px;border-radius:12px;background:#2a63c9;color:#fff;font-size:19px}
+.kv{display:flex;justify-content:space-between;font-size:21px;margin-top:14px;color:#5b6575}.kv b{color:#1b2330}
+.team{display:inline-block;margin-top:16px;padding:9px 16px;border-radius:16px;background:#eef7fb;color:#16708c;font-size:19px;font-weight:700}
+/* S7 podcast */
+.np{text-align:center;font-size:17px;letter-spacing:3px;color:#6b7585;font-weight:700;margin-top:10px}
+.pcover{margin:22px auto 0;width:360px;height:360px;border-radius:32px;background:linear-gradient(150deg,#0c1a33,#123a55);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 20px 50px rgba(10,30,60,.25)}
+.pc1{color:#fff;font-weight:800;font-size:30px;letter-spacing:2px;margin-top:18px}.pc2{color:#3cc4e6;font-weight:700;font-size:18px;letter-spacing:4px;margin-top:6px}
+.ptitle{text-align:center;font-size:28px;font-weight:800;margin-top:28px}.psub2{text-align:center;font-size:19px;color:#6b7585;margin-top:6px}
+.wave{display:flex;align-items:center;justify-content:center;gap:5px;height:80px;margin-top:20px}.wave i{display:block;width:7px;border-radius:4px;background:#1aa3c8}
+.pbar{margin:10px 44px 0;height:6px;border-radius:3px;background:#dfe6ee}.pbar i{display:block;height:100%;border-radius:3px;background:#1aa3c8}
+.ptimes{display:flex;justify-content:space-between;margin:8px 44px 0;font-size:16px;color:#6b7585}
+.pctl{display:flex;justify-content:center;align-items:center;gap:56px;margin-top:10px;font-size:34px;color:#1b2330}
+.pctl b{width:74px;height:74px;border-radius:50%;background:#1b2330;color:#fff;font-size:24px;display:flex;align-items:center;justify-content:center}
+.pipe{display:flex;justify-content:center;gap:12px;margin-top:26px}
+.pp{display:flex;align-items:center;gap:10px;padding:10px 16px 10px 10px;border-radius:24px;background:#fff;border:1.5px solid #e3e7ee;font-size:20px;font-weight:700}
+.pp .chk{width:30px;height:30px}
+/* S9 report */
+.rh{margin:24px 30px 0}.rh b{display:block;font-size:36px;font-weight:800}.rh span{font-size:20px;color:#6b7585}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 24px 0}
+.tile{height:170px;border-radius:24px;background:#f3f8fb;border:1.5px solid #e3edf3;padding:22px;font-size:20px;color:#4d5666;font-weight:600}
+.tile b{display:block;font-size:52px;font-weight:800;color:#1b2330;margin-bottom:6px}
+/* grid of all screens */
+#grid{position:absolute;inset:0;pointer-events:none}
+.gt{position:absolute;width:220px}.gt img{display:block;width:220px;height:466px;border-radius:28px;border:5px solid #03060c;box-shadow:0 20px 50px rgba(0,0,0,.45);background:#fff}
+.gt .gl{text-align:center;margin-top:16px;color:#3cc4e6;font-weight:800;font-size:24px;letter-spacing:2px}
+</style></head><body>
+<div id="stage">
+  <div id="bg"></div><div id="glow"></div><div id="glow2"></div><div id="dots"></div>
+
+  <div id="phone"><div id="screen">
+    <div class="notch"></div>
+
+    <!-- S1: local search -->
+    <div class="scr" id="s1">
+      <div class="status"><span>9:41</span><span>●●● ▮</span></div>
+      <div class="pill"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#5b6575" stroke-width="2.4"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+        <span id="q1"></span><span class="caret" id="c1"></span></div>
+      <div class="map" id="map1">
+        <svg width="520" height="250" viewBox="0 0 520 250">
+          <path d="M-10 70 L530 40" stroke="#fff" stroke-width="16"/><path d="M-10 190 L530 170" stroke="#fff" stroke-width="12"/>
+          <path d="M150 -10 L190 260" stroke="#fff" stroke-width="14"/><path d="M380 -10 L350 260" stroke="#fff" stroke-width="10"/>
+          <rect x="210" y="85" width="120" height="70" rx="10" fill="#d7eadb"/><rect x="30" y="100" width="90" height="60" rx="10" fill="#dfe3ea"/>
+          <g id="pinA"><path d="M262 118c-16 0-28 12-28 27 0 20 28 45 28 45s28-25 28-45c0-15-12-27-28-27z" fill="#e5484d"/><circle cx="262" cy="145" r="9" fill="#fff"/></g>
+          <g><path d="M100 60c-12 0-21 9-21 20 0 15 21 33 21 33s21-18 21-33c0-11-9-20-21-20z" fill="#e5484d" opacity=".75"/><circle cx="100" cy="80" r="7" fill="#fff"/></g>
+          <g><path d="M440 120c-12 0-21 9-21 20 0 15 21 33 21 33s21-18 21-33c0-11-9-20-21-20z" fill="#e5484d" opacity=".75"/><circle cx="440" cy="140" r="7" fill="#fff"/></g>
+        </svg>
+      </div>
+      <div class="card" id="r1"><div class="nm">Sharma Dental Care</div><div class="sub">Dentist · 1.2 km · <span class="open">Open now</span></div></div>
+      <div class="card" id="r2"><div class="nm">Smile Point Dental</div><div class="sub">Dentist · 2.0 km · Closes 7 pm</div></div>
+      <div class="card" id="r3"><div class="nm">City Dental Clinic</div><div class="sub">Dentist · 2.6 km · <span class="open">Open now</span></div></div>
+      <div class="tap" id="tap1"></div>
+    </div>
+
+    <!-- S2: business profile (BEACON) -->
+    <div class="scr" id="s2"><div class="sbar" id="sb2"></div><div class="inner" id="i2">
+      <div class="cover">
+        <svg width="572" height="290" viewBox="0 0 572 290">
+          <rect x="150" y="70" width="272" height="200" rx="14" fill="#fff" opacity=".85"/>
+          <rect x="150" y="70" width="272" height="44" rx="14" fill="#1aa3c8"/>
+          <rect x="190" y="140" width="80" height="130" rx="8" fill="#d8eef5"/><rect x="300" y="140" width="90" height="70" rx="8" fill="#d8eef5"/>
+          <path d="M286 150c-14 0-22 8-22 20 0 16 6 34 12 34 5 0 6-14 10-14s5 14 10 14c6 0 12-18 12-34 0-12-8-20-22-20z" fill="#1aa3c8" transform="translate(59 -6) scale(.9)"/>
+        </svg>
+      </div>
+      <div class="pname">Sharma Dental Care</div>
+      <div class="psub">Dentist · <span class="open">Open now</span> · Closes 8 pm</div>
+      <div class="acts">
+        <div class="act"><div class="c"><svg width="28" height="28" viewBox="0 0 24 24" fill="#2a63c9"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.6 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.6 3.6a1 1 0 01-.25 1z"/></svg></div>Call</div>
+        <div class="act"><div class="c"><svg width="28" height="28" viewBox="0 0 24 24" fill="#2a63c9"><path d="M21.7 11.3l-9-9a1 1 0 00-1.4 0l-9 9a1 1 0 000 1.4l9 9a1 1 0 001.4 0l9-9a1 1 0 000-1.4zM14 14.5V12h-4v3H8v-4a1 1 0 011-1h5V7.5l3.5 3.5z"/></svg></div>Directions</div>
+        <div class="act"><div class="c"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2a63c9" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></div>Website</div>
+        <div class="act"><div class="c"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2a63c9" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></div>Reviews</div>
+      </div>
+      <div class="box" id="audit" style="top:606px">
+        <h4>Profile audit <small>BEACON</small></h4>
+        <div class="row"><div class="chk" data-k="0"></div>Photos</div>
+        <div class="row"><div class="chk" data-k="1"></div>Opening hours</div>
+        <div class="row"><div class="chk" data-k="2"></div>Category</div>
+        <div class="row"><div class="chk" data-k="3"></div>Description</div>
+      </div>
+      <div class="box" id="post" style="top:892px">
+        <h4>New update <span class="tag">Posted</span></h4>
+        <div style="font-size:22px;color:#2b3443;margin-top:10px;line-height:1.35">Now open on Sundays, 10 am – 2 pm.</div>
+      </div>
+      <div class="box" id="rank" style="top:1036px">
+        <h4>Local keywords <small>TRACKING</small></h4>
+        <div><span class="chip" data-c="0">◎ dentist near me</span><span class="chip" data-c="1">◎ dental clinic</span></div>
+      </div>
+    </div></div>
+
+    <!-- S3: web search (REACH) -->
+    <div class="scr" id="s3"><div class="sbar" id="sb3"></div><div class="inner" id="i3">
+      <div class="status"><span>9:42</span><span>●●● ▮</span></div>
+      <div class="pill"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#5b6575" stroke-width="2.4"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+        <span id="q3"></span><span class="caret" id="c3"></span></div>
+      <div style="height:10px"></div>
+      <div class="res" id="w1"><div class="url"><div class="fav" style="background:#bfe6f0"></div>sharmadentalcare.in</div>
+        <div class="tt">Sharma Dental Care · Dentist near you</div><div class="bar" style="width:92%"></div><div class="bar" style="width:70%"></div></div>
+      <div class="res" id="w2"><div class="url"><div class="fav"></div>smilepoint.in</div>
+        <div class="tt" style="color:#5f6b80">Smile Point Dental Clinic</div><div class="bar" style="width:86%"></div></div>
+      <div class="res" id="w3"><div class="url"><div class="fav"></div>citydental.in</div>
+        <div class="tt" style="color:#5f6b80">City Dental · Book a visit</div><div class="bar" style="width:80%"></div></div>
+      <div class="box" id="kw" style="top:640px">
+        <h4>Keywords <small>REACH</small></h4>
+        <div><span class="chip" data-c="0">dentist near me</span><span class="chip" data-c="1">teeth cleaning</span><span class="chip" data-c="2">root canal</span></div>
+      </div>
+      <div class="box" id="blog" style="top:818px">
+        <h4>New article <span class="tag">Published</span></h4>
+        <div style="font-size:21px;color:#2b3443;margin-top:10px;line-height:1.35">How often should you get a dental check-up?</div>
+      </div>
+      <div class="box" id="site" style="top:972px">
+        <h4>Website audit <small>TECHNICAL</small></h4>
+        <div style="display:grid;grid-template-columns:1fr 1fr;column-gap:10px">
+          <div class="row"><div class="chk" data-k="0"></div>Speed</div>
+          <div class="row"><div class="chk" data-k="1"></div>Mobile</div>
+          <div class="row"><div class="chk" data-k="2"></div>Page titles</div>
+          <div class="row"><div class="chk" data-k="3"></div>Broken links</div>
+        </div>
+      </div>
+    </div></div>
+
+    <!-- S4: clinic website (our team) -->
+    <div class="scr" id="s4"><div class="sbar" id="sb4"></div><div class="inner" id="i4">
+      <div class="status"><span>9:43</span><span>●●● ▮</span></div>
+      <div class="url">🔒 sharmadentalcare.in</div>
+      <div class="sitehd" data-r="0"><div class="lg"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M12 4c-3.6 0-5.6 2-5.6 5 0 4 1.5 8.5 3 8.5 1.3 0 1.5-3.5 2.6-3.5s1.3 3.5 2.6 3.5c1.5 0 3-4.5 3-8.5 0-3-2-5-5.6-5z"/></svg></div>Sharma Dental Care<span class="hb">☰</span></div>
+      <div class="hero" data-r="1"><div class="h1">Gentle care for<br>every smile.</div><div class="h2">Check-ups, cleaning and more</div><div class="cta" id="cta4">Book appointment</div></div>
+      <div class="sec" data-r="2">Our services</div>
+      <div class="svc" data-r="3"><div><i>🦷</i>Check-up</div><div><i>✨</i>Cleaning</div><div><i>🩺</i>Root canal</div><div><i>😁</i>Braces</div></div>
+      <div class="hours" data-r="4"><div><b>Open today</b><br><span>10 am – 8 pm</span></div><div class="call">Call now</div></div>
+    </div></div>
+
+    <!-- S5: Instagram-style reel (FLARE) -->
+    <div class="scr" id="s5" style="background:#05090f">
+      <div class="reel"><div class="prog"><i id="prog5"></i></div>
+        <div class="rtag" id="rtag5">Dental tip</div>
+        <div class="rtitle" id="rt5">3 signs you need<br>a check-up</div>
+        <div class="ritem" data-i="0">1 · Bleeding gums</div><div class="ritem" data-i="1">2 · Sensitive teeth</div><div class="ritem" data-i="2">3 · Bad breath that stays</div>
+        <div class="ricons"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><svg viewBox="0 0 24 24"><path d="M4 12l16-7-6 16-3-6z"/></svg></div>
+        <div class="rbottom"><div class="acct"><div class="av"></div><b>sharmadentalcare</b><span class="fol">Follow</span></div>
+          <div class="cap"><span id="cap5"></span> <span class="hash" id="hash5"></span></div></div>
+      </div>
+      <div class="box" id="plan5" style="top:600px">
+        <h4>Content plan · this week <small>FLARE</small></h4>
+        <div class="row"><div class="chk"></div>Mon · Reel</div><div class="row"><div class="chk"></div>Wed · Post</div><div class="row"><div class="chk"></div>Fri · Reel</div>
+      </div>
+    </div>
+
+    <!-- S6: Facebook-style post (PULSE) -->
+    <div class="scr" id="s6" style="background:#eef1f5">
+      <div class="status" style="background:#fff"><span>9:44</span><span>●●● ▮</span></div>
+      <div class="appbar">Posts</div>
+      <div class="fpost" id="fp6">
+        <div class="fh"><div class="av"></div><div><b>Sharma Dental Care</b><br><span>Just now · Public</span></div></div>
+        <div class="ft">Now open on Sundays! 10 am – 2 pm. Book your visit.</div>
+        <div class="fimg"><div>SUNDAYS</div><span>10 am – 2 pm</span></div>
+        <div class="fa"><span>👍 Like</span><span>💬 Comment</span><span>↗ Share</span></div>
+      </div>
+      <div class="box" id="sch6" style="top:650px">
+        <h4>Scheduled posts <small>PULSE</small></h4>
+        <div class="row"><div class="chk"></div>Tue · 6:00 pm</div><div class="row"><div class="chk"></div>Thu · 7:30 pm</div><div class="row"><div class="chk"></div>Sat · 10:00 am</div>
+      </div>
+    </div>
+
+    <!-- S7: podcast player (CAST) -->
+    <div class="scr" id="s7" style="background:linear-gradient(180deg,#eef6fa,#fff 60%)">
+      <div class="status"><span>9:45</span><span>●●● ▮</span></div>
+      <div class="np">NOW PLAYING</div>
+      <div class="pcover" id="pc7"><svg width="90" height="90" viewBox="0 0 24 24" fill="none" stroke="#3cc4e6" stroke-width="1.6"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0013 0M12 17.5V21M8.5 21h7"/></svg>
+        <div class="pc1">ASK THE DENTIST</div><div class="pc2">EPISODE 4</div></div>
+      <div class="ptitle">Sensitive teeth: what helps?</div>
+      <div class="psub2">Sharma Dental Care · Ep 4</div>
+      <div class="wave" id="wave7"></div>
+      <div class="pbar"><i id="pbar7"></i></div><div class="ptimes"><span id="pt7">02:14</span><span>12:40</span></div>
+      <div class="pctl"><span>⏮</span><b>❚❚</b><span>⏭</span></div>
+      <div class="pipe" id="pipe7"><div class="pp"><div class="chk"></div>Script</div><div class="pp"><div class="chk"></div>Voice</div><div class="pp"><div class="chk"></div>Editing</div></div>
+    </div>
+
+    <!-- S8: sponsored ad (our team) -->
+    <div class="scr" id="s8" style="background:#eef1f5">
+      <div class="status" style="background:#fff"><span>9:46</span><span>●●● ▮</span></div>
+      <div class="appbar">Feed</div>
+      <div class="fpost" id="fp8">
+        <div class="fh"><div class="av"></div><div><b>Sharma Dental Care</b><br><span>Sponsored</span></div></div>
+        <div class="ft">Due for a check-up? Book a slot near you.</div>
+        <div class="fimg" style="background:linear-gradient(135deg,#1a8fb8,#3cc4e6)"><div style="font-size:44px">Book your<br>check-up</div></div>
+        <div class="adcta"><span>sharmadentalcare.in</span><b>Book now</b></div>
+      </div>
+      <div class="box" id="camp8" style="top:640px">
+        <h4>Campaign <span class="tag">Live</span></h4>
+        <div class="kv"><span>Audience</span><b>People nearby</b></div>
+        <div class="kv"><span>Placements</span><b>Feed · Reels · Stories</b></div>
+        <div class="kv"><span>Budget</span><b>Daily cap</b></div>
+        <div class="team" id="team8">Managed by our team</div>
+      </div>
+    </div>
+
+    <!-- S9: monthly report -->
+    <div class="scr" id="s9">
+      <div class="status"><span>9:47</span><span>●●● ▮</span></div>
+      <div class="rh"><b>Monthly report</b><span>November · Sharma Dental Care</span></div>
+      <div class="tiles"><div class="tile"><b data-n="16">0</b>Posts published</div><div class="tile"><b data-n="8">0</b>Reels made</div>
+        <div class="tile"><b data-n="8">0</b>Google updates</div><div class="tile"><b data-n="1">0</b>Podcast episode</div></div>
+      <div class="box" id="sum9" style="top:600px">
+        <h4>Summary <small>REPORT</small></h4>
+        <div class="row"><div class="chk"></div>Google profile audited and updated</div>
+        <div class="row"><div class="chk"></div>Website checked</div>
+        <div class="row"><div class="chk"></div>Next month: 2 reels, 1 episode</div>
+      </div>
+    </div>
+
+  </div></div>
+
+  <div id="grid"></div>
+  <div id="fadeT"></div><div id="fadeB"></div>
+  <div id="label"><div class="ag" id="lagent"></div><div class="what" id="lwhat"></div></div>
+  <div id="demo">Demo business, for illustration</div>
+</div>
+
+<script>
+// ---- timing table (seconds, reel time). Voice (Kanika): b1@0.6 b2@3.8 b3@12.3 b4@19.0 b5@25.4 b6@31.2 b7@35.3 b8@39.9 b9@45.15 b10@49.4 b11@55.0
+const T = {
+  q1a: 0.35, q1b: 1.45, res: 1.65, tap1: 3.0,
+  s2in: 3.35, lab2: 4.2, audit: 7.25, ticks2: [7.55, 7.85, 8.15, 8.45], post: 8.55, rank: 10.1, chips2: [10.3, 10.55],
+  s3in: 11.75, lab3: 12.1, q3a: 11.95, q3b: 12.55, hl: 13.05, kw: 14.0, chips3: [14.15, 14.4, 14.65], blog: 15.45, site: 16.3, ticks3: [16.6, 16.95, 17.3, 17.65],
+  s4in: 18.6, load4: 19.1, ctaPulse: 23.4,                        // "simple website" 22.18, "hum banate hain" 24.07
+  s5in: 25.0, items5: [26.0, 26.6, 27.2], cap5: [26.95, 27.9], hash5: [28.0, 28.6], plan5: 28.65, ticks5: [29.55, 29.85, 30.15],
+  s6in: 30.8, sch6: 33.55, ticks6: [33.95, 34.15, 34.35],
+  s7in: 34.9, pipe7: [36.65, 37.7, 38.48],
+  s8in: 39.5, camp8: 41.85, team8: 43.6,
+  s9in: 44.75, count9: 45.9, sum9: 46.75, ticks9: [47.0, 47.35, 47.75],
+  grid: 48.6, end: 54.2, len: 60.5
+};
+const SIN = [0, T.s2in, T.s3in, T.s4in, T.s5in, T.s6in, T.s7in, T.s8in, T.s9in];   // s1..s9 slide-in times
+const LABELS = [[T.s2in, 'BEACON', 'Google Business Profile'], [T.s3in, 'REACH', 'SEO'], [T.s4in, 'WEBSITES', 'Built by our team'],
+  [T.s5in, 'FLARE', 'Instagram'], [T.s6in, 'PULSE', 'Facebook'], [T.s7in, 'CAST', 'Podcast'], [T.s8in, 'ADS', 'Run by our team'], [T.s9in, 'REPORT', 'Every month']];
+// grid tiles: final-state stills of s2..s9 (render.py thumbs), 4 x 2
+const GRID = ['BEACON', 'REACH', 'WEBSITE', 'FLARE', 'PULSE', 'CAST', 'ADS', 'REPORT'];
+const THUMB_T = [11.6, 18.5, 24.9, 30.7, 34.8, 39.4, 44.6, 48.5];
+const CAM = [[0, 0, 1.0, 606, 920], [1.75, .8, 1.2, 430, 733]];   // top of phone = Y - s*(fy+14) = 200
+const SCR = {2: [[8.5, .6, 130], [10.05, .6, 300]], 3: [[15.4, .6, 70], [16.25, .6, 290]], 4: [[21.9, .8, 110]]};
+function scroll(list, t) { let v = 0; for (const [t0, d, y] of list || []) { const k = eio(p(t, t0, t0 + d)); if (k <= 0) break; v += (y - v) * k; } return v; }
+window.CUES = {whoosh: [...SIN.slice(1), T.grid, T.end], len: T.len, thumbs: THUMB_T};
+
+const $ = id => document.getElementById(id);
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const p = (t, a, b) => cl((t - a) / (b - a));
+const eo = x => 1 - Math.pow(1 - x, 3);
+const eio = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const back = x => { const c = 1.6; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+
+function rise(el, t, t0, dy = 40, dur = .45) { const k = p(t, t0, t0 + dur); el.style.opacity = eo(k); el.style.transform = `translateY(${(1 - back(k)) * dy}px)`; }
+function ticks(box, t, times) {
+  box.querySelectorAll('.chk').forEach((c, i) => {
+    const k = p(t, times[i], times[i] + .22);
+    if (k > 0) { c.innerHTML = CHECK; c.style.background = `rgba(26,163,200,${k})`; c.style.borderColor = k > .5 ? '#1aa3c8' : '#c9d0db'; c.firstChild.style.transform = `scale(${back(k)})`; }
+    else { c.innerHTML = ''; c.style.background = 'transparent'; c.style.borderColor = '#c9d0db'; }
+  });
+}
+function chips(box, t, times) { box.querySelectorAll('.chip').forEach((c, i) => { const k = p(t, times[i], times[i] + .3); c.style.opacity = eo(k); c.style.transform = `scale(${.7 + .3 * back(k)})`; }); }
+function tap(el, t, t0, x, y) { const k = p(t, t0, t0 + .5); el.style.opacity = k > 0 && k < 1 ? (1 - k) : 0;
+  const r = 20 + 60 * eo(k); el.style.left = (x - r) + 'px'; el.style.top = (y - r) + 'px'; el.style.width = el.style.height = 2 * r + 'px'; }
+function typed(el, caret, t, a, b, text) { const n = Math.round(text.length * p(t, a, b)); el.textContent = text.slice(0, n);
+  if (caret) caret.style.opacity = (t < b + .5 ? 1 : (Math.floor(t * 2) % 2 ? 0 : 1)) * (t > a - .3 ? 1 : 0); }
+
+// build: wave bars, grid tiles, reel item positions
+(() => { const w = $('wave7'); for (let i = 0; i < 34; i++) w.appendChild(document.createElement('i'));
+  const g = $('grid'); GRID.forEach((name, i) => { const d = document.createElement('div'); d.className = 'gt'; d.id = 'gt' + i;
+    d.style.left = (64 + (i % 4) * 244) + 'px'; d.style.top = (330 + Math.floor(i / 4) * 546) + 'px';
+    d.innerHTML = `<img src="img/g${i + 1}.png"><div class="gl">${name}</div>`; g.appendChild(d); });
+  document.querySelectorAll('#s5 .ritem').forEach((e, i) => e.style.top = (330 + i * 74) + 'px'); })();
+
+function render(t) {
+  // background drift; glow gathers at the centre for the end card
+  const ke = eio(p(t, T.end, T.end + 1.2));
+  $('glow').style.left = (-260 + 120 * Math.sin(t * .23)) * (1 - ke) + (-110) * ke + 'px'; $('glow').style.top = (420 + 90 * Math.cos(t * .19)) * (1 - ke) + 220 * ke + 'px';
+  $('glow2').style.left = (420 + 80 * Math.cos(t * .17)) + 'px'; $('glow2').style.top = (1100 + 70 * Math.sin(t * .21)) + 'px';
+  $('dots').style.transform = `translate(${(t * 6) % 34}px,${(t * 3) % 34}px)`;
+  $('stage').style.opacity = eo(p(t, 0, .35));
+
+  // phone camera; shrinks away into the grid
+  let cs = CAM[0][2], cf = CAM[0][3], cy = CAM[0][4];
+  for (const [t0, d, s1, f1, y1] of CAM.slice(1)) { const k = eio(p(t, t0, t0 + d)); if (k <= 0) break; cs += (s1 - cs) * k; cf += (f1 - cf) * k; cy += (y1 - cy) * k; }
+  cs *= 1 + .006 * Math.sin(t * .35);
+  const kg = eio(p(t, T.grid, T.grid + .55)); cs *= 1 - .45 * kg;
+  const pin = eo(p(t, 0, .7)), tx = 300 - cs * 300, ty = cy - 300 - cs * (cf + 14) + (1 - pin) * 120 + 5 * Math.sin(t * .8) + 260 * kg;
+  $('phone').style.transform = `translate(${tx}px,${ty}px) scale(${cs})`; $('phone').style.opacity = 1 - p(t, T.grid + .15, T.grid + .55);
+  $('phone').style.display = t > T.grid + .6 ? 'none' : 'block';
+
+  // screen slides: each new screen pushes the last one left
+  for (let i = 1; i <= 9; i++) {
+    const ki = i === 1 ? 1 : eio(p(t, SIN[i - 1], SIN[i - 1] + .5)), kn = i < 9 ? eio(p(t, SIN[i], SIN[i] + .5)) : 0, el = $('s' + i);
+    el.style.transform = `translateX(${100 * (1 - ki) - 30 * kn}%)`; el.style.display = (ki > 0 && kn < 1) ? 'block' : 'none';
+    if (i > 1) el.style.boxShadow = '-20px 0 50px rgba(0,0,0,.18)';
+  }
+  for (const i of [2, 3, 4]) { const y = scroll(SCR[i], t); $('i' + i).style.transform = `translateY(${-y}px)`; $('sb' + i).style.opacity = cl(y / 40); }
+
+  // ---- S1 search
+  typed($('q1'), $('c1'), t, T.q1a, T.q1b, 'dentist near me');
+  rise($('map1'), t, T.res, 50); ['r1', 'r2', 'r3'].forEach((id, i) => rise($(id), t, T.res + .15 + i * .12, 50));
+  const hl1 = p(t, T.tap1, T.tap1 + .2); $('r1').style.borderColor = hl1 > 0 ? '#2a7de1' : '#e6e9ef'; $('r1').style.background = `rgba(42,125,225,${.06 * hl1})`;
+  tap($('tap1'), t, T.tap1, 300, 497);
+  const pinB = p(t, T.res + .4, T.res + .8); $('pinA').setAttribute('transform', `translate(0 ${-14 * Math.sin(Math.PI * pinB)})`);
+
+  // ---- S2 BEACON
+  rise($('audit'), t, T.audit, 60, .5); ticks($('audit'), t, T.ticks2);
+  rise($('post'), t, T.post, 60, .5); rise($('rank'), t, T.rank, 60, .5); chips($('rank'), t, T.chips2);
+
+  // ---- S3 REACH
+  typed($('q3'), $('c3'), t, T.q3a, T.q3b, 'dental clinic near me');
+  ['w1', 'w2', 'w3'].forEach((id, i) => rise($(id), t, T.q3b - .1 + i * .1, 30, .4));
+  const h = eo(p(t, T.hl, T.hl + .35)), w1 = $('w1');
+  w1.style.background = `rgba(60,196,230,${.12 * h})`; w1.style.boxShadow = `0 0 0 ${3 * h}px rgba(26,163,200,${h})`; w1.style.borderRadius = '18px';
+  w1.style.padding = `20px ${14 * h}px`; w1.style.margin = `0 ${28 - 14 * h}px`;
+  rise($('kw'), t, T.kw, 60, .5); chips($('kw'), t, T.chips3); rise($('blog'), t, T.blog, 60, .5);
+  rise($('site'), t, T.site, 60, .5); ticks($('site'), t, T.ticks3);
+
+  // ---- S4 website: loads in, scrolls, the booking button pulses
+  document.querySelectorAll('#s4 [data-r]').forEach(e => rise(e, t, T.load4 + .12 * +e.dataset.r, 40, .45));
+  const pu = p(t, T.ctaPulse, T.ctaPulse + .9); $('cta4').style.transform = `scale(${1 + .08 * Math.sin(Math.PI * pu)})`;
+  $('cta4').style.boxShadow = `0 0 0 ${10 * Math.sin(Math.PI * pu)}px rgba(255,255,255,.35)`;
+
+  // ---- S5 reel: progress, tip items, caption, then the content plan
+  $('prog5').style.width = (100 * p(t, T.s5in, T.s6in)) + '%';
+  rise($('rtag5'), t, T.s5in + .45, 20); rise($('rt5'), t, T.s5in + .6, 30);
+  document.querySelectorAll('#s5 .ritem').forEach((e, i) => rise(e, t, T.items5[i], 30));
+  typed($('cap5'), null, t, T.cap5[0], T.cap5[1], 'Healthy smiles start with a regular check-up 🦷');
+  typed($('hash5'), null, t, T.hash5[0], T.hash5[1], '#dentist #dentalcare #smile');
+  document.querySelector('#s5 .rbottom').style.opacity = 1 - p(t, T.plan5 - .1, T.plan5 + .25);
+  rise($('plan5'), t, T.plan5, 80, .5); ticks($('plan5'), t, T.ticks5);
+
+  // ---- S6 Facebook-style post + schedule
+  rise($('fp6'), t, T.s6in + .35, 40); rise($('sch6'), t, T.sch6, 80, .5); ticks($('sch6'), t, T.ticks6);
+
+  // ---- S7 podcast: waveform plays, pipeline ticks
+  const playing = t > T.s7in + .3;
+  document.querySelectorAll('#wave7 i').forEach((b, i) => { const a = .5 + .5 * Math.sin(i * .9 + t * 7.3) * Math.sin(i * .37 + t * 3.1);
+    b.style.height = (playing ? 12 + 60 * Math.abs(a) : 10) + 'px'; b.style.opacity = i / 34 < .3 + p(t, T.s7in, T.s8in) * .3 ? 1 : .35; });
+  const sec = 134 + Math.max(0, t - T.s7in); $('pbar7').style.width = (100 * sec / 760) + '%';
+  $('pt7').textContent = `0${Math.floor(sec / 60)}:${String(Math.floor(sec % 60)).padStart(2, '0')}`;
+  document.querySelectorAll('#pipe7 .pp').forEach((e, i) => rise(e, t, T.pipe7[i] - .25, 20, .3)); ticks($('pipe7'), t, T.pipe7);
+
+  // ---- S8 ad + campaign card
+  rise($('fp8'), t, T.s8in + .35, 40); rise($('camp8'), t, T.camp8, 80, .5); rise($('team8'), t, T.team8, 16, .35);
+
+  // ---- S9 report: counters, then summary ticks
+  document.querySelectorAll('#s9 .tile b').forEach((b, i) => b.textContent = Math.round(+b.dataset.n * eo(p(t, T.count9 + i * .12, T.count9 + i * .12 + .8))));
+  document.querySelectorAll('#s9 .tile').forEach((e, i) => rise(e, t, T.s9in + .45 + i * .1, 30));
+  rise($('sum9'), t, T.sum9, 60, .5); ticks($('sum9'), t, T.ticks9);
+
+  // ---- grid of every screen, then it flies out for the end card
+  const ko = eio(p(t, T.end, T.end + .7));
+  GRID.forEach((_, i) => { const e = $('gt' + i), k = p(t, T.grid + .25 + i * .09, T.grid + .75 + i * .09);
+    const drift = 1 + .035 * p(t, T.grid, T.end);
+    e.style.opacity = eo(k) * (1 - ko); e.style.transform = `scale(${(.6 + .4 * back(k)) * drift * (1 + .25 * ko)}) translateY(${-40 * ko}px)`; });
+  $('grid').style.display = t > T.grid && t < T.end + .8 ? 'block' : 'none';
+
+  // ---- top-right label
+  const lab = $('label'); let L = null;
+  for (let i = LABELS.length - 1; i >= 0; i--) if (t >= LABELS[i][0]) { L = LABELS[i]; L.next = i + 1 < LABELS.length ? LABELS[i + 1][0] : T.grid; break; }
+  if (L && t < T.grid) { $('lagent').textContent = L[1]; $('lwhat').textContent = L[2]; const k = p(t, L[0] + .35, L[0] + .75), out = p(t, L.next - .3, L.next);
+    lab.style.opacity = eo(k) * (1 - out); lab.style.transform = `translateX(${(1 - eo(k)) * 30}px)`; }
+  else lab.style.opacity = 0;
+  $('demo').style.opacity = eo(p(t, T.res, T.res + .6)) * (1 - p(t, T.grid, T.grid + .4));
+}
+render(0);
+</script>
+</body></html>
