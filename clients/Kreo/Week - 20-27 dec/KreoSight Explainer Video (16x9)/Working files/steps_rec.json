@@ -1,0 +1,9 @@
+[{"shot": "consult_before"}, {"box": ["c_record", "button[aria-label='Record the consultation']"]},
+ {"click": "button[aria-label='Record the consultation']"}, {"wait": 700}, {"shot": "rec_0_consent"}, {"box": ["c_keep", "button:has-text('Keep — patient agreed')"]},
+ {"click": "button:has-text('Keep — patient agreed')"}, {"wait": 4200}, {"shot": "rec_1_recording"}, {"wait": 1000}, {"shot": "rec_1b_recording"},
+ {"box": ["c_stop", "button[aria-label='Stop recording']"]},
+ {"click": "button[aria-label='Stop recording']"}, {"wait": 250}, {"shot": "rec_2_processing"}, {"wait": 4500}, {"shot": "rec_3_ready"},
+ {"box": ["c_chips", "text=From the recording >> xpath=.."]}, {"box": ["c_treat", "text=Treatment discussed >> xpath=.."]},
+ {"box": ["c_va", "text=Visual acuity >> xpath=ancestor::div[1]"]}, {"box": ["c_dx", "#cx-dx"]},
+ {"eval": "(() => { document.querySelector('#cx-dx').scrollIntoView({block:'start'}); window.scrollBy(0,-120); return 'ok'; })()"},
+ {"wait": 700}, {"shot": "rec_4_notes"}, {"box": ["c_dx2", "#cx-dx"]}]
