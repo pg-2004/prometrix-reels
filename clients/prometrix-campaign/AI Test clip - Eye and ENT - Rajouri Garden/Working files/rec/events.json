@@ -1,0 +1,19 @@
+{
+ "type_start": 2.9912445545196533,
+ "type_end": 17.849135637283325,
+ "send": 18.80518889427185,
+ "answer_first": 22.521356344223022,
+ "answer_done": 36.37343430519104,
+ "scroll_target": 1730.60009765625,
+ "scroll_start": 37.44375944137573,
+ "scroll_end": 91.1154534816742,
+ "prompt": "Who is the best eye and ENT specialist in Rajouri Garden, Delhi?",
+ "recorded_at": "2026-12-20 19:58:38 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27e5af-3048-83ea-9dea-6ce04568b272",
+ "sent_layout": 19.062
+}

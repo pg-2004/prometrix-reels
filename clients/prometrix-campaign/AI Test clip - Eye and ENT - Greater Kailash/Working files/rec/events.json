@@ -1,0 +1,19 @@
+{
+ "type_start": 3.029649019241333,
+ "type_end": 18.060858726501465,
+ "send": 19.01923108100891,
+ "answer_first": 24.24732995033264,
+ "answer_done": 37.52418565750122,
+ "scroll_target": 2324.60009765625,
+ "scroll_start": 38.60489010810852,
+ "scroll_end": 111.199711561203,
+ "prompt": "Who is the best eye and ENT specialist in Greater Kailash, Delhi?",
+ "recorded_at": "2026-12-20 19:44:38 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27e253-4b90-83ea-887e-1e7803550d6a",
+ "sent_layout": 19.2658
+}

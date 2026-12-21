@@ -1,0 +1,19 @@
+{
+ "type_start": 3.053938388824463,
+ "type_end": 15.391134977340698,
+ "send": 16.330711603164673,
+ "answer_first": 19.49443292617798,
+ "answer_done": 29.70557713508606,
+ "scroll_target": 1439.5999755859375,
+ "scroll_start": 30.76016354560852,
+ "scroll_end": 76.11916089057922,
+ "prompt": "Who is the best physiotherapist in Green Park, Delhi?",
+ "recorded_at": "2026-12-20 15:29:09 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27a694-f96c-83ea-9ee7-b0f07e366cc8",
+ "sent_layout": 16.6
+}

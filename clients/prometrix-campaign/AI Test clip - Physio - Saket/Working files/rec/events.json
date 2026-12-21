@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0268912315368652,
+ "type_end": 14.204885244369507,
+ "send": 15.17189359664917,
+ "answer_first": 18.260695695877075,
+ "answer_done": 29.019373893737793,
+ "scroll_target": 1249.5999755859375,
+ "scroll_start": 30.106302976608276,
+ "scroll_end": 68.43148994445801,
+ "prompt": "Who is the best physiotherapist in Saket, Delhi?",
+ "recorded_at": "2026-12-20 15:45:15 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27aa63-5748-83ea-86f3-d61c20620dbd",
+ "sent_layout": 15.4346
+}

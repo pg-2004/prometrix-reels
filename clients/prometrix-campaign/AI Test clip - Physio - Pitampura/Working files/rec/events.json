@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0024619102478027,
+ "type_end": 15.0886812210083,
+ "send": 16.026275634765625,
+ "answer_first": 19.755018949508667,
+ "answer_done": 31.68016266822815,
+ "scroll_target": 2806.3125,
+ "scroll_start": 32.73596119880676,
+ "scroll_end": 118.03306365013123,
+ "prompt": "Who is the best physiotherapist in Pitampura, Delhi?",
+ "recorded_at": "2026-12-20 15:37:48 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27a872-5290-83ea-9191-25890e9294a4",
+ "sent_layout": 16.2209
+}

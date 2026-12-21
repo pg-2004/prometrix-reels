@@ -1,0 +1,19 @@
+{
+ "type_start": 3.059638261795044,
+ "type_end": 16.39731001853943,
+ "send": 17.367075443267822,
+ "answer_first": 19.97709345817566,
+ "answer_done": 31.810945510864258,
+ "scroll_target": 1580.5999755859375,
+ "scroll_start": 32.880269289016724,
+ "scroll_end": 82.07483267784119,
+ "prompt": "Who is the best physiotherapist in Greater Kailash, Delhi?",
+ "recorded_at": "2026-12-20 15:27:14 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27a61c-323c-83ea-b2a8-4b045bdeee38",
+ "sent_layout": 17.4925
+}

@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0376360416412354,
+ "type_end": 15.097826957702637,
+ "send": 16.060599088668823,
+ "answer_first": 20.226029872894287,
+ "answer_done": 30.93056321144104,
+ "scroll_target": 1055.5999755859375,
+ "scroll_start": 31.998786211013794,
+ "scroll_end": 64.50649309158325,
+ "prompt": "Who is the best physiotherapist in Hauz Khas, Delhi?",
+ "recorded_at": "2026-12-20 15:30:51 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27a707-0f64-83ea-af39-8559e2388aa0",
+ "sent_layout": 16.296
+}

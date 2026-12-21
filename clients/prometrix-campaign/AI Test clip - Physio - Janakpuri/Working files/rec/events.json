@@ -1,0 +1,19 @@
+{
+ "type_start": 3.061400890350342,
+ "type_end": 15.004941940307617,
+ "send": 15.939504384994507,
+ "answer_first": 19.04254984855652,
+ "answer_done": 31.4168701171875,
+ "scroll_target": 2841.3125,
+ "scroll_start": 32.48880314826965,
+ "scroll_end": 118.939768075943,
+ "prompt": "Who is the best physiotherapist in Janakpuri, Delhi?",
+ "recorded_at": "2026-12-20 15:33:29 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27a76e-8b34-83ea-94f0-605e65877c96",
+ "sent_layout": 16.107
+}

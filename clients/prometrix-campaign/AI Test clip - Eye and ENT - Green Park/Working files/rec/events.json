@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0299909114837646,
+ "type_end": 16.85863447189331,
+ "send": 17.796178579330444,
+ "answer_first": 20.966055631637573,
+ "answer_done": 34.75905251502991,
+ "scroll_target": 1796.60009765625,
+ "scroll_start": 35.84219551086426,
+ "scroll_end": 89.78372597694397,
+ "prompt": "Who is the best eye and ENT specialist in Green Park, Delhi?",
+ "recorded_at": "2026-12-20 19:46:46 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27e2e8-ff70-83ea-9fb7-d0b5970c2b3d",
+ "sent_layout": 17.9708
+}

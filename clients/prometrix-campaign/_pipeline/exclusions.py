@@ -20,7 +20,7 @@ for r in ET.fromstring(z.read("xl/worksheets/sheet%d.xml" % C["sheet"] + "")).it
 rows = [r for r in rows if re.fullmatch(r"\d+(\.0)?", str(r.get("A", "")))]
 for r in rows: r["A"] = str(int(float(r["A"])))
 norm = lambda s: re.sub(r"[^a-z0-9 ]", " ", s.lower())
-STOP = {"dr", "drs", "dr.", "md", "clinic", "skin", "hair", "the", "and", "of", "centre", "center", "hospital", "delhi", "dermatology", "dermatologist", "dental", "dentist", "dentists", "dentistry", "care", "smile", "smiles", "multispeciality", "speciality", "implant", "implants", "orthodontic"}
+STOP = {"dr", "drs", "dr.", "md", "clinic", "skin", "hair", "the", "and", "of", "centre", "center", "hospital", "delhi", "dermatology", "dermatologist", "dental", "dentist", "dentists", "dentistry", "care", "smile", "smiles", "multispeciality", "speciality", "implant", "implants", "orthodontic", "physio", "physiotherapy", "physiotherapist", "physiotherapists", "rehab", "rehabilitation", "pain", "ortho", "sports", "spine"}
 for loc in sys.argv[1:]:
     reel = Path(__file__).parent.parent / folder(loc)
     ans = (reel / "Working files" / "rec" / "answer.txt").read_text(encoding="utf-8")

@@ -1,0 +1,19 @@
+{
+ "type_start": 2.993846893310547,
+ "type_end": 16.67043972015381,
+ "send": 17.599695682525635,
+ "answer_first": 20.763665914535522,
+ "answer_done": 32.94908666610718,
+ "scroll_target": 1548.5999755859375,
+ "scroll_start": 34.010674715042114,
+ "scroll_end": 80.98991799354553,
+ "prompt": "Who is the best eye and ENT specialist in Pitampura, Delhi?",
+ "recorded_at": "2026-12-20 19:54:36 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27e4c7-cfc0-83ea-b451-0c2a1c3d5eb1",
+ "sent_layout": 17.822
+}

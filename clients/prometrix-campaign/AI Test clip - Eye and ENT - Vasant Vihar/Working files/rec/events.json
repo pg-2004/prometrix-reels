@@ -1,0 +1,19 @@
+{
+ "type_start": 3.017963409423828,
+ "type_end": 17.232199907302856,
+ "send": 18.173147678375244,
+ "answer_first": 21.278400897979736,
+ "answer_done": 33.64182710647583,
+ "scroll_target": 1671.60009765625,
+ "scroll_start": 34.73120045661926,
+ "scroll_end": 86.67060899734497,
+ "prompt": "Who is the best eye and ENT specialist in Vasant Vihar, Delhi?",
+ "recorded_at": "2026-12-20 20:06:39 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27e794-f45c-83ea-bf50-7cf83e12e356",
+ "sent_layout": 18.3493
+}

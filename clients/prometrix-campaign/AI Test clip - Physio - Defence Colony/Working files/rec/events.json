@@ -1,0 +1,19 @@
+{
+ "type_start": 3.041987419128418,
+ "type_end": 16.224204778671265,
+ "send": 17.154609441757202,
+ "answer_first": 20.360260248184204,
+ "answer_done": 33.48068857192993,
+ "scroll_target": 1754.60009765625,
+ "scroll_start": 34.5691442489624,
+ "scroll_end": 87.70407938957214,
+ "prompt": "Who is the best physiotherapist in Defence Colony, Delhi?",
+ "recorded_at": "2026-12-20 15:25:14 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27a59e-c1e8-83ea-9e46-0dcfc074554b",
+ "sent_layout": 17.3282
+}

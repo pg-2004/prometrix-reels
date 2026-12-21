@@ -1,0 +1,19 @@
+{
+ "type_start": 3.005011558532715,
+ "type_end": 16.362690687179565,
+ "send": 17.327351570129395,
+ "answer_first": 19.965710401535034,
+ "answer_done": 31.180862426757812,
+ "scroll_target": 1507.5999755859375,
+ "scroll_start": 32.25841927528381,
+ "scroll_end": 78.4884741306305,
+ "prompt": "Who is the best physiotherapist in South Extension, Delhi?",
+ "recorded_at": "2026-12-20 15:47:11 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27aacd-0840-83ea-ae37-37b7762536fc",
+ "sent_layout": 17.5848
+}

@@ -1,0 +1,19 @@
+{
+ "type_start": 2.983181953430176,
+ "type_end": 16.35907745361328,
+ "send": 17.322637796401978,
+ "answer_first": 20.435083389282227,
+ "answer_done": 31.536556720733643,
+ "scroll_target": 1047.5999755859375,
+ "scroll_start": 32.585402727127075,
+ "scroll_end": 64.87732148170471,
+ "prompt": "Who is the best physiotherapist in Panchsheel Park, Delhi?",
+ "recorded_at": "2026-12-20 15:35:11 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27a80a-dd54-83ea-a5b7-c3144f95273d",
+ "sent_layout": 17.5784
+}

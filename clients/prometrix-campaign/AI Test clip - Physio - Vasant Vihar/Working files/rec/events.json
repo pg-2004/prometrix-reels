@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0458145141601562,
+ "type_end": 15.80188798904419,
+ "send": 16.75931191444397,
+ "answer_first": 21.46615743637085,
+ "answer_done": 33.84931564331055,
+ "scroll_target": 1557.5999755859375,
+ "scroll_start": 34.91572713851929,
+ "scroll_end": 83.51081991195679,
+ "prompt": "Who is the best physiotherapist in Vasant Vihar, Delhi?",
+ "recorded_at": "2026-12-20 15:49:13 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27ab41-c8b0-83ea-9342-251b9cccf7ad",
+ "sent_layout": 17.0025
+}

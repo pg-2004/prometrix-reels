@@ -1,0 +1,19 @@
+{
+ "type_start": 2.986508369445801,
+ "type_end": 18.01250410079956,
+ "send": 18.95943331718445,
+ "answer_first": 22.156330823898315,
+ "answer_done": 35.27380442619324,
+ "scroll_target": 904.5999755859375,
+ "scroll_start": 36.32219934463501,
+ "scroll_end": 63.621639251708984,
+ "prompt": "Who is the best eye and ENT specialist in South Extension, Delhi?",
+ "recorded_at": "2026-12-20 20:04:35 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27e72f-93a8-83ea-a028-f6f03c39bc32",
+ "sent_layout": 19.2543
+}

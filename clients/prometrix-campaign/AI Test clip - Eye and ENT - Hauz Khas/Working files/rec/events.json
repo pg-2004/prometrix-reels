@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0528299808502197,
+ "type_end": 16.761138916015625,
+ "send": 17.726155996322632,
+ "answer_first": 21.913734912872314,
+ "answer_done": 37.44257044792175,
+ "scroll_target": 1020.5999755859375,
+ "scroll_start": 38.515254497528076,
+ "scroll_end": 69.9970133304596,
+ "prompt": "Who is the best eye and ENT specialist in Hauz Khas, Delhi?",
+ "recorded_at": "2026-12-20 19:48:34 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27e368-76c4-83ea-a0b3-71913eb78851",
+ "sent_layout": 17.9841
+}

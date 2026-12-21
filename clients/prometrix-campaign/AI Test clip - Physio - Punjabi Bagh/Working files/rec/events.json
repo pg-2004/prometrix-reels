@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0136592388153076,
+ "type_end": 15.821571350097656,
+ "send": 16.75185990333557,
+ "answer_first": 19.937715768814087,
+ "answer_done": 31.833126068115234,
+ "scroll_target": 1269.5999755859375,
+ "scroll_start": 32.9037663936615,
+ "scroll_end": 71.69056057929993,
+ "prompt": "Who is the best physiotherapist in Punjabi Bagh, Delhi?",
+ "recorded_at": "2026-12-20 15:39:37 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27a90e-68a8-83ea-8d90-616dd2f1bd49",
+ "sent_layout": 16.9406
+}

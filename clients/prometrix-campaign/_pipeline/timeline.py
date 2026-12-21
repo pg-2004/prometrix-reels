@@ -31,19 +31,52 @@ _d = ev["recorded_at"][:10].split("-")
 RECORDED = f"Recorded {int(_d[2])} {['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][int(_d[1])-1]} {_d[0]} \u00b7 Delhi"
 
 # ---- the recommended names: boxes in content CSS px, from the page's own layout --------------
-names = []
-for it in layout["items"]:
-    if re.fullmatch(r"\d+\.", it["own"] or "") and it["x"] > 50:
-        row = [x for x in layout["items"] if abs(x["y"] - it["y"]) < 3 and x["x"] >= it["x"] and x["tag"] != "IMG"]
-        names.append({"n": int(it["own"][:-1]), "label": " ".join(x["own"] for x in row[1:]),
+# Single-specialty answers number the names 1, 2, 3. A combined cohort (Eye & ENT) comes back in sections, each
+# numbered from 1 under a heading, and often with no numbers at all (just "Dr. ..."). So a name row is a bare
+# "N." or "Dr."/"Dr" at the list indent; a "Dr." within 120 px under a number is the same doctor; a repeat of the
+# same surname is the same doctor (clinic line). n is the running count on screen.
+def _row(it):
+    return [x for x in layout["items"] if abs(x["y"] - it["y"]) < 3 and x["x"] >= it["x"] and x["tag"] != "IMG"]
+
+
+anchors = sorted((it for it in layout["items"]
+                  if re.fullmatch(r"(\d+\.|Dr\.?)", (it["own"] or "").strip()) and 125 <= it["x"] <= 200
+                  and it["y"] < layout["msgBottom"] - 200), key=lambda it: it["y"])
+if C.get("combined"):
+    groups = []
+    for it in anchors:
+        if groups and it["y"] - groups[-1][-1]["y"] < 120:
+            groups[-1].append(it)
+        else:
+            groups.append([it])
+    names, seen = [], []
+    for g in groups:
+        it = g[0]
+        row = _row(it)
+        lab = " ".join(x["own"] for x in (row[1:] if re.fullmatch(r"\d+\.", it["own"]) else row) if x["own"])
+        for x in g[1:]:
+            lab += " " + " ".join(y["own"] for y in _row(x))
+        toks = set(re.findall(r"[a-z]{3,}", lab.lower())) - {"the", "and", "clinic", "centre", "center", "eye", "ent", "hospital", "care"}
+        if toks and any(len(toks & p) >= 2 or toks <= p or p <= toks for p in seen if p):
+            continue
+        seen.append(toks)
+        names.append({"n": len(names) + 1, "label": lab.strip(),
                       "x0": it["x"] - 7, "x1": max(x["x"] + x["w"] for x in row) + 7,
                       "y0": it["y"] - 6, "y1": it["y"] + it["h"] + 6})
-names.sort(key=lambda b: b["y0"])
-seq = []                                   # the real list is 1, 2, 3... in order (a phone number's "28073." is not a name)
-for b in names:
-    if b["n"] == len(seq) + 1:
-        seq.append(b)
-names = seq
+else:
+    names = []
+    for it in layout["items"]:
+        if re.fullmatch(r"\d+\.", it["own"] or "") and it["x"] > 50:
+            row = [x for x in layout["items"] if abs(x["y"] - it["y"]) < 3 and x["x"] >= it["x"] and x["tag"] != "IMG"]
+            names.append({"n": int(it["own"][:-1]), "label": " ".join(x["own"] for x in row[1:]),
+                          "x0": it["x"] - 7, "x1": max(x["x"] + x["w"] for x in row) + 7,
+                          "y0": it["y"] - 6, "y1": it["y"] + it["h"] + 6})
+    names.sort(key=lambda b: b["y0"])
+    seq = []                               # the real list is 1, 2, 3... in order (a phone number's "28073." is not a name)
+    for b in names:
+        if b["n"] == len(seq) + 1:
+            seq.append(b)
+    names = seq
 N = len(names)
 
 BAR_H = round(OH * 0.15)

@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0268640518188477,
+ "type_end": 17.747658491134644,
+ "send": 18.68479585647583,
+ "answer_first": 22.412010669708252,
+ "answer_done": 36.857253074645996,
+ "scroll_target": 895.5999755859375,
+ "scroll_start": 37.94222378730774,
+ "scroll_end": 66.20071935653687,
+ "prompt": "Who is the best eye and ENT specialist in Defence Colony, Delhi?",
+ "recorded_at": "2026-12-20 19:42:09 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27e1eb-0184-83ea-9ca2-3cdebab0d273",
+ "sent_layout": 18.8782
+}

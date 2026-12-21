@@ -1,0 +1,19 @@
+{
+ "type_start": 2.99009370803833,
+ "type_end": 17.50992441177368,
+ "send": 18.493362188339233,
+ "answer_first": 21.61831283569336,
+ "answer_done": 33.34616947174072,
+ "scroll_target": 1290.5999755859375,
+ "scroll_start": 34.40656590461731,
+ "scroll_end": 74.01115345954895,
+ "prompt": "Who is the best eye and ENT specialist in Punjabi Bagh, Delhi?",
+ "recorded_at": "2026-12-20 19:56:29 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27e53f-4c9c-83ea-9c45-c21b7208c593",
+ "sent_layout": 18.7296
+}

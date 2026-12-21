@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0207817554473877,
+ "type_end": 16.21871566772461,
+ "send": 17.157572507858276,
+ "answer_first": 20.80412721633911,
+ "answer_done": 32.02111029624939,
+ "scroll_target": 1101.5999755859375,
+ "scroll_start": 33.08192682266235,
+ "scroll_end": 67.22971534729004,
+ "prompt": "Who is the best physiotherapist in Rajouri Garden, Delhi?",
+ "recorded_at": "2026-12-20 15:41:24 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27a97d-83d8-83ea-ab62-b56600811e67",
+ "sent_layout": 17.3258
+}

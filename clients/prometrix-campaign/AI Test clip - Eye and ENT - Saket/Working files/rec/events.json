@@ -1,0 +1,19 @@
+{
+ "type_start": 3.011887550354004,
+ "type_end": 15.8222975730896,
+ "send": 16.75784134864807,
+ "answer_first": 18.897506713867188,
+ "answer_done": 33.02203416824341,
+ "scroll_target": 1377.5999755859375,
+ "scroll_start": 34.086071729660034,
+ "scroll_end": 76.48324704170227,
+ "prompt": "Who is the best eye and ENT specialist in Saket, Delhi?",
+ "recorded_at": "2026-12-20 20:02:53 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27e6bc-c828-83ea-af04-1d7b0736def6",
+ "sent_layout": 17.0236
+}

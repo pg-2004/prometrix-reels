@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0251152515411377,
+ "type_end": 16.64031219482422,
+ "send": 17.59118103981018,
+ "answer_first": 21.28793239593506,
+ "answer_done": 34.949012994766235,
+ "scroll_target": 1828.60009765625,
+ "scroll_start": 36.0178906917572,
+ "scroll_end": 92.62223649024963,
+ "prompt": "Who is the best eye and ENT specialist in Janakpuri, Delhi?",
+ "recorded_at": "2026-12-20 19:50:45 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27e3d4-8de0-83ea-81a6-d6b1f1d1e39b",
+ "sent_layout": 17.8254
+}

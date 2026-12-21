@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0311219692230225,
+ "type_end": 17.31646990776062,
+ "send": 18.275643825531006,
+ "answer_first": 21.459712266921997,
+ "answer_done": 32.736523151397705,
+ "scroll_target": 1688.60009765625,
+ "scroll_start": 33.7999107837677,
+ "scroll_end": 85.36091899871826,
+ "prompt": "Who is the best physiotherapist in Safdarjung Enclave, Delhi?",
+ "recorded_at": "2026-12-20 15:43:28 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27a9e7-3858-83ea-88f5-391a3e5caf07",
+ "sent_layout": 18.5196
+}

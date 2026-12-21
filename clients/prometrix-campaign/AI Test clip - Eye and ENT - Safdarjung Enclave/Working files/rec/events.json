@@ -1,0 +1,19 @@
+{
+ "type_start": 3.019996166229248,
+ "type_end": 18.828129053115845,
+ "send": 19.75763440132141,
+ "answer_first": 24.51696467399597,
+ "answer_done": 37.81458926200867,
+ "scroll_target": 2020.60009765625,
+ "scroll_start": 38.90853834152222,
+ "scroll_end": 102.61850357055664,
+ "prompt": "Who is the best eye and ENT specialist in Safdarjung Enclave, Delhi?",
+ "recorded_at": "2026-12-20 20:00:58 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27e649-b6dc-83ea-af5e-363b837bfd53",
+ "sent_layout": 19.9418
+}

@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0159659385681152,
+ "type_end": 18.06376576423645,
+ "send": 19.02659296989441,
+ "answer_first": 22.833800077438354,
+ "answer_done": 33.83175182342529,
+ "scroll_target": 1254.5999755859375,
+ "scroll_start": 34.931763887405396,
+ "scroll_end": 73.2126739025116,
+ "prompt": "Who is the best eye and ENT specialist in Panchsheel Park, Delhi?",
+ "recorded_at": "2026-12-20 19:52:36 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b27e457-2e9c-83ea-bdfb-b01037471840",
+ "sent_layout": 19.2847
+}
