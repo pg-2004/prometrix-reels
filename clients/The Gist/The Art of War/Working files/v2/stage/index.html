@@ -1,0 +1,136 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>The Gist v2: The Art of War opening</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Noto+Serif+SC:wght@700&family=Inter:wght@600&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;background:#000;overflow:hidden}
+#stage{position:relative;width:1920px;height:1080px;overflow:hidden;background:#000}
+canvas{position:absolute;left:0;top:0}
+.tx{position:absolute;left:0;width:1920px;text-align:center;font-family:'Cormorant Garamond',serif;color:#f3e6c8;opacity:0;white-space:nowrap;text-shadow:0 2px 24px rgba(0,0,0,.65)}
+</style></head><body>
+<div id="stage"><canvas id="c" width="1920" height="1080"></canvas><div id="texts"></div></div>
+<script src="words.js"></script>
+<script>
+const W = 1920, H = 1080, cv = document.getElementById('c'), g = cv.getContext('2d');
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)), P = (t, a, b) => clamp((t - a) / (b - a)), lerp = (a, b, p) => a + (b - a) * p;
+const eo = p => 1 - Math.pow(1 - p, 3), eio = p => p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2, ebk = p => 1 + 2.7 * Math.pow(p - 1, 3) + 1.7 * Math.pow(p - 1, 2);
+function rng(s) { return () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+const LEAD = 0.6, Wd = WORDS.map(w => ({ ...w, s: w.s + LEAD, e: w.e + LEAD }));
+const wt = (re, n = 0) => { const m = Wd.filter(w => new RegExp(re, 'i').test(w.w.replace(/[^\w']/g, ''))); return m[n] ? m[n].s : 0; };
+
+/* ---------- assets ---------- */
+const IMG = {}; const names = ['valley', 'army', 'map', 'gate', 'tent', 'slips'];
+window.READY = Promise.all(names.map(n => new Promise(r => { const i = new Image(); i.onload = r; i.src = `../plates/${n}.png`; IMG[n] = i; })));
+const grain = document.createElement('canvas'); grain.width = grain.height = 512; { const gg = grain.getContext('2d'), d = gg.createImageData(512, 512), r = rng(9); for (let i = 0; i < d.data.length; i += 4) { const v = r() * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; } gg.putImageData(d, 0, 0); }
+const off = document.createElement('canvas'); off.width = W; off.height = H; const og = off.getContext('2d');
+const msk = document.createElement('canvas'); msk.width = W; msk.height = H; const mg = msk.getContext('2d');
+
+/* ---------- camera / plate ---------- */
+function plate(ctx, img, cx, cy, z, ox = 0, oy = 0, rot = 0) {      // cx,cy = focus point in plate (0..1); z >= 1 cover-scaled
+  const s = Math.max(W / img.width, H / img.height) * z, w = img.width * s, h = img.height * s;
+  let x = W / 2 - cx * w + ox, y = H / 2 - cy * h + oy; x = Math.min(0, Math.max(W - w, x)); y = Math.min(0, Math.max(H - h, y));
+  ctx.save(); if (rot) { ctx.translate(W / 2, H / 2); ctx.rotate(rot); ctx.translate(-W / 2, -H / 2); } ctx.drawImage(img, x, y, w, h); ctx.restore();
+}
+/* ---------- particles ---------- */
+const PR = rng(3), EMB = Array.from({ length: 140 }, () => ({ x: PR() * W, y: PR() * H, v: 20 + PR() * 70, s: 1 + PR() * 3, ph: PR() * 6.28, d: (PR() - .5) * 40 }));
+const DUST = Array.from({ length: 220 }, () => ({ x: PR() * W, y: PR() * H, v: 8 + PR() * 30, s: .6 + PR() * 2.2, ph: PR() * 6.28 }));
+const MIST = Array.from({ length: 14 }, () => ({ x: PR() * W * 1.4 - 200, y: 300 + PR() * 700, r: 250 + PR() * 420, v: 10 + PR() * 30, a: .05 + PR() * .08 }));
+function embers(ctx, t, amt = 1, col = '255,150,60') { ctx.save(); ctx.globalCompositeOperation = 'lighter';
+  for (const e of EMB) { const y = ((e.y - e.v * t) % H + H) % H, x = e.x + Math.sin(t * 1.3 + e.ph) * 30 + e.d * Math.sin(t * .3); const a = amt * (.35 + .65 * Math.abs(Math.sin(t * 2 + e.ph))) * (y / H);
+    const gr = ctx.createRadialGradient(x, y, 0, x, y, e.s * 4); gr.addColorStop(0, `rgba(${col},${a})`); gr.addColorStop(1, `rgba(${col},0)`); ctx.fillStyle = gr; ctx.fillRect(x - e.s * 4, y - e.s * 4, e.s * 8, e.s * 8); } ctx.restore(); }
+function dust(ctx, t, amt = 1, dir = 1) { ctx.save(); for (const d of DUST) { const x = ((d.x + d.v * t * dir) % W + W) % W, y = d.y + Math.sin(t * .7 + d.ph) * 18; ctx.fillStyle = `rgba(240,225,190,${amt * (.15 + .25 * Math.abs(Math.sin(t + d.ph)))})`; ctx.beginPath(); ctx.arc(x, y, d.s, 0, 6.28); ctx.fill(); } ctx.restore(); }
+function mist(ctx, t, amt = 1, col = '210,215,225') { ctx.save(); for (const m of MIST) { const x = ((m.x + m.v * t) % (W + 800) + W + 800) % (W + 800) - 400; const gr = ctx.createRadialGradient(x, m.y, 0, x, m.y, m.r); gr.addColorStop(0, `rgba(${col},${m.a * amt})`); gr.addColorStop(1, `rgba(${col},0)`); ctx.fillStyle = gr; ctx.fillRect(x - m.r, m.y - m.r, m.r * 2, m.r * 2); } ctx.restore(); }
+function glow(ctx, x, y, r, col, a) { ctx.save(); ctx.globalCompositeOperation = 'lighter'; const gr = ctx.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, `rgba(${col},${a})`); gr.addColorStop(1, `rgba(${col},0)`); ctx.fillStyle = gr; ctx.fillRect(x - r, y - r, r * 2, r * 2); ctx.restore(); }
+function vignette(ctx, k = .6) { const gr = ctx.createRadialGradient(W / 2, H / 2, H * .35, W / 2, H / 2, H * 1.05); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(1, `rgba(0,0,0,${k})`); ctx.fillStyle = gr; ctx.fillRect(0, 0, W, H); }
+function grainFx(ctx, t, a = .07) { ctx.save(); ctx.globalAlpha = a; ctx.globalCompositeOperation = 'overlay'; const f = Math.floor(t * 30); const ox = (f * 137) % 512, oy = (f * 251) % 512; for (let x = -ox; x < W; x += 512) for (let y = -oy; y < H; y += 512) ctx.drawImage(grain, x, y); ctx.restore(); }
+/* ink-bleed mask transition: draws scene B through a growing ink blot */
+const BL = (() => { const r = rng(21); return Array.from({ length: 70 }, () => ({ a: r() * 6.28, d: r(), s: .25 + r() * .75, w: r() })); })();
+function inkMask(p, ox, oy) { mg.clearRect(0, 0, W, H); mg.fillStyle = '#000'; const R = 2300 * eio(p);
+  for (const b of BL) { const rr = R * (.18 + .3 * b.s), x = ox + Math.cos(b.a) * R * .55 * b.d, y = oy + Math.sin(b.a) * R * .4 * b.d; mg.beginPath(); mg.arc(x, y, Math.max(0, rr), 0, 6.28); mg.fill(); }
+  mg.beginPath(); mg.arc(ox, oy, R * .45, 0, 6.28); mg.fill(); }
+function inkTrans(t, t0, dur, drawA, drawB, ox = W / 2, oy = H / 2) { const p = P(t, t0, t0 + dur); if (p <= 0) return drawA(g); if (p >= 1) return drawB(g);
+  drawA(g); og.clearRect(0, 0, W, H); drawB(og); inkMask(p, ox, oy); og.save(); og.globalCompositeOperation = 'destination-in'; og.drawImage(msk, 0, 0); og.restore();
+  /* ink edge: darken the fringe */ g.save(); g.globalAlpha = .9 * Math.sin(p * Math.PI); g.filter = 'blur(18px)'; g.drawImage(msk, 0, 0); g.restore(); g.drawImage(off, 0, 0); }
+
+/* ---------- text ---------- */
+const TX = []; const tdiv = document.getElementById('texts');
+function T(html, a, b, o = {}) { const d = document.createElement('div'); d.className = 'tx'; d.innerHTML = html; Object.assign(d.style, { top: (o.y ?? 900) + 'px', fontSize: (o.fs ?? 64) + 'px', fontWeight: o.fw ?? 500, letterSpacing: o.ls ?? '0', color: o.col ?? '#f3e6c8', fontFamily: o.ff ?? "'Cormorant Garamond',serif", fontStyle: o.it ? 'italic' : 'normal' });
+  if (o.x != null) { d.style.left = o.x + 'px'; d.style.width = (o.w ?? 900) + 'px'; d.style.textAlign = o.al ?? 'left'; } tdiv.appendChild(d); TX.push({ d, a, b, o }); }
+function updText(t) { for (const x of TX) { const on = t >= x.a && t <= x.b; if (!on) { x.d.style.opacity = 0; continue; }
+  const pi = P(t, x.a, x.a + (x.o.wr ?? .5)), po = 1 - P(t, x.b - .35, x.b), k = x.o.kind || 'wipe';
+  x.d.style.opacity = Math.min(1, pi * 3, po);
+  if (k === 'wipe') { const q = eo(pi) * 112; x.d.style.webkitMaskImage = pi >= 1 ? 'none' : `linear-gradient(90deg,#000 ${q - 14}%,transparent ${q}%)`; x.d.style.transform = `translateY(${(1 - eo(pi)) * 14}px)`; }
+  if (k === 'stamp') { const s = lerp(1.6, 1, ebk(clamp(pi * 1.4))); x.d.style.transform = `scale(${s})`; x.d.style.filter = `blur(${(1 - clamp(pi * 2)) * 8}px)`; }
+  if (k === 'rise') { x.d.style.transform = `translateY(${(1 - eo(pi)) * 40}px)`; x.d.style.filter = `blur(${(1 - eo(pi)) * 6}px)`; }
+  if (x.o.drift) x.d.style.transform += ` translateX(${(t - x.a) * x.o.drift}px)`; } }
+
+/* ---------- timeline (all times from the narrator's words) ---------- */
+const tGiant = wt('^giant$') , tPaper = wt('^On$'), tFewer = wt('^Fewer'), tLess1 = wt('^Less$', 0), tLess2 = wt('^Less$', 1), tFought = wt('^fought'), tCapital = wt('^capital'),
+  tGeneral = wt('^credit') - .75, tBefore = wt('^before'), tName = wt('^His$', 0), tSun = wt('^Sun$'), tThirteen = wt('^thirteen'), tGenerals = wt('^generals'), tRulers = wt('^rulers'),
+  tBusiness = wt('^business'), tAthletes = wt('^athletes'), tThis = wt('^This$'), tArt = wt('^Art$'), tNever = wt('^never'), tEnd = Wd[Wd.length - 1].e + LEAD * 0 + 1.6;
+window.CUES = { tGiant, tPaper, tFewer, tLess1, tLess2, tFought, tCapital, tGeneral, tBefore, tName, tSun, tThirteen, tGenerals, tRulers, tBusiness, tAthletes, tThis, tArt, tNever, tEnd, total: tEnd + .8 };
+
+/* texts */
+T('Fewer soldiers.', tFewer - .05, tPaper + 8.6, { x: 150, y: 330, fs: 70, fw: 700, wr: .4 });
+T('Less land.', tLess1 - .05, tPaper + 8.6, { x: 150, y: 420, fs: 70, fw: 700, wr: .4 });
+T('Less of <span style="color:#e0472f">everything.</span>', tLess2 - .05, tPaper + 8.6, { x: 150, y: 510, fs: 70, fw: 700, wr: .5 });
+T('WU', tPaper + .3, tCapital, { x: 1290, y: 760, fs: 30, fw: 700, ls: '.3em', ff: 'Inter,sans-serif', col: '#e0472f', w: 200, wr: .4 });
+T('CHU', tPaper + .8, tCapital, { x: 780, y: 300, fs: 30, fw: 700, ls: '.3em', ff: 'Inter,sans-serif', col: '#f3e6c8', w: 200, wr: .4 });
+T('before the first arrow was ever fired.', tBefore - .05, tName - .1, { y: 930, fs: 62, it: 1, wr: 1.3 });
+T('SUN TZU', tSun - .1, tThirteen - .2, { y: 430, fs: 170, fw: 700, ls: '.12em', kind: 'stamp', wr: .45 });
+T('13 chapters', tThirteen - .05, tThis - .3, { x: 140, y: 120, fs: 54, it: 1, wr: .5, w: 800 });
+T('generals', tGenerals - .05, tThis - .3, { x: 140, y: 640, fs: 88, fw: 700, kind: 'rise', wr: .4, w: 900 });
+T('rulers', tRulers - .05, tThis - .3, { x: 560, y: 740, fs: 88, fw: 700, kind: 'rise', wr: .4, w: 900 });
+T('business leaders', tBusiness - .05, tThis - .3, { x: 880, y: 640, fs: 88, fw: 700, kind: 'rise', wr: .4, w: 960 });
+T('athletes', tAthletes - .05, tThis - .3, { x: 1260, y: 760, fs: 88, fw: 700, kind: 'rise', wr: .4, w: 600 });
+T('THE ART OF WAR', tArt - .15, tEnd, { y: 400, fs: 168, fw: 700, ls: '.06em', kind: 'stamp', wr: .5 });
+T('SUN TZU &nbsp;·&nbsp; THIRTEEN CHAPTERS &nbsp;·&nbsp; ONE GIST', tArt + .8, tEnd, { y: 640, fs: 30, fw: 600, ls: '.32em', ff: 'Inter,sans-serif', col: '#c9a35c', wr: .8 });
+T('you&rsquo;ll never look at a competition the same way again.', tNever - .1, tEnd, { y: 900, fs: 54, it: 1, wr: 1.4 });
+
+/* ---------- scenes ---------- */
+function sValley(ctx, t) { const p = P(t, 0, tGiant + .2); plate(ctx, IMG.valley, lerp(.5, .55, p), lerp(.55, .48, p), lerp(1.04, 1.22, eio(p)));
+  ctx.save(); ctx.globalCompositeOperation = 'lighter'; const r = rng(4); for (let i = 0; i < 26; i++) { const x = 300 + r() * 1500, y = 470 + r() * 120, f = .5 + .5 * Math.sin(t * (4 + r() * 6) + i); glow(ctx, x, y, 30 + r() * 30, '255,140,50', .08 * f); } ctx.restore();
+  mist(ctx, t, 1.2); embers(ctx, t, .7); vignette(ctx, .75); }
+function sArmy(ctx, t) { const p = P(t, tGiant, tPaper); const sh = (1 - eo(P(t, tGiant, tGiant + .5))) * 14; plate(ctx, IMG.army, .5, .55, lerp(1.25, 1.08, eo(p)), Math.sin(t * 90) * sh, Math.cos(t * 77) * sh); dust(ctx, t, 1); vignette(ctx, .6);
+  ctx.fillStyle = `rgba(255,240,220,${.55 * (1 - P(t, tGiant, tGiant + .25))})`; ctx.fillRect(0, 0, W, H); }
+/* map with Wu / Chu */
+function blob(cx, cy, rx, ry, seed) { const r = rng(seed), k = [r() * 6, r() * 6, r() * 6]; return Array.from({ length: 90 }, (_, i) => { const a = i / 90 * 6.283, m = 1 + .12 * Math.sin(a * 3 + k[0]) + .07 * Math.sin(a * 7 + k[1]) + .035 * Math.sin(a * 13 + k[2]); return [cx + Math.cos(a) * rx * m, cy + Math.sin(a) * ry * m]; }); }
+const CHU = blob(900, 410, 330, 235, 5), WU = blob(1360, 720, 95, 70, 8), YING = [820, 430];
+function poly(ctx, pts, cx, cy, s) { ctx.beginPath(); pts.forEach(([x, y], i) => { const X = cx + (x - cx) * s, Y = cy + (y - cy) * s; i ? ctx.lineTo(X, Y) : ctx.moveTo(X, Y); }); ctx.closePath(); }
+function sMap(ctx, t) { const p = P(t, tPaper - .6, tCapital + .3); plate(ctx, IMG.map, .52, .5, lerp(1.08, 1.2, p)); ctx.fillStyle = 'rgba(20,14,8,.35)'; ctx.fillRect(0, 0, W, H);
+  const grow = 1 + .1 * eo(P(t, tFewer, tFewer + .5)) + .12 * eo(P(t, tLess1, tLess1 + .5)) + .16 * eo(P(t, tLess2, tLess2 + .6)), ap = eo(P(t, tPaper, tPaper + .8));
+  ctx.save(); ctx.globalAlpha = .72 * ap; ctx.fillStyle = '#14110d'; poly(ctx, CHU, 900, 400, grow); ctx.fill(); ctx.globalAlpha = .9 * ap; ctx.strokeStyle = '#c9a35c'; ctx.lineWidth = 3; ctx.setLineDash([10, 8]); ctx.stroke(); ctx.restore();
+  ctx.save(); ctx.globalAlpha = ap; ctx.fillStyle = 'rgba(200,40,25,.85)'; poly(ctx, WU, 1360, 720, 1); ctx.fill(); ctx.strokeStyle = '#f3e6c8'; ctx.lineWidth = 3; ctx.stroke(); ctx.restore();
+  /* Ying star */ ctx.save(); ctx.globalAlpha = ap; ctx.fillStyle = '#f3e6c8'; ctx.beginPath(); for (let i = 0; i < 10; i++) { const a = i * Math.PI / 5 - Math.PI / 2, r = i % 2 ? 9 : 22; ctx.lineTo(YING[0] + Math.cos(a) * r, YING[1] + Math.sin(a) * r); } ctx.fill(); ctx.restore();
+  /* red arrow (brush) from Wu to Ying */ const ar = eio(P(t, tFought - .1, tCapital + .1)); if (ar > 0) { ctx.save(); ctx.strokeStyle = '#d8331f'; ctx.lineCap = 'round'; ctx.shadowColor = 'rgba(255,60,30,.8)'; ctx.shadowBlur = 24;
+    const pts = []; for (let i = 0; i <= 60 * ar; i++) { const u = i / 60, x = lerp(1340, YING[0], u) + Math.sin(u * 3.14) * -120, y = lerp(700, YING[1], u) + Math.sin(u * 3.14) * 60; pts.push([x, y]); }
+    for (let i = 1; i < pts.length; i++) { ctx.lineWidth = 6 + 16 * Math.sin(i / 60 * 3.14); ctx.beginPath(); ctx.moveTo(...pts[i - 1]); ctx.lineTo(...pts[i]); ctx.stroke(); }
+    if (ar >= 1) { const fl = P(t, tCapital + .1, tCapital + .5); glow(ctx, YING[0], YING[1], 260 * fl, '255,90,40', .9 * (1 - fl * .5)); } ctx.restore(); }
+  mist(ctx, t, .5, '230,220,200'); vignette(ctx, .7); }
+function sGate(ctx, t) { const p = P(t, tCapital + .4, tGeneral + .6), sh = (1 - eo(P(t, tCapital + .4, tCapital + 1.1))) * 18; plate(ctx, IMG.gate, .5, .55, lerp(1.28, 1.1, eo(p)), Math.sin(t * 83) * sh, Math.cos(t * 71) * sh);
+  dust(ctx, t, 1.6, -1); mist(ctx, t * 2, 1.6, '235,220,195'); embers(ctx, t, .6); vignette(ctx, .6); ctx.fillStyle = `rgba(255,235,210,${.7 * (1 - P(t, tCapital + .4, tCapital + .7))})`; ctx.fillRect(0, 0, W, H); }
+function sTent(ctx, t) { const p = P(t, tGeneral, tThirteen), z = lerp(1.0, 1.32, eio(p)); plate(ctx, IMG.tent, lerp(.4, .43, p), lerp(.55, .6, p), z);
+  const lx = W / 2 + (.83 - lerp(.4, .43, p)) * W * z * 1.0, ly = H / 2 + (.6 - lerp(.55, .6, p)) * H * z * 1.0; const fl = .75 + .25 * Math.sin(t * 13) * Math.sin(t * 7.3);
+  glow(ctx, lx, ly, 420 * z, '255,170,80', .22 * fl); embers(ctx, t * .5, .25, '255,190,120');
+  const hush = eio(P(t, tBefore, tBefore + 1.4)); vignette(ctx, .55 + .35 * hush); ctx.fillStyle = `rgba(0,0,0,${.45 * P(t, tSun - .4, tSun + .3)})`; ctx.fillRect(0, 0, W, H); }
+function sSlips(ctx, t) { const p = P(t, tThirteen - .3, tThis); plate(ctx, IMG.slips, lerp(.2, .45, eio(p)), .55, 1.22); dust(ctx, t, 1.1); glow(ctx, 300, 300, 700, '255,190,110', .12); vignette(ctx, .7);
+  ctx.fillStyle = `rgba(0,0,0,${.35 + .2 * P(t, tGenerals - .3, tGenerals + .3)})`; ctx.fillRect(0, 0, W, H); }
+function sTitle(ctx, t) { ctx.fillStyle = '#0d0b09'; ctx.fillRect(0, 0, W, H); const p = P(t, tThis - .3, tEnd); plate(ctx, IMG.valley, .5, .45, lerp(1.3, 1.4, p)); ctx.fillStyle = 'rgba(8,6,4,.72)'; ctx.fillRect(0, 0, W, H);
+  const hit = P(t, tArt, tArt + .5); glow(ctx, W / 2, 500, 900, '200,60,30', .35 * (1 - hit * .6) * (t > tArt ? 1 : 0)); embers(ctx, t, 1); mist(ctx, t, .6, '120,110,100'); vignette(ctx, .8);
+  /* red seal with 孫子兵法 (vertical) */ const sp = ebk(clamp(P(t, tArt + .4, tArt + .9) * 1)); if (sp > 0) { ctx.save(); ctx.translate(1835, 520); ctx.scale(sp * .85, sp * .85); ctx.rotate(-.04); ctx.fillStyle = '#b3261e'; ctx.fillRect(-48, -150, 96, 300);
+    ctx.fillStyle = '#f3e6c8'; ctx.font = "700 60px 'Noto Serif SC'"; ctx.textAlign = 'center'; ['孫', '子', '兵', '法'].forEach((c, i) => ctx.fillText(c, 0, -95 + i * 68)); ctx.restore(); } }
+function frame(t) {
+  g.clearRect(0, 0, W, H);
+  const tMap = tPaper - .55, tG = tCapital + .4, tSl = tThirteen - .3, tTi = tThis - .3;
+  if (t < tGiant) sValley(g, t);
+  else if (t < tMap) sArmy(g, t);
+  else if (t < tG) inkTrans(t, tMap, .9, c => sArmy(c, t), c => sMap(c, t), 1340, 700);
+  else if (t < tGeneral) sGate(g, t);
+  else if (t < tSl) inkTrans(t, tGeneral, 1.1, c => sGate(c, t), c => sTent(c, t), 1100, 620);
+  else if (t < tTi) inkTrans(t, tSl, 1.0, c => sTent(c, t), c => sSlips(c, t), 400, 500);
+  else inkTrans(t, tTi, .8, c => sSlips(c, t), c => sTitle(c, t), W / 2, H / 2);
+  grainFx(g, t, .09);
+  const fin = 1 - P(t, 0, .5), fout = P(t, tEnd - .2, tEnd + .7); if (fin > 0 || fout > 0) { g.fillStyle = `rgba(0,0,0,${Math.max(fin, fout)})`; g.fillRect(0, 0, W, H); }
+}
+window.render = t => { frame(t); updText(t); document.getElementById('texts').style.opacity = 1 - P(t, tEnd - .2, tEnd + .7); };
+READY.then(() => render(0));
+</script></body></html>

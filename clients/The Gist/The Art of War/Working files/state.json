@@ -1,5 +1,13 @@
 {
   "project_id": "f48e9f3c-81ea-450c-ade9-1caaf7b116c7",
-  "assets": {},
+  "assets": {
+    "valley": "b282ef5c-d424-4af1-9198-19fd45e34209",
+    "reeds": "8597a1b1-7dab-4a58-8067-b537d5f0c412",
+    "map": "a7909daa-404b-4d5c-b1fa-90a5209361f2",
+    "gate": "f872fc48-23e1-4c8c-a576-dec34f4f87c7",
+    "tent": "1f374633-113b-4d91-be5b-9971a396edf5",
+    "slips": "db3ab77c-9e99-4b9e-b8ba-006bab8eaf17",
+    "army": "ae978701-8056-4b4b-8a80-c1d04dde4d44"
+  },
   "audio": {}
 }
