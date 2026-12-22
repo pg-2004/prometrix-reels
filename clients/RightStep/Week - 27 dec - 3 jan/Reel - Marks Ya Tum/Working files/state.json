@@ -1,0 +1,19 @@
+{
+  "project_id": "4d04f911-8b16-43a3-825f-ab6f768bccf5",
+  "assets": {
+    "logo": "99b58a2d-6246-4576-aecf-a4c6f2701c30",
+    "pfA": "a6db9288-d1ef-465d-b38e-5562b05c2af3"
+  },
+  "clips": {
+    "mA": "b38766e1-ed1e-45bf-b6a2-d1c8049b7783"
+  },
+  "clips_up": {
+    "sample": "4c2ac1d3-0d9b-4d0e-8a9f-55b3d8ec4d32"
+  },
+  "audio": {
+    "bed_sample": "9e781a9e-585f-4eb2-a6d8-66c6ac6bd6c8"
+  },
+  "audio_dur": {
+    "bed_sample": 12.6
+  }
+}
