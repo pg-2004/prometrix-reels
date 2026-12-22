@@ -36,9 +36,17 @@ def dur(p):
     h, m, sec = out.split("Duration: ")[1].split(",")[0].split(":"); return round(int(h) * 3600 + int(m) * 60 + float(sec), 3)
 
 
+# v2 (teammate, 22 Dec): "change the voice, make it energetic": the same cut with Sia (ElevenLabs library, "Excited & Enthusiastic Creator")
+# by speech-to-speech at stability 0.3 / style 0.5 (voice keys vA-vG), music a little higher.
+VOICE_SETS = {"full": "s", "v2": "v"}
+MUSIC_VOLS = {"v2": 0.20}
+
+
 def build(kind):
     video, audio, t = [], [], 0.0
-    for clip, voice, f0, n, (tr, td), a0, over in SHOTS[kind]:
+    prefix = VOICE_SETS.get(kind, "s"); shots = SHOTS["full" if kind in VOICE_SETS else kind]
+    for clip, voice, f0, n, (tr, td), a0, over in shots:
+        voice = prefix + voice[1:] if voice else voice
         start = t - td; tin = int(f0 / 24 * 1000) / 1000
         video.append({"id": f"v_{clip}", "clip_id": s["clips"][clip], "trim_in": tin, "trim_out": round(tin + n / 30, 3),
                       "volume": 0.0, "muted": True, "transition": {"type": tr, "duration": td}})
@@ -47,12 +55,12 @@ def build(kind):
                           "trim_out": round(min(f0 / 24 + n / 30 + over, s["audio_dur"][voice]), 4), "volume": 1.0, "fade_in": 0.0, "fade_out": 0.0})
         t = start + n / 30
     shots_end = t
-    if kind == "full" and "endcard" in s.get("clips_up", {}):
+    if kind in VOICE_SETS and "endcard" in s.get("clips_up", {}):
         video.append({"id": "v_endcard", "clip_id": s["clips_up"]["endcard"], "trim_in": 0.0, "trim_out": round(ENDCARD_FRAMES / 30, 3),
                       "volume": 0.0, "muted": True, "transition": {"type": "cut", "duration": 0}})
         t += ENDCARD_FRAMES / 30
     audio.append({"id": "a_music", "asset_id": s["audio"][MUSIC_KEY], "start": 0.0, "trim_in": 0.0, "trim_out": round(t, 3),
-                  "volume": MUSIC_VOL, "fade_in": 0.3, "fade_out": 1.5})
+                  "volume": MUSIC_VOLS.get(kind, MUSIC_VOL), "fade_in": 0.3, "fade_out": 1.5})
     overlay = [{"id": "o_prometrix_wm", "asset_id": s["assets"]["watermark_color"], "start": 0.0, "end": round(t, 3), "full": True,
                 "x": WATERMARK["x"], "y": WATERMARK["y"], "w": WATERMARK["w"], "opacity": WATERMARK["opacity"], "track": 0},
                {"id": "o_logo", "asset_id": s["assets"]["logo"], "start": 0.0, "end": round(shots_end, 3), "full": False,

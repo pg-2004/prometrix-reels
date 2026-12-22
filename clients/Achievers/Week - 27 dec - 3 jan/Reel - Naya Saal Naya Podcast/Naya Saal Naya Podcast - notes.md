@@ -1,3 +1,29 @@
+# v2: energetic voice (22 Dec 2026)
+
+The teammate asked to "change the voice, make it energetic".
+
+**File:** `Naya Saal Naya Podcast - full v2, energetic voice Sia (41.8s).mp4`: the same picture, cuts and end card as v1, 1253 frames, −14.6 LUFS, true peak −1.2 dBTP.
+
+**What changed:**
+- **Voice:** **Sia – Excited & Enthusiastic Creator** (ElevenLabs library, `m8xuPUrPnV7Qel198nAA`) replaces Kanika.
+  - It's still speech-to-speech over Omni's own lines, so her lips still match.
+  - The settings are looser: stability 0.3 and style 0.5, against Kanika's 0.5 and 0.0.
+- **Music:** 0.16 → 0.20.
+- **Audition:** 7 voices on lines A and E. They're all in `Voice options (Sia, Saira, Anika, Anika HE, Riya, Shreya, Kanika).mp3`, in that order, line A then line E for each, with a 1.2 s gap between voices.
+  - Sia had the brightest pitch, with among the widest pitch movement.
+  - Saira (`vghiSqG5ezdhd8F3tKAD`) was a close second, lower-pitched.
+  - Others tried: Anika `RABOvaPec1ymXz02oDQi`, Anika HE `UbB19hYD8fvYxwJAVTY5`, Riya Rao `xAmuYLyEOAjjvwszDZPp`, Shreya G `RwXLkVKnRloV1UPh3Ccx`, and Kanika at stability 0.3.
+  - Swapping to any of these is only speech-to-speech plus an export (₹0 logged), and no new video.
+- **Takes:** sia_sA_1, sB_1, sC_2, sD_1, sE_2, sF_2, sG_1. Rejected: sia_sG_2, which said "Ramprasth".
+- **Checks:**
+  - The whole v2 transcript is word for word, one voice, clarity 10/10.
+  - Exactly 1253 frames.
+- **Limit:** speech-to-speech keeps Omni's own pace and intonation. A voice swap gives a brighter, livelier voice, but not a faster or more excited performance. For more, the Omni clips would need re-shooting with a high-energy delivery: about ₹300 for all 7 shots, then speech-to-speech again.
+- **Rebuild:** `tl.py save v2`, then `cast_export.py … out/full_v2.mp4`. v1 (Kanika) rebuilds with `tl.py save full`.
+- **Cost:** ₹0 logged. 28 speech-to-speech calls (14 audition + 14 takes): the Prometrix cost report returns 422. The total is still ₹356.50 plus unlogged speech-to-speech.
+
+---
+
 # Achievers Studio: "Naya Saal, Naya Podcast", full v1 (22 Dec 2026)
 
 **File:** `Naya Saal Naya Podcast - full v1 (41.8s).mp4`: 9:16, 1080×1920, 30 fps, **1253 frames (41.77 s)**, −14.6 LUFS, true peak −1.2 dBTP.

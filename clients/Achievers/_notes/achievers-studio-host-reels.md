@@ -62,3 +62,8 @@ On 2026-12-09 the user said Achievers Studio didn't like the "Cooker Ki Seeti" r
   - Omni says "mics" for "mic" in a list (kept).
   - G's speech starts at 0.10 s, so use a hard cut into it, not a crossfade.
   - Reusable for the next reel: the room plate `fR` (empty room with gear) and `fA` (host, royal-blue blazer) in project 0ad88670.
+- **v2, energetic voice (same day):** the teammate asked "change the voice, make it energetic".
+  - Sia (`m8xuPUrPnV7Qel198nAA`) by speech-to-speech at stability 0.3 / style 0.5; music up to 0.20.
+  - 7 voices were auditioned (file in the reel folder). Gemini rated every one 7–8 for energy, so it couldn't pick; pitch spread and brightness (`Working files/pitch_stats.py`) separated them.
+  - Speech-to-speech can't add energy beyond Omni's own delivery. For a bigger jump, re-shoot Omni with "high-energy, excited" acting.
+  - ElevenLabs allows 5 requests at a time on this account (429 `concurrent_limit_exceeded`), so run at most 5 speech-to-speech jobs in parallel.
