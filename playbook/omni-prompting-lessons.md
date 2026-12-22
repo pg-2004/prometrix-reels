@@ -123,3 +123,8 @@ Found 2026-12-18 on [pradhan-first-visit-reel](../clients/Dr.%20Pradhan/_notes/p
 3. **Face drift.** A seated close-up made from a wide frame drifted (rounder, older face). Remaking it from a collage of the scene plus an earlier close-up of her face fixed it. Use a collage whenever a new framing needs the face held.
 
 Omni changed "mic" to "mics" in a list ("Lights, mic, sab tayyar") on two takes in a row. Accept a harmless plural when it's still true, or write the plural yourself.
+
+**Speech-to-speech can lisp when the source "s" is weak** (2026-12-22, Achievers Naya Saal v2, [achievers-studio-host-reels](../clients/Achievers/_notes/achievers-studio-host-reels.md)). Omni's own voice said the "s" of "saal" softly. ElevenLabs speech-to-speech dropped it in every voice tried, and the teammate heard a lisp on "Naya saal".
+- **Fix:** before the conversion, lift the source's hiss band: `ffmpeg -i clip.wav -af "highshelf=f=4000:g=9,alimiter=limit=0.95" clip_bright.wav`. Then make 2–3 takes, because whether the "s" survives varies from take to take.
+- **Check:** `sibilance.py` (in that reel's Working files) lists every "s" (frames where 4–11 kHz dominates) and its sharpness. Compare each take with the source; a lost or dull (< ~6 kHz) "s" will sound lisped.
+- **Gemini doesn't hear lisps.** It rated the lisped take "no lisp, 10/10", so measure instead.

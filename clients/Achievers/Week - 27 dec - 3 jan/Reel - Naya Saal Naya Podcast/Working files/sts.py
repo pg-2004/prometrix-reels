@@ -1,6 +1,6 @@
 """Turns a clip's own speech into one stock voice (Kanika) for every shot with ElevenLabs speech-to-speech, keeping the timing exactly,
 so the lips Omni made still match. Logged through credit_service like the other voice calls.
-  python sts.py <in.wav> <out_prefix> <chars> [--n 2] [--voice ID] [--stab 0.5] [--style 0.0]   -> out/vo/<out_prefix>_<n>.mp3"""
+  python sts.py <in.wav> <out_prefix> <chars> [--n 2] [--voice ID] [--stab 0.5] [--style 0.0] [--clean true|false]   -> out/vo/<out_prefix>_<n>.mp3"""
 import asyncio, json, os, sys
 from pathlib import Path
 BACKEND = Path(__import__("cast_paths").BACKEND); sys.path.insert(0, str(BACKEND))
@@ -18,12 +18,12 @@ VOICE = "C2S5J6WvmHnrQWjUu6Rg"   # Kanika (ElevenLabs library), the earlier Achi
 MODEL = "eleven_multilingual_sts_v2"
 
 
-async def main(src, prefix, chars, n, voice=VOICE, stab=0.5, style=0.0):
+async def main(src, prefix, chars, n, voice=VOICE, stab=0.5, style=0.0, clean="true"):
     headers = {k: v for k, v in _get_headers().items() if k.lower() != "content-type"}
     async with httpx.AsyncClient(timeout=300) as c:
         for i in range(1, n + 1):
             r = await c.post(f"{ELEVENLABS_BASE_URL}/speech-to-speech/{voice}", params={"output_format": "mp3_44100_192"}, headers=headers,
-                             data={"model_id": MODEL, "remove_background_noise": "true",
+                             data={"model_id": MODEL, "remove_background_noise": clean,
                                    "voice_settings": json.dumps({"stability": stab, "similarity_boost": 0.9, "style": style, "use_speaker_boost": True})},
                              files={"audio": (Path(src).name, Path(src).read_bytes(), "audio/wav")})
             if r.status_code >= 400: print("ELEVEN", r.status_code, r.text[:300]); sys.exit(1)
@@ -34,7 +34,7 @@ async def main(src, prefix, chars, n, voice=VOICE, stab=0.5, style=0.0):
 
 
 if __name__ == "__main__":
-    a = sys.argv[1:]; opt = {"--n": "2", "--voice": VOICE, "--stab": "0.5", "--style": "0.0"}
+    a = sys.argv[1:]; opt = {"--n": "2", "--voice": VOICE, "--stab": "0.5", "--style": "0.0", "--clean": "true"}
     for f in list(opt):
         if f in a: k = a.index(f); opt[f] = a[k + 1]; a = a[:k] + a[k + 2:]
-    asyncio.run(main(a[0], a[1], int(a[2]), int(opt["--n"]), opt["--voice"], float(opt["--stab"]), float(opt["--style"])))
+    asyncio.run(main(a[0], a[1], int(a[2]), int(opt["--n"]), opt["--voice"], float(opt["--stab"]), float(opt["--style"]), opt["--clean"]))

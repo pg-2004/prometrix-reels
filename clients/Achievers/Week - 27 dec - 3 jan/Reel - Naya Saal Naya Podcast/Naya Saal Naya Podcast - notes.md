@@ -1,3 +1,32 @@
+# v3: line A lisp fixed (22 Dec 2026)
+
+The teammate heard a lisp on "Naya saal aa raha hai" in v2.
+
+**File:** `Naya Saal Naya Podcast - full v3, Sia, line A lisp fixed (41.8s).mp4`. It is identical to v2 except line A. 1253 frames, −14.6 LUFS, true peak −1.2 dBTP. The v2 file was removed, since v3 replaces it. `Line A - before (v2, lisp) then after (v3).mp3` lets you compare the two.
+
+**Cause:**
+- In Omni's own audio, the "s" of "saal" is weak: 2 frames, hiss centred at 5.5 kHz.
+- Speech-to-speech dropped it in every voice (Kanika, Sia and all the auditions).
+- The take used in v2, sia_sA_1, was also the dullest of all: its only detected "s" was in "resolution", centred at 4.9 kHz.
+- In v2's mix, `sibilance.py` found **no** "s" frame in line A at all.
+
+**Fix:**
+- Lift the hiss band of Omni's audio before speech-to-speech: `highshelf=f=4000:g=9` → `out/cA_bright.wav`.
+- Then run Sia with the same settings: stability 0.3, style 0.5, noise removal on.
+- 8 variants were measured (`out/vo/lisp/`). The take used, `sA_fix_2`, has all 5 "s" sounds of the original, including "saal" at 0.98–1.04 s, with the sharpest hiss at 8.5 kHz.
+- It's the same timing, so the lips still match, and the words are exact.
+
+**Checks:**
+- The full v3 transcript is word for word, clarity 10/10.
+- In the mix, line A now has a clear "s" at 0.56 s on the timeline, against none in v2.
+- **Gemini can't hear a lisp:** it said "no lisp" for the v2 take too, so judge by ear and `sibilance.py`.
+- The other six lines keep their "s" sounds; none were changed.
+
+**Cost:** 10 speech-to-speech calls, logged at ₹0 (422). Nothing else.
+**Rebuild:** `tl.py save v2` (vA is now the fixed take; the old one is kept as `vA_lisped`), then `cast_export.py … out/full_v3.mp4`.
+
+---
+
 # v2: energetic voice (22 Dec 2026)
 
 The teammate asked to "change the voice, make it energetic".

@@ -67,3 +67,4 @@ On 2026-12-09 the user said Achievers Studio didn't like the "Cooker Ki Seeti" r
   - 7 voices were auditioned (file in the reel folder). Gemini rated every one 7–8 for energy, so it couldn't pick; pitch spread and brightness (`Working files/pitch_stats.py`) separated them.
   - Speech-to-speech can't add energy beyond Omni's own delivery. For a bigger jump, re-shoot Omni with "high-energy, excited" acting.
   - ElevenLabs allows 5 requests at a time on this account (429 `concurrent_limit_exceeded`), so run at most 5 speech-to-speech jobs in parallel.
+- **v3 (same day):** the teammate heard a lisp on "Naya saal" in v2. Speech-to-speech had dropped the weak "s" of "saal" from Omni's audio. The fix was to brighten the source (high shelf +9 dB from 4 kHz) and re-run speech-to-speech; take `sA_fix_2` was used. `full v3` replaces v2. Method in [omni-prompting-lessons](../../../playbook/omni-prompting-lessons.md).
