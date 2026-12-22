@@ -45,6 +45,34 @@ SAMPLES = {
 }
 
 
+def number(n, label, a, b):
+    """a number beat: the figure big in bold serif, its label under it (bottom band)."""
+    return [(n, a, b, 0.15, 0.80, "times_bold"), (label, a, b, 0.07, 0.885)]
+
+
+# FULL v1. Picture = pic2.py "full". Subtitle times = shot start + (clip onset - clip from); onsets from silencedetect
+# on each clip (mC's "aur kaunse" split from a 60 ms dip + Sarvam on cut-outs). Tight shots (1.25x) put subtitles at y 0.925.
+B, C, D, E1, E2, CARD = 9.55, 16.95, 26.517, 33.633, 33.637, 40.9333
+SAMPLES["full"] = {
+    "pic": "full", "end": 43.9333, "bed": "bed_full", "voices": [], "logo_end": CARD,
+    "subs": SAMPLES["sample"]["subs"][:3] + [("…ye nahi ki tumhe\nkya suit karta hai.", 7.74, 9.9, 0.068),
+             ("Kisi ko Maths\nachha lagta hai…", B + 0.50, B + 2.25, 0.068),
+             ("kisi ko logon se\nbaat karna…", B + 2.25, B + 4.14, 0.068),
+             ("kisi ko design.", B + 4.14, B + 5.85, 0.068),
+             ("Ye sab marksheet pe\nnahi dikhta.", B + 5.85, 17.3, 0.068),
+             ("Isiliye Right Step ka\ncareer assessment hai…", C + 0.47, C + 2.77, 0.068),
+             ("8th, 9th aur 10th\nke students ke liye.", C + 2.77, C + 5.05, 0.068),
+             ("Ye samajhne mein\nmadad karta hai…", C + 5.05, C + 6.78, 0.068),
+             ("kaunsa career path…", C + 6.78, C + 7.91, 0.068),
+             ("aur kaunse subjects\ntumhe suit karte hain.", C + 7.91, 26.967, 0.068)] +
+            number("20", "Career Clusters", D + 0.65, D + 2.62) +
+            number("3000+", "Occupations", D + 2.62, D + 5.08) +
+            [("Inmein se tumhare liye\nkya sahi hai?", D + 5.08, 34.033, 0.068),
+             ("Stream marks se nahi…\ntumse match honi chahiye.", E1 + 0.56, 37.167, 0.075, 0.925),
+             ("Stream chunne se pehle, career\nassessment start kijiye.", E2 + 3.90, CARD, 0.066)],
+}
+
+
 def build_sample(name):
     c = SAMPLES[name]; end = c["end"]; bed = c.get("bed", "bed_sample")
     return {"version": 2,

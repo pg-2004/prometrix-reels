@@ -15,6 +15,10 @@ VOICE_GAIN_DB = 1.0
 SHOTS = {
     # opening sample: hook tight (cut in her pause at 3.0 s) / turn medium. Out: 0, 3.0 -> 10.0 (300 frames)
     "sample": [("mA", 0.0, 90, 1.25), ("mA", 3.0, 210, 1.12)],
+    # FULL: hook tight / turn medium / relatable normal / proof 1 medium / numbers normal / promise tight / CTA medium.
+    # Cuts sit in her pauses. Out: 0, 3.0, 9.9, 17.3, 26.967, 34.033, 37.167, card 40.933 -> 43.933 (1318 frames)
+    "full": [("mA", 0.0, 90, 1.25), ("mA", 3.0, 207, 1.12), ("mB", 0.35, 222, 1.0), ("mC", 0.35, 290, 1.12),
+             ("mD", 0.45, 212, 1.0), ("mE", 0.40, 94, 1.25), ("mE", 3.53, 113, 1.12)],
 }
 CARD_N = 90
 BLUE = (88, 119, 209)            # RightStep #5877D1 (logo)

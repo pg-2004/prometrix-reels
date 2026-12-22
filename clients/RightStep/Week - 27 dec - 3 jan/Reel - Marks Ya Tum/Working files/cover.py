@@ -1,8 +1,9 @@
-"""Covers for the presenter reel: her three-finger frame from the clean picture (no CAST texts), the title in big white serif,
+"""Covers for the presenter reel: her hook frame from the clean picture (no CAST texts), the title in big white serif,
 the RightStep logo. cover.jpg has the logo in its reel spot; cover 3x4-safe.jpg keeps logo + title inside Instagram's
 centre 3:4 grid crop (y 240-1680 of 1920).
   python cover.py <frame_no>"""
 import subprocess, sys
+from cast_paths import FFMPEG
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
@@ -12,13 +13,13 @@ TB = "C:/Windows/Fonts/timesbd.ttf"
 
 def frame(n):
     p = OUT / f"cover_src_{n}.png"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(OUT / "pic2_full.mp4"), "-vf", f"select=eq(n\\,{n})",
+    subprocess.run([FFMPEG, "-y", "-loglevel", "error", "-i", str(OUT / "pic2_full.mp4"), "-vf", f"select=eq(n\\,{n})",
                     "-fps_mode", "passthrough", "-frames:v", "1", str(p)], check=True)
     return Image.open(p).convert("RGBA")
 
 
 def title(img, y0):
-    lines = [("Doctor, Engineer, CA…", 92), ("aur kya?", 150)]
+    lines = [("Marks ne stream chuni…", 82), ("ya tumne?", 150)]
     shadow = Image.new("RGBA", img.size, (0, 0, 0, 0)); sd = ImageDraw.Draw(shadow); d = ImageDraw.Draw(img); y = y0
     for txt, size in lines:
         f = ImageFont.truetype(TB, size); w = f.getlength(txt); x = (W - w) / 2
