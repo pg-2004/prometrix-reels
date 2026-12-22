@@ -1,0 +1,27 @@
+{
+  "project_id": "0ad88670-778d-4332-8c05-696a845a6cf4",
+  "assets": {
+    "logo": "04d03416-e7b2-42b4-b764-9b79abeaeba7",
+    "watermark_color": "ed4398d8-76be-413d-ab91-908b7e000c66",
+    "room_real": "aaeb0608-1f79-4db8-93f8-7a526e267727",
+    "host_ref": "10d4a220-0258-4b54-9842-964a1e07aa4e",
+    "fR": "2b435eca-4650-4f8c-9ce9-0501b7539026",
+    "collage_A": "3b199715-463b-4aa6-b08f-42994586ae8a",
+    "fA": "8cb126a8-12fb-4ffe-ab05-380f7116e4aa",
+    "fB": "7040e9bb-bde1-4d2e-8424-f1d7bc63276f"
+  },
+  "clips": {
+    "cB": "eef7bebb-f325-4f73-ba6d-187811c7cef2",
+    "cA": "99635c29-dc0e-4310-9c78-6266ea495752"
+  },
+  "audio": {
+    "music": "5646f109-edec-4f36-b186-121bbc70d94a",
+    "sA": "cb891ba2-c3f1-47ae-8fc5-b9d38e339056",
+    "sB": "b70456a7-324e-4bee-9c35-df1be41bc95d"
+  },
+  "audio_dur": {
+    "music": 124.5,
+    "sA": 5.02,
+    "sB": 7.06
+  }
+}
