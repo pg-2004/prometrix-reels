@@ -1,0 +1,400 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>The Gist: The Art of War (stage)</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;background:#000;overflow:hidden}
+#stage{position:relative;width:1920px;height:1080px;overflow:hidden;background:#efe3c8}
+#paper,#fx,#svg{position:absolute;left:0;top:0}
+.tx{position:absolute;opacity:0;font-family:'EB Garamond','Times New Roman',serif;color:#1b1712;text-align:center;line-height:1.14}
+.tx .ln{display:block;white-space:nowrap}
+.cap{font-size:62px}
+.big{font-family:'Cormorant Garamond','Times New Roman',serif;font-weight:700}
+.lab{font-family:'Inter',sans-serif;font-weight:600;font-size:22px;letter-spacing:.22em;text-transform:uppercase;color:#6b5a3c}
+.red{color:#b3261e}.bronze{color:#a8782a}
+#logo{position:absolute;left:64px;top:46px;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:40px;letter-spacing:.18em;color:#1b1712}
+#logo i{display:inline-block;width:14px;height:14px;background:#b3261e;border-radius:50%;margin-right:14px;vertical-align:middle}
+</style></head><body>
+<div id="stage">
+  <canvas id="paper" width="1920" height="1080"></canvas>
+  <svg id="svg" width="1920" height="1080" viewBox="0 0 1920 1080"></svg>
+  <div id="texts"></div>
+  <div id="logo"><i></i>THE GIST</div>
+</div>
+<script src="timing.js"></script>
+<script>
+window.CUES = {};
+const NS = 'http://www.w3.org/2000/svg';
+const INK = '#1b1712', PAPER = '#efe3c8', RED = '#b3261e', BRONZE = '#a8782a', SKIN = '#ecd6ae';
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const P = (t, a, b) => clamp((t - a) / (b - a));
+const lerp = (a, b, p) => a + (b - a) * p;
+const eo = p => 1 - Math.pow(1 - p, 3), eio = p => p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+const out = p => 1 - p;
+function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+const svg = document.getElementById('svg');
+
+/* ---------- word times ---------- */
+const L = k => TM.lines[k];
+function wd(k, re, nth = 0) { const m = L(k).words.filter(w => new RegExp(re, 'i').test(w.w.replace(/[^\w']/g, ''))); return m[nth] ? m[nth].s : L(k).start; }
+function wend(k, re, nth = 0) { const m = L(k).words.filter(w => new RegExp(re, 'i').test(w.w.replace(/[^\w']/g, ''))); return m[nth] ? m[nth].e : L(k).end; }
+
+/* ---------- paper ---------- */
+(function paper() {
+  const c = document.getElementById('paper'), g = c.getContext('2d'), r = rng(7);
+  g.fillStyle = PAPER; g.fillRect(0, 0, 1920, 1080);
+  for (let i = 0; i < 70; i++) { const x = r() * 1920, y = r() * 1080, rad = 80 + r() * 260; const gr = g.createRadialGradient(x, y, 0, x, y, rad); gr.addColorStop(0, `rgba(150,110,50,${.05 + r() * .06})`); gr.addColorStop(1, 'rgba(150,110,50,0)'); g.fillStyle = gr; g.fillRect(x - rad, y - rad, rad * 2, rad * 2); }
+  for (let i = 0; i < 9000; i++) { g.strokeStyle = `rgba(90,60,20,${r() * .07})`; g.lineWidth = .6; const x = r() * 1920, y = r() * 1080, a = r() * 6.28, l = 3 + r() * 14; g.beginPath(); g.moveTo(x, y); g.lineTo(x + Math.cos(a) * l, y + Math.sin(a) * l); g.stroke(); }
+  const v = g.createRadialGradient(960, 540, 420, 960, 540, 1180); v.addColorStop(0, 'rgba(60,35,10,0)'); v.addColorStop(1, 'rgba(60,35,10,.38)'); g.fillStyle = v; g.fillRect(0, 0, 1920, 1080);
+})();
+
+/* ---------- defs ---------- */
+const defs = el('defs', {}, svg);
+function grad(id, stops, x2 = 0, y2 = 1) { const g = el('linearGradient', { id, x1: 0, y1: 0, x2, y2 }, defs); stops.forEach(s => el('stop', { offset: s[0], 'stop-color': s[1], 'stop-opacity': s[2] ?? 1 }, g)); }
+grad('gSky', [[0, '#d9b98a', .0], [1, '#efe3c8', 0]]);
+grad('gMist', [[0, PAPER, 0], [.5, PAPER, .85], [1, PAPER, 0]]);
+grad('gFloor', [[0, '#e2cc9a', .0], [1, '#caa968', .5]]);
+grad('gBot', [[0, PAPER, 0], [.55, PAPER, .0], [1, '#e6d4ac', .62]]);
+const blur = el('filter', { id: 'soft', x: '-20%', y: '-20%', width: '140%', height: '140%' }, defs); el('feGaussianBlur', { stdDeviation: 5 }, blur);
+const blur2 = el('filter', { id: 'soft2', x: '-20%', y: '-20%', width: '140%', height: '140%' }, defs); el('feGaussianBlur', { stdDeviation: 14 }, blur2);
+
+/* soldier symbol (small woman soldier, spear on the right) */
+function symSoldier(id, robe) {
+  const g = el('g', { id }, defs);
+  el('path', { d: 'M-12 -62 C-16 -34 -22 -12 -24 0 L24 0 C22 -12 16 -34 12 -62 Z', fill: robe, stroke: INK, 'stroke-width': 2.4, 'stroke-linejoin': 'round' }, g);
+  el('path', { d: 'M-12 -46 L12 -46', stroke: RED, 'stroke-width': 4 }, g);
+  el('circle', { cx: 0, cy: -74, r: 10, fill: SKIN, stroke: INK, 'stroke-width': 2.4 }, g);
+  el('circle', { cx: 0, cy: -87, r: 5, fill: INK }, g);
+  el('line', { x1: 26, y1: 0, x2: 26, y2: -128, stroke: INK, 'stroke-width': 3 }, g);
+  el('path', { d: 'M26 -128 L21 -112 L31 -112 Z', fill: INK }, g);
+  el('line', { x1: 12, y1: -50, x2: 26, y2: -46, stroke: robe, 'stroke-width': 7, 'stroke-linecap': 'round' }, g);
+}
+symSoldier('sA', '#8a6a2c'); symSoldier('sB', '#34455a'); symSoldier('sC', '#7a3b2e');
+
+/* ---------- figure rig ---------- */
+function figure(parent, o) {
+  const root = el('g', {}, parent), sh = el('ellipse', { cx: 0, cy: 3, rx: 52, ry: 9, fill: INK, 'fill-opacity': .2 }, root);
+  const body = el('g', {}, root);
+  el('path', { d: 'M-26 -118 C-30 -70 -48 -30 -54 0 L54 0 C48 -30 30 -70 26 -118 Z', fill: o.robe || '#2a2620', stroke: INK, 'stroke-width': 3, 'stroke-linejoin': 'round' }, body);
+  el('path', { d: 'M-28 -86 C-10 -80 10 -80 28 -86', stroke: o.sash || RED, 'stroke-width': 9, fill: 'none' }, body);
+  el('path', { d: 'M-15 -122 L0 -92 L15 -122', stroke: o.collar || '#d9c398', 'stroke-width': 5, fill: 'none', 'stroke-linejoin': 'round' }, body);
+  const mkArm = (x, sign) => { const a = el('g', { transform: `translate(${x},-112)` }, body), r = el('g', {}, a);
+    el('line', { x1: 0, y1: 0, x2: 0, y2: 58, stroke: o.robe || '#2a2620', 'stroke-width': 19, 'stroke-linecap': 'round' }, r);
+    el('line', { x1: 0, y1: 0, x2: 0, y2: 58, stroke: INK, 'stroke-width': 19, 'stroke-opacity': .0, 'stroke-linecap': 'round' }, r);
+    el('circle', { cx: 0, cy: 62, r: 8, fill: SKIN, stroke: INK, 'stroke-width': 2.4 }, r); return r; };
+  const aL = mkArm(-27), aR = mkArm(27);
+  const head = el('g', { transform: 'translate(0,-142)' }, body);
+  el('circle', { r: 18, fill: SKIN, stroke: INK, 'stroke-width': 3 }, head);
+  el('circle', { cx: 0, cy: -21, r: 7, fill: INK }, head);
+  el('path', { d: 'M-11 -2 L-3 -2 M4 -2 L12 -2 M-12 -8 L-3 -5 M13 -8 L4 -5 M-4 9 L5 9', stroke: INK, 'stroke-width': 2.2, fill: 'none', 'stroke-linecap': 'round' }, head);
+  if (o.hat === 'crown') { el('rect', { x: -30, y: -38, width: 60, height: 8, fill: INK }, head); for (let i = -4; i <= 4; i++) { el('line', { x1: i * 7, y1: -30, x2: i * 7, y2: -17, stroke: BRONZE, 'stroke-width': 2 }, head); el('circle', { cx: i * 7, cy: -16, r: 2.6, fill: BRONZE }, head); } el('rect', { x: -14, y: -50, width: 28, height: 14, fill: INK }, head); }
+  if (o.hat === 'helm') { el('path', { d: 'M-19 -8 C-19 -34 19 -34 19 -8 Z', fill: '#3a342b', stroke: INK, 'stroke-width': 2.4 }, head); el('rect', { x: -2, y: -44, width: 4, height: 14, fill: RED }, head); }
+  const S = o.s || 1, api = { root, body, aL, aR, head, sh };
+  api.set = (x, y, p = {}) => {
+    const f = (p.flip ? -1 : 1) * S;
+    root.setAttribute('transform', `translate(${x},${y}) scale(${f},${S})`);
+    body.setAttribute('transform', `translate(0,${p.bob || 0}) rotate(${p.lean || 0})`);
+    aL.setAttribute('transform', `rotate(${p.aL ?? 4})`); aR.setAttribute('transform', `rotate(${p.aR ?? -4})`);
+    head.setAttribute('transform', `translate(0,-142) rotate(${p.hd || 0})`);
+  };
+  return api;
+}
+
+/* ---------- ink helpers ---------- */
+function ridge(g, baseY, amp, seed, color, op, x0 = -1300, x1 = 3300) {
+  const r = rng(seed), pts = []; let d = `M${x0} 2400 L${x0} ${baseY}`;
+  const f1 = 0.002 + r() * .002, f2 = 0.006 + r() * .004, p1 = r() * 6, p2 = r() * 6;
+  for (let x = x0; x <= x1; x += 30) { const y = baseY - amp * (.55 + .45 * Math.sin(x * f1 + p1) + .22 * Math.sin(x * f2 + p2) + .12 * Math.sin(x * .021 + p1)); d += ` L${x} ${y.toFixed(1)}`; }
+  d += ` L${x1} 2400 Z`; return el('path', { d, fill: color, 'fill-opacity': op }, g);
+}
+function pavilion(g, x, y, sc, flag) {
+  const p = el('g', { transform: `translate(${x},${y}) scale(${sc})` }, g);
+  el('path', { d: 'M-260 0 L260 0 L240 -30 L-240 -30 Z', fill: '#8e7447', stroke: INK, 'stroke-width': 4 }, p);
+  for (let i = 0; i < 6; i++) el('line', { x1: -240 + i * 96, y1: -30, x2: -250 + i * 100, y2: 0, stroke: INK, 'stroke-opacity': .45, 'stroke-width': 2 }, p);
+  [-190, -60, 60, 190].forEach(px => el('rect', { x: px - 9, y: -250, width: 18, height: 220, fill: RED, stroke: INK, 'stroke-width': 3 }, p));
+  el('rect', { x: -220, y: -262, width: 440, height: 24, fill: '#4a2a1a', stroke: INK, 'stroke-width': 3 }, p);
+  el('path', { d: 'M-330 -250 C-250 -250 -200 -300 -120 -330 L0 -392 L120 -330 C200 -300 250 -250 330 -250 C300 -236 262 -240 232 -262 L-232 -262 C-262 -240 -300 -236 -330 -250 Z', fill: '#2a2620', stroke: INK, 'stroke-width': 4, 'stroke-linejoin': 'round' }, p);
+  el('path', { d: 'M-300 -246 C-200 -256 -150 -300 0 -380', stroke: BRONZE, 'stroke-width': 3, fill: 'none', 'stroke-opacity': .7 }, p);
+  return p;
+}
+function cloud(g, x, y, w, op) { return el('ellipse', { cx: x, cy: y, rx: w, ry: w * .16, fill: PAPER, 'fill-opacity': op, filter: 'url(#soft2)' }, g); }
+
+/* ---------- scenes ---------- */
+const SC = {};
+function mkScene(id) { const g = el('g', { id }, svg); g.style.display = 'none'; SC[id] = g; return g; }
+
+/* S1: pavilion */
+const s1 = mkScene('s1'); const s1c = el('g', {}, s1);
+el('rect', { x: -1400, y: -600, width: 4800, height: 2500, fill: '#e8d3a8' }, s1c);
+el('rect', { x: -200, y: -200, width: 2320, height: 900, fill: 'url(#gSky)' }, s1c);
+el('circle', { cx: 1330, cy: 330, r: 170, fill: RED, 'fill-opacity': .82, filter: 'url(#soft)' }, s1c);
+ridge(s1c, 640, 210, 3, '#948e7c', .35); cloud(s1c, 700, 520, 520, .75); ridge(s1c, 720, 190, 11, '#7d7767', .55); cloud(s1c, 1500, 640, 600, .7); ridge(s1c, 790, 130, 21, '#5d5748', .8);
+el('rect', { x: -1400, y: 770, width: 4800, height: 900, fill: 'url(#gFloor)' }, s1c);
+for (let i = 0; i < 9; i++) el('line', { x1: -200, y1: 800 + i * 40, x2: 2120, y2: 800 + i * 40, stroke: INK, 'stroke-opacity': .12, 'stroke-width': 2 }, s1c);
+pavilion(s1c, 1450, 800, 1.0);
+const banner = el('path', { d: '', fill: RED, stroke: INK, 'stroke-width': 3 }, s1c);
+el('line', { x1: 1760, y1: 800, x2: 1760, y2: 420, stroke: INK, 'stroke-width': 6 }, s1c);
+const king = figure(s1c, { robe: '#7a1d17', hat: 'crown', s: 1.0, sash: BRONZE, collar: BRONZE });
+const sun1 = figure(s1c, { robe: '#2a2620', hat: 'helm', s: 1.45 });
+
+/* S2/S6/S7: courtyard with two companies */
+const court = mkScene('court'); const cc = el('g', {}, court);
+el('rect', { x: -1400, y: -600, width: 4800, height: 2500, fill: '#e8d3a8' }, cc);
+ridge(cc, 330, 150, 31, '#948e7c', .35); cloud(cc, 600, 330, 560, .8); ridge(cc, 400, 120, 41, '#6b6455', .5);
+el('rect', { x: -1400, y: 380, width: 4800, height: 1200, fill: 'url(#gFloor)' }, cc);
+for (let i = 0; i < 14; i++) { const y = 400 + i * 52; el('line', { x1: -200, y1: y, x2: 2120, y2: y, stroke: INK, 'stroke-opacity': .08 + i * .004, 'stroke-width': 2 }, cc); }
+pavilion(cc, 1640, 430, .5);
+const king2 = figure(cc, { robe: '#7a1d17', hat: 'crown', s: .5, sash: BRONZE, collar: BRONZE });
+const COMP = [{ cx: 560, sym: 'sA' }, { cx: 1320, sym: 'sB' }], ROWS = 10, COLS = 9, rows = [];
+const compG = COMP.map(c => el('g', {}, cc));
+const men = [];
+COMP.forEach((c, ci) => {
+  for (let r = 0; r < ROWS; r++) for (let q = 0; q < COLS; q++) {
+    const sc = lerp(.5, 1.0, r / (ROWS - 1)), y = lerp(486, 876, Math.pow(r / (ROWS - 1), .9)), sp = lerp(40, 70, r / (ROWS - 1)), x = c.cx + (q - (COLS - 1) / 2) * sp;
+    const capt = r === ROWS - 1 && q === 4, use = el('use', { href: '#' + c.sym }, compG[ci]);
+    men.push({ ci, r, q, x, y, sc: capt ? sc * 1.22 : sc, capt, use, ph: (r * 7 + q * 3 + ci) % 11 });
+  }
+});
+const capMarks = men.filter(m => m.capt).map(m => {
+  const g = el('g', {}, cc); el('line', { x1: 0, y1: 0, x2: 0, y2: -190, stroke: INK, 'stroke-width': 3 }, g);
+  el('path', { d: 'M0 -190 L46 -176 L0 -160 Z', fill: RED, stroke: INK, 'stroke-width': 2 }, g); return { m, g };
+});
+const ring = COMP.map((c, i) => { const g = el('g', {}, cc); g.style.display = 'none';
+  el('circle', { cx: 0, cy: -60, r: 78, fill: 'none', stroke: RED, 'stroke-width': 7, 'stroke-dasharray': 520, 'stroke-dashoffset': 520, 'stroke-linecap': 'round', class: 'ringc' }, g); return g; });
+const dust = el('g', {}, cc); const dparts = []; { const r = rng(5); for (let i = 0; i < 60; i++) dparts.push({ el: el('circle', { r: 2 + r() * 4, fill: INK, 'fill-opacity': 0 }, dust), a: r() * 6.28, sp: 30 + r() * 120, dx: (r() - .5) * 60, dy: -r() * 140, side: i % 2 }); }
+
+/* S4: Sun Tzu close-up */
+const s4 = mkScene('s4'); const s4c = el('g', {}, s4);
+el('rect', { x: -1400, y: -600, width: 4800, height: 2500, fill: '#e8d3a8' }, s4c);
+el('circle', { cx: 1500, cy: 300, r: 210, fill: RED, 'fill-opacity': .22, filter: 'url(#soft)' }, s4c);
+ridge(s4c, 760, 250, 61, '#7d7767', .22); ridge(s4c, 880, 200, 71, '#5d5748', .3);
+el('rect', { x: -1400, y: 880, width: 4800, height: 800, fill: 'url(#gFloor)' }, s4c);
+const sun4 = figure(s4c, { robe: '#2a2620', hat: 'helm', s: 4.3 });
+
+/* S8: Courage / weapons struck, clarity / discipline */
+const s8 = mkScene('s8'); const s8c = el('g', {}, s8);
+const strike = [0, 1].map(i => el('path', { d: `M${700 + i * -10} ${326 + i * 150} L${1220 + i * 10} ${318 + i * 150}`, stroke: RED, 'stroke-width': 9, 'stroke-linecap': 'round', 'stroke-dasharray': 1000, 'stroke-dashoffset': 1000 }, s8c));
+const enso = el('path', { d: 'M300 1005 C700 985 1300 1020 1630 995', fill: 'none', stroke: RED, 'stroke-width': 14, 'stroke-linecap': 'round', 'stroke-dasharray': 1700, 'stroke-dashoffset': 1700, 'stroke-opacity': .85 }, s8c);
+
+/* S9: title */
+const s9 = mkScene('s9'); const s9c = el('g', {}, s9);
+el('circle', { cx: 960, cy: 400, r: 330, fill: RED, 'fill-opacity': .13, filter: 'url(#soft)' }, s9c);
+ridge(s9c, 900, 300, 81, '#7d7767', .2); ridge(s9c, 990, 220, 91, '#5d5748', .32);
+const sun9 = figure(s9c, { robe: '#2a2620', hat: 'helm', s: 2.1 });
+const seals = []; for (let i = 0; i < 7; i++) { const g = el('g', {}, s9c); el('rect', { x: -34, y: -34, width: 68, height: 68, rx: 10, fill: RED }, g); const t = el('text', { 'text-anchor': 'middle', y: 17, fill: PAPER, 'font-size': 46, 'font-family': 'Cormorant Garamond, serif', 'font-weight': 700 }, g); t.textContent = i + 1; seals.push(g); }
+
+/* S10: 13 bamboo slips */
+const s10 = mkScene('s10'); const s10c = el('g', {}, s10);
+ridge(s10c, 980, 220, 101, '#7d7767', .2);
+const slips = []; for (let i = 0; i < 13; i++) { const g = el('g', {}, s10c); const h = 520;
+  el('rect', { x: -33, y: -h / 2, width: 66, height: h, rx: 9, fill: '#d4b46a', stroke: INK, 'stroke-width': 3 }, g);
+  el('rect', { x: -33, y: -h / 2, width: 20, height: h, rx: 9, fill: '#e9cf8e', 'fill-opacity': .7 }, g);
+  const r = rng(200 + i); for (let k = 0; k < 12; k++) el('line', { x1: -10 + (r() - .5) * 8, y1: -h / 2 + 50 + k * 36, x2: 10 + (r() - .5) * 8, y2: -h / 2 + 50 + k * 36 + 4 + r() * 8, stroke: INK, 'stroke-width': 3, 'stroke-opacity': .55, 'stroke-linecap': 'round' }, g);
+  el('line', { x1: -33, y1: -150, x2: 33, y2: -150, stroke: '#6b4a1a', 'stroke-width': 5 }, g); el('line', { x1: -33, y1: 150, x2: 33, y2: 150, stroke: '#6b4a1a', 'stroke-width': 5 }, g);
+  slips.push(g); }
+
+/* S11: two swords */
+const s11 = mkScene('s11'); const s11c = el('g', {}, s11);
+ridge(s11c, 960, 260, 111, '#7d7767', .2); ridge(s11c, 1030, 200, 121, '#5d5748', .3);
+function sword(parent) { const g = el('g', {}, parent), r = el('g', {}, g);
+  el('path', { d: 'M-9 -330 L9 -330 L12 -340 L0 -380 L-12 -340 Z M-12 -340 L-12 20 L12 20 L12 -340', fill: '#cfd3d6', stroke: INK, 'stroke-width': 3 }, r);
+  el('rect', { x: -60, y: 20, width: 120, height: 16, rx: 6, fill: BRONZE, stroke: INK, 'stroke-width': 3 }, r);
+  el('rect', { x: -9, y: 36, width: 18, height: 100, rx: 6, fill: '#4a2a1a', stroke: INK, 'stroke-width': 3 }, r);
+  el('circle', { cx: 0, cy: 146, r: 15, fill: RED, stroke: INK, 'stroke-width': 3 }, r); return g; }
+const swA = sword(s11c), swB = sword(s11c);
+
+/* S12: road fork */
+const s12 = mkScene('s12'); const s12c = el('g', {}, s12);
+el('rect', { x: -1400, y: -600, width: 4800, height: 2500, fill: '#e8d3a8' }, s12c);
+el('circle', { cx: 960, cy: 470, r: 230, fill: RED, 'fill-opacity': .18, filter: 'url(#soft)' }, s12c);
+ridge(s12c, 640, 190, 131, '#948e7c', .35); cloud(s12c, 960, 600, 700, .8); ridge(s12c, 740, 150, 141, '#6b6455', .55);
+const road = (d, w, c, o = 1) => el('path', { d, fill: 'none', stroke: c, 'stroke-width': w, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'stroke-opacity': o }, s12c);
+road('M960 1200 C960 1000 940 900 960 770', 190, INK, .22); road('M960 770 C900 730 820 700 640 650', 66, INK, .22); road('M960 770 C1020 730 1100 700 1280 650', 66, INK, .22);
+road('M960 1200 C960 1000 940 900 960 770', 176, '#d9bf86'); road('M960 770 C900 730 820 700 640 650', 54, '#e3cc98'); road('M960 770 C1020 730 1100 700 1280 650', 54, '#8a7550');
+road('M960 1200 C960 1000 940 900 960 770', 4, INK, .35);
+{ /* gate (safety) on left; broken towers (ruin) on right */
+  const g = el('g', { transform: 'translate(600,640)' }, s12c);
+  el('rect', { x: -70, y: -90, width: 20, height: 90, fill: RED, stroke: INK, 'stroke-width': 3 }, g); el('rect', { x: 50, y: -90, width: 20, height: 90, fill: RED, stroke: INK, 'stroke-width': 3 }, g);
+  el('path', { d: 'M-100 -90 L100 -90 L80 -112 L-80 -112 Z', fill: '#2a2620', stroke: INK, 'stroke-width': 3 }, g); el('circle', { cx: 0, cy: -160, r: 28, fill: BRONZE, 'fill-opacity': .8, filter: 'url(#soft)' }, g);
+  const h = el('g', { transform: 'translate(1330,650)' }, s12c);
+  el('path', { d: 'M-60 0 L-60 -70 L-40 -90 L-30 -60 L-10 -110 L10 -40 L30 -80 L50 -30 L60 0 Z', fill: '#2a2620', stroke: INK, 'stroke-width': 3 }, h);
+  el('path', { d: 'M20 -90 C40 -150 10 -200 40 -250', stroke: INK, 'stroke-opacity': .4, 'stroke-width': 10, fill: 'none', filter: 'url(#soft)' }, h);
+}
+const walker = figure(s12c, { robe: '#2a2620', hat: 'helm', s: 1.0 });
+
+/* ---------- overlay: dim + ink wipe ---------- */
+el('rect', { x: 0, y: 700, width: 1920, height: 380, fill: 'url(#gBot)' }, svg);
+const dim = el('rect', { x: 0, y: 0, width: 1920, height: 1080, fill: INK, 'fill-opacity': 0 }, svg);
+const jr = rng(77); let wd2 = 'M0 0'; { const top = [], bot = []; for (let y = 0; y <= 1080; y += 36) top.push([jr() * 70, y]); for (let y = 1080; y >= 0; y -= 36) bot.push([2600 - jr() * 90, y]);
+  wd2 = 'M' + top.map(p => p.join(' ')).join(' L') + ' L' + bot.map(p => p.join(' ')).join(' L') + ' Z'; }
+const wipeEl = el('path', { d: wd2, fill: INK }, svg); wipeEl.setAttribute('transform', 'translate(-2700,0)');
+const fadeEl = el('rect', { x: 0, y: 0, width: 1920, height: 1080, fill: PAPER, 'fill-opacity': 0 }, svg);
+
+/* ---------- text system ---------- */
+const TXT = []; const tdiv = document.getElementById('texts');
+function T(o) {  /* {lines:[], a, b, x, y, w, fs, cls, color, wr, anchor:'bottom'|'top', ls} */
+  const d = document.createElement('div'); d.className = 'tx ' + (o.cls || ''); d.style.fontSize = (o.fs || 62) + 'px';
+  d.style.left = (o.x ?? 160) + 'px'; d.style.width = (o.w ?? 1600) + 'px'; if (o.color) d.style.color = o.color; if (o.align) d.style.textAlign = o.align; if (o.ls) d.style.letterSpacing = o.ls;
+  if (o.anchor === 'bottom') d.style.bottom = (1080 - o.y) + 'px'; else d.style.top = o.y + 'px';
+  o.lines = o.lines.map((s, i) => { const l = document.createElement('span'); l.className = 'ln'; l.innerHTML = s; d.appendChild(l); return { e: l, a: o.la ? o.la[i] : o.a + i * (o.wr || .7) * .75, w: o.wr || .7 }; });
+  tdiv.appendChild(d); o.d = d; TXT.push(o); return o;
+}
+function updText(t) {
+  for (const o of TXT) {
+    const fin = P(t, o.a, o.a + .25), fout = 1 - P(t, o.b - .35, o.b); o.d.style.opacity = t < o.a || t > o.b ? 0 : Math.min(fin, fout);
+    if (t < o.a || t > o.b) continue;
+    for (const l of o.lines) { const p = P(t, l.a, l.a + l.w);
+      if (p >= 1) { l.e.style.webkitMaskImage = 'none'; l.e.style.opacity = 1; } else { const q = p * 112; l.e.style.webkitMaskImage = `linear-gradient(90deg,#000 ${q - 12}%,transparent ${q}%)`; l.e.style.opacity = p > 0 ? 1 : 0; } }
+  }
+}
+
+/* ===================== TIMELINE ===================== */
+const E = TM.lines;
+const WIPES = [11.0, 31.0, 42.0, 79.6, 93.5, 106.0, 111.7];
+function sceneAt(t) { return t < 11.0 ? 's1' : t < 31.0 ? 'court' : t < 42.0 ? 's4' : t < 69.0 ? 'court' : t < 79.6 ? 's8' : t < 93.5 ? 's9' : t < 106.0 ? 's10' : t < 111.7 ? 's11' : 's12'; }
+
+/* hook text */
+T({ lines: ['2,500 years ago'], a: .5, b: 5.5, x: 1280, w: 580, y: 44, fs: 24, cls: 'lab', align: 'right', wr: .9, ls: '.22em' });
+T({ lines: ['&ldquo;I&rsquo;ve read your book.', 'Prove it works&hellip; on the women of my palace.&rdquo;'], la: [wd(1, '^I.ve'), wd(1, '^Prove')], a: wd(1, '^I.ve') - .1, b: 11.0, y: 1036, anchor: 'bottom', fs: 60, wr: 1.3 });
+T({ lines: ['Dramatised from Sima Qian&rsquo;s account of Sun Tzu'], a: wd(1, '^I.ve') + .6, b: 10.9, x: 1000, w: 860, y: 44, fs: 20, cls: 'lab', align: 'right', wr: 1.2, ls: '.16em' });
+/* court */
+T({ lines: ['180 women. Two companies.'], a: 11.6, b: 19.9, y: 1036, anchor: 'bottom', fs: 62, wr: 1.3 });
+T({ lines: ['The king&rsquo;s two favourites lead them.'], a: wd(2, '^favourite'), b: 19.9, y: 1036, anchor: 'bottom', fs: 62, wr: 1.2, la: [wd(2, '^made') - .1] });
+T({ lines: ['FACE FRONT'], a: wd(3, '^Face'), b: wd(3, '^Left') - .05, y: 1036, anchor: 'bottom', fs: 78, cls: 'big', wr: .3 });
+T({ lines: ['LEFT TURN'], a: wd(3, '^Left'), b: wd(3, '^Right') - .05, y: 1036, anchor: 'bottom', fs: 78, cls: 'big', wr: .3 });
+T({ lines: ['RIGHT TURN'], a: wd(3, '^Right'), b: wd(3, '^About') - .05, y: 1036, anchor: 'bottom', fs: 78, cls: 'big', wr: .3 });
+T({ lines: ['ABOUT TURN'], a: wd(3, '^About'), b: wd(3, '^Then') - .05, y: 1036, anchor: 'bottom', fs: 78, cls: 'big', wr: .4 });
+T({ lines: ['&hellip; and they laughed.'], a: wd(3, '^burst') - .2, b: 30.9, y: 1036, anchor: 'bottom', fs: 66, wr: .9, color: '#6b3a1a' });
+/* Sun Tzu close-up quote */
+T({ lines: ['&ldquo;If words of command are not clear and distinct,', 'if orders are not thoroughly understood,', 'then the general is to blame.&rdquo;'], a: 32.3, b: 41.9, x: 940, w: 900, y: 330, fs: 50, wr: 1.9, align: 'left' });
+T({ lines: ['SUN TZU, IN SIMA QIAN&rsquo;S ACCOUNT'], a: 38.2, b: 41.9, x: 940, w: 900, y: 690, fs: 21, cls: 'lab', align: 'left', wr: 1.0 });
+/* second round + verdict */
+T({ lines: ['The orders were clear.'], a: 49.0, b: 52.0, y: 1036, anchor: 'bottom', fs: 66, wr: .9 });
+T({ lines: ['So the fault was the officers&rsquo;.'], a: wd(6, '^fault') - .3, b: 54.3, y: 1036, anchor: 'bottom', fs: 66, wr: 1.0 });
+T({ lines: ['Silence.'], a: wd(7, '^After') + .1, b: 68.8, y: 1036, anchor: 'bottom', fs: 80, cls: 'big', wr: .8 });
+/* S8 */
+T({ lines: ['Courage?'], a: wd(8, '^courage') - .1, b: 79.0, x: 340, w: 1240, y: 250, fs: 120, cls: 'big', wr: .6, color: '#3a342b' });
+T({ lines: ['Weapons?'], a: wd(8, '^weapons') - .1, b: 79.0, x: 340, w: 1240, y: 400, fs: 120, cls: 'big', wr: .6, color: '#3a342b' });
+T({ lines: ['CLARITY.'], a: wd(8, '^Clarity') - .05, b: 79.2, x: 160, w: 1600, y: 560, fs: 190, cls: 'big red', wr: .6 });
+T({ lines: ['DISCIPLINE.'], a: wd(8, '^discipline') - .05, b: 79.2, x: 160, w: 1600, y: 760, fs: 190, cls: 'big red', wr: .8 });
+/* S9 title */
+T({ lines: ['THE GIST'], a: 80.3, b: 93.4, x: 460, w: 1000, y: 235, fs: 26, cls: 'lab', wr: .8, ls: '.5em' });
+T({ lines: ['THE ART OF WAR'], la: [wd(9, '^Art') - .2], a: wd(9, '^Art') - .2, b: 93.4, x: 80, w: 1760, y: 290, fs: 200, cls: 'big', wr: 1.3, ls: '.04em' });
+T({ lines: ['SUN TZU &nbsp;·&nbsp; AROUND THE 5TH CENTURY BC'], a: wd(9, '^War') + .6, b: 93.4, x: 260, w: 1400, y: 560, fs: 28, cls: 'lab', wr: 1.2, ls: '.3em' });
+T({ lines: ['seven ideas &nbsp;·&nbsp; ten minutes'], a: wd(9, '^seven') - .1, b: 93.4, x: 260, w: 1400, y: 900, fs: 52, wr: 1.0, color: '#1b1712' });
+/* S10 */
+T({ lines: ['13 CHAPTERS'], a: wd(10, '^Thirteen') - .1, b: 105.8, x: 460, w: 1000, y: 110, fs: 78, cls: 'big', wr: .9 });
+T({ lines: ['who wrote it?'], a: wd(10, '^argue') - .1, b: 105.8, y: 1036, anchor: 'bottom', fs: 72, wr: .9, color: '#6b3a1a' });
+/* S11 */
+T({ lines: ['It keeps telling you', '<span class="red">not to fight.</span>'], la: [wd(11, '^keeps') - .1, wd(11, '^not')], a: wd(11, '^keeps') - .1, b: 111.5, y: 1036, anchor: 'bottom', fs: 78, wr: .9 });
+/* S12 */
+T({ lines: ['&ldquo;The art of war is of vital importance to the State.'], a: wd(12, '^art') - .2, b: 123.5, x: 160, w: 1600, y: 150, fs: 54, wr: 3.0 });
+T({ lines: ['It is a matter of life and death,', 'a road either to safety or to ruin.&rdquo;'], la: [wd(12, '^It$'), wd(12, '^road')], a: wd(12, '^It$'), b: 123.5, x: 160, w: 1600, y: 225, fs: 54, wr: 2.4 });
+T({ lines: ['SUN TZU · CHAPTER I · LAYING PLANS'], a: wd(12, '^ruin') + .3, b: 123.5, x: 160, w: 1600, y: 380, fs: 22, cls: 'lab', wr: 1.0 });
+T({ lines: ['SAFETY'], a: wd(12, '^safety'), b: 124.6, x: 380, w: 360, y: 640, fs: 40, cls: 'big', wr: .6 });
+T({ lines: ['RUIN'], a: wd(12, '^ruin') - .2, b: 124.6, x: 1190, w: 360, y: 640, fs: 40, cls: 'big red', wr: .6 });
+T({ lines: ['So let&rsquo;s walk that road&hellip;'], a: wd(13, '^So'), b: 124.8, y: 1036, anchor: 'bottom', fs: 66, wr: 1.2 });
+
+/* ===================== RENDER ===================== */
+function setPose(fig, x, y, p) { fig.set(x, y, p); }
+let cur = null;
+window.render = function (t) {
+  const s = sceneAt(t);
+  for (const k in SC) SC[k].style.display = k === s ? '' : 'none';
+  /* paper tone shifts */
+  const d = dimAt(t); dim.setAttribute('fill-opacity', d);
+  /* ---- S1 ---- */
+  if (s === 's1') {
+    const z = 1 + .07 * P(t, 0, 11), cx = lerp(900, 1180, P(t, 0, 11));
+    s1c.setAttribute('transform', `translate(${960 - cx * z},${540 - 640 * z + 120}) scale(${z})`);
+    const wv = Math.sin(t * 3); banner.setAttribute('d', `M1760 430 C1800 ${440 + wv * 8} 1830 ${470 - wv * 8} 1870 ${460 + wv * 10} L1870 520 C1830 ${530 - wv * 8} 1800 ${504 + wv * 8} 1760 510 Z`);
+    const kr = P(t, wd(1, '^king') - .2, wd(1, '^king') + .5), kb = eio(P(t, wd(1, '^I.ve') - .2, wd(1, '^I.ve') + .5)) * (1 - eio(P(t, 10.2, 10.9)));
+    setPose(king, 1450, 770, { bob: Math.sin(t * 2) * 1.2, aR: lerp(-4, -118, eio(kr)) * (1 - kb * .6) - kb * 30, aL: 6, hd: Math.sin(t * 1.5) * 2 });
+    const bow = eio(P(t, wd(1, '^general') - .2, wd(1, '^general') + .6)) * (1 - eio(P(t, wd(1, '^pause'), wd(1, '^pause') + .8)));
+    setPose(sun1, lerp(250, 700, eo(P(t, .2, 4.4))), 968 + Math.sin(t * 6) * (P(t, .2, 4.4) < 1 ? 2.5 : 0), { lean: bow * 22, aL: lerp(8, -30, bow), aR: lerp(-8, 30, bow), bob: Math.sin(t * 1.5) });
+  }
+  /* ---- COURT ---- */
+  if (s === 'court') {
+    const sec = t < 31 ? 0 : 1;
+    let z = 1, fx = 960, fy = 560;
+    if (t < 31) { z = lerp(1.0, 1.06, P(t, 11, 31)); } else { z = lerp(1.0, 1.1, P(t, 42, 58)); if (t > 58.8) z = lerp(1.1, 1.0, eio(P(t, 58.8, 62))); fy = 600; }
+    cc.setAttribute('transform', `translate(${960 - fx * z},${540 - fy * z}) scale(${z})`);
+    setPose(king2, 1640, 395, { bob: Math.sin(t * 2), aR: t > 59.2 && t < 66 ? lerp(-120, -60, (Math.sin(t * 3) + 1) / 2) : -4, aL: t > 59.2 && t < 66 ? lerp(120, 60, (Math.sin(t * 3 + 1) + 1) / 2) : 4 });
+    const f2 = 1 - eo(P(t, 11.2, 12.4)); const shownRows = t < 20 ? eo(P(t, 11.4, 14.5)) : 1;
+    const layL = { cmd: [wd(3, '^Face'), wd(3, '^Left'), wd(3, '^Right'), wd(3, '^About')] };
+    /* facing angle per company */
+    function face(ci) {
+      let a = 0;
+      if (t >= 22.3 && t < 23.0) a = 0;
+      const ramp = (t0, t1, v0, v1) => lerp(v0, v1, eio(P(t, t0, t1)));
+      if (t > 66) { /* the perfect drill (after 'After that') */
+        const q = t - 66.1; a = q < 0 ? 0 : q < .9 ? ramp(66.1, 67.0, 0, 90) : q < 1.8 ? ramp(67.0, 67.9, 90, 0) : q < 2.7 ? ramp(67.9, 68.8, 0, -90) : -90;
+        if (t > 68.8) a = -90; return a; }
+      return a;
+    }
+    const laugh1 = P(t, wd(3, '^burst'), wd(3, '^burst') + .4) * (1 - P(t, 31, 31.1)), laugh2 = t > wd(5, '^again') && t < 48.7 ? P(t, wd(5, '^again'), wd(5, '^again') + .4) * (1 - P(t, 47.6 + 1.0, 48.7)) : 0;
+    const laugh = Math.max(t < 31 ? laugh1 : 0, laugh2);
+    const dr = (k, a, b) => P(t, k + a, k + b);
+    const marchStep = t > 66.1 && t < 69 ? Math.abs(Math.sin((t - 66.1) * 5)) * 4 : 0;
+    const turnL = t > 66 ? 0 : (t >= wd(3, '^Left') + .3 && t < wd(3, '^Right') ? eio(P(t, wd(3, '^Left') + .2, wd(3, '^Left') + .9)) : 0);
+    men.forEach(m => {
+      const c = COMP[m.ci], rowDelay = (ROWS - 1 - m.r) * .03;
+      const entry = clamp((shownRows * 1.2) - (m.r / (ROWS - 1)) * .6, 0, 1);
+      let sx = 1, ox = 0;
+      if (t > 66) { const a = face(m.ci); sx = Math.sign(Math.cos(a * Math.PI / 180) || 1) * Math.max(.18, Math.abs(Math.cos(a * Math.PI / 180))); }
+      else if (t >= 20 && t < 31) { const rt = eio(P(t, wd(3, '^Left') + .2, wd(3, '^Left') + .9)), rr = eio(P(t, wd(3, '^Right') + .1, wd(3, '^Right') + .8)); const ab = eio(P(t, wd(3, '^About') + .1, wd(3, '^About') + .9)); const wrong = (m.q + m.r) % 3; sx = 1 - (wrong === 0 ? .6 * rt : 0) * (1 - rr) + (wrong === 1 ? -.5 * ab : 0); }
+      const sh = laugh * (Math.sin(t * 36 + m.ph * 1.7) * 3.2), rot = laugh * Math.sin(t * 29 + m.ph) * 6;
+      const y = m.y + (1 - entry) * 120 + sh - marchStep * m.sc * .6;
+      m.use.setAttribute('transform', `translate(${m.x + ox},${y}) scale(${sx * m.sc},${m.sc}) rotate(${rot})`);
+      m.use.style.opacity = entry;
+      const eb = t > 54.7 && (m.capt) ? 1 - eio(P(t, 57.6, 58.6)) : 1; if (m.capt) { m.use.style.opacity = entry * eb; }
+    });
+    capMarks.forEach(c => { const e = c.m.use.style.opacity; c.g.setAttribute('transform', `translate(${c.m.x},${c.m.y - 78 * c.m.sc}) scale(${c.m.sc})`); c.g.style.opacity = Math.min(e, 1) * (1 - eio(P(t, 57.6, 58.6))); c.g.style.display = t > 12 ? '' : 'none'; });
+    ring.forEach((g, i) => { const m = men.find(x => x.capt && x.ci === i); g.setAttribute('transform', `translate(${m.x},${m.y}) scale(${m.sc})`); const p = P(t, wd(6, '^captains'), wd(6, '^captains') + 1.3); g.style.display = (t > 54 && t < 59.5) ? '' : 'none'; g.querySelector('.ringc').setAttribute('stroke-dashoffset', 520 * (1 - eo(p))); g.style.opacity = 1 - P(t, 58.4, 59.2); });
+    dparts.forEach(p => { const m = men.find(x => x.capt && x.ci === p.side); const q = P(t, 57.7, 59.2); p.el.setAttribute('cx', m.x + Math.cos(p.a) * p.sp * q * .45 + p.dx * q); p.el.setAttribute('cy', m.y - 60 * m.sc + p.dy * q - Math.sin(p.a) * p.sp * q * .3); p.el.setAttribute('fill-opacity', q > 0 && q < 1 ? .75 * (1 - q) : 0); });
+  }
+  /* ---- S4 ---- */
+  if (s === 's4') {
+    s4c.setAttribute('transform', `translate(${-60 * P(t, 31, 42)},0)`);
+    const sp = (Math.sin(t * 3.2) + 1) / 2, nod = Math.sin(t * 2.2) * 2.5;
+    setPose(sun4, 520, 1100, { aR: -70 - sp * 22, aL: lerp(6, -10, (Math.sin(t * 1.3) + 1) / 2), bob: Math.sin(t * 1.5) * 2, hd: nod, lean: -1 });
+  }
+  /* ---- S8 ---- */
+  if (s === 's8') {
+    strike.forEach((e, i) => e.setAttribute('stroke-dashoffset', 1000 * (1 - eo(P(t, wd(8, i ? '^weapons' : '^courage') + .3, wd(8, i ? '^weapons' : '^courage') + .85)))));
+    enso.setAttribute('stroke-dashoffset', 1700 * (1 - eio(P(t, wd(8, '^Clarity'), wd(8, '^discipline') + .8))));
+  }
+  /* ---- S9 ---- */
+  if (s === 's9') {
+    const zz = 1 + .04 * P(t, 79.6, 93.5); s9c.setAttribute('transform', `translate(${960 - 960 * zz},${540 - 540 * zz}) scale(${zz})`);
+    setPose(sun9, lerp(-120, 330, eo(P(t, 80.0, 82.6))), 1040 + Math.sin(t * 6) * (P(t, 80, 82.6) < 1 ? 2.5 : 0), { aL: 6, aR: -4, bob: Math.sin(t * 1.5) });
+    seals.forEach((g, i) => { const a = wd(9, '^seven') + .1 + i * .13, p = eo(P(t, a, a + .35)); g.setAttribute('transform', `translate(${560 + i * 133},${760}) scale(${p * (1 + .15 * Math.sin(p * 3.14))}) rotate(${(1 - p) * -20})`); g.style.opacity = p; });
+  }
+  /* ---- S10 ---- */
+  if (s === 's10') {
+    slips.forEach((g, i) => { const a = wd(10, '^Thirteen') - .4 + i * .09, p = eo(P(t, a, a + .7)), x = 960 + (i - 6) * 118; const sw = Math.sin(t * 1.1 + i * .6) * 1.6;
+      g.setAttribute('transform', `translate(${x},${560 + (1 - p) * -300 + Math.sin(t * 1.3 + i) * 5}) rotate(${sw + (1 - p) * (i - 6) * 3}) scale(1,${p})`); g.style.opacity = p; });
+  }
+  /* ---- S11 ---- */
+  if (s === 's11') {
+    const cr = eo(P(t, 106.0, 107.4)), sep = eio(P(t, wd(11, '^not'), wd(11, '^fight') + .9));
+    swA.setAttribute('transform', `translate(${960 - 24},${700 - sep * 0}) rotate(${lerp(-70, -42, cr) * (1 - sep) + sep * -92}) translate(${sep * -380},${sep * 120})`);
+    swB.setAttribute('transform', `translate(${960 + 24},${700}) rotate(${lerp(70, 42, cr) * (1 - sep) + sep * 92}) translate(${sep * 380},${sep * 120})`);
+    s11c.setAttribute('transform', `translate(0,${-30 * P(t, 106, 111.7)})`);
+  }
+  /* ---- S12 ---- */
+  if (s === 's12') {
+    const z = 1 + .06 * P(t, 111.7, 125.2); s12c.setAttribute('transform', `translate(${960 - 960 * z},${540 - 760 * z + 150}) scale(${z})`);
+    const wk = eio(P(t, wd(12, '^road') - .2, 125.0)); const wy = lerp(1060, 800, wk), sc = lerp(1.2, .62, wk), st = Math.sin(t * 7) * 2.5;
+    setPose(walker, 960, wy + st, { bob: st, aL: Math.sin(t * 5) * 12, aR: -Math.sin(t * 5) * 12 });
+    walker.root.setAttribute('transform', `translate(960,${wy + st}) scale(${sc})`);
+  }
+  /* wipes */
+  let wx = -2700; for (const w of WIPES) { const p = P(t, w - .5, w + .5); if (p > 0 && p < 1) wx = lerp(-2700, 1980, eio(p)); }
+  wipeEl.setAttribute('transform', `translate(${wx},0)`);
+  fadeEl.setAttribute('fill-opacity', Math.max(P(t, 124.2, 125.1), 1 - P(t, 0, .4)));
+  updText(t);
+};
+function dimAt(t) { if (t > 59.0 && t < 66.0) return .58 * eo(P(t, 59.0, 59.8)) ; if (t >= 66.0 && t < 67.0) return .58 * (1 - eo(P(t, 66.0, 66.8))); return 0; }
+render(0);
+</script></body></html>
