@@ -8,20 +8,46 @@
     "fR": "2b435eca-4650-4f8c-9ce9-0501b7539026",
     "collage_A": "3b199715-463b-4aa6-b08f-42994586ae8a",
     "fA": "8cb126a8-12fb-4ffe-ab05-380f7116e4aa",
-    "fB": "7040e9bb-bde1-4d2e-8424-f1d7bc63276f"
+    "fB": "7040e9bb-bde1-4d2e-8424-f1d7bc63276f",
+    "fD": "c2d3ab1b-442d-4f85-be48-c36917bae2c5",
+    "fC": "f4df89ad-c9bd-4e9a-904a-3f921aec16e0",
+    "fE": "5119f6ff-91da-4d5f-bb4b-95e4fb746f85",
+    "fG": "a74d7aea-6e34-45c2-a202-90d016194525",
+    "fF": "8e5208a4-3b85-4a2d-b21c-cb17e5325562",
+    "collage_F": "ab74a808-0618-48c2-b680-6aed18d50787",
+    "fF2": "8c06e10c-27bc-49c5-a929-eb724701c809"
   },
   "clips": {
     "cB": "eef7bebb-f325-4f73-ba6d-187811c7cef2",
-    "cA": "99635c29-dc0e-4310-9c78-6266ea495752"
+    "cA": "99635c29-dc0e-4310-9c78-6266ea495752",
+    "cC": "16285672-c732-4c0b-b2ff-71a1779617e3",
+    "cD": "93a8caf4-cd99-44c1-88b3-ff0995d6a531",
+    "cG": "5eeed7e8-7b33-4031-ab7f-d9afbf9893f4",
+    "cE": "ba93a60e-0817-433b-a107-00d02f69fc70",
+    "cD2": "37863ad2-7317-4591-afa4-696b35b44f34",
+    "cF": "35da9d29-92ca-4290-974f-048fdeeab740"
   },
   "audio": {
     "music": "5646f109-edec-4f36-b186-121bbc70d94a",
     "sA": "cb891ba2-c3f1-47ae-8fc5-b9d38e339056",
-    "sB": "b70456a7-324e-4bee-9c35-df1be41bc95d"
+    "sB": "b70456a7-324e-4bee-9c35-df1be41bc95d",
+    "sC": "5f44debb-e8b5-4be5-b313-40b079cdeb98",
+    "sD": "5d4a53d1-977b-4fa5-871e-895db100cd77",
+    "sE": "88bf64dc-7126-46f2-9dd3-d0dd395e1333",
+    "sF": "9d3bb23b-b47e-480c-86b1-27bf143b6ec4",
+    "sG": "2e23aa6f-8d6b-4122-828c-91a57d1383c3"
   },
   "audio_dur": {
     "music": 124.5,
     "sA": 5.02,
-    "sB": 7.06
+    "sB": 7.06,
+    "sC": 5.02,
+    "sD": 6.04,
+    "sE": 7.06,
+    "sF": 5.02,
+    "sG": 8.03
+  },
+  "clips_up": {
+    "endcard": "b8287321-8d0d-41b1-ba88-7b6f0d5b652b"
   }
 }

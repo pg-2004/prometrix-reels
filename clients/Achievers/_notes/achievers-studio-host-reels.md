@@ -54,3 +54,11 @@ On 2026-12-09 the user said Achievers Studio didn't like the "Cooker Ki Seeti" r
   - phone/WhatsApp 98990 91521 and 98992 71521;
   - address: C-183, Ground Floor, Main Road, Ramprastha Colony, Ghaziabad 201011.
 - Two `studio.py clip` runs in parallel overwrote each other's `state.json`, and one clip id was lost and put back by hand. `save()` now merges with the file on disk.
+- **Full v1 delivered the same day:** `Naya Saal Naya Podcast - full v1 (41.8s).mp4`.
+  - 1253 frames, −14.6 LUFS, ₹356.50 in all (9 images, Omni 49 s).
+  - 7 shots plus a 4.5 s end card with both numbers, the address and "Some scenes made with AI".
+  - Takes: sA_1, sB_2, sC_2, sD_2, sE_1, sF_2, sG_2.
+  - The caption file `Achievers Studio - Naya Saal Naya Podcast.txt` is in the reel folder, for the owner's Videos library.
+  - Omni says "mics" for "mic" in a list (kept).
+  - G's speech starts at 0.10 s, so use a hard cut into it, not a crossfade.
+  - Reusable for the next reel: the room plate `fR` (empty room with gear) and `fA` (host, royal-blue blazer) in project 0ad88670.

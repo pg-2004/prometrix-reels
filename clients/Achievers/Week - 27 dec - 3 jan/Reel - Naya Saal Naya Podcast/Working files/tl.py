@@ -14,13 +14,26 @@ s = json.loads(ST.read_text()); BASE = f"http://localhost:3001/api/reel-lab/proj
 def save_state(): ST.write_text(json.dumps(s, indent=2))
 
 # (clip, voice, video first 24 fps frame, 30 fps frames (multiple of 5), transition into it, voice starts at this in-clip second, voice may run past the cut)
-# speech (silencedetect): cA 0.65-4.04, cB 0.70-6.15 s
+# speech (silencedetect): cA 0.65-4.04, cB 0.70-6.15, cC 0.30-4.58, cD2 1.05-5.66, cE 0.75-6.52, cF 0.61-4.31, cG 0.10-7.74 s (namaste from ~7.0)
+# Voice starts were checked so no two voices overlap through a transition (C->D, D->E).
 SHOTS = {"sample": [("cA", "sA", 10, 125, ("cut", 0), 0.417, 0),
-                    ("cB", "sB", 10, 180, ("crossfade", 0.3), 0.60, 0)]}
+                    ("cB", "sB", 10, 180, ("crossfade", 0.3), 0.60, 0)],
+         "full": [("cA", "sA", 10, 125, ("cut", 0), 0.417, 0),
+                  ("cB", "sB", 10, 180, ("crossfade", 0.3), 0.60, 0),
+                  ("cC", "sC", 4, 140, ("cut", 0), 0.167, 0),
+                  ("cD2", "sD", 19, 150, ("slide_left", 0.3), 0.90, 0),
+                  ("cE", "sE", 12, 185, ("slide_left", 0.3), 0.70, 0),
+                  ("cF", "sF", 12, 130, ("cut", 0), 0.50, 0),
+                  ("cG", "sG", 0, 235, ("cut", 0), 0.0, 0)]}   # cG uses 24 fps frames 0-187; the end card starts on frame 188
 MUSIC_KEY, MUSIC_VOL = "music", 0.16
 WATERMARK = dict(x=0.923, y=0.9635, w=0.060, opacity=0.8)     # colour Prometrix P
 LOGO = dict(x=0.27, y=0.075, w=0.46, opacity=1.0)              # tight-cropped website wordmark, clear of the Reels top bar
-ENDCARD_FRAMES = 105
+ENDCARD_FRAMES = 135
+
+
+def dur(p):
+    out = subprocess.run([FF, "-i", str(p)], capture_output=True, text=True).stderr
+    h, m, sec = out.split("Duration: ")[1].split(",")[0].split(":"); return round(int(h) * 3600 + int(m) * 60 + float(sec), 3)
 
 
 def build(kind):
