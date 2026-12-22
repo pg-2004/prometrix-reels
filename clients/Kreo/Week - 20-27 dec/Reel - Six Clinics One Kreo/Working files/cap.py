@@ -10,7 +10,10 @@ from urllib.parse import urlparse, parse_qs
 from playwright.sync_api import sync_playwright
 
 HERE = Path(__file__).parent; CAP = HERE / "cap"; CAP.mkdir(exist_ok=True)
-APP = "http://127.0.0.1:5186/kreosight/"
+import os
+APPS = {"sight": (5186, "kreosight"), "ent": (5187, "kreoent"), "derma": (5184, "kreoderma")}
+PORT, SLUG = APPS[os.environ.get("APP", "sight")]
+APP = f"http://127.0.0.1:{PORT}/{SLUG}/"
 sys.path.insert(0, str(HERE)); import fixtures  # noqa: E402
 from privacy_mask import snap  # noqa: E402  phone numbers / emails on screen are blurred in the saved PNG (YouTube PII removal, 17 Dec 2026)
 
@@ -33,8 +36,8 @@ def run(path, name=None, w=1600, h=900, wait=1500, steps=None, log_only=False):
             req = route.request; u = urlparse(req.url)
             if u.hostname not in ("127.0.0.1", "localhost", "fonts.googleapis.com", "fonts.gstatic.com"):
                 seen.append(("BLOCKED", req.method, req.url)); return route.abort()
-            if "/kreosight/api/v1/" not in u.path: return route.continue_()
-            api = u.path.split("/kreosight/api/v1", 1)[1]; q = {k: v[0] for k, v in parse_qs(u.query).items()}
+            if f"/{SLUG}/api/v1/" not in u.path: return route.continue_()
+            api = u.path.split(f"/{SLUG}/api/v1", 1)[1]; q = {k: v[0] for k, v in parse_qs(u.query).items()}
             if api.startswith("/voice-agent/events"):  # live stream: hold it open (shows "Live"); optionally push one incoming call first
                 EV["n"] += 1
                 if EV["n"] == 1 and fixtures.INCOMING:

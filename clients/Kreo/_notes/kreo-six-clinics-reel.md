@@ -15,3 +15,11 @@ On 22 Dec 2026 the teammate picked idea 3 of three ("Six clinics, one Kreo") and
 - This machine has no Whisper env (`sttenv`); `tools/stt_sarvam.py --lang en-IN` worked for English takes (set `CAST_BACKEND`).
 - `cast_export.py` changes into CAST's folder: give it an absolute output path.
 - The colour P watermark is dim on a dark navy reel.
+
+## Full reel v1 (22 Dec 2026, 50.4 s, voice total ₹5.08)
+Built after the teammate said "make the full reel now". Files and the caption are in `Six Clinics One Kreo - notes.md` in the reel folder. Owner's sign-off still open.
+- **KreoENT public build** saved too (`_apps/KreoENT-build`, port 5187, `/kreoent/`). It uses the **same `/appointments/{id}/eye-exam` endpoint** as KreoSight, but with the ENT shape: `{right, left, weber, throat, history, plan}`, where each ear holds `pinna, eac, tm, middle_ear, rinne, abc, tympanogram, ac{250..8000}, bc{…}`, and `plan.hearing_aid_rx`. The app works out PTA and the type itself ("PTA 35 dB · Moderate sensorineural"), so keep the fictional diagnosis consistent with it. It also has a drawn **ENT map** (ears), which is safe to show.
+- **KreoDerma lesions** are dots on the drawn body: `skin-chart.lesions[] = {id, code, view: anterior|posterior, region, x, y, size_mm, concern: new|benign|watch|suspect, lesion_type, ai_flagged}`; the face is at about (60, 42) on the front figure (viewBox 120 wide).
+- `cap.py` / `fixtures.py` in this reel take `APP=sight|ent|derma` (port, path, clinic name, complaint, diagnosis).
+- Stage: each cut is data (`CUTS`: shots = crops + camera keys in window px); windows wipe in from the right and out to the left; the corner label swaps with a short dip; the grid's feature chips and the badges on every tile land on the voice words; the logo returns to the centre for the end card. Full render: 1,515 frames in 4.6 min.
+- Sarvam STT takes 30 s at most: transcribe a long mix in two parts, each starting a second before a line.

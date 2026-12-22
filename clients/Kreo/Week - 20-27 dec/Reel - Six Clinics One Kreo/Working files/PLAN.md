@@ -1,6 +1,6 @@
 # Kreo reel: "Six clinics, one Kreo" (9:16, about 49 s)
 
-**Status (22 Dec 2026):** the teammate approved the idea and asked for the first 10 s. Opening sample v1 is built, silent apart from the music; the voice waits for a budget cap and a language choice. **The owner's "go" is still needed before the full reel.**
+**Status (22 Dec 2026):** full reel v1 built (50.4 s) after the teammate approved the sample and asked for it; see `../Six Clinics One Kreo - notes.md`. **The owner's sign-off is still needed before posting.**
 
 CAST Reel Lab project: `19249e91-b026-41f7-840c-f29beead3a18` (state.json).
 

@@ -40,6 +40,18 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#08151F;font-fam
 #rec .dot{width:16px;height:16px;border-radius:50%;background:#C4123B}
 #rec .mini{display:flex;align-items:center;gap:4px;height:30px}
 #rec .mini b{display:block;width:5px;border-radius:3px;background:#1257D1}
+.tile{position:absolute;width:470px;height:290px;border-radius:22px;background:#fff;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.tile .im{position:absolute;inset:0;background-size:cover;background-position:center top}
+.tile .nm{position:absolute;left:14px;bottom:14px;padding:8px 16px;border-radius:14px;background:#0A1A2F;color:#fff;font:800 26px Archivo;letter-spacing:-.02em}
+.tile .nm span{color:#4DC6E2}
+.tile .bd{position:absolute;top:12px;width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+#chips{display:flex;justify-content:center;align-items:flex-start;gap:16px;padding-top:1262px}
+.chip{position:relative;height:84px;padding:0 24px 0 16px;border-radius:42px;background:#fff;display:flex;align-items:center;gap:12px;white-space:nowrap;
+  font:600 27px Inter;color:#0A1A2F;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.chip .ci2{width:50px;height:50px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}
+#cta{left:0;width:1080px;top:1330px;display:flex;justify-content:center}
+#cta{font:700 44px Inter;color:#0A1A2F;z-index:5}
+#cta::before{content:'';position:absolute;left:220px;width:640px;top:-26px;height:114px;border-radius:57px;background:#fff;z-index:-1;box-shadow:0 24px 70px rgba(0,0,0,.45)}
 #done{display:flex;align-items:center;gap:12px;padding:16px 24px;border-radius:40px;background:#fff;font:600 26px Inter;color:#0E7C66;
   box-shadow:0 18px 50px rgba(0,0,0,.35)}
 </style></head>
@@ -69,6 +81,13 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#08151F;font-fam
 <div id="winD" class="win"><img id="dB" src="img/dent_before.jpg"><img id="dA" src="img/dent_after.jpg"></div>
 <div id="rec" class="abs"><span class="dot" id="recdot"></span>Recording the consultation<span class="mini" id="mini"></span></div>
 <div id="done" class="abs"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="#0E7C66" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Notes written</div>
+<!-- CUTS 02-06: one window per agent, filled by script -->
+<div id="cutsBox" class="abs" style="inset:0"></div>
+<!-- SHARED: six tiles + three features -->
+<div id="grid" class="abs" style="inset:0"></div>
+<div id="chips" class="abs" style="inset:0"></div>
+<!-- END CARD button (the two serif lines are CAST text) -->
+<div id="cta" class="abs">Ask for a 2-minute demo</div>
 <div id="label" class="abs"><div class="n" id="labN">01</div><div class="w" id="labW">Dental</div></div>
 
 <div id="fadeB" class="abs"></div>
@@ -94,8 +113,25 @@ const T={            // set from the voice (22 Dec): h1_2 at 0.40 (ends 3.92), h
   morph:7.4,           // card opens into the Dental window ("Teeth." at 7.95)
   rec:8.15,            // recording chip
   notes:9.05,          // notes appear (before -> after); camera moves in on them 9.6-10.4
-  end:11.3};
-window.CUES={whoosh:[T.hookOut,T.morph],len:T.end};
+  c2:12.0,             // Dental window wipes out, the cuts begin (each voice word 0.6 s after its cut)
+  grid:36.4,           // six tiles; g1_1 at 37.0: "listens"@38.13, "WhatsApp"@40.96, "phone"@42.17
+  chips:[38.1,40.95,42.2],
+  cta:44.6,            // end card; x1_2 at 45.3 ("Kreo"@46.54, ends 47.86); button 47.9
+  button:47.9,
+  end:50.5};
+window.CUES={whoosh:[],len:T.end};
+// cuts 02-06: shots = crops in stage/img (1000 px wide in the window, h = their height); cam keys [t from shot start, fx, fy, zoom] in image px
+const CUTS=[
+ {n:'02',w:'Derma',t0:12.0,t1:16.8,shots:[{img:'derma_map',h:773,at:0,cam:[[0,500,386,1],[1.3,500,386,1],[2.5,363,290,1.9]]}]},
+ {n:'03',w:'Physio',t0:16.8,t1:21.6,shots:[{img:'physio_map',h:619,at:0,cam:[[0,500,310,1],[0.9,500,310,1],[1.9,658,420,1.6]]},
+                                           {img:'physio_path',h:669,at:2.75,cam:[[0,500,334,1]]}]},
+ {n:'04',w:'ENT',t0:21.6,t1:26.4,shots:[{img:'ent_ear',h:329,at:0,cam:[[0,500,165,1],[2.2,500,165,1.06]]},
+                                        {img:'ent_audio',h:306,at:2.3,cam:[[0,500,153,1],[0.8,500,153,1],[1.8,250,150,1.55]]}]},
+ {n:'05',w:'Sight',t0:26.4,t1:31.2,shots:[{img:'sight_va',h:446,at:0,cam:[[0,500,223,1],[0.9,500,223,1],[1.9,300,120,1.7]]},
+                                          {img:'sight_dx',h:335,at:2.8,cam:[[0,500,168,1]]}]},
+ {n:'06',w:'PMS',t0:31.2,t1:36.4,shots:[{img:'pms_rec',h:556,at:0,cam:[[0,500,278,1],[0.8,500,278,1],[1.7,400,112,1.75],[3.0,400,112,1.75],[4.0,300,495,1.75]]}]}];
+const TILES=[['Dental','dent_after'],['Derma','derma_map'],['Physio','physio_map'],['ENT','ent_ear'],['Sight','sight_va'],['PMS','pms_rec']];
+const FEAT=[['Voice notes','#1257D1','mic'],['Sent on WhatsApp','#1FA855','wa'],['Answers calls','#4DC6E2','ph']];
 
 /* ---------------- build ---------------- */
 const TOOTH='M12 3.4c-1.5 0-2.2.7-3.7.7C6.2 4.1 4 5.6 4 9c0 2.6.9 4.4 1.6 7 .6 2.2.9 4.6 2.5 4.6 1.5 0 1.6-2.3 2-4.2.3-1.5.7-2.4 1.9-2.4s1.6.9 1.9 2.4c.4 1.9.5 4.2 2 4.2 1.6 0 1.9-2.4 2.5-4.6.7-2.6 1.6-4.4 1.6-7 0-3.4-2.2-4.9-4.3-4.9-1.5 0-2.2-.7-3.7-.7Z';
@@ -116,6 +152,18 @@ const cardXY=i=>[CX[i%2],CY[Math.floor(i/2)]];
 $('cards').innerHTML=AGENTS.map((a,i)=>`<div class="card" id="card${i}" style="left:${cardXY(i)[0]}px;top:${cardXY(i)[1]}px">
   <div class="ci" id="ci${i}">${ICONS[a[2]](i==2?46:48)}</div><div id="cc${i}"><div class="nm">Kreo<span>${a[0]}</span></div><div class="sb">${a[1]}</div></div></div>`).join('');
 $('mini').innerHTML=Array.from({length:9},(_,i)=>`<b id="mb${i}"></b>`).join('');
+const FI={mic:s=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>`,
+ wa:s=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.3 2 2.4 4.2 4.6 4.6l1.2-1.1 1.7.8" stroke-linecap="round"/></svg>`,
+ ph:s=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>`};
+$('cutsBox').innerHTML=CUTS.map((c,ci)=>`<div class="win" id="cw${ci}">${c.shots.map((s,si)=>`<img id="cs${ci}_${si}" src="img/${s.img}.jpg" style="width:1000px;transform-origin:0 0">`).join('')}</div>`).join('');
+const TX=[60,550], TY=[300,620,940];
+$('grid').innerHTML=TILES.map((tl,i)=>`<div class="tile" id="tl${i}" style="left:${TX[i%2]}px;top:${TY[Math.floor(i/2)]}px"><div class="im" style="background-image:url(img/${tl[1]}.jpg)"></div>
+  <div class="nm">Kreo<span>${tl[0]}</span></div>${FEAT.map((f,k)=>`<div class="bd" id="bd${i}_${k}" style="right:${14+(2-k)*56}px;background:${f[1]}">${FI[f[2]](26)}</div>`).join('')}</div>`).join('');
+$('chips').innerHTML=FEAT.map((f,k)=>`<div class="chip" id="ch${k}"><div class="ci2" style="background:${f[1]}">${FI[f[2]](28)}</div>${f[0]}</div>`).join('');
+function camT(keys,tr,h,hw){            // -> [tx,ty,s] for an image 1000 x h inside a window 1000 x hw
+  let k=keys[0].slice(1); if(tr>keys[0][0]) for(let i=0;i<keys.length-1;i++){const a=keys[i],b=keys[i+1]; if(tr>=a[0]&&tr<=b[0]){const x=io(seg(tr,a[0],b[0])); k=[lerp(a[1],b[1],x),lerp(a[2],b[2],x),lerp(a[3],b[3],x)];break;} if(i==keys.length-2) k=b.slice(1);}
+  const [fx,fy,s]=k; let tx=500-fx*s, ty=hw/2-fy*s; tx=clamp(tx,1000-1000*s,0); ty=clamp(ty,Math.min(0,hw-h*s),0); return [tx,ty,s];
+}
 
 /* geometry */
 const WX=40, WW=1000;                              // window x / width (screens are 1444 px wide crops: scale 0.6925)
@@ -154,8 +202,9 @@ function render(t){
   const cn=io(seg(t,T.corner,T.corner+.6));
   const sc=lerp(1,.68,cn);                                  // corner size: 0.68 x 584 px = 397 px wide (0.37 of frame)
   const x0=lerp(540-KH_ICON/2,540-KH_TOTAL/2,slide), y0=470;
-  const kx=lerp(x0,52,cn), ky=lerp(y0,74,cn);
-  const K=$('kh'); K.style.opacity=lo; K.style.transform=`translate(${kx}px,${ky}px) scale(${sc})`;
+  const ce=io(seg(t,T.cta+.15,T.cta+.85));                 // end card: back to the centre, full size
+  const kx=lerp(lerp(x0,52,cn),540-KH_TOTAL/2,ce), ky=lerp(lerp(y0,74,cn),640,ce);
+  const K=$('kh'); K.style.opacity=lo; K.style.transform=`translate(${kx}px,${ky}px) scale(${lerp(sc,1,ce)})`;
   $('khicon').style.transform=`scale(${.55+.45*sq})`; $('khicon').style.transformOrigin='50% 50%';
   $('khring').setAttribute('stroke-dashoffset',566*(1-ring));
   $('khdot').setAttribute('transform',`translate(327 116) scale(${dot}) translate(-327 -116)`);
@@ -185,7 +234,8 @@ function render(t){
   const dOn=seg(t,T.morph+.12,T.morph+.45);
   const D=$('winD'); D.style.display=dOn<=0?'none':'block'; D.style.opacity=dOn;
   {const L=lerp(cardXY(PICK)[0],WX,mo), Tp=lerp(cardXY(PICK)[1],WD[0],mo), Wd=lerp(470,WW,mo), Ht=lerp(150,WD[1],mo);
-   D.style.left=L+'px'; D.style.top=Tp+'px'; D.style.width=Wd+'px'; D.style.height=Ht+'px';}
+   const wo=io(seg(t,T.c2-.05,T.c2+.45));
+   D.style.left=(L-wo*1100)+'px'; D.style.top=Tp+'px'; D.style.width=Wd+'px'; D.style.height=Ht+'px'; if(wo>=1) D.style.display='none';}
   // camera inside the window: whole view, then once the notes are written, move in on the notes text (window px, image 1000x880)
   const cz=io(seg(t,T.notes+.55,T.notes+1.35));
   const s=lerp(1,1.5,cz), fx=lerp(500,330,cz), fy=lerp(440,770,cz);
@@ -199,9 +249,43 @@ function render(t){
   R.style.left='225px'; R.style.top=(CHIP_Y+(1-out(seg(t,T.rec,T.rec+.4)))*24)+'px'; R.style.opacity=ro;
   if(ro>0){bars(t,1); $('recdot').style.opacity=.35+.65*(Math.sin(t*7)>0?1:0);}
   const dn=seg(t,T.notes+.25,T.notes+.6); const Dn=$('done');
-  Dn.style.left='358px'; Dn.style.top=CHIP_Y+'px'; Dn.style.opacity=dn; Dn.style.transform=`scale(${.85+.15*back(dn)})`;
-  // corner label
-  const lb=out(seg(t,T.morph+.4,T.morph+.8)); $('label').style.opacity=lb; $('label').style.transform=`translateY(${(1-lb)*14}px)`;
+  Dn.style.left=(358-io(seg(t,T.c2-.05,T.c2+.45))*1100)+'px'; Dn.style.top=CHIP_Y+'px'; Dn.style.opacity=dn; Dn.style.transform=`scale(${.85+.15*back(dn)})`;
+  // corner label: number + agent, swaps at each cut, gone for the grid and the end card
+  let LN='01', LW='Dental', dip=1;
+  for(const c of CUTS){ if(t>=c.t0+.2){LN=c.n;LW=c.w;} dip=Math.min(dip,clamp(Math.abs(t-(c.t0+.2))/.22)); }
+  $('labN').textContent=LN; $('labW').textContent=LW;
+  const lb=out(seg(t,T.morph+.4,T.morph+.8))*(1-seg(t,T.grid-.1,T.grid+.25));
+  $('label').style.opacity=lb*dip; $('label').style.transform=`translateY(${(1-lb)*14+(1-dip)*10}px)`;
+
+  /* CUTS 02-06: each window wipes in from the right and out to the left; shots crossfade; the camera moves inside */
+  CUTS.forEach((c,ci)=>{
+    const W=$('cw'+ci); const on=t>c.t0-.1&&t<c.t1+.5; W.style.display=on?'block':'none'; if(!on) return;
+    const wi=io(seg(t,c.t0-.05,c.t0+.45)), wo=io(seg(t,c.t1-.05,c.t1+.45));
+    let hw=c.shots[0].h;
+    c.shots.forEach((sh,si)=>{ if(si>0) hw=lerp(hw,sh.h,io(seg(t,c.t0+sh.at,c.t0+sh.at+.45))); });
+    hw=Math.min(hw,880);
+    W.style.left=(40+(1-wi)*1100-wo*1100)+'px'; W.style.width='1000px'; W.style.height=hw+'px'; W.style.top=(740-hw/2)+'px';
+    c.shots.forEach((sh,si)=>{
+      const e=$(`cs${ci}_${si}`); const st=c.t0+sh.at;
+      e.style.opacity=si==0?1:seg(t,st,st+.4); e.style.zIndex=si;
+      const [tx,ty,s2]=camT(sh.cam,Math.max(0,t-st),sh.h,hw); e.style.transform=`translate(${tx}px,${ty}px) scale(${s2})`;
+    });
+  });
+
+  /* SHARED: six tiles, then the three features land on every tile with the voice */
+  const go2=io(seg(t,T.cta,T.cta+.4));
+  for(let i=0;i<6;i++){
+    const e=$('tl'+i); const a=out(seg(t,T.grid+.05+i*.08,T.grid+.55+i*.08));
+    e.style.display=(a<=0||go2>=1)?'none':'block'; e.style.opacity=a*(1-go2);
+    e.style.transform=`translateY(${(1-a)*60}px) scale(${(.9+.1*a)*(1-.06*go2)})`;
+    for(let k=0;k<3;k++){const b=$(`bd${i}_${k}`); const x=seg(t,T.chips[k]+i*.05,T.chips[k]+.3+i*.05); b.style.opacity=x; b.style.transform=`scale(${back(x)})`;}
+  }
+  for(let k=0;k<3;k++){const ch=$('ch'+k); const x=seg(t,T.chips[k]-.05,T.chips[k]+.35);
+    ch.style.opacity=x*(1-go2); ch.style.transform=`translateY(${(1-out(x))*30}px) scale(${.9+.1*back(x)})`; ch.style.visibility=x<=0?'hidden':'visible';}
+
+  /* END CARD: logo centre (above), CAST serif lines, then the one button */
+  const bt=seg(t,T.button,T.button+.4); const B2=$('cta');
+  B2.style.display=bt<=0?'none':'flex'; B2.style.opacity=bt; B2.style.transform=`translateY(${(1-out(bt))*30}px) scale(${.9+.1*back(bt)})`;
 }
 window.render=render; render(0);
 </script>

@@ -7,10 +7,13 @@ from pathlib import Path
 import httpx
 HERE = Path(__file__).parent; ST = HERE / "state.json"; s = json.loads(ST.read_text()); BASE = f"http://localhost:3001/api/reel-lab/projects/{s['project_id']}"
 def save_state(): ST.write_text(json.dumps(s, indent=2))
-SAMPLE_END = 10.9
+SAMPLE_END = 10.9; FULL_END = 50.4   # stage clip is 50.5 s: 3 spare frames (export frame rule)
 PAD = 0.35
 # voice: (audio key, start on reel, trim in, trim out). Whole takes, pauses untouched. Filled in once the takes are picked.
 VO = [("nivaan_h1_2", 0.40, 0.0, 3.68), ("nivaan_h2_1", 4.35, 0.0, 2.08), ("nivaan_c1_1", 7.95, 0.0, 0.64)]
+# full reel: each cut's word 0.6 s after its window wipes in; picks transcribed word-perfect (Sarvam). "Ears." alone was heard as "Years" -> e2.
+REST = [("nivaan_d1_1", 12.60), ("nivaan_p1_1", 17.40), ("nivaan_e2_1", 22.20), ("nivaan_s1_1", 27.00), ("nivaan_m1_2", 31.80),
+        ("nivaan_g1_1", 37.00), ("nivaan_x1_2", 45.30)]
 
 
 def text(i, txt, a, b, y, em, **kw):
@@ -20,13 +23,17 @@ def text(i, txt, a, b, y, em, **kw):
 
 
 def build(kind):
-    end = SAMPLE_END
+    full = kind == "full"; end = FULL_END if full else SAMPLE_END
     video = [{"id": "v_stage", "clip_id": s["clips_up"][f"stage_{kind}"], "trim_in": 0.0, "trim_out": end, "volume": 0.0, "muted": True, "transition": {"type": "cut", "duration": 0}}]
-    aud = [{"id": f"a_vo{n}", "asset_id": s["audio"][k], "start": t, "trim_in": a, "trim_out": b, "volume": 1.0, "fade_in": 0.02, "fade_out": 0.05} for n, (k, t, a, b) in enumerate(VO)]
+    aud = [{"id": f"a_vo{n}", "asset_id": s["audio"][k], "start": t, "trim_in": a, "trim_out": b, "volume": 1.0, "fade_in": 0.02, "fade_out": 0.05} for n, (k, t, a, b) in enumerate(VO + ([(k, t, 0.0, s["dur"][k]) for k, t in REST] if full else []))]
     aud += [{"id": "a_pad", "asset_id": s["audio"][f"pad_{kind}"], "start": 0.0, "trim_in": 0.0, "trim_out": end, "volume": PAD, "fade_in": 0.0, "fade_out": 0.3}]
     txt = [text("hook", "Same clinic software?", 0.45, 3.95, 0.90, 0.085),
            text("turn", "Six clinics. One Kreo.", 4.6, 7.35, 0.90, 0.085),
-           text("teeth", "Teeth.", 7.95, end, 0.90, 0.095)]
+           text("teeth", "Teeth.", 7.95, 11.95 if full else end, 0.90, 0.095)]
+    if full:
+        txt += [text(k, w, a, b, 0.90, 0.095) for k, w, a, b in (("skin", "Skin.", 12.60, 16.75), ("move", "Movement.", 17.40, 21.55), ("ears", "Ears.", 22.20, 26.35),
+                ("eyes", "Eyes.", 27.00, 31.15), ("else", "Everything else.", 31.80, 36.35))]
+        txt += [text("end1", "Whatever you treat,", 45.30, end, 0.52, 0.095), text("end2", "Kreo runs the desk.", 46.50, end, 0.585, 0.095)]
     return {"version": 2, "video": video, "text": txt, "audio": aud, "overlay": [], "captions": {"enabled": False}}
 
 if __name__ == "__main__":

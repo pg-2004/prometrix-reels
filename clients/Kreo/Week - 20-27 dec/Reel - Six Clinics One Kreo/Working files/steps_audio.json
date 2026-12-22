@@ -1,0 +1,1 @@
+[{"eval": "(() => { const h=[...document.querySelectorAll('div')].find(e=>/^Pure-tone audiometry/i.test(e.textContent.trim()) && e.textContent.length<60); if(!h) return 'none'; h.scrollIntoView({block:'start'}); window.scrollBy(0,-120); return 'ok'; })()"}, {"wait": 700}]

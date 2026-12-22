@@ -19,6 +19,14 @@ LINES = {
     "h1": "A dentist and an eye doctor... don't write the same notes.",
     "h2": "So Kreo built one for each.",
     "c1": "Teeth.",
+    "d1": "Skin.",
+    "p1": "Movement.",
+    "e1": "Ears.",
+    "e2": "Ear, nose and throat.",
+    "s1": "Eyes.",
+    "m1": "And the family clinic.",
+    "g1": "And every one of them listens while you work. It sends the notes on WhatsApp. And when the phone rings... it answers.",
+    "x1": "Whatever you treat... Kreo runs the desk.",
 }
 
 def log(key, entry):

@@ -13,3 +13,5 @@ On 2026-11-27 the user said the "Ghar Wali Lines" narration wasn't good: some wo
 See [rightstep-ghar-wali-lines-reel](../clients/RightStep/_notes/rightstep-ghar-wali-lines-reel.md), [elevenlabs-v3-style-tags](../playbook/elevenlabs-v3-style-tags.md).
 
 **2026-12-17 (Konkan NDuro 2.0):** the teammate called announcement lines "forced": "[excited] Lectrix NDuro 2.0!" and "Bayaalees litre ki dikki!" at stability 0. What worked: lines said to someone, not announced ("NDuro 2.0 ki dikki mein… saara saamaan aa jaata hai."), no tag, **stability 0.5**. The first line picks up the hook's own words ("itna saara saamaan"), and numbers go on screen as labels while the voice says a plain line. Four voices recorded the same two lines for ₹4.80, so the teammate could pick by ear (Kanika).
+
+**2026-12-22 (Kreo "Six clinics"):** one-word lines can be heard as another word. "Ears." on its own came back as "Years" in both takes (Sarvam), with nothing around it to fix the meaning. Say a fuller phrase ("Ear, nose and throat.") and keep the one word on screen. "Teeth.", "Skin.", "Movement." and "Eyes." were all heard right. Transcribe every single-word take too.

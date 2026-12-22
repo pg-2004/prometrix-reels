@@ -11,7 +11,11 @@ ROLE = os.environ.get("ROLE", "Doctor")
 
 def uid(n): return f"00000000-0000-4000-8000-{n:012d}"
 
-CLINIC = {"id": uid(1), "name": "Aarogya Eye Care", "logo_s3_key": None, "logo_url": None,
+CLINIC_NAME = {"sight": "Aarogya Eye Care", "ent": "Aarogya ENT Clinic", "derma": "Aarogya Skin & Hair Clinic"}[os.environ.get("APP", "sight")]
+APPNAME = os.environ.get("APP", "sight")
+COMPLAINT = {"sight": "Blurred distance vision, 6 months", "ent": "Difficulty hearing in noise, 1 year", "derma": "Acne on face, 3 months"}[APPNAME]
+DIAGNOSIS = {"sight": "Myopia with astigmatism, both eyes", "ent": "Moderate sensorineural hearing loss, both ears", "derma": None}[APPNAME]
+CLINIC = {"id": uid(1), "name": CLINIC_NAME, "logo_s3_key": None, "logo_url": None,
           "address": "B-14, Sector 18, Noida, Uttar Pradesh 201301", "phone": "+91 98100 00000", "email": "hello@aarogyaskin.example",
           "gstin": None, "invoice_prefix": "ASC/25-26/", "payment_details": "UPI: aarogyaskin@upi", "terms": None,
           "preferences": {}, "created_at": CREATED, "updated_at": CREATED}
@@ -44,7 +48,7 @@ PAT = {p[0]: p for p in PATIENTS}
 # today's day list: (patient, doctor, time, minutes, reason, status, token, source, emergency)
 TODAY_LIST = [(2, 11, "09:30", 20, "Psoriasis review", "completed", 1, "plan", False),
               (6, 12, "09:45", 30, "Laser hair reduction — session 3", "completed", 2, "booked", False),
-              (1, 11, "10:30", 20, "Blurred distance vision, 6 months", "in_consultation", 3, "booked", False),
+              (1, 11, "10:30", 20, COMPLAINT, "in_consultation", 3, "booked", False),
               (8, 12, "10:45", 20, "Hair fall", "waiting", 4, "plan", False),
               (5, 11, "11:15", 20, "Pigmentation on cheeks", "waiting", 5, "phone", False),
               (10, 12, "11:30", 20, "Sudden itchy rash", "waiting", 6, "walk_in", True),
@@ -82,7 +86,7 @@ def by_id(m):
 # ---- consultation (Anjali Verma, P-101, appointment 5002) ----
 CHART = {"teeth": [{"tooth": "46", "conditions": ["filling"], "note": "Composite, 2023", "findings": [], "pending": []},
                    {"tooth": "18", "conditions": ["missing"], "note": None, "findings": [], "pending": []}]}
-CONSULT = {"notes": None, "diagnosis": "Myopia with astigmatism, both eyes", "provisional_diagnosis": None}
+CONSULT = {"notes": None, "diagnosis": DIAGNOSIS, "provisional_diagnosis": None}
 TRANSCRIPT = ("Doctor: Haan Anjali, batao, kya problem hai? Patient: Face pe pimples hain, teen mahine se. Cheeks aur chin pe zyada, aur dagh bhi reh jaate hain. "
               "Doctor: Dard hota hai? Patient: Thoda, aur oily skin hai. Doctor: Okay. Moderate acne with post-acne marks, oily skin. "
               "We will start a gel at night, a face wash twice a day, and sunscreen in the morning. Come back in four weeks.")
@@ -303,7 +307,13 @@ def inv_sheet():
         "discount_type": "none", "discount_value": 0, "gst_rate": 0, "subtotal": INV["subtotal"], "discount_total": 0, "tax_total": 0,
         "total": INV["total"], "paid": INV["paid"], "due": INV["due"], "printed_at": None, "template": None, "values": None, "sheet_edits": None}
 
+def _les(i, view, region, x, y, concern, kind, mm):
+    return {"id": f"les-{i}", "code": f"L{i}", "view": view, "region": region, "x": x, "y": y, "size_mm": mm, "concern": concern,
+            "lesion_type": kind, "ai_flagged": False, "label": None, "note": None}
 SKIN = {"skin_type": None, "lesions": [], "conditions": [], "injections": [], "actions": {}}
+if APPNAME == "derma":   # fictional acne review (Six Clinics reel): papules on both cheeks + chin, one mole to monitor
+    SKIN["lesions"] = [_les(1, "anterior", "face", 55.5, 43.5, "new", "Papule", 3), _les(2, "anterior", "face", 64.5, 43.0, "new", "Papule", 3),
+                       _les(3, "anterior", "face", 60.0, 48.5, "benign", "Comedone", 2), _les(4, "anterior", "chest", 66.0, 78.0, "watch", "Mole", 4)]
 EMPTY_M = {"rom": [], "strength": [], "tests": []}
 PHYSIO = {"regions": [], "measures": {"rom": [], "strength": [], "tests": []}, "previous": EMPTY_M,
           "precautions": [{"id": uid(9300), "text": "Diabetes (type 2)", "level": "amber"}], "actions": [], "pending_findings": []}
@@ -348,6 +358,19 @@ EYE = {"od": _eye("6/18", "6/6", "N8", 14, -1.5, -0.5, 180), "os": _eye("6/24", 
        "note": None, "history": {"presenting": "Blurred distance vision, 6 months", "ocular": None, "medical": None, "surgical": None, "allergy": None},
        "plan": {"prognosis": None, "next_visit": None, "procedure_advice": None, "investigation_advice": None, "treatment_advice": None,
                 "glass_rx": "Distance glasses, full time", "next_visit_plan": "Review in 1 year"}}
+# ---- KreoENT clinical record (same /eye-exam endpoint, ENT shape; fictional) ----
+def _ear(ac, bc):
+    return {"pinna": "Normal", "eac": "Clear", "tm": "Intact, normal", "middle_ear": "Normal", "rinne": "Positive", "abc": "Reduced", "tympanogram": "Type A",
+            "speech_srt": None, "speech_sds": None, "oae": None, "bera": None, "bera_result": None,
+            "ac": dict(zip(["250", "500", "1000", "2000", "4000", "8000"], ac)), "bc": dict(zip(["250", "500", "1000", "2000", "4000"], bc)),
+            "ext_nose": None, "septum": None, "turbinate": None, "meatus": None}
+ENT = {"right": _ear([25, 30, 35, 40, 45, 50], [20, 25, 30, 35, 40]), "left": _ear([25, 30, 35, 45, 50, 55], [20, 25, 30, 40, 45]),
+       "weber": "Central", "throat": {"oral_cavity": None, "tonsils": None, "pharynx": None, "larynx": None, "neck": None},
+       "print_glasses": True, "note": None,
+       "history": {"presenting": "Difficulty hearing in noise, 1 year", "ent": None, "medical": None, "surgical": None, "allergy": None},
+       "plan": {"prognosis": None, "next_visit": None, "procedure_advice": None, "investigation_advice": None, "treatment_advice": None,
+                "hearing_aid_rx": "RIC · both ears · trial", "next_visit_plan": "Hearing review in 3 months"}}
+if APPNAME == "ent": EYE = ENT
 def eye_exam(m): return 200, {"appointment_id": m.group(1), "updated_at": "2026-12-10T11:12:00+05:30", "editable": True, "data": EYE}
 def put_eye(m, b):
     if isinstance(b, dict): EYE.update(b.get("data", b))
