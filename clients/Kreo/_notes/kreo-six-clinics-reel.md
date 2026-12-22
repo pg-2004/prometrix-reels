@@ -1,0 +1,17 @@
+<!-- Kreo "Six clinics, one Kreo" 9:16 reel (started 22 Dec 2026, project 19249e91): one cut per agent on real screens; KreoSight build saved + eye-exam fixture; 9:16 navy stage with CAST serif lines -->
+
+On 22 Dec 2026 the teammate picked idea 3 of three ("Six clinics, one Kreo") and asked for the first 10 s. Folder: `clients/Kreo/Week - 20-27 dec/Reel - Six Clinics One Kreo/`. CAST project `19249e91-b026-41f7-840c-f29beead3a18`. Opening sample v1 (10.9 s) delivered; voice ₹1.46. Owner's "go" for the full reel still open.
+
+**What's new and reusable:**
+- **KreoSight public build** saved to `_apps/KreoSight-build` (serve.py, port 5186, path `/kreosight/`). ENT is at `kreohealth.com/kreoent/` (title "KreoENT — ENT Practice Management"), not yet saved. `/ent/` and `/sight/` only serve the Kreo Connect shell.
+- KreoSight's consultation needs `GET /appointments/{id}/eye-exam` → `{appointment_id, updated_at, editable, data}`, where `data` = `{od, os, iop_method, glasses_type, lens_advice, ipd_mm, print_glasses, note, history, plan}` and `od`/`os` hold `ucva, bcva, near, near_glass, iop_nct, sph, cyl, axis, fundus…`. The reel's `fixtures.py` has a fictional exam (`EYE`) and also answers `/patients/{id}/xrays` with `[]`. Without it the page shows "Could not load the clinical record".
+- KreoSight's **"Visual eye map"** is a drawn diagram (no photo), which makes it safe to show. ENT has an audiogram and a hearing aid prescription; Sight has a glasses Rx and refraction/IOP (from the bundles' own text).
+- Features in both new builds: "Start voice dictation", "Send on WhatsApp", "Voice Agent", "Read with AI" (image reading; don't show patient images).
+
+**9:16 stage method (stage/reel.html):** navy background; real-screen crops in white windows 1000 px wide (a 722 CSS px crop of the 1600×900 capture, from the 2× PNG); the KreoHealth logo builds at the centre, then moves to the top-left at 0.37 of the frame width (wordmark reversed to white with a CSS filter); the picked agent card morphs into the screen window (the screen fades in while the card grows, so there's no empty white box); status chips sit under the window, never on the screen text; inside the window the camera moves in on the text that just changed, so a phone can read it. Bottom serif lines are CAST text items (times, em 0.085–0.095, y 0.90).
+
+**Lessons:**
+- The KreoDental "before" and "after" consult captures are scrolled differently (the chart is 177 CSS px lower in `consult_before`). Offset the crop, or the crossfade jumps.
+- This machine has no Whisper env (`sttenv`); `tools/stt_sarvam.py --lang en-IN` worked for English takes (set `CAST_BACKEND`).
+- `cast_export.py` changes into CAST's folder: give it an absolute output path.
+- The colour P watermark is dim on a dark navy reel.

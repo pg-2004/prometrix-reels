@@ -1,0 +1,2 @@
+[{"eval": "(() => { const h=[...document.querySelectorAll('div,span,p,h3,h4')].find(e=>/^VISUAL EYE MAP/i.test(e.textContent.trim()) && e.textContent.length<90); if(!h) return 'none'; h.scrollIntoView({block:'start'}); window.scrollBy(0,-30); return 'ok'; })()"},
+ {"wait": 700}, {"box": ["eye_map", "text=Anterior segment — OD & OS >> xpath=ancestor::div[contains(@class,'card')][1]"]}]
