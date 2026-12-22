@@ -23,3 +23,6 @@ Built after the teammate said "make the full reel now". Files and the caption ar
 - `cap.py` / `fixtures.py` in this reel take `APP=sight|ent|derma` (port, path, clinic name, complaint, diagnosis).
 - Stage: each cut is data (`CUTS`: shots = crops + camera keys in window px); windows wipe in from the right and out to the left; the corner label swaps with a short dip; the grid's feature chips and the badges on every tile land on the voice words; the logo returns to the centre for the end card. Full render: 1,515 frames in 4.6 min.
 - Sarvam STT takes 30 s at most: transcribe a long mix in two parts, each starting a second before a line.
+
+## v2 (22 Dec 2026, 57.5 s, voice +₹6.32)
+The teammate said the clinic cuts felt empty: one word ("Teeth.") and about 4 s of silence on each. Fix: each line opens with the cut's word, then says what that screen does ("Skin. Every mole and lesion, marked on a map of the body."), and each cut is as long as its line (0.55 s lead, line, 0.75 s tail; Physio kept its 4.8 s). Second shots and camera moves were retimed to land on their words (`stage/reel.html` T and CUTS; `tl.py save v2`). The serif word on screen stays one word. Stage render: 1,728 frames with `~/pwenv` python (Playwright + system Chrome) on this machine.

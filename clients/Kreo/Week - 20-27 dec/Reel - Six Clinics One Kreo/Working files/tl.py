@@ -14,6 +14,13 @@ VO = [("nivaan_h1_2", 0.40, 0.0, 3.68), ("nivaan_h2_1", 4.35, 0.0, 2.08), ("niva
 # full reel: each cut's word 0.6 s after its window wipes in; picks transcribed word-perfect (Sarvam). "Ears." alone was heard as "Years" -> e2.
 REST = [("nivaan_d1_1", 12.60), ("nivaan_p1_1", 17.40), ("nivaan_e2_1", 22.20), ("nivaan_s1_1", 27.00), ("nivaan_m1_2", 31.80),
         ("nivaan_g1_1", 37.00), ("nivaan_x1_2", 45.30)]
+# v2 (22 Dec): the one-word cuts felt empty, so each cut says what its screen does; cuts lengthened to fit (stage T/CUTS), reel 57.5 s.
+V2_END = 57.5   # stage_full_v2 is 57.6 s
+V2_VO = [("nivaan_h1_2", 0.40, 0.0, 3.68), ("nivaan_h2_1", 4.35, 0.0, 2.08)]
+V2_REST = [("nivaan_c3_1", 7.95), ("nivaan_d3_1", 14.65), ("nivaan_p3_1", 20.65), ("nivaan_e3_1", 25.65), ("nivaan_s3_1", 31.65), ("nivaan_m3_1", 37.95),
+           ("nivaan_g1_1", 44.00), ("nivaan_x1_2", 52.30)]
+V2_WORDS = (("teeth", "Teeth.", 7.95, 14.05), ("skin", "Skin.", 14.65, 20.05), ("move", "Movement.", 20.65, 24.85), ("ears", "Ears.", 25.65, 31.05),
+            ("eyes", "Eyes.", 31.65, 37.35), ("else", "Everything else.", 37.95, 43.35))
 
 
 def text(i, txt, a, b, y, em, **kw):
@@ -22,7 +29,19 @@ def text(i, txt, a, b, y, em, **kw):
     d.update(kw); return d
 
 
+def build_v2():
+    video = [{"id": "v_stage", "clip_id": s["clips_up"]["stage_full_v2"], "trim_in": 0.0, "trim_out": V2_END, "volume": 0.0, "muted": True, "transition": {"type": "cut", "duration": 0}}]
+    aud = [{"id": f"a_vo{n}", "asset_id": s["audio"][k], "start": t, "trim_in": a, "trim_out": b, "volume": 1.0, "fade_in": 0.02, "fade_out": 0.05}
+           for n, (k, t, a, b) in enumerate(V2_VO + [(k, t, 0.0, s["dur"][k]) for k, t in V2_REST])]
+    aud += [{"id": "a_pad", "asset_id": s["audio"]["pad_full_v2"], "start": 0.0, "trim_in": 0.0, "trim_out": V2_END, "volume": PAD, "fade_in": 0.0, "fade_out": 0.3}]
+    txt = [text("hook", "Same clinic software?", 0.45, 3.95, 0.90, 0.085), text("turn", "Six clinics. One Kreo.", 4.6, 7.35, 0.90, 0.085)]
+    txt += [text(k, w, a, b, 0.90, 0.095) for k, w, a, b in V2_WORDS]
+    txt += [text("end1", "Whatever you treat,", 52.30, V2_END, 0.52, 0.095), text("end2", "Kreo runs the desk.", 53.50, V2_END, 0.585, 0.095)]
+    return {"version": 2, "video": video, "text": txt, "audio": aud, "overlay": [], "captions": {"enabled": False}}
+
+
 def build(kind):
+    if kind == "v2": return build_v2()
     full = kind == "full"; end = FULL_END if full else SAMPLE_END
     video = [{"id": "v_stage", "clip_id": s["clips_up"][f"stage_{kind}"], "trim_in": 0.0, "trim_out": end, "volume": 0.0, "muted": True, "transition": {"type": "cut", "duration": 0}}]
     aud = [{"id": f"a_vo{n}", "asset_id": s["audio"][k], "start": t, "trim_in": a, "trim_out": b, "volume": 1.0, "fade_in": 0.02, "fade_out": 0.05} for n, (k, t, a, b) in enumerate(VO + ([(k, t, 0.0, s["dur"][k]) for k, t in REST] if full else []))]

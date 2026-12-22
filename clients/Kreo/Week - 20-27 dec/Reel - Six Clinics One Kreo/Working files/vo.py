@@ -27,6 +27,13 @@ LINES = {
     "m1": "And the family clinic.",
     "g1": "And every one of them listens while you work. It sends the notes on WhatsApp. And when the phone rings... it answers.",
     "x1": "Whatever you treat... Kreo runs the desk.",
+    # v2 (22 Dec): the one-word cuts felt empty; each line now says what that clinic's screen does
+    "c3": "Teeth. Tap the tooth, talk to your patient... and the notes write themselves.",
+    "d3": "Skin. Every mole and lesion, marked on a map of the body.",
+    "p3": "Movement. Mark where it hurts, then plan every sitting.",
+    "e3": "Ear, nose and throat. Draw the ear, and chart the hearing test.",
+    "s3": "Eyes. Vision, glasses and eye pressure... right up to the diagnosis.",
+    "m3": "And the family clinic. Vitals, medicines and lab reports, all in one visit.",
 }
 
 def log(key, entry):

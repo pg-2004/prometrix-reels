@@ -13,11 +13,19 @@
     "nivaan_s1_1": "bc8d9cfb-e0ef-4e14-aa10-ed3dcbaa8840",
     "nivaan_m1_2": "69125ca1-bb61-4155-9583-fb360e94ed8b",
     "nivaan_g1_1": "a80257e2-6508-4607-a6de-00e271e6d3ac",
-    "nivaan_x1_2": "4d24c614-a4d9-45cc-8775-44c9cf56569a"
+    "nivaan_x1_2": "4d24c614-a4d9-45cc-8775-44c9cf56569a",
+    "pad_full_v2": "f90b4ab4-2341-41f6-a020-7bee7f97c497",
+    "nivaan_c3_1": "1c5f313b-1aaa-4f60-bcaa-7d37c75f640b",
+    "nivaan_d3_1": "19d8cfc5-fff5-475f-b7e1-05b842694d55",
+    "nivaan_p3_1": "3a988090-48d3-45ba-9e65-f32803a70440",
+    "nivaan_e3_1": "2aca54e4-16d7-4db5-b337-574377caf620",
+    "nivaan_s3_1": "d789ef2b-eaf6-47bb-b1d3-503a8b59efbd",
+    "nivaan_m3_1": "6f241c68-c0cb-4415-a936-ddb989e4af76"
   },
   "clips_up": {
     "stage_sample": "d491bda5-5bda-4e5a-bf1a-ff4f1910ecce",
-    "stage_full": "b9552595-a09c-4392-90e3-7afaf84bdeb0"
+    "stage_full": "b9552595-a09c-4392-90e3-7afaf84bdeb0",
+    "stage_full_v2": "55287a45-7d17-4a00-8571-f340140b0505"
   },
   "dur": {
     "stage_sample": 11.3,
@@ -33,6 +41,14 @@
     "nivaan_s1_1": 0.96,
     "nivaan_m1_2": 1.04,
     "nivaan_g1_1": 7.28,
-    "nivaan_x1_2": 2.56
+    "nivaan_x1_2": 2.56,
+    "stage_full_v2": 57.6,
+    "pad_full_v2": 57.6,
+    "nivaan_c3_1": 5.68,
+    "nivaan_d3_1": 5.52,
+    "nivaan_p3_1": 3.44,
+    "nivaan_e3_1": 5.44,
+    "nivaan_s3_1": 5.36,
+    "nivaan_m3_1": 4.88
   }
 }

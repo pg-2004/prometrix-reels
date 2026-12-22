@@ -1,6 +1,6 @@
 # Kreo reel: "Six clinics, one Kreo" (9:16, about 49 s)
 
-**Status (22 Dec 2026):** full reel v1 built (50.4 s) after the teammate approved the sample and asked for it; see `../Six Clinics One Kreo - notes.md`. **The owner's sign-off is still needed before posting.**
+**Status (22 Dec 2026):** full reel **v2** built (57.5 s: each clinic cut now has a descriptive line, not one word); v1 was 50.4 s, after the teammate approved the sample and asked for it; see `../Six Clinics One Kreo - notes.md`. **The owner's sign-off is still needed before posting.**
 
 CAST Reel Lab project: `19249e91-b026-41f7-840c-f29beead3a18` (state.json).
 

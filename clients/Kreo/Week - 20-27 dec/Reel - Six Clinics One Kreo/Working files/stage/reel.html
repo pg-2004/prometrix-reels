@@ -111,25 +111,25 @@ const T={            // set from the voice (22 Dec): h1_2 at 0.40 (ends 3.92), h
   corner:6.75,         // logo to the top-left corner
   pick:6.95,           // Dental card picked
   morph:7.4,           // card opens into the Dental window ("Teeth." at 7.95)
-  rec:8.15,            // recording chip
-  notes:9.05,          // notes appear (before -> after); camera moves in on them 9.6-10.4
-  c2:12.0,             // Dental window wipes out, the cuts begin (each voice word 0.6 s after its cut)
-  grid:36.4,           // six tiles; g1_1 at 37.0: "listens"@38.13, "WhatsApp"@40.96, "phone"@42.17
-  chips:[38.1,40.95,42.2],
-  cta:44.6,            // end card; x1_2 at 45.3 ("Kreo"@46.54, ends 47.86); button 47.9
-  button:47.9,
-  end:50.5};
+  rec:9.95,            // v2 (22 Dec): Dental line c3_1 at 7.95 ("talk"@10.22, "notes"@11.94, ends 13.39); recording chip before "talk"
+  notes:11.75,         // notes appear on "the notes write themselves"; camera moves in on them 12.3-13.1
+  c2:14.1,             // Dental window wipes out, the cuts begin (each voice line 0.55 s after its cut; cut = line + 0.75 s)
+  grid:43.4,           // six tiles; g1_1 at 44.0: "listens"@45.13, "WhatsApp"@47.96, "phone"@49.17
+  chips:[45.1,47.95,49.2],
+  cta:51.6,            // end card; x1_2 at 52.3 ("Kreo"@53.54, ends 54.86); button 54.9
+  button:54.9,
+  end:57.5};
 window.CUES={whoosh:[],len:T.end};
 // cuts 02-06: shots = crops in stage/img (1000 px wide in the window, h = their height); cam keys [t from shot start, fx, fy, zoom] in image px
-const CUTS=[
- {n:'02',w:'Derma',t0:12.0,t1:16.8,shots:[{img:'derma_map',h:773,at:0,cam:[[0,500,386,1],[1.3,500,386,1],[2.5,363,290,1.9]]}]},
- {n:'03',w:'Physio',t0:16.8,t1:21.6,shots:[{img:'physio_map',h:619,at:0,cam:[[0,500,310,1],[0.9,500,310,1],[1.9,658,420,1.6]]},
-                                           {img:'physio_path',h:669,at:2.75,cam:[[0,500,334,1]]}]},
- {n:'04',w:'ENT',t0:21.6,t1:26.4,shots:[{img:'ent_ear',h:329,at:0,cam:[[0,500,165,1],[2.2,500,165,1.06]]},
-                                        {img:'ent_audio',h:306,at:2.3,cam:[[0,500,153,1],[0.8,500,153,1],[1.8,250,150,1.55]]}]},
- {n:'05',w:'Sight',t0:26.4,t1:31.2,shots:[{img:'sight_va',h:446,at:0,cam:[[0,500,223,1],[0.9,500,223,1],[1.9,300,120,1.7]]},
-                                          {img:'sight_dx',h:335,at:2.8,cam:[[0,500,168,1]]}]},
- {n:'06',w:'PMS',t0:31.2,t1:36.4,shots:[{img:'pms_rec',h:556,at:0,cam:[[0,500,278,1],[0.8,500,278,1],[1.7,400,112,1.75],[3.0,400,112,1.75],[4.0,300,495,1.75]]}]}];
+const CUTS=[   // v2: each cut is as long as its line (lines start 0.55 s in); second shots land on their words
+ {n:'02',w:'Derma',t0:14.1,t1:20.1,shots:[{img:'derma_map',h:773,at:0,cam:[[0,500,386,1],[1.3,500,386,1],[2.4,363,290,1.9]]}]},          // "mole and lesion"@2.37
+ {n:'03',w:'Physio',t0:20.1,t1:24.9,shots:[{img:'physio_map',h:619,at:0,cam:[[0,500,310,1],[0.9,500,310,1],[1.9,658,420,1.6]]},        // "hurts"@2.11
+                                           {img:'physio_path',h:669,at:2.6,cam:[[0,500,334,1]]}]},                                  // "plan every sitting"@2.85
+ {n:'04',w:'ENT',t0:24.9,t1:31.1,shots:[{img:'ent_ear',h:329,at:0,cam:[[0,500,165,1],[3.0,500,165,1.08]]},                             // "Draw the ear"@2.76
+                                        {img:'ent_audio',h:306,at:4.1,cam:[[0,500,153,1],[0.6,500,153,1],[1.5,250,150,1.55]]}]},   // "chart the hearing test"@4.36
+ {n:'05',w:'Sight',t0:31.1,t1:37.4,shots:[{img:'sight_va',h:446,at:0,cam:[[0,500,223,1],[0.9,500,223,1],[1.9,300,120,1.7],[2.9,300,120,1.7],[3.6,300,330,1.7]]}, // "eye pressure"@3.31
+                                          {img:'sight_dx',h:335,at:4.3,cam:[[0,500,168,1]]}]},                                     // "diagnosis"@5.01
+ {n:'06',w:'PMS',t0:37.4,t1:43.4,shots:[{img:'pms_rec',h:556,at:0,cam:[[0,500,278,1],[0.9,500,278,1],[1.8,400,112,1.75],[2.6,400,112,1.75],[3.2,400,215,1.75],[3.8,300,495,1.75]]}]}]; // "Vitals"@1.95 "medicines"@3.02 "lab reports"@3.55
 const TILES=[['Dental','dent_after'],['Derma','derma_map'],['Physio','physio_map'],['ENT','ent_ear'],['Sight','sight_va'],['PMS','pms_rec']];
 const FEAT=[['Voice notes','#1257D1','mic'],['Sent on WhatsApp','#1FA855','wa'],['Answers calls','#4DC6E2','ph']];
 
