@@ -23,4 +23,4 @@ CHECK BEFORE POSTING:
 - Client OK for AI footage (hands only, no faces); "Some scenes made with AI" is on the end card and in this caption.
 - Confirm the number +91 90309 75889 and that guidance is free.
 - No music in the file: add a licensed track at upload (Instagram music) or in CAST.
-- Library: copy the watermarked file as "Edu Consultancy - Is Your Admission File Ready.mp4" into Videos\Edu-consultancy\Week 20 Dec - 27 Dec\.
+- Library: copy EDU_Reel3_full_v2 + Prometrix watermark.mp4 as "Edu Consultancy - Is Your Admission File Ready.mp4" into Videos\Edu-consultancy\Week 20 Dec - 27 Dec\.

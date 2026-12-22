@@ -1,11 +1,11 @@
-"""Full timeline for "Is your admission file ready?" (Kanika's voice).
-  python tl_full.py      (uploads anything not yet in state.json["assets"], then replaces the project timeline)
+"""Full timeline for "Is your admission file ready?".
+  python tl_full.py [kanika|kanika_in]   (kanika_in = Kanika with Indian pronunciation, the v2 default)      (uploads anything not yet in state.json["assets"], then replaces the project timeline)
 
 Picture: clip1b (opening) -> c2..c8, each chained still to still, so every cut is on an identical frame.
 Holds: still images where a voice line runs longer than its clip (after c3, after c5, after c8).
 Crisp prop overlays (ov_s*) sit on the stack only while no hand or moving sheet is over it.
 Cards: one per voice line, top band, with a pop; logo top-left until the end card."""
-import json
+import json, sys
 from pathlib import Path
 import httpx
 from PIL import Image
@@ -14,7 +14,9 @@ HERE = Path(__file__).parent; ST = HERE / "state.json"; G = HERE / "graphics" / 
 s = json.loads(ST.read_text()); BASE = f"http://localhost:3001/api/reel-lab/projects/{s['project_id']}"
 c = httpx.Client(timeout=120)
 
-TAKES = {"l1": 1, "l2": 1, "l3": 1, "l4": 2, "l5": 2, "l6": 1, "l7": 2, "l8": 2, "l9": 1, "l10": 1}   # all word for word; l10_2 sounded announced
+VOICE = sys.argv[1] if len(sys.argv) > 1 else "kanika_in"
+TAKES = {"kanika": {"l1": 1, "l2": 1, "l3": 1, "l4": 2, "l5": 2, "l6": 1, "l7": 2, "l8": 2, "l9": 1, "l10": 1},   # v1; l10_2 sounded announced
+         "kanika_in": {k: 1 for k in [f"l{i}" for i in range(1, 11)]}}[VOICE]                                    # v2: all 10 word for word
 CARD_Y = 0.225
 SETTLE = 3.65      # c2-c5: the hand has left and the stack is still (motion < 0.3) from 3.62 s
 HAND_IN = 0.5      # raw clip time the incoming sheet / hand first reaches the stack area
@@ -48,16 +50,17 @@ def raw(key, x):                                # reel time of raw clip time x
     ti = next(i[2] for i in SEQ if i[0] == key); return round(start[key] + x - ti, 3)
 
 # ---- voice: line -> reel start
-VO_AT = {"l1": 0.35, "l2": 4.0,
-         "l3": raw("c2", 0.35), "l4": raw("c3", 0.4), "l5": raw("c4", 0.4), "l6": raw("c5", 0.4),
+VO_AT = {"l1": 0.35, "l2": 4.0 if VOICE == "kanika" else 3.75,     # kanika_in's l2 is 0.4 s longer: start it earlier, after l1 ends (3.35 s)
+         "l3": raw("c2", 0.35 if VOICE == "kanika" else 0.45), "l4": raw("c3", 0.4), "l5": raw("c4", 0.4), "l6": raw("c5", 0.4),
          "l7": raw("c6", 0.4), "l8": raw("c7", 0.4), "l9": raw("c8", 0.35), "l10": raw("c8", 3.75)}
-vo = {k: up(VO / f"kanika_{k}_{n}.mp3", f"vo_kanika_{k}_{n}", "mp3") for k, n in TAKES.items()}
+vo = {k: up(VO / f"{VOICE}_{k}_{n}.mp3", f"vo_{VOICE}_{k}_{n}", "mp3") for k, n in TAKES.items()}
 assets = c.get(f"{BASE}/studio").json()["data"]["assets"]
 lens = {k: float(next(a for a in assets if a["id"] == vo[k])["duration_seconds"]) for k in vo}
 ends = {k: round(VO_AT[k] + lens[k], 2) for k in vo}
 
 # ---- cards (each from its line to the next line); guide + CTA stay to the end card
-T_CTA = round(VO_AT["l10"] + 1.5, 3)            # "We'll guide you, free." starts 1.52 s into l10
+_al = next(x for x in json.loads((HERE / "vo.json").read_text(encoding="utf-8"))[f"{VOICE}_l10"] if x["n"] == TAKES["l10"])["alignment"]
+T_CTA = round(VO_AT["l10"] + _al["character_start_times_seconds"]["".join(_al["characters"]).find("We'll")] - 0.02, 3)   # CTA pops on "We'll"
 CARDS = [("hook", 0.0, VO_AT["l2"]), ("d1", VO_AT["l2"], VO_AT["l3"]), ("d2", VO_AT["l3"], VO_AT["l4"]),
          ("d3", VO_AT["l4"], VO_AT["l5"]), ("d4", VO_AT["l5"], VO_AT["l6"]), ("d5", VO_AT["l6"], VO_AT["l7"]),
          ("d6", VO_AT["l7"], VO_AT["l8"]), ("tip", VO_AT["l8"], VO_AT["l9"]), ("own_list", VO_AT["l9"], VO_AT["l10"])]
