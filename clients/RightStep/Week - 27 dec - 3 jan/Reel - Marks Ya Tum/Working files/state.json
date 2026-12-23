@@ -1,0 +1,30 @@
+{
+  "project_id": "4d04f911-8b16-43a3-825f-ab6f768bccf5",
+  "assets": {
+    "logo": "99b58a2d-6246-4576-aecf-a4c6f2701c30",
+    "pfA": "a6db9288-d1ef-465d-b38e-5562b05c2af3",
+    "last_mA": "b7f6d927-1c68-4516-be6d-3cf951b73f39",
+    "last_mB": "c9f9da9e-9721-45e9-b2b7-a5bfdda2236d",
+    "last_mC": "7a97afe1-bbfc-439f-bc74-9ae7a61823d5",
+    "last_mD": "82508e60-03ee-4cb4-b286-7aaa79101470"
+  },
+  "clips": {
+    "mA": "b38766e1-ed1e-45bf-b6a2-d1c8049b7783",
+    "mB": "8ccc60b1-574d-4e72-b796-84399287ff88",
+    "mC": "df1fadf1-a529-475d-bb84-22e12bf408e5",
+    "mD": "b448d7df-0740-4a9a-bee4-05443eb66a07",
+    "mE": "089d4c12-f7e7-4d7d-86cd-4b74460b9d13"
+  },
+  "clips_up": {
+    "sample": "4c2ac1d3-0d9b-4d0e-8a9f-55b3d8ec4d32",
+    "full": "a47c4558-e8ee-4181-b888-cd85f9955687"
+  },
+  "audio": {
+    "bed_sample": "9e781a9e-585f-4eb2-a6d8-66c6ac6bd6c8",
+    "bed_full": "c9150f96-7570-4e3e-a345-e4015382dbfb"
+  },
+  "audio_dur": {
+    "bed_sample": 12.6,
+    "bed_full": 43.93
+  }
+}

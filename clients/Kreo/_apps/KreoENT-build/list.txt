@@ -1,0 +1,4 @@
+html2canvas.esm-QH1iLAAe.js
+index-BQ-Zjhrg.css
+index-DEhC52Zv.js
+jspdf.es.min-C3_Ph9Su.js

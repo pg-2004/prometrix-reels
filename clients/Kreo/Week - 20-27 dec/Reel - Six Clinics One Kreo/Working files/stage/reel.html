@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Kreo "Six clinics, one Kreo" reel, 9:16 stage. render(t) draws frame t (seconds).
+     Real screens only (KreoDental + KreoSight public builds run locally with demo data; demo clinics and patients are fictional).
+     The bottom serif lines are NOT drawn here: they are CAST editor text items (tl.py), so the owner can restyle them.
+     Keep y > 1560 free of anything busy: that band holds the CAST lines. -->
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#08151F;font-family:Inter,sans-serif}
+.abs{position:absolute}
+#bg{inset:0;background:linear-gradient(180deg,#0C2232 0%,#0A1A27 55%,#07121B 100%)}
+#glow{width:1300px;height:1300px;border-radius:50%;background:radial-gradient(circle,rgba(77,198,226,.20) 0%,rgba(77,198,226,0) 62%)}
+#glow2{width:1000px;height:1000px;border-radius:50%;background:radial-gradient(circle,rgba(18,87,209,.18) 0%,rgba(18,87,209,0) 60%)}
+#dots{inset:-40px;background-image:radial-gradient(rgba(255,255,255,.06) 1.6px,transparent 1.8px);background-size:34px 34px}
+#fadeB{left:0;right:0;top:1500px;bottom:0;background:linear-gradient(180deg,rgba(7,18,27,0) 0%,#07121B 40%,#07121B 100%)}
+/* windows that hold real screens */
+.win{position:absolute;border-radius:26px;background:#fff;overflow:hidden;box-shadow:0 40px 110px rgba(0,0,0,.5),0 0 0 1.5px rgba(255,255,255,.10)}
+.win img{position:absolute;left:0;top:0;width:100%;display:block}
+.cap{position:absolute;display:flex;align-items:center;gap:14px;font:600 30px Inter;color:rgba(255,255,255,.86);letter-spacing:.2px}
+.cap .ic{width:50px;height:50px;border-radius:14px;background:#4DC6E2;display:flex;align-items:center;justify-content:center}
+/* KreoHealth logo */
+#kh{left:0;top:0;transform-origin:0 0}
+#khicon{position:absolute;left:0;top:0;width:150px;height:150px}
+#khword{position:absolute;top:0;height:150px;width:auto;filter:brightness(0) invert(1)}
+/* agent cards */
+.card{position:absolute;width:470px;height:150px;display:flex;align-items:center;gap:22px;background:#fff;border-radius:26px;padding:0 26px;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);transform-origin:50% 50%}
+.card .ci{width:80px;height:80px;border-radius:22px;display:flex;align-items:center;justify-content:center;flex:none;background:#4DC6E2}
+.card .nm{font:800 38px Archivo;letter-spacing:-.03em;color:#0A1A2F}
+.card .nm span{color:#1257D1}
+.card .sb{font:500 22px Inter;color:#6B7A90;margin-top:4px}
+/* corner label */
+#label{right:56px;top:86px;text-align:right;color:#fff}
+#label .n{font:700 26px Inter;letter-spacing:3px;color:#4DC6E2}
+#label .w{font:600 34px Inter;margin-top:4px}
+/* recording chip */
+#rec{display:flex;align-items:center;gap:14px;padding:16px 24px;border-radius:40px;background:#fff;font:600 26px Inter;color:#0A1A2F;
+  box-shadow:0 18px 50px rgba(0,0,0,.35)}
+#rec .dot{width:16px;height:16px;border-radius:50%;background:#C4123B}
+#rec .mini{display:flex;align-items:center;gap:4px;height:30px}
+#rec .mini b{display:block;width:5px;border-radius:3px;background:#1257D1}
+.tile{position:absolute;width:470px;height:290px;border-radius:22px;background:#fff;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.tile .im{position:absolute;inset:0;background-size:cover;background-position:center top}
+.tile .nm{position:absolute;left:14px;bottom:14px;padding:8px 16px;border-radius:14px;background:#0A1A2F;color:#fff;font:800 26px Archivo;letter-spacing:-.02em}
+.tile .nm span{color:#4DC6E2}
+.tile .bd{position:absolute;top:12px;width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+#chips{display:flex;justify-content:center;align-items:flex-start;gap:16px;padding-top:1262px}
+.chip{position:relative;height:84px;padding:0 24px 0 16px;border-radius:42px;background:#fff;display:flex;align-items:center;gap:12px;white-space:nowrap;
+  font:600 27px Inter;color:#0A1A2F;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.chip .ci2{width:50px;height:50px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}
+#cta{left:0;width:1080px;top:1330px;display:flex;justify-content:center}
+#cta{font:700 44px Inter;color:#0A1A2F;z-index:5}
+#cta::before{content:'';position:absolute;left:220px;width:640px;top:-26px;height:114px;border-radius:57px;background:#fff;z-index:-1;box-shadow:0 24px 70px rgba(0,0,0,.45)}
+#done{display:flex;align-items:center;gap:12px;padding:16px 24px;border-radius:40px;background:#fff;font:600 26px Inter;color:#0E7C66;
+  box-shadow:0 18px 50px rgba(0,0,0,.35)}
+</style></head>
+<body>
+<div id="bg" class="abs"></div>
+<div id="glow" class="abs"></div><div id="glow2" class="abs"></div>
+<div id="dots" class="abs"></div>
+
+<!-- HOOK: two clinics, two different records -->
+<div id="capA" class="cap"><div class="ic" id="icA"></div>Dental clinic</div>
+<div id="winA" class="win"><img src="img/hook_dental.jpg"></div>
+<div id="capB" class="cap"><div class="ic" id="icB"></div>Eye clinic</div>
+<div id="winB" class="win"><img src="img/hook_eye.jpg"></div>
+
+<!-- TURN: KreoHealth + six agents -->
+<div id="kh" class="abs">
+  <svg id="khicon" viewBox="0 0 452 452">
+    <rect x="0" y="0" width="452" height="452" rx="100" fill="#4DC6E2"/>
+    <circle id="khring" cx="230" cy="230" r="90" fill="none" stroke="#fff" stroke-width="24" stroke-dasharray="566" stroke-dashoffset="566" transform="rotate(-90 230 230)"/>
+    <circle id="khdot" cx="327" cy="116" r="33" fill="#fff"/>
+  </svg>
+  <img id="khword" src="img/kh_word.png">
+</div>
+<div id="cards" class="abs" style="left:0;top:0"></div>
+
+<!-- CUT 01: Dental -->
+<div id="winD" class="win"><img id="dB" src="img/dent_before.jpg"><img id="dA" src="img/dent_after.jpg"></div>
+<div id="rec" class="abs"><span class="dot" id="recdot"></span>Recording the consultation<span class="mini" id="mini"></span></div>
+<div id="done" class="abs"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="#0E7C66" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Notes written</div>
+<!-- CUTS 02-06: one window per agent, filled by script -->
+<div id="cutsBox" class="abs" style="inset:0"></div>
+<!-- SHARED: six tiles + three features -->
+<div id="grid" class="abs" style="inset:0"></div>
+<div id="chips" class="abs" style="inset:0"></div>
+<!-- END CARD button (the two serif lines are CAST text) -->
+<div id="cta" class="abs">Ask for a 2-minute demo</div>
+<div id="label" class="abs"><div class="n" id="labN">01</div><div class="w" id="labW">Dental</div></div>
+
+<div id="fadeB" class="abs"></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const seg=(t,a,b)=>clamp((t-a)/(b-a));
+const io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const out=x=>1-Math.pow(1-x,3);
+const back=x=>{const c=1.70158,d=c+1;return 1+d*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const lerp=(a,b,x)=>a+(b-a)*x;
+const win=(t,a,b,fi=.35,fo=.35)=>Math.min(seg(t,a,a+fi),1-seg(t,b-fo,b));
+
+/* ---------------- TIMING (seconds) — set from the voice once it is recorded ---------------- */
+const T={            // set from the voice (22 Dec): h1_2 at 0.40 (ends 3.92), h2_1 at 4.35 ("Kreo" 4.55, ends 6.35), c1_1 "Teeth." at 7.95
+  hookIn:0.0,          // both windows in
+  hookOut:4.0,         // windows leave after "...the same notes."
+  logo:4.2,            // KreoHealth logo builds; the icon lands on "Kreo"
+  cards:5.0,           // six cards drop in on "...one for each."
+  corner:6.75,         // logo to the top-left corner
+  pick:6.95,           // Dental card picked
+  morph:7.4,           // card opens into the Dental window ("Teeth." at 7.95)
+  rec:9.95,            // v2 (22 Dec): Dental line c3_1 at 7.95 ("talk"@10.22, "notes"@11.94, ends 13.39); recording chip before "talk"
+  notes:11.75,         // notes appear on "the notes write themselves"; camera moves in on them 12.3-13.1
+  c2:14.1,             // Dental window wipes out, the cuts begin (each voice line 0.55 s after its cut; cut = line + 0.75 s)
+  grid:43.4,           // six tiles; g1_1 at 44.0: "listens"@45.13, "WhatsApp"@47.96, "phone"@49.17
+  chips:[45.1,47.95,49.2],
+  cta:51.6,            // end card; x1_2 at 52.3 ("Kreo"@53.54, ends 54.86); button 54.9
+  button:54.9,
+  end:57.5};
+window.CUES={whoosh:[],len:T.end};
+// cuts 02-06: shots = crops in stage/img (1000 px wide in the window, h = their height); cam keys [t from shot start, fx, fy, zoom] in image px
+const CUTS=[   // v2: each cut is as long as its line (lines start 0.55 s in); second shots land on their words
+ {n:'02',w:'Derma',t0:14.1,t1:20.1,shots:[{img:'derma_map',h:773,at:0,cam:[[0,500,386,1],[1.3,500,386,1],[2.4,363,290,1.9]]}]},          // "mole and lesion"@2.37
+ {n:'03',w:'Physio',t0:20.1,t1:24.9,shots:[{img:'physio_map',h:619,at:0,cam:[[0,500,310,1],[0.9,500,310,1],[1.9,658,420,1.6]]},        // "hurts"@2.11
+                                           {img:'physio_path',h:669,at:2.6,cam:[[0,500,334,1]]}]},                                  // "plan every sitting"@2.85
+ {n:'04',w:'ENT',t0:24.9,t1:31.1,shots:[{img:'ent_ear',h:329,at:0,cam:[[0,500,165,1],[3.0,500,165,1.08]]},                             // "Draw the ear"@2.76
+                                        {img:'ent_audio',h:306,at:4.1,cam:[[0,500,153,1],[0.6,500,153,1],[1.5,250,150,1.55]]}]},   // "chart the hearing test"@4.36
+ {n:'05',w:'Sight',t0:31.1,t1:37.4,shots:[{img:'sight_va',h:446,at:0,cam:[[0,500,223,1],[0.9,500,223,1],[1.9,300,120,1.7],[2.9,300,120,1.7],[3.6,300,330,1.7]]}, // "eye pressure"@3.31
+                                          {img:'sight_dx',h:335,at:4.3,cam:[[0,500,168,1]]}]},                                     // "diagnosis"@5.01
+ {n:'06',w:'PMS',t0:37.4,t1:43.4,shots:[{img:'pms_rec',h:556,at:0,cam:[[0,500,278,1],[0.9,500,278,1],[1.8,400,112,1.75],[2.6,400,112,1.75],[3.2,400,215,1.75],[3.8,300,495,1.75]]}]}]; // "Vitals"@1.95 "medicines"@3.02 "lab reports"@3.55
+const TILES=[['Dental','dent_after'],['Derma','derma_map'],['Physio','physio_map'],['ENT','ent_ear'],['Sight','sight_va'],['PMS','pms_rec']];
+const FEAT=[['Voice notes','#1257D1','mic'],['Sent on WhatsApp','#1FA855','wa'],['Answers calls','#4DC6E2','ph']];
+
+/* ---------------- build ---------------- */
+const TOOTH='M12 3.4c-1.5 0-2.2.7-3.7.7C6.2 4.1 4 5.6 4 9c0 2.6.9 4.4 1.6 7 .6 2.2.9 4.6 2.5 4.6 1.5 0 1.6-2.3 2-4.2.3-1.5.7-2.4 1.9-2.4s1.6.9 1.9 2.4c.4 1.9.5 4.2 2 4.2 1.6 0 1.9-2.4 2.5-4.6.7-2.6 1.6-4.4 1.6-7 0-3.4-2.2-4.9-4.3-4.9-1.5 0-2.2-.7-3.7-.7Z';
+const ICONS={
+ dent:s=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24"><path d="${TOOTH}" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/></svg>`,
+ derma:s=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24"><path d="M12 3c3 4 6 7.3 6 10.6A6 6 0 0 1 6 13.6C6 10.3 9 7 12 3Z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>`,
+ physio:s=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24"><circle cx="12" cy="4.6" r="2" fill="#fff"/><path d="M7 9.5l5-1.5 5 1.5M12 8v6l-3.5 6.5M12 14l3.5 6.5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+ ent:s=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24"><path d="M7 9.5a5 5 0 0 1 10 0c0 2.6-1.6 3.6-2.6 4.6-.9.9-1 1.7-1.4 3.2-.4 1.6-1.4 2.7-3 2.7a2.8 2.8 0 0 1-2.8-2.8" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><path d="M10 9.6a2 2 0 0 1 4 0c0 1.1-.8 1.5-1.4 2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>`,
+ sight:s=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="#fff" stroke-width="1.8"/></svg>`,
+ pms:s=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>`};
+$('icA').innerHTML=ICONS.dent(30); $('icB').innerHTML=ICONS.sight(32);
+// dashboard order (owner's screenshot, 10 Dec): ENT, Sight, Derma, Physio, Dental, PMS
+const AGENTS=[['ENT','ENT clinics','ent'],['Sight','Eye clinics','sight'],['Derma','Skin clinics','derma'],
+              ['Physio','Physiotherapy','physio'],['Dental','Dental clinics','dent'],['PMS','Practice management','pms']];
+const PICK=4;
+const CX=[60,550], CY=[770,944,1118];
+const cardXY=i=>[CX[i%2],CY[Math.floor(i/2)]];
+$('cards').innerHTML=AGENTS.map((a,i)=>`<div class="card" id="card${i}" style="left:${cardXY(i)[0]}px;top:${cardXY(i)[1]}px">
+  <div class="ci" id="ci${i}">${ICONS[a[2]](i==2?46:48)}</div><div id="cc${i}"><div class="nm">Kreo<span>${a[0]}</span></div><div class="sb">${a[1]}</div></div></div>`).join('');
+$('mini').innerHTML=Array.from({length:9},(_,i)=>`<b id="mb${i}"></b>`).join('');
+const FI={mic:s=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>`,
+ wa:s=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.3 2 2.4 4.2 4.6 4.6l1.2-1.1 1.7.8" stroke-linecap="round"/></svg>`,
+ ph:s=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>`};
+$('cutsBox').innerHTML=CUTS.map((c,ci)=>`<div class="win" id="cw${ci}">${c.shots.map((s,si)=>`<img id="cs${ci}_${si}" src="img/${s.img}.jpg" style="width:1000px;transform-origin:0 0">`).join('')}</div>`).join('');
+const TX=[60,550], TY=[300,620,940];
+$('grid').innerHTML=TILES.map((tl,i)=>`<div class="tile" id="tl${i}" style="left:${TX[i%2]}px;top:${TY[Math.floor(i/2)]}px"><div class="im" style="background-image:url(img/${tl[1]}.jpg)"></div>
+  <div class="nm">Kreo<span>${tl[0]}</span></div>${FEAT.map((f,k)=>`<div class="bd" id="bd${i}_${k}" style="right:${14+(2-k)*56}px;background:${f[1]}">${FI[f[2]](26)}</div>`).join('')}</div>`).join('');
+$('chips').innerHTML=FEAT.map((f,k)=>`<div class="chip" id="ch${k}"><div class="ci2" style="background:${f[1]}">${FI[f[2]](28)}</div>${f[0]}</div>`).join('');
+function camT(keys,tr,h,hw){            // -> [tx,ty,s] for an image 1000 x h inside a window 1000 x hw
+  let k=keys[0].slice(1); if(tr>keys[0][0]) for(let i=0;i<keys.length-1;i++){const a=keys[i],b=keys[i+1]; if(tr>=a[0]&&tr<=b[0]){const x=io(seg(tr,a[0],b[0])); k=[lerp(a[1],b[1],x),lerp(a[2],b[2],x),lerp(a[3],b[3],x)];break;} if(i==keys.length-2) k=b.slice(1);}
+  const [fx,fy,s]=k; let tx=500-fx*s, ty=hw/2-fy*s; tx=clamp(tx,1000-1000*s,0); ty=clamp(ty,Math.min(0,hw-h*s),0); return [tx,ty,s];
+}
+
+/* geometry */
+const WX=40, WW=1000;                              // window x / width (screens are 1444 px wide crops: scale 0.6925)
+const HA=[250,499], HB=[860,499];                  // hook windows [top, height]
+const WD=[300,880];                                // Dental window [top, height]  (crop 1444x1270 -> 1000x880)
+const KH_ICON=150, KH_W=150*1282/451, KH_GAP=8, KH_TOTAL=KH_ICON+KH_GAP+KH_W;
+
+function bars(t,amp){for(let i=0;i<9;i++){const h=5+amp*25*(.5+.5*Math.sin(t*11+i*1.7)*Math.sin(t*4.3+i*.9));$('mb'+i).style.height=Math.max(5,h)+'px';}}
+
+/* ---------------- render ---------------- */
+function render(t){
+  $('glow').style.transform=`translate(${-260+Math.sin(t*.13)*80}px,${-300+Math.cos(t*.11)*60}px)`;
+  $('glow2').style.transform=`translate(${420+Math.cos(t*.09)*90}px,${900+Math.sin(t*.12)*70}px)`;
+  $('dots').style.transform=`translateY(${-t*6}px)`;
+
+  /* HOOK: windows rise in, drift slowly, then leave (top one up, bottom one down) */
+  const inA=out(seg(t,T.hookIn+.05,T.hookIn+.65)), inB=out(seg(t,T.hookIn+.25,T.hookIn+.85));
+  const go=io(seg(t,T.hookOut,T.hookOut+.5));
+  const drift=t*4;
+  const A=$('winA'), B=$('winB');
+  A.style.left=WX+'px'; A.style.width=WW+'px'; A.style.height=HA[1]+'px';
+  A.style.top=(HA[0]+(1-inA)*80-drift-go*420)+'px'; A.style.opacity=inA*(1-go);
+  A.style.transform=`scale(${.96+.04*inA})`;
+  B.style.left=WX+'px'; B.style.width=WW+'px'; B.style.height=HB[1]+'px';
+  B.style.top=(HB[0]+(1-inB)*80+drift+go*420)+'px'; B.style.opacity=inB*(1-go);
+  B.style.transform=`scale(${.96+.04*inB})`;
+  $('capA').style.left='52px'; $('capA').style.top=(HA[0]-74-drift-go*420)+'px'; $('capA').style.opacity=inA*(1-go);
+  $('capB').style.left='52px'; $('capB').style.top=(HB[0]-74+drift+go*420)+'px'; $('capB').style.opacity=inB*(1-go);
+  A.style.display=B.style.display=(go>=1)?'none':'block';
+
+  /* TURN: KreoHealth logo builds at centre, then moves to the top-left corner */
+  const lo=seg(t,T.logo,T.logo+.2);
+  const sq=back(seg(t,T.logo,T.logo+.55)), ring=io(seg(t,T.logo+.35,T.logo+1.0)), dot=back(seg(t,T.logo+.8,T.logo+1.2));
+  const wr=out(seg(t,T.logo+.9,T.logo+1.5));
+  const slide=io(seg(t,T.logo+.85,T.logo+1.5));
+  const cn=io(seg(t,T.corner,T.corner+.6));
+  const sc=lerp(1,.68,cn);                                  // corner size: 0.68 x 584 px = 397 px wide (0.37 of frame)
+  const x0=lerp(540-KH_ICON/2,540-KH_TOTAL/2,slide), y0=470;
+  const ce=io(seg(t,T.cta+.15,T.cta+.85));                 // end card: back to the centre, full size
+  const kx=lerp(lerp(x0,52,cn),540-KH_TOTAL/2,ce), ky=lerp(lerp(y0,74,cn),640,ce);
+  const K=$('kh'); K.style.opacity=lo; K.style.transform=`translate(${kx}px,${ky}px) scale(${lerp(sc,1,ce)})`;
+  $('khicon').style.transform=`scale(${.55+.45*sq})`; $('khicon').style.transformOrigin='50% 50%';
+  $('khring').setAttribute('stroke-dashoffset',566*(1-ring));
+  $('khdot').setAttribute('transform',`translate(327 116) scale(${dot}) translate(-327 -116)`);
+  const w=$('khword'); w.style.left=(KH_ICON+KH_GAP)+'px'; w.style.clipPath=`inset(0 ${(1-wr)*100}% 0 0)`; w.style.transform=`translateX(${(1-wr)*-30}px)`;
+
+  /* six cards drop in, Dental is picked, then opens into its window */
+  const pick=io(seg(t,T.pick,T.pick+.4));
+  const mo=io(seg(t,T.morph,T.morph+.6));
+  for(let i=0;i<6;i++){
+    const c=$('card'+i); const a=out(seg(t,T.cards+i*.11,T.cards+.55+i*.11));
+    let op=a, y=(1-a)*70, s=1;
+    if(i!=PICK){ op*=lerp(1,.3,pick)*(1-io(seg(t,T.morph,T.morph+.35))); s=lerp(1,.95,pick);
+      c.style.left=cardXY(i)[0]+'px'; c.style.top=cardXY(i)[1]+'px'; c.style.width='470px'; c.style.height='150px';
+      c.style.transform=`translateY(${y}px) scale(${s})`; c.style.opacity=op; c.style.display=op<=0?'none':'flex'; continue; }
+    // the picked card grows into the Dental window's rectangle
+    const [px,py]=cardXY(i);
+    const L=lerp(px,WX,mo), Tp=lerp(py,WD[0],mo), Wd=lerp(470,WW,mo), Ht=lerp(150,WD[1],mo);
+    c.style.left=L+'px'; c.style.top=Tp+'px'; c.style.width=Wd+'px'; c.style.height=Ht+'px';
+    c.style.transform=`translateY(${y-pick*10}px) scale(${lerp(1,1.05,pick)*(1-0.05*mo)+0.05*mo})`;
+    c.style.boxShadow=`0 24px 60px rgba(0,0,0,.35), 0 0 0 ${7*pick*(1-mo)}px rgba(77,198,226,.55)`;
+    c.style.opacity=op*(1-seg(t,T.morph+.45,T.morph+.65)); c.style.display=(t>T.morph+.65)?'none':'flex';
+    $('ci'+i).style.opacity=$('cc'+i).style.opacity=1-seg(t,T.morph,T.morph+.25);
+  }
+
+  /* CUT 01: Dental window — empty chart, recording, then the notes are written */
+  // the screen shows through while the card is still growing (no empty white box)
+  const dOn=seg(t,T.morph+.12,T.morph+.45);
+  const D=$('winD'); D.style.display=dOn<=0?'none':'block'; D.style.opacity=dOn;
+  {const L=lerp(cardXY(PICK)[0],WX,mo), Tp=lerp(cardXY(PICK)[1],WD[0],mo), Wd=lerp(470,WW,mo), Ht=lerp(150,WD[1],mo);
+   const wo=io(seg(t,T.c2-.05,T.c2+.45));
+   D.style.left=(L-wo*1100)+'px'; D.style.top=Tp+'px'; D.style.width=Wd+'px'; D.style.height=Ht+'px'; if(wo>=1) D.style.display='none';}
+  // camera inside the window: whole view, then once the notes are written, move in on the notes text (window px, image 1000x880)
+  const cz=io(seg(t,T.notes+.55,T.notes+1.35));
+  const s=lerp(1,1.5,cz), fx=lerp(500,330,cz), fy=lerp(440,770,cz);
+  let tx=500-fx*s, ty=440-fy*s; tx=clamp(tx,1000-1000*s,0); ty=clamp(ty,880-880*s,0);
+  if(mo<1){tx=0;ty=0;}
+  for(const id of ['dB','dA']){const e=$(id); e.style.transformOrigin='0 0'; e.style.width=WW+'px'; e.style.transform=`translate(${tx}px,${ty}px) scale(${s})`;}
+  $('dA').style.opacity=seg(t,T.notes,T.notes+.45);
+  // chips sit under the window, never on the screen's text
+  const CHIP_Y=WD[0]+WD[1]+34;
+  const ro=win(t,T.rec,T.notes+.25,.3,.25); const R=$('rec');
+  R.style.left='225px'; R.style.top=(CHIP_Y+(1-out(seg(t,T.rec,T.rec+.4)))*24)+'px'; R.style.opacity=ro;
+  if(ro>0){bars(t,1); $('recdot').style.opacity=.35+.65*(Math.sin(t*7)>0?1:0);}
+  const dn=seg(t,T.notes+.25,T.notes+.6); const Dn=$('done');
+  Dn.style.left=(358-io(seg(t,T.c2-.05,T.c2+.45))*1100)+'px'; Dn.style.top=CHIP_Y+'px'; Dn.style.opacity=dn; Dn.style.transform=`scale(${.85+.15*back(dn)})`;
+  // corner label: number + agent, swaps at each cut, gone for the grid and the end card
+  let LN='01', LW='Dental', dip=1;
+  for(const c of CUTS){ if(t>=c.t0+.2){LN=c.n;LW=c.w;} dip=Math.min(dip,clamp(Math.abs(t-(c.t0+.2))/.22)); }
+  $('labN').textContent=LN; $('labW').textContent=LW;
+  const lb=out(seg(t,T.morph+.4,T.morph+.8))*(1-seg(t,T.grid-.1,T.grid+.25));
+  $('label').style.opacity=lb*dip; $('label').style.transform=`translateY(${(1-lb)*14+(1-dip)*10}px)`;
+
+  /* CUTS 02-06: each window wipes in from the right and out to the left; shots crossfade; the camera moves inside */
+  CUTS.forEach((c,ci)=>{
+    const W=$('cw'+ci); const on=t>c.t0-.1&&t<c.t1+.5; W.style.display=on?'block':'none'; if(!on) return;
+    const wi=io(seg(t,c.t0-.05,c.t0+.45)), wo=io(seg(t,c.t1-.05,c.t1+.45));
+    let hw=c.shots[0].h;
+    c.shots.forEach((sh,si)=>{ if(si>0) hw=lerp(hw,sh.h,io(seg(t,c.t0+sh.at,c.t0+sh.at+.45))); });
+    hw=Math.min(hw,880);
+    W.style.left=(40+(1-wi)*1100-wo*1100)+'px'; W.style.width='1000px'; W.style.height=hw+'px'; W.style.top=(740-hw/2)+'px';
+    c.shots.forEach((sh,si)=>{
+      const e=$(`cs${ci}_${si}`); const st=c.t0+sh.at;
+      e.style.opacity=si==0?1:seg(t,st,st+.4); e.style.zIndex=si;
+      const [tx,ty,s2]=camT(sh.cam,Math.max(0,t-st),sh.h,hw); e.style.transform=`translate(${tx}px,${ty}px) scale(${s2})`;
+    });
+  });
+
+  /* SHARED: six tiles, then the three features land on every tile with the voice */
+  const go2=io(seg(t,T.cta,T.cta+.4));
+  for(let i=0;i<6;i++){
+    const e=$('tl'+i); const a=out(seg(t,T.grid+.05+i*.08,T.grid+.55+i*.08));
+    e.style.display=(a<=0||go2>=1)?'none':'block'; e.style.opacity=a*(1-go2);
+    e.style.transform=`translateY(${(1-a)*60}px) scale(${(.9+.1*a)*(1-.06*go2)})`;
+    for(let k=0;k<3;k++){const b=$(`bd${i}_${k}`); const x=seg(t,T.chips[k]+i*.05,T.chips[k]+.3+i*.05); b.style.opacity=x; b.style.transform=`scale(${back(x)})`;}
+  }
+  for(let k=0;k<3;k++){const ch=$('ch'+k); const x=seg(t,T.chips[k]-.05,T.chips[k]+.35);
+    ch.style.opacity=x*(1-go2); ch.style.transform=`translateY(${(1-out(x))*30}px) scale(${.9+.1*back(x)})`; ch.style.visibility=x<=0?'hidden':'visible';}
+
+  /* END CARD: logo centre (above), CAST serif lines, then the one button */
+  const bt=seg(t,T.button,T.button+.4); const B2=$('cta');
+  B2.style.display=bt<=0?'none':'flex'; B2.style.opacity=bt; B2.style.transform=`translateY(${(1-out(bt))*30}px) scale(${.9+.1*back(bt)})`;
+}
+window.render=render; render(0);
+</script>
+</body></html>

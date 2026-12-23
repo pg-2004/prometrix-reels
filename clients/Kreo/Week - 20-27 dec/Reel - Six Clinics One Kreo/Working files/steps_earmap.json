@@ -1,0 +1,1 @@
+[{"eval": "(() => { const h=[...document.querySelectorAll('div,span')].find(e=>/^ENT map/.test(e.textContent.trim()) && e.textContent.length<70); if(!h) return 'none'; h.scrollIntoView({block:'start'}); window.scrollBy(0,-40); return 'ok'; })()"}, {"wait": 700}]
