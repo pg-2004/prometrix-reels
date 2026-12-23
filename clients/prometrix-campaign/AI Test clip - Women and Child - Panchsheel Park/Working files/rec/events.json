@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0315403938293457,
+ "type_end": 23.452085971832275,
+ "send": 24.41613268852234,
+ "answer_first": 30.543951272964478,
+ "answer_done": 50.874409198760986,
+ "scroll_target": 3892.5126953125,
+ "scroll_start": 52.00522327423096,
+ "scroll_end": 178.02891087532043,
+ "prompt": "Who is the best gynaecologist, fertility and child specialist in Panchsheel Park, Delhi?",
+ "recorded_at": "2026-12-22 14:28:25 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2a3af2-efd8-83ea-8cb9-1227744aaea7",
+ "sent_layout": 24.7418
+}

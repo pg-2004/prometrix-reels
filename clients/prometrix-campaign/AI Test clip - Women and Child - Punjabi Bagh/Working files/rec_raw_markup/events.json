@@ -1,0 +1,19 @@
+{
+ "type_start": 2.9908559322357178,
+ "type_end": 22.610377311706543,
+ "send": 23.55211853981018,
+ "answer_first": 30.131015062332153,
+ "answer_done": 44.87850546836853,
+ "scroll_target": 4996,
+ "scroll_start": 45.94486212730408,
+ "scroll_end": 203.6533603668213,
+ "prompt": "Who is the best gynaecologist, fertility and child specialist in Punjabi Bagh, Delhi?",
+ "recorded_at": "2026-12-22 14:35:28 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2a3c82-2610-83ea-b225-414eb0d7b38c",
+ "sent_layout": 23.8664
+}

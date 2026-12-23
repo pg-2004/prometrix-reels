@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0494794845581055,
+ "type_end": 13.251847743988037,
+ "send": 14.222479343414307,
+ "answer_first": 15.797648668289185,
+ "answer_done": 29.89112901687622,
+ "scroll_target": 840.5999755859375,
+ "scroll_start": 31.002657175064087,
+ "scroll_end": 58.14679217338562,
+ "prompt": "Who is the best surgeon in Pitampura, Delhi?",
+ "recorded_at": "2026-12-23 04:50:58 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2b0596-1134-83ea-aac2-932a3d0797d8",
+ "sent_layout": 14.41
+}

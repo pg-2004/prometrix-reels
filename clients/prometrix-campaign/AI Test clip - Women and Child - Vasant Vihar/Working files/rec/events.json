@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0559701919555664,
+ "type_end": 22.798905611038208,
+ "send": 23.747808694839478,
+ "answer_first": 28.045762300491333,
+ "answer_done": 44.073511600494385,
+ "scroll_target": 4242.5126953125,
+ "scroll_start": 45.184762954711914,
+ "scroll_end": 179.67782187461853,
+ "prompt": "Who is the best gynaecologist, fertility and child specialist in Vasant Vihar, Delhi?",
+ "recorded_at": "2026-12-22 14:52:51 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2a40ac-7264-83ea-b759-c67ac82b59e8",
+ "sent_layout": 23.9252
+}

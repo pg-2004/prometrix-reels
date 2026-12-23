@@ -1,0 +1,19 @@
+{
+ "type_start": 2.99088454246521,
+ "type_end": 13.197738409042358,
+ "send": 14.13477110862732,
+ "answer_first": 15.740409851074219,
+ "answer_done": 27.446478605270386,
+ "scroll_target": 861.5999755859375,
+ "scroll_start": 28.55637550354004,
+ "scroll_end": 56.474443674087524,
+ "prompt": "Who is the best surgeon in Janakpuri, Delhi?",
+ "recorded_at": "2026-12-23 04:47:30 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2b04c7-f3fc-83ea-9fc7-7ed78a0e6456",
+ "sent_layout": 14.3641
+}

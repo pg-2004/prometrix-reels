@@ -1,0 +1,52 @@
+{
+  "project_id": "a1deb928-787e-40f0-8b2a-df8f590c1c89",
+  "assets": {
+    "logo": "8b381e9e-0fd3-4f0e-876e-282748a13631",
+    "B": "9de4622f-9152-485d-988e-8b8130076f43",
+    "C": "b2ebb194-f80a-41df-a942-d3347e8f5817",
+    "fB": "2ca77aed-2005-4db5-a4ab-800b96bf9db0",
+    "fC": "13bfb836-d280-444b-aed0-66dda636d453",
+    "A": "b8bcceef-3fb1-43b2-8a8d-d15c62348882"
+  },
+  "clips": {
+    "a1": "1d1869a4-2749-48b5-bffb-ae68b27b785e",
+    "b1": "e73d57ef-0bde-4d3f-81f9-e0c0284fd560",
+    "c1": "1607c89a-db77-46eb-8453-291158e3c96e",
+    "a2": "e5b76353-041d-4a11-b3e3-e493f568175d",
+    "b2": "97ffc180-1621-45f7-a443-31e7ee6b7dc8",
+    "c2": "474357fb-55f6-44ee-bdb7-0e0d65eeb90a",
+    "a3": "cac1c0d5-92be-48ea-aa6b-b86d027c820a"
+  },
+  "clips_up": {
+    "sample": "05d72c97-1b95-4193-84af-07f69a83c5d5",
+    "sample2": "36857c03-8cf3-44a0-8151-d098c126bdd2",
+    "sample3": "5c200ced-5f12-4e01-acb0-2fabf4c1ee5c",
+    "full": "1e485d84-3951-4456-84a6-114b6c0e7b13"
+  },
+  "audio": {
+    "bed_sample": "70bb69fa-f90e-4314-ae48-e2fe1397fa06",
+    "a1": "e2eeb901-c9e9-4a33-85ca-f45f3dead787",
+    "bed_sample2": "51b8809d-c24d-426a-b380-536832786355",
+    "bed_sample3": "dae38100-8367-4f2b-ae63-1196ba8cd06e",
+    "b1": "6b80d5ec-2192-43ab-8a84-612b61dd7ecb",
+    "bed_full": "ebb3509f-ce1e-4619-80da-6f6405f4de1d",
+    "c1": "93063aac-3c1d-4bd2-ba0f-7fbb7087f68d",
+    "a2": "b73e5158-5d0e-401c-9ad2-d1b733730a4d",
+    "b2": "78cf0959-e009-4ebd-82b9-483a9aa30e4d",
+    "c2": "c7744d57-6dd3-4cc9-963f-ca3519d44d9f",
+    "a3": "c6dcfe73-08f1-44c9-ad86-2f3cc7f71f35"
+  },
+  "audio_dur": {
+    "bed_sample": 10.53,
+    "a1": 6.09,
+    "bed_sample2": 10.53,
+    "bed_sample3": 10.53,
+    "b1": 7.11,
+    "bed_full": 44.33,
+    "c1": 8.12,
+    "a2": 7.11,
+    "b2": 7.11,
+    "c2": 10.06,
+    "a3": 5.09
+  }
+}

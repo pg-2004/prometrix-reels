@@ -1,0 +1,95 @@
+If you are looking for a good gynaecologist, fertility/IVF specialist and child specialist in Punjabi Bagh, Delhi, I would shortlist doctors at Cloudnine Hospital and CK Birla Hospital, along with a few experienced independent specialists.
+
+Based on available doctor profiles, experience, patient feedback and hospital facilities, these are my recommendations.
+
+Top 3 recommendations
+
+<box gap={3}> <row align=start gap={3}> <AsyncImage ref="turn932844business0" aspectRatio="4:5" maxWidth="112px"/> <box flex="1" gap={1}> **1. <Entity ref="turn932844business0" value="Cloudnine Hospital, Punjabi Bagh"/>** <badge color="success">Best overall for women & children</badge> <Rating data={turn932844business0.rating}/> - Gynaecology and pregnancy care - Fertility and IVF services - Paediatric and newborn care - Maternity and hospital facilities
+
+  Phone: 99728 99728
+</box>
+
+
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage ref="turn932844business6" aspectRatio="4:5" maxWidth="112px"/> <box flex="1" gap={1}> **2. <Entity ref="turn932844business6" value="Dr. Ruby Sehra"/>** <badge color="success">Strong fertility/IVF option</badge> <Rating data={turn932844business6.rating}/> - 34 years of reported experience - Gynaecologist and infertility specialist - Associated with Progeny IVF-ICSI Centre - MBBS and MD from Lady Hardinge Medical College
+
+  Address: 29, North West Avenue, Club Road, Punjabi Bagh.
+
+  Phone: 99100 23254
+  <text color="secondary" size="xs">Profile and qualifications: <Link ref="turn932844search0" title="Doctor details and patient feedback"/>.</text>
+</box>
+
+
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage ref="turn932844business4" aspectRatio="4:5" maxWidth="112px"/> <box flex="1" gap={1}> **3. <Entity ref="turn932844business4" value="Dr. Tripti Raheja"/>** <badge>Senior gynaecologist</badge> <Rating data={turn932844business4.rating}/> - Director, Obstetrics & Gynaecology at CK Birla Hospital - Pregnancy and women's health care - Hospital-based specialist consultation
+
+  Address: CK Birla Hospital, 57/41, West Punjabi Bagh.
+
+  Phone: 92891 29487
+</box>
+
+
+</row> </box>
+
+Best doctors by speciality
+Requirement	My shortlist
+Fertility / IVF	Dr. Ruby Sehra, Dr. Gittika Sharma
+Pregnancy / delivery	Dr. Tripti Raheja, Dr. Sadhna Singhal Vishnoi
+General gynaecology	Dr. Akta Bajaj, Dr. Sadhna Gupta
+Child specialist	Dr. Suresh Gupta at Women & Pediatric Clinic
+Women and child care under one roof	Cloudnine Hospital
+Other good options in Punjabi Bagh
+<Entity ref="turn932844business2" value="Dr. Gittika Sharma"/> – Fertility and IVF
+<Entity ref="turn932844business3" value="Dr. Sadhna Singhal Vishnoi"/> – Pregnancy and gynaecology
+<Entity ref="turn932844business5" value="Dr. Smita Gupta"/> – Gynaecology and fertility
+<Entity ref="turn932844business7" value="Dr. Keerti Khetan"/> – Senior gynaecologist
+<Entity ref="turn932844business8" value="Dr. Aastha Aggarwal"/> – Pregnancy and gynaecology
+<Entity ref="turn932844business9" value="Dr. Archana Pathak"/> – Gynaecology and infertility
+
+<Entity ref="turn932844business10" value="Jain Healthcare Clinic"/>
+
+<Entity ref="turn932844business12" value="Dr. Noor Dharmarha"/>
+
+<Entity ref="turn932844business14" value="Dr. Sheetal Sachdeva"/>
+
+<Entity ref="turn932844business15" value="iWomen Clinic – Dr. Pannam Sharma"/>
+
+<Entity ref="turn932844business16" value="Dr. Raj Chakravarti"/>
+
+<Entity ref="turn932844business17" value="IWomen Clinic"/>
+
+<Entity ref="turn932844business18" value="Seedlings IVF"/>
+
+<Entity ref="turn932844business19" value="Dr. Chandan Dubey"/>
+
+<Entity ref="turn932844business20" value="Dr. Nidhi Khera"/>
+
+<Entity ref="turn932844business25" value="Dr. Leena Bhatnagar"/>
+
+<Entity ref="turn932844business26" value="Dr. Pallavi Choudhary"/>
+
+<Entity ref="turn932844business27" value="Women & Pediatric Clinic"/> – Childcare and gynaecology
+
+<Entity ref="turn932844business29" value="Dr. Aastha Aggarwal – Women's Wellness Centre"/>
+
+<Entity ref="turn932844business30" value="Dr. Angela Sehra"/>
+
+<Entity ref="turn932844business31" value="Dr. Poonam Jain"/>
+
+<Entity ref="turn932844business11" value="CK Birla Hospital"/>
+
+Locations on the map
+
+<MapWidgetV3 title="Gynaecologists, fertility and child-care options in Punjabi Bagh" points={[{"ref":"turn932844business0"},{"ref":"turn932844business1"},{"ref":"turn932844business2"},{"ref":"turn932844business3"},{"ref":"turn932844business4"},{"ref":"turn932844business5"},{"ref":"turn932844business6"},{"ref":"turn932844business7"},{"ref":"turn932844business8"},{"ref":"turn932844business9"},{"ref":"turn932844business10"},{"ref":"turn932844business12"},{"ref":"turn932844business14"},{"ref":"turn932844business15"},{"ref":"turn932844business16"},{"ref":"turn932844business17"},{"ref":"turn932844business18"},{"ref":"turn932844business19"},{"ref":"turn932844business20"},{"ref":"turn932844business25"},{"ref":"turn932844business26"},{"ref":"turn932844business27"},{"ref":"turn932844business29"},{"ref":"turn932844business30"},{"ref":"turn932844business31"}]}/>
+
+Let me help you narrow down the best doctor
+
+I have one important question:
+
+What is your main requirement?
+
+Gynaecologist for PCOS, periods or other women's health problems.
+Fertility specialist for conceiving or IVF.
+Pregnancy care and normal/C-section delivery.
+Best paediatrician for a newborn or child.
+A good hospital/doctor combination for both mother and baby.
+
+I can then narrow this down to the best 2–3 doctors in Punjabi Bagh, rather than simply choosing based on online ratings.

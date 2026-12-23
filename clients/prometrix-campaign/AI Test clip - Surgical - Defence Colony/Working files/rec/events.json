@@ -1,0 +1,19 @@
+{
+ "type_start": 3.041867971420288,
+ "type_end": 14.567418575286865,
+ "send": 15.543445825576782,
+ "answer_first": 18.398816108703613,
+ "answer_done": 28.418694734573364,
+ "scroll_target": 813.5999755859375,
+ "scroll_start": 29.49112319946289,
+ "scroll_end": 55.78758525848389,
+ "prompt": "Who is the best surgeon in Defence Colony, Delhi?",
+ "recorded_at": "2026-12-23 04:40:35 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2b0329-cfb0-83ea-9a07-5a987834de25",
+ "sent_layout": 15.635
+}

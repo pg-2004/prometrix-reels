@@ -102,3 +102,8 @@ The brief tags each fact: **[SITE]** is safe to use, **[CONFIRM]** must not be u
   - Use the badge top-left (about 0.2 wide) and big on the end card.
   - Clip p2 was regenerated (p2b) so she *says* "Axiona Consulting". Swapping only the word in the audio would have broken the lip-sync on "-cy".
 - **Client asked for "subtitles with the main words highlighted" (19 Dec):** everything she says is subtitled phrase by phrase (one line each, white serif at y 0.885). Each main word turns gold with a small pop as it's spoken. Word times come from ElevenLabs forced alignment (`align.py`).
+
+**Axiona Consulting "Three Voices" reel (2026-12-21):** three people take turns on camera (the first reel's presenter, a woman, a man), opening on the question "Three people didn't turn up today. Who covers the shift?" Reel Lab project `a1deb928-787e-40f0-8b2a-df8f590c1c89`, files in `Week - 20-27 dec/Reel - Three Voices/`. Full v1: 44.3 s, ₹353.
+- The woman's and man's selfie/street photos were re-dressed (navy blazer, office) with gpt-image from their photos as the first frame; faces stay recognisable. The user allowed this ("use the face only with professional attire").
+- Each person has a gender-matched stand-in voice via speech-to-speech: Riya Rao (A), **Maya** (B, owner's pick of 6; Vanishree/Kanika "felt fake"), Nivaan A (C). Not postable until each has their own clone.
+- **Lessons:** the owner judged a voice "fake" that the automatic check rated 6/10; audition several and let them pick by ear. For stock voices, loosen speech-to-speech (stability 0.35, noise removal off). Check the export's peak (it was -0.8 dBFS); a light `alimiter` on the audio fixes it.

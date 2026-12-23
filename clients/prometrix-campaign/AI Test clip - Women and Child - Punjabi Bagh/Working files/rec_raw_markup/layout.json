@@ -1,0 +1,548 @@
+{
+ "scrollTop": 0,
+ "maxScroll": 4996,
+ "msgTop": 189,
+ "msgBottom": 5654,
+ "items": [
+  {
+   "tag": "P",
+   "text": "If you are looking for a good gynaecologist, fertility/IVF specialist and child specialist in Punjabi Bagh, Delhi, I would shortlist doctors at Cloudnine Hospit",
+   "own": "If you are looking for a good , I would shortlist doctors at , along with a few experienced independent specialists.",
+   "x": 15.600000381469727,
+   "y": 201,
+   "w": 358.3999938964844,
+   "h": 130
+  },
+  {
+   "tag": "STRONG",
+   "text": "gynaecologist, fertility/IVF specialist and child specialist in Punjabi Bagh, Delhi",
+   "own": "gynaecologist, fertility/IVF specialist and child specialist in Punjabi Bagh, Delhi",
+   "x": 15.600000381469727,
+   "y": 202.60000610351562,
+   "w": 325.9125061035156,
+   "h": 73.5999984741211
+  },
+  {
+   "tag": "STRONG",
+   "text": "Cloudnine Hospital and CK Birla Hospital",
+   "own": "Cloudnine Hospital and CK Birla Hospital",
+   "x": 15.600000381469727,
+   "y": 280.6000061035156,
+   "w": 307.2875061035156,
+   "h": 21.600000381469727
+  },
+  {
+   "tag": "P",
+   "text": "Based on available doctor profiles, experience, patient feedback and hospital facilities, these are my recommendations.",
+   "own": "Based on available doctor profiles, experience, patient feedback and hospital facilities, these are my recommendations.",
+   "x": 15.600000381469727,
+   "y": 343,
+   "w": 358.3999938964844,
+   "h": 78
+  },
+  {
+   "tag": "H2",
+   "text": "Top 3 recommendations",
+   "own": "Top 3 recommendations",
+   "x": 15.600000381469727,
+   "y": 441,
+   "w": 358.3999938964844,
+   "h": 30
+  },
+  {
+   "tag": "P",
+   "text": "<box gap={3}> <row align=start gap={3}> <AsyncImage ref=\"turn932844business0\" aspectRatio=\"4:5\" maxWidth=\"112px\"/> <box flex=\"1\" gap={1}> **1. <Entity ref=\"turn",
+   "own": "<box gap={3}>\n  <row align=start gap={3}>\n    <AsyncImage ref=\"turn932844business0\" aspectRatio=\"4:5\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **1. <",
+   "x": 15.600000381469727,
+   "y": 483,
+   "w": 358.3999938964844,
+   "h": 312
+  },
+  {
+   "tag": "CODE",
+   "text": "Phone: 99728 99728\n</box>",
+   "own": "Phone: 99728 99728\n</box>",
+   "x": 32.400001525878906,
+   "y": 863,
+   "w": 175.9499969482422,
+   "h": 44.400001525878906
+  },
+  {
+   "tag": "P",
+   "text": "</row> <divider color=\"subtle\"/> <row align=start gap={3}> <AsyncImage ref=\"turn932844business6\" aspectRatio=\"4:5\" maxWidth=\"112px\"/> <box flex=\"1\" gap={1}> **2",
+   "own": "</row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage ref=\"turn932844business6\" aspectRatio=\"4:5\" maxWidth=\"112px\"/>\n    <box flex=\"1\" ",
+   "x": 15.600000381469727,
+   "y": 944.6000366210938,
+   "w": 358.3999938964844,
+   "h": 312
+  },
+  {
+   "tag": "CODE",
+   "text": "Address: 29, North West Avenue, Club Road, Punjabi Bagh.\n\n  Phone: 99100 23254\n  <text color=\"secondary\" size=\"xs\">Profile and qualifications: <Link ref=\"turn93",
+   "own": "Address: 29, North West Avenue, Club Road, Punjabi Bagh.\n\n  Phone: 99100 23254\n  <text color=\"secondary\" size=\"xs\">Profile and qualifications: <Link ref=\"turn93",
+   "x": 32.400001525878906,
+   "y": 1324.5999755859375,
+   "w": 299.1125183105469,
+   "h": 278.3999938964844
+  },
+  {
+   "tag": "P",
+   "text": "</row> <divider color=\"subtle\"/> <row align=start gap={3}> <AsyncImage ref=\"turn932844business4\" aspectRatio=\"4:5\" maxWidth=\"112px\"/> <box flex=\"1\" gap={1}> **3",
+   "own": "</row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage ref=\"turn932844business4\" aspectRatio=\"4:5\" maxWidth=\"112px\"/>\n    <box flex=\"1\" ",
+   "x": 15.600000381469727,
+   "y": 1640.2000732421875,
+   "w": 358.3999938964844,
+   "h": 286
+  },
+  {
+   "tag": "CODE",
+   "text": "Address: CK Birla Hospital, 57/41, West Punjabi Bagh.\n\n  Phone: 92891 29487\n</box>",
+   "own": "Address: CK Birla Hospital, 57/41, West Punjabi Bagh.\n\n  Phone: 92891 29487\n</box>",
+   "x": 32.400001525878906,
+   "y": 1994.2000732421875,
+   "w": 325.5,
+   "h": 122.4000015258789
+  },
+  {
+   "tag": "P",
+   "text": "</row> </box>",
+   "own": "</row>\n</box>",
+   "x": 15.600000381469727,
+   "y": 2153.800048828125,
+   "w": 358.3999938964844,
+   "h": 26
+  },
+  {
+   "tag": "H2",
+   "text": "Best doctors by speciality",
+   "own": "Best doctors by speciality",
+   "x": 15.600000381469727,
+   "y": 2199.800048828125,
+   "w": 358.3999938964844,
+   "h": 30
+  },
+  {
+   "tag": "TH",
+   "text": "Requirement",
+   "own": "Requirement",
+   "x": 15.600000381469727,
+   "y": 2313.800048828125,
+   "w": 200,
+   "h": 40.79999923706055
+  },
+  {
+   "tag": "TH",
+   "text": "My shortlist",
+   "own": "My shortlist",
+   "x": 215.60000610351562,
+   "y": 2313.800048828125,
+   "w": 200,
+   "h": 40.79999923706055
+  },
+  {
+   "tag": "TD",
+   "text": "Fertility / IVF",
+   "own": "Fertility / IVF",
+   "x": 15.600000381469727,
+   "y": 2354.60009765625,
+   "w": 200,
+   "h": 68.80000305175781
+  },
+  {
+   "tag": "TD",
+   "text": "Dr. Ruby Sehra, Dr. Gittika Sharma",
+   "own": "Dr. Ruby Sehra, Dr. Gittika Sharma",
+   "x": 215.60000610351562,
+   "y": 2354.60009765625,
+   "w": 200,
+   "h": 68.80000305175781
+  },
+  {
+   "tag": "TD",
+   "text": "Pregnancy / delivery",
+   "own": "Pregnancy / delivery",
+   "x": 15.600000381469727,
+   "y": 2423.400146484375,
+   "w": 200,
+   "h": 68.80000305175781
+  },
+  {
+   "tag": "TD",
+   "text": "Dr. Tripti Raheja, Dr. Sadhna Singhal Vishnoi",
+   "own": "Dr. Tripti Raheja, Dr. Sadhna Singhal Vishnoi",
+   "x": 215.60000610351562,
+   "y": 2423.400146484375,
+   "w": 200,
+   "h": 68.80000305175781
+  },
+  {
+   "tag": "TD",
+   "text": "General gynaecology",
+   "own": "General gynaecology",
+   "x": 15.600000381469727,
+   "y": 2492.199951171875,
+   "w": 200,
+   "h": 68.80000305175781
+  },
+  {
+   "tag": "TD",
+   "text": "Dr. Akta Bajaj, Dr. Sadhna Gupta",
+   "own": "Dr. Akta Bajaj, Dr. Sadhna Gupta",
+   "x": 215.60000610351562,
+   "y": 2492.199951171875,
+   "w": 200,
+   "h": 68.80000305175781
+  },
+  {
+   "tag": "TD",
+   "text": "Child specialist",
+   "own": "Child specialist",
+   "x": 15.600000381469727,
+   "y": 2561,
+   "w": 200,
+   "h": 68.80000305175781
+  },
+  {
+   "tag": "TD",
+   "text": "Dr. Suresh Gupta at Women & Pediatric Clinic",
+   "own": "Dr. Suresh Gupta at Women & Pediatric Clinic",
+   "x": 215.60000610351562,
+   "y": 2561,
+   "w": 200,
+   "h": 68.80000305175781
+  },
+  {
+   "tag": "TD",
+   "text": "Women and child care under one roof",
+   "own": "Women and child care under one roof",
+   "x": 15.600000381469727,
+   "y": 2629.800048828125,
+   "w": 200,
+   "h": 68.80000305175781
+  },
+  {
+   "tag": "TD",
+   "text": "Cloudnine Hospital",
+   "own": "Cloudnine Hospital",
+   "x": 215.60000610351562,
+   "y": 2629.800048828125,
+   "w": 200,
+   "h": 68.80000305175781
+  },
+  {
+   "tag": "H3",
+   "text": "Other good options in Punjabi Bagh",
+   "own": "Other good options in Punjabi Bagh",
+   "x": 15.600000381469727,
+   "y": 2718.60009765625,
+   "w": 358.3999938964844,
+   "h": 23.399999618530273
+  },
+  {
+   "tag": "LI",
+   "text": "<Entity ref=\"turn932844business2\" value=\"Dr. Gittika Sharma\"/> – Fertility and IVF",
+   "own": "<Entity ref=\"turn932844business2\" value=\"Dr. Gittika Sharma\"/> – Fertility and IVF",
+   "x": 55.60000228881836,
+   "y": 2754,
+   "w": 318.3999938964844,
+   "h": 78
+  },
+  {
+   "tag": "LI",
+   "text": "<Entity ref=\"turn932844business3\" value=\"Dr. Sadhna Singhal Vishnoi\"/> – Pregnancy and gynaecology",
+   "own": "<Entity ref=\"turn932844business3\" value=\"Dr. Sadhna Singhal Vishnoi\"/> – Pregnancy and gynaecology",
+   "x": 55.60000228881836,
+   "y": 2832,
+   "w": 318.3999938964844,
+   "h": 78
+  },
+  {
+   "tag": "LI",
+   "text": "<Entity ref=\"turn932844business5\" value=\"Dr. Smita Gupta\"/> – Gynaecology and fertility",
+   "own": "<Entity ref=\"turn932844business5\" value=\"Dr. Smita Gupta\"/> – Gynaecology and fertility",
+   "x": 55.60000228881836,
+   "y": 2910,
+   "w": 318.3999938964844,
+   "h": 78
+  },
+  {
+   "tag": "LI",
+   "text": "<Entity ref=\"turn932844business7\" value=\"Dr. Keerti Khetan\"/> – Senior gynaecologist",
+   "own": "<Entity ref=\"turn932844business7\" value=\"Dr. Keerti Khetan\"/> – Senior gynaecologist",
+   "x": 55.60000228881836,
+   "y": 2988,
+   "w": 318.3999938964844,
+   "h": 78
+  },
+  {
+   "tag": "LI",
+   "text": "<Entity ref=\"turn932844business8\" value=\"Dr. Aastha Aggarwal\"/> – Pregnancy and gynaecology",
+   "own": "<Entity ref=\"turn932844business8\" value=\"Dr. Aastha Aggarwal\"/> – Pregnancy and gynaecology",
+   "x": 55.60000228881836,
+   "y": 3066,
+   "w": 318.3999938964844,
+   "h": 78
+  },
+  {
+   "tag": "LI",
+   "text": "<Entity ref=\"turn932844business9\" value=\"Dr. Archana Pathak\"/> – Gynaecology and infertility",
+   "own": "<Entity ref=\"turn932844business9\" value=\"Dr. Archana Pathak\"/> – Gynaecology and infertility",
+   "x": 55.60000228881836,
+   "y": 3144,
+   "w": 318.3999938964844,
+   "h": 78
+  },
+  {
+   "tag": "P",
+   "text": "<Entity ref=\"turn932844business10\" value=\"Jain Healthcare Clinic\"/>",
+   "own": "<Entity ref=\"turn932844business10\" value=\"Jain Healthcare Clinic\"/>",
+   "x": 55.60000228881836,
+   "y": 3234,
+   "w": 318.3999938964844,
+   "h": 52
+  },
+  {
+   "tag": "P",
+   "text": "<Entity ref=\"turn932844business12\" value=\"Dr. Noor Dharmarha\"/>",
+   "own": "<Entity ref=\"turn932844business12\" value=\"Dr. Noor Dharmarha\"/>",
+   "x": 55.60000228881836,
+   "y": 3298,
+   "w": 318.3999938964844,
+   "h": 52
+  },
+  {
+   "tag": "P",
+   "text": "<Entity ref=\"turn932844business14\" value=\"Dr. Sheetal Sachdeva\"/>",
+   "own": "<Entity ref=\"turn932844business14\" value=\"Dr. Sheetal Sachdeva\"/>",
+   "x": 55.60000228881836,
+   "y": 3362,
+   "w": 318.3999938964844,
+   "h": 52
+  },
+  {
+   "tag": "P",
+   "text": "<Entity ref=\"turn932844business15\" value=\"iWomen Clinic – Dr. Pannam Sharma\"/>",
+   "own": "<Entity ref=\"turn932844business15\" value=\"iWomen Clinic – Dr. Pannam Sharma\"/>",
+   "x": 55.60000228881836,
+   "y": 3426,
+   "w": 318.3999938964844,
+   "h": 78
+  },
+  {
+   "tag": "P",
+   "text": "<Entity ref=\"turn932844business16\" value=\"Dr. Raj Chakravarti\"/>",
+   "own": "<Entity ref=\"turn932844business16\" value=\"Dr. Raj Chakravarti\"/>",
+   "x": 55.60000228881836,
+   "y": 3516,
+   "w": 318.3999938964844,
+   "h": 52
+  },
+  {
+   "tag": "P",
+   "text": "<Entity ref=\"turn932844business17\" value=\"IWomen Clinic\"/>",
+   "own": "<Entity ref=\"turn932844business17\" value=\"IWomen Clinic\"/>",
+   "x": 55.60000228881836,
+   "y": 3580,
+   "w": 318.3999938964844,
+   "h": 52
+  },
+  {
+   "tag": "P",
+   "text": "<Entity ref=\"turn932844business18\" value=\"Seedlings IVF\"/>",
+   "own": "<Entity ref=\"turn932844business18\" value=\"Seedlings IVF\"/>",
+   "x": 55.60000228881836,
+   "y": 3644,
+   "w": 318.3999938964844,
+   "h": 52
+  },
+  {
+   "tag": "P",
+   "text": "<Entity ref=\"turn932844business19\" value=\"Dr. Chandan Dubey\"/>",
+   "own": "<Entity ref=\"turn932844business19\" value=\"Dr. Chandan Dubey\"/>",
+   "x": 55.60000228881836,
+   "y": 3708,
+   "w": 318.3999938964844,
+   "h": 52
+  },
+  {
+   "tag": "P",
+   "text": "<Entity ref=\"turn932844business20\" value=\"Dr. Nidhi Khera\"/>",
+   "own": "<Entity ref=\"turn932844business20\" value=\"Dr. Nidhi Khera\"/>",
+   "x": 55.60000228881836,
+   "y": 3772,
+   "w": 318.3999938964844,
+   "h": 52
+  },
+  {
+   "tag": "P",
+   "text": "<Entity ref=\"turn932844business25\" value=\"Dr. Leena Bhatnagar\"/>",
+   "own": "<Entity ref=\"turn932844business25\" value=\"Dr. Leena Bhatnagar\"/>",
+   "x": 55.60000228881836,
+   "y": 3836,
+   "w": 318.3999938964844,
+   "h": 52
+  },
+  {
+   "tag": "P",
+   "text": "<Entity ref=\"turn932844business26\" value=\"Dr. Pallavi Choudhary\"/>",
+   "own": "<Entity ref=\"turn932844business26\" value=\"Dr. Pallavi Choudhary\"/>",
+   "x": 55.60000228881836,
+   "y": 3900,
+   "w": 318.3999938964844,
+   "h": 52
+  },
+  {
+   "tag": "LI",
+   "text": "<Entity ref=\"turn932844business27\" value=\"Women & Pediatric Clinic\"/> – Childcare and gynaecology",
+   "own": "<Entity ref=\"turn932844business27\" value=\"Women & Pediatric Clinic\"/> – Childcare and gynaecology",
+   "x": 55.60000228881836,
+   "y": 3964,
+   "w": 318.3999938964844,
+   "h": 78
+  },
+  {
+   "tag": "P",
+   "text": "<Entity ref=\"turn932844business29\" value=\"Dr. Aastha Aggarwal – Women's Wellness Centre\"/>",
+   "own": "<Entity ref=\"turn932844business29\" value=\"Dr. Aastha Aggarwal – Women's Wellness Centre\"/>",
+   "x": 55.60000228881836,
+   "y": 4054,
+   "w": 318.3999938964844,
+   "h": 78
+  },
+  {
+   "tag": "P",
+   "text": "<Entity ref=\"turn932844business30\" value=\"Dr. Angela Sehra\"/>",
+   "own": "<Entity ref=\"turn932844business30\" value=\"Dr. Angela Sehra\"/>",
+   "x": 55.60000228881836,
+   "y": 4144,
+   "w": 318.3999938964844,
+   "h": 52
+  },
+  {
+   "tag": "P",
+   "text": "<Entity ref=\"turn932844business31\" value=\"Dr. Poonam Jain\"/>",
+   "own": "<Entity ref=\"turn932844business31\" value=\"Dr. Poonam Jain\"/>",
+   "x": 55.60000228881836,
+   "y": 4208,
+   "w": 318.3999938964844,
+   "h": 52
+  },
+  {
+   "tag": "P",
+   "text": "<Entity ref=\"turn932844business11\" value=\"CK Birla Hospital\"/>",
+   "own": "<Entity ref=\"turn932844business11\" value=\"CK Birla Hospital\"/>",
+   "x": 55.60000228881836,
+   "y": 4272,
+   "w": 318.3999938964844,
+   "h": 52
+  },
+  {
+   "tag": "H2",
+   "text": "Locations on the map",
+   "own": "Locations on the map",
+   "x": 15.600000381469727,
+   "y": 4344,
+   "w": 358.3999938964844,
+   "h": 30
+  },
+  {
+   "tag": "P",
+   "text": "<MapWidgetV3 title=\"Gynaecologists, fertility and child-care options in Punjabi Bagh\" points={[{\"ref\":\"turn932844business0\"},{\"ref\":\"turn932844business1\"},{\"ref",
+   "own": "<MapWidgetV3 title=\"Gynaecologists, fertility and child-care options in Punjabi Bagh\" points={[{\"ref\":\"turn932844business0\"},{\"ref\":\"turn932844business1\"},{\"ref",
+   "x": 15.600000381469727,
+   "y": 4386,
+   "w": 358.3999938964844,
+   "h": 702
+  },
+  {
+   "tag": "H2",
+   "text": "Let me help you narrow down the best doctor",
+   "own": "Let me help you narrow down the best doctor",
+   "x": 15.600000381469727,
+   "y": 5108,
+   "w": 358.3999938964844,
+   "h": 60
+  },
+  {
+   "tag": "P",
+   "text": "I have one important question:",
+   "own": "I have one important question:",
+   "x": 15.600000381469727,
+   "y": 5180,
+   "w": 358.3999938964844,
+   "h": 26
+  },
+  {
+   "tag": "STRONG",
+   "text": "What is your main requirement?",
+   "own": "What is your main requirement?",
+   "x": 15.600000381469727,
+   "y": 5219.60009765625,
+   "w": 241.21250915527344,
+   "h": 21.600000381469727
+  },
+  {
+   "tag": "LI",
+   "text": "Gynaecologist for PCOS, periods or other women's health problems.",
+   "own": "Gynaecologist for PCOS, periods or other women's health problems.",
+   "x": 55.60000228881836,
+   "y": 5256,
+   "w": 318.3999938964844,
+   "h": 52
+  },
+  {
+   "tag": "LI",
+   "text": "Fertility specialist for conceiving or IVF.",
+   "own": "Fertility specialist for conceiving or IVF.",
+   "x": 55.60000228881836,
+   "y": 5308,
+   "w": 318.3999938964844,
+   "h": 26
+  },
+  {
+   "tag": "LI",
+   "text": "Pregnancy care and normal/C-section delivery.",
+   "own": "Pregnancy care and normal/C-section delivery.",
+   "x": 55.60000228881836,
+   "y": 5334,
+   "w": 318.3999938964844,
+   "h": 52
+  },
+  {
+   "tag": "LI",
+   "text": "Best paediatrician for a newborn or child.",
+   "own": "Best paediatrician for a newborn or child.",
+   "x": 55.60000228881836,
+   "y": 5386,
+   "w": 318.3999938964844,
+   "h": 26
+  },
+  {
+   "tag": "LI",
+   "text": "A good hospital/doctor combination for both mother and baby.",
+   "own": "A good hospital/doctor combination for both mother and baby.",
+   "x": 55.60000228881836,
+   "y": 5412,
+   "w": 318.3999938964844,
+   "h": 52
+  },
+  {
+   "tag": "P",
+   "text": "I can then narrow this down to the best 2–3 doctors in Punjabi Bagh, rather than simply choosing based on online ratings.",
+   "own": "I can then narrow this down to the , rather than simply choosing based on online ratings.",
+   "x": 15.600000381469727,
+   "y": 5476,
+   "w": 358.3999938964844,
+   "h": 78
+  },
+  {
+   "tag": "STRONG",
+   "text": "best 2–3 doctors in Punjabi Bagh",
+   "own": "best 2–3 doctors in Punjabi Bagh",
+   "x": 15.600000381469727,
+   "y": 5477.60009765625,
+   "w": 309.9375,
+   "h": 47.60000228881836
+  }
+ ]
+}

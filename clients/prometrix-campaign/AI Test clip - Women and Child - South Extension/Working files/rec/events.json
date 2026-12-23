@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0039165019989014,
+ "type_end": 23.21953511238098,
+ "send": 24.177146196365356,
+ "answer_first": 30.43671679496765,
+ "answer_done": 125.46162486076355,
+ "scroll_target": 1927.60009765625,
+ "scroll_start": 126.58215951919556,
+ "scroll_end": 189.77684116363525,
+ "prompt": "Who is the best gynaecologist, fertility and child specialist in South Extension, Delhi?",
+ "recorded_at": "2026-12-22 14:49:04 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2a3fbf-5198-83ea-bd87-cfb9138ff1e1",
+ "sent_layout": 24.5309
+}

@@ -82,5 +82,5 @@ with httpx.Client(timeout=300) as h:
             break
 src, name = OUT / "cast_9x16.mp4", REEL / f"AI Test v3 - {C['folder']} - {LOC} (9x16 WhatsApp).mp4"
 subprocess.run([FF, "-loglevel", "error", "-y", "-i", str(src), "-c:v", "libx264", "-profile:v", "main", "-bf", "0", "-preset", "slow",
-                "-crf", "19", "-pix_fmt", "yuv420p", "-af", f"volume={MUSIC_VOL}", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(name)], check=True)
+                "-crf", "19", "-maxrate", "3500k", "-bufsize", "7000k", "-pix_fmt", "yuv420p", "-af", f"volume={MUSIC_VOL}", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(name)], check=True)
 print("wrote", name.name, round(name.stat().st_size / 1e6, 1), "MB")

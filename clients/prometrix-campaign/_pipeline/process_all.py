@@ -18,7 +18,8 @@ for loc in (sys.argv[1:] or LOCS):
         if r.returncode: print("FAILED", loc, cmd[1:3], flush=True); return False
         return True
     print("==", loc, flush=True)
-    ok = (run([CAST_PY, str(HERE / "align.py"), "rec"], wf)
+    aligned = (wf / "rec" / "offsets.json").exists() and (wf / "rec" / "canvas.png").exists() and "sent_layout" in (wf / "rec" / "events.json").read_text()
+    ok = ((aligned or run([CAST_PY, str(HERE / "align.py"), "rec"], wf))      # alignment is slow: reuse it when already done
           and run([CAST_PY, str(HERE / "timeline.py"), "rec", loc], wf)
           and run([PW_PY, str(HERE / "render.py"), "video", "rec", "plan_1080x1920.json", "out/stage_silent.mp4", "18"], wf)
           and run([CAST_PY, str(HERE / "cast_run.py"), loc], HERE))

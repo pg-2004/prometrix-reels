@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0312273502349854,
+ "type_end": 13.87048888206482,
+ "send": 14.8033766746521,
+ "answer_first": 18.020689487457275,
+ "answer_done": 30.563395500183105,
+ "scroll_target": 683.5999755859375,
+ "scroll_start": 31.657926082611084,
+ "scroll_end": 53.928189516067505,
+ "prompt": "Who is the best surgeon in Vasant Vihar, Delhi?",
+ "recorded_at": "2026-12-23 05:01:57 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2b082d-3c28-83ea-915a-d7aebcf8825f",
+ "sent_layout": 15.0184
+}

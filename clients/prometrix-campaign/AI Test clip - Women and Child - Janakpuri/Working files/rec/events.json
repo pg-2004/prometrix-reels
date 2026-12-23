@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0326199531555176,
+ "type_end": 22.21180295944214,
+ "send": 23.186068534851074,
+ "answer_first": 30.87907600402832,
+ "answer_done": 41.53449583053589,
+ "scroll_target": 3114.512451171875,
+ "scroll_start": 42.62113165855408,
+ "scroll_end": 144.11273193359375,
+ "prompt": "Who is the best gynaecologist, fertility and child specialist in Janakpuri, Delhi?",
+ "recorded_at": "2026-12-22 14:24:48 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2a3a3c-4c70-83ea-bdf8-5f92bf37be7a",
+ "sent_layout": 23.5174
+}

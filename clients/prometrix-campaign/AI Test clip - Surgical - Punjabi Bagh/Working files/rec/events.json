@@ -1,0 +1,19 @@
+{
+ "type_start": 2.9993679523468018,
+ "type_end": 13.959264755249023,
+ "send": 14.906486511230469,
+ "answer_first": 17.04954981803894,
+ "answer_done": 27.541034698486328,
+ "scroll_target": 1147.5999755859375,
+ "scroll_start": 28.612815380096436,
+ "scroll_end": 65.18703198432922,
+ "prompt": "Who is the best surgeon in Punjabi Bagh, Delhi?",
+ "recorded_at": "2026-12-23 04:52:49 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2b05fd-3b24-83ea-9b65-7e3b08d0e0bd",
+ "sent_layout": 15.1474
+}

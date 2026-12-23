@@ -1,0 +1,19 @@
+{
+ "type_start": 2.9922847747802734,
+ "type_end": 14.529837846755981,
+ "send": 15.467339992523193,
+ "answer_first": 19.701647996902466,
+ "answer_done": 36.790743350982666,
+ "scroll_target": 794.5999755859375,
+ "scroll_start": 37.896424770355225,
+ "scroll_end": 63.254945516586304,
+ "prompt": "Who is the best surgeon in Greater Kailash, Delhi?",
+ "recorded_at": "2026-12-23 04:42:22 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2b038d-44e4-83ea-b871-87878e29b7fd",
+ "sent_layout": 15.6896
+}

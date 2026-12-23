@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0200037956237793,
+ "type_end": 15.193261861801147,
+ "send": 16.13464856147766,
+ "answer_first": 18.262654304504395,
+ "answer_done": 27.13874316215515,
+ "scroll_target": 544.6000366210938,
+ "scroll_start": 28.21936869621277,
+ "scroll_end": 46.20767426490784,
+ "prompt": "Who is the best surgeon in Safdarjung Enclave, Delhi?",
+ "recorded_at": "2026-12-23 04:56:01 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2b06d1-0788-83ea-947d-f4b1c9a03926",
+ "sent_layout": 16.313
+}

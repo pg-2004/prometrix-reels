@@ -1,0 +1,19 @@
+{
+ "type_start": 3.087188482284546,
+ "type_end": 12.388932704925537,
+ "send": 13.356425285339355,
+ "answer_first": 14.950287580490112,
+ "answer_done": 26.02026391029358,
+ "scroll_target": 2482,
+ "scroll_start": 27.11674475669861,
+ "scroll_end": 107.61743760108948,
+ "prompt": "Who is the best surgeon in Saket, Delhi?",
+ "recorded_at": "2026-12-23 04:58:30 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2b0728-5860-83ea-9cbd-b56fbbdb164b",
+ "sent_layout": 13.5818
+}

@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0514752864837646,
+ "type_end": 14.893731832504272,
+ "send": 15.89570164680481,
+ "answer_first": 23.037788152694702,
+ "answer_done": 28.985559463500977,
+ "scroll_target": 407.60003662109375,
+ "scroll_start": 30.063863515853882,
+ "scroll_end": 43.58478379249573,
+ "prompt": "Who is the best surgeon in South Extension, Delhi?",
+ "recorded_at": "2026-12-23 11:47:21 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2b6740-4128-83ea-ace3-210af91f4f55",
+ "sent_layout": 16.3728
+}

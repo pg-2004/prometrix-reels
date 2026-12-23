@@ -1,0 +1,19 @@
+{
+ "type_start": 2.988997459411621,
+ "type_end": 21.891530513763428,
+ "send": 22.83590030670166,
+ "answer_first": 27.645029067993164,
+ "answer_done": 48.48059344291687,
+ "scroll_target": 2023.60009765625,
+ "scroll_start": 49.759228467941284,
+ "scroll_end": 121.42071199417114,
+ "prompt": "Who is the best gynaecologist, fertility and child specialist in Hauz Khas, Delhi?",
+ "recorded_at": "2026-12-22 14:21:45 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2a39b8-fd94-83ea-a7b3-e4aa851d2dcb",
+ "sent_layout": 23.068
+}

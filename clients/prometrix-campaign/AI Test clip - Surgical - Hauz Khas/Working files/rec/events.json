@@ -1,0 +1,19 @@
+{
+ "type_start": 3.008283853530884,
+ "type_end": 13.176353454589844,
+ "send": 14.112260341644287,
+ "answer_first": 16.1801700592041,
+ "answer_done": 27.687458515167236,
+ "scroll_target": 1046.5999755859375,
+ "scroll_start": 28.786362409591675,
+ "scroll_end": 61.83183526992798,
+ "prompt": "Who is the best surgeon in Hauz Khas, Delhi?",
+ "recorded_at": "2026-12-23 04:45:53 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2b0460-d51c-83ea-85e3-74913b9c5db3",
+ "sent_layout": 14.319
+}

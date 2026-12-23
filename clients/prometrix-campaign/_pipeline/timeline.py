@@ -40,7 +40,9 @@ def _row(it):
 
 
 anchors = sorted((it for it in layout["items"]
-                  if re.fullmatch(r"(\d+\.|Dr\.?)", (it["own"] or "").strip()) and 125 <= it["x"] <= 200
+                  if ((re.fullmatch(r"(\d+\.|Dr\.?)", (it["own"] or "").strip()) and 125 <= it["x"] <= 260)
+                      or (C.get("combined") and re.match(r"(Dr\b|Prof\.)", it["own"] or "") and len(it["own"]) < 110 and "|" not in it["own"]
+                          and it["tag"] in ("SPAN", "STRONG", "B", "H3", "H4", "P", "LI", "A", "DIV") and 20 <= it["x"] <= 260 and it["w"] > 40))
                   and it["y"] < layout["msgBottom"] - 200), key=lambda it: it["y"])
 if C.get("combined"):
     groups = []
@@ -78,6 +80,8 @@ else:
             seq.append(b)
     names = seq
 N = len(names)
+if N == 1:
+    SPECIALTY_PLURAL = re.sub(r"practices$", "practice", SPECIALTY_PLURAL)
 
 BAR_H = round(OH * 0.15)
 K_LIVE = OW / 390.0                       # the phone screen fills the width

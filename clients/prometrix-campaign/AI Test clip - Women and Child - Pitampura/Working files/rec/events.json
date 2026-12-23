@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0037553310394287,
+ "type_end": 22.117780685424805,
+ "send": 23.046852111816406,
+ "answer_first": 27.354654788970947,
+ "answer_done": 40.601964473724365,
+ "scroll_target": 3200.512451171875,
+ "scroll_start": 41.66215658187866,
+ "scroll_end": 142.6700475215912,
+ "prompt": "Who is the best gynaecologist, fertility and child specialist in Pitampura, Delhi?",
+ "recorded_at": "2026-12-22 14:31:26 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2a3bcb-2c28-83ea-83eb-7b480bc4dd82",
+ "sent_layout": 23.34
+}

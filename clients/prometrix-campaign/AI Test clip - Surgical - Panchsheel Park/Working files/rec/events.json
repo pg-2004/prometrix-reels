@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0011696815490723,
+ "type_end": 14.504683256149292,
+ "send": 15.47062349319458,
+ "answer_first": 17.015339612960815,
+ "answer_done": 28.496403455734253,
+ "scroll_target": 1046.5999755859375,
+ "scroll_start": 29.565791368484497,
+ "scroll_end": 62.69850993156433,
+ "prompt": "Who is the best surgeon in Panchsheel Park, Delhi?",
+ "recorded_at": "2026-12-23 04:49:19 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2b052d-f248-83ea-9fe3-9d3f79c26e89",
+ "sent_layout": 15.6736
+}

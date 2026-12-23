@@ -13,6 +13,11 @@ COHORTS = {
     "eyeent": dict(folder="Eye and ENT", prompt="Who is the best eye and ENT specialist in {loc}, Delhi?", plural="eye & ENT practices",
                    alt="eye & ENT practices", hook="EYE & ENT CLINICS", sheet=6, tab="C5", combined=True,
                    music=0.0625),   # same quiet level as Dental and Physio
+    "women": dict(folder="Women and Child", prompt="Who is the best gynaecologist, fertility and child specialist in {loc}, Delhi?",
+                  plural="women & child practices", alt="women & child practices", hook="WOMEN & CHILD CLINICS",
+                  sheet=5, tab="C3", combined=True, music=0.0625),
+    "surgical": dict(folder="Surgical", prompt="Who is the best surgeon in {loc}, Delhi?", plural="surgical practices",
+                     alt="surgical practices", hook="SURGICAL CLINICS", sheet=8, tab="C6", combined=True, music=0.0625),
 }
 C = COHORTS[os.environ.get("COHORT", "skin")]
 LOCS = ["Defence Colony", "Greater Kailash", "Green Park", "Hauz Khas", "Janakpuri", "Panchsheel Park", "Pitampura",

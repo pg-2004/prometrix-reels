@@ -1,0 +1,19 @@
+{
+ "type_start": 3.03546404838562,
+ "type_end": 14.438218832015991,
+ "send": 15.40029001235962,
+ "answer_first": 18.05419945716858,
+ "answer_done": 28.877216339111328,
+ "scroll_target": 859.5999755859375,
+ "scroll_start": 29.95063805580139,
+ "scroll_end": 58.628446102142334,
+ "prompt": "Who is the best surgeon in Rajouri Garden, Delhi?",
+ "recorded_at": "2026-12-23 04:54:29 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2b0668-80e0-83ea-84f1-b334309e675f",
+ "sent_layout": 15.6465
+}

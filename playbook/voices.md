@@ -33,6 +33,7 @@ When you pick a new voice for a client, **add it here** and in the client's note
 | Konkan | calm female Hindi narrator | **Kanika** (library) | `C2S5J6WvmHnrQWjUu6Rg` | v3, Hindi, **stability 0.5, no tag** | NDuro 2.0 "Poora bazaar" reel; teammate picked her over Bunty, Jeevan (`kgtHcFiFHhJ3FFuaGsN7`) and Nivaan, 17 Dec |
 | Axiona | energetic narrator | **Ishan** (library) | `N09NFwYJJG9VSSgdLQbT` | v3, `[excited]` | same series as the DHA reel |
 | Axiona | narrator (DHA reel) | Irina (library) | `o6qTxWUeRyzRYZyUNDVJ` | v3 | |
+| Axiona Consulting (Three Voices) | woman B / man C | **Maya** `qdIY0qopatSZG5w9Uv0M` / **Nivaan A** `UksqaCE9jifDW7sC50OM` | speech-to-speech over Omni clips (stability 0.35, no noise removal) | stand-ins; A reuses Riya below. 21 Dec |
 | Axiona Consulting | presenter (woman from the client's photo) | **STAND-IN: Riya Rao** | `vYENaCJHl4vFKNDYPr8y` | speech-to-speech over Omni's clips (`eleven_multilingual_sts_v2`, stability 0.5) | not for posting: replace with **her own clone** once she sends a voice note (Workforce Partner reel, 19 Dec) |
 | Achievers Studio | male / female pair | **Nivaan A** / **Kanika** (library) | `UksqaCE9jifDW7sC50OM` / `C2S5J6WvmHnrQWjUu6Rg` | v3, stability 0.0, inline tags | host reel = Kanika via speech-to-speech |
 | Kreo | narrator / receptionist | **Nivaan A** / **Kanika** | as above | v3 | explainers; Sticky Notes reel used George `JBFqnCBsd6RMkjVDRZzb` |

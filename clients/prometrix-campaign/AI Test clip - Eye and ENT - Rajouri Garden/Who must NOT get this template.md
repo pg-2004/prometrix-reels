@@ -1,14 +1,15 @@
 # Rajouri Garden: who must NOT get this clip
 
-ChatGPT's recorded answer (rec/answer.txt) names: Best eye specialist (Ophthalmologist), Sardana Eye Institute, Dr Agarwal's Eye Hospital, Centre For Sight, Best ENT specialist (Ear, Nose & Throat), Dr. Ravinder's Ear, Nose & Throat Centre, Sharma ENT & Sinus Endoscopy Centre, Dr. Rakesh Bhagat.
+ChatGPT's recorded answer (rec/answer.txt) names: Dr. Shreya Sardana, Dr Agarwal's Eye Hospital, Dr. Ravinder's Ear, Nose & Throat Centre, Dr. Ravinder Prakash., Dr. Virendra Sharma., Dr. Rakesh Bhagat, Dr Agarwals Eye Hospital, Rajouri Garden, Dr Virendra Sharma (Sharma ENT and Sinus Endoscopy Centre), Sardana Eye Institute Dr. Shreya Sardana, Dr. Agarwal's Eye Hospital Dr. Agarwal's Eye Hospital, Centre For Sight, Dr. Ravinder's Ear, Nose & Dr. Ravinder's Ear, Nose & Dr. Ravinder Prakash., Sharma ENT & Sinus Dr. Virendra Sharma., Dr. Rakesh Bhagat Dr. Rakesh Bhagat.
 
-C5 targets in Rajouri Garden: 50. Matched by name or clinic: 4.
+C5 targets in Rajouri Garden: 50. Matched by name or clinic: 3.
 
 | Send # | Clinic | Matched on |
 |---|---|---|
-| 46 | Sharma ENT and Sinus Endoscopy Centre | Sharma ENT & Sinus Endoscopy Centre |
-| 140 | Dr. Rakesh Bhagat | Dr. Rakesh Bhagat |
-| 311 | Sardana Eye Institute | Sardana Eye Institute |
-| 322 | Dr. Ravinder's Ear, Nose & Throat Centre | Dr. Ravinder's Ear, Nose & Throat Centre |
+| 6 | Dr. Alok Agarwal | Dr. Agarwal's Eye Hospital Dr. Agarwal's Eye Hospital |
+| 140 | Dr. Rakesh Bhagat | Dr. Rakesh Bhagat; Dr. Rakesh Bhagat Dr. Rakesh Bhagat |
+| 293 | Dr. Virendra Sharma | Dr. Virendra Sharma. |
 
-So 46 of 50 can get it. Matching is by name tokens: a person should eyeball the list before sending, and the answer changes between runs (see the notes).
+Names with only one distinctive word (a common surname such as Gupta would match too many doctors), so they are NOT matched automatically. Look for these by hand in the sheet: Dr Agarwal's Eye Hospital; Dr Agarwals Eye Hospital; Dr. Ravinder's Ear.
+
+So 47 of 50 can get it. Matching is by name tokens: a person should eyeball the list before sending, and the answer changes between runs (see the notes).

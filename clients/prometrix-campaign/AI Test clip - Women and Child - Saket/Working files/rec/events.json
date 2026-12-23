@@ -1,0 +1,19 @@
+{
+ "type_start": 3.050340414047241,
+ "type_end": 21.156447410583496,
+ "send": 22.117440938949585,
+ "answer_first": 27.3161563873291,
+ "answer_done": 40.03289723396301,
+ "scroll_target": 1594.5999755859375,
+ "scroll_start": 41.10402727127075,
+ "scroll_end": 91.42287492752075,
+ "prompt": "Who is the best gynaecologist, fertility and child specialist in Saket, Delhi?",
+ "recorded_at": "2026-12-22 14:45:16 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2a3f3c-8c2c-83ea-a517-79cb4fbfbfd1",
+ "sent_layout": 22.3302
+}

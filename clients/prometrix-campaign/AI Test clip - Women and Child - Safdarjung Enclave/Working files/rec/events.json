@@ -1,0 +1,19 @@
+{
+ "type_start": 2.9810938835144043,
+ "type_end": 23.99045991897583,
+ "send": 24.919958114624023,
+ "answer_first": 28.681087017059326,
+ "answer_done": 49.063870668411255,
+ "scroll_target": 5126,
+ "scroll_start": 50.19730067253113,
+ "scroll_end": 216.86809492111206,
+ "prompt": "Who is the best gynaecologist, fertility and child specialist in Safdarjung Enclave, Delhi?",
+ "recorded_at": "2026-12-22 14:43:06 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2a3e3d-47b0-83ea-b452-34f2e29c6ea9",
+ "sent_layout": 25.2083
+}

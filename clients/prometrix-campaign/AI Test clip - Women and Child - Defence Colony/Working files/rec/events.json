@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0115222930908203,
+ "type_end": 23.651917695999146,
+ "send": 24.66533851623535,
+ "answer_first": 33.041406869888306,
+ "answer_done": 48.76313781738281,
+ "scroll_target": 1514.5999755859375,
+ "scroll_start": 49.905905961990356,
+ "scroll_end": 100.3675708770752,
+ "prompt": "Who is the best gynaecologist, fertility and child specialist in Defence Colony, Delhi?",
+ "recorded_at": "2026-12-22 14:14:11 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2a3809-917c-83ea-961f-d212e161c9f7",
+ "sent_layout": 25.1857
+}

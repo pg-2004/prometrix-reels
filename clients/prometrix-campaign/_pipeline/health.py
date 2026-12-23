@@ -18,8 +18,15 @@ def blank_share(rec):
     return bad / max(n, 1)
 
 
+def raw_markup(rec):
+    """ChatGPT sometimes shows its own unrendered markup ('<box gap=3> <row align=start ...') instead of the answer."""
+    p = os.path.join(rec, "answer.txt")
+    t = open(p, encoding="utf-8").read() if os.path.exists(p) else ""
+    return "<box" in t or "<row" in t or "<AsyncImage" in t
+
+
 def bad(rec, limit=0.03):
-    return blank_share(rec) > limit
+    return blank_share(rec) > limit or raw_markup(rec)
 
 
 if __name__ == "__main__":

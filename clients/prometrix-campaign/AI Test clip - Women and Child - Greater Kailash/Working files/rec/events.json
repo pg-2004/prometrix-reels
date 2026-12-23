@@ -1,0 +1,19 @@
+{
+ "type_start": 3.014639377593994,
+ "type_end": 23.37157440185547,
+ "send": 24.310312509536743,
+ "answer_first": 29.179975748062134,
+ "answer_done": 49.57570815086365,
+ "scroll_target": 2158.60009765625,
+ "scroll_start": 50.681623220443726,
+ "scroll_end": 121.3734405040741,
+ "prompt": "Who is the best gynaecologist, fertility and child specialist in Greater Kailash, Delhi?",
+ "recorded_at": "2026-12-22 14:16:52 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2a3878-4a34-83ea-8ff4-3e3feb5c9658",
+ "sent_layout": 24.4761
+}

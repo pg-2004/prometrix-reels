@@ -1,0 +1,19 @@
+{
+ "type_start": 3.0257375240325928,
+ "type_end": 13.52942180633545,
+ "send": 14.546628952026367,
+ "answer_first": 17.68311834335327,
+ "answer_done": 28.999242782592773,
+ "scroll_target": 859.5999755859375,
+ "scroll_start": 30.111504316329956,
+ "scroll_end": 57.98979735374451,
+ "prompt": "Who is the best surgeon in Green Park, Delhi?",
+ "recorded_at": "2026-12-23 04:44:05 +0530",
+ "viewport": [
+  390,
+  844,
+  3
+ ],
+ "url": "https://chatgpt.com/uc/6b2b03f8-d458-83ea-b242-273c40d8dbe1",
+ "sent_layout": 14.7503
+}
