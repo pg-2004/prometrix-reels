@@ -1,0 +1,76 @@
+{
+ "events": [
+  {
+   "t": 7.33,
+   "e": "start_today"
+  },
+  {
+   "t": 14.68,
+   "e": "1_click_new_patient"
+  },
+  {
+   "t": 20.84,
+   "e": "2_click_mic"
+  },
+  {
+   "t": 21.06,
+   "e": "2_listening"
+  },
+  {
+   "t": 34.61,
+   "e": "3_speech_done"
+  },
+  {
+   "t": 38.86,
+   "e": "4_click_mic_again"
+  },
+  {
+   "t": 43.12,
+   "e": "5_filled",
+   "working_seconds": 3.7
+  },
+  {
+   "t": 45.29,
+   "e": "5_values",
+   "patient": "Anita Verma",
+   "phone": "1234567891",
+   "age": "42",
+   "sex": "Female"
+  },
+  {
+   "t": 58.38,
+   "e": "6_pointer_done"
+  },
+  {
+   "t": 62.22,
+   "e": "6_age_typed",
+   "age": "45"
+  },
+  {
+   "t": 68.39,
+   "e": "7_pointed",
+   "booked": false
+  },
+  {
+   "t": 72.53,
+   "e": "8_click_register"
+  },
+  {
+   "t": 74.42,
+   "e": "8_toast"
+  },
+  {
+   "t": 82.76,
+   "e": "9_closed"
+  },
+  {
+   "t": 89.83,
+   "e": "10_typed"
+  },
+  {
+   "t": 95.43,
+   "e": "10_end"
+  }
+ ],
+ "video": "C:\\Users\\Admin\\Desktop\\CLIENT\\prometrix-reels\\clients\\Kreo\\Week - 20-27 dec\\KreoDental Sample Lesson (register by voice)\\Working files\\rec\\take3\\page@a84613814581a3f206193a71e11887a2.webm"
+}

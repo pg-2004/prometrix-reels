@@ -16,6 +16,7 @@ TENANT = dotenv_values(BACKEND / ".env").get("DEV_TENANT_ID") or None
 
 VOICES = {"nivaan": "UksqaCE9jifDW7sC50OM", "kanika": "C2S5J6WvmHnrQWjUu6Rg"}
 LINES = {
+    "s3b": "Anita Verma... forty-two... female... phone... one, two, three, four, five, six, seven, eight, nine, one.",
     "s3": "Priya Sharma... forty-two... female... phone... one, two, three, four, five, six, seven, eight, four, five.",
     "n1": "This is how you register a new patient by voice. Start on the Today screen. Click New patient, at the top right.",
     "n2": "The form opens. Click the microphone. When it says Listening, say the details.",

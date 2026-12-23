@@ -1,7 +1,7 @@
 """Record the 10-step 'register a patient by voice' lesson on the live KreoDental demo (kreohealth.com/kreodental-ux/dashboard).
 The browser's microphone is a fake device that plays rec/mic.wav (a synthetic voice saying the step-3 sentence) from the moment the mic is opened.
   python record.py dry     -> steps 0-6 only, screenshots, NO video, does NOT register anyone
-  python record.py take N  -> full 10 steps, video in rec/take<N>/, event times in rec/take<N>.json (registers Priya Sharma ONCE)"""
+  python record.py take N  -> full 10 steps, video in rec/take<N>/, event times in rec/take<N>.json (registers Anita Verma ONCE)"""
 import json, sys, time
 from pathlib import Path
 from playwright.sync_api import sync_playwright
@@ -12,7 +12,7 @@ CURSOR_JS = """
 (() => { const mk = () => { if (document.getElementById('kcur')) return; const d = document.createElement('div'); d.id = 'kcur';
   d.style.cssText = 'position:fixed;left:-50px;top:-50px;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:rgba(255,160,0,.35);border:3px solid #ff9f00;z-index:2147483647;pointer-events:none;transition:transform .08s;box-shadow:0 0 0 2px rgba(255,255,255,.7)';
   document.documentElement.appendChild(d); };
-  addEventListener('mousemove', e => { mk(); const d = document.getElementById('kcur'); d.style.left = e.clientX + 'px'; d.style.top = e.clientY + 'px'; }, true);
+  addEventListener('mousemove', e => { mk(); const d = document.getElementById('kcur'); const z = parseFloat(getComputedStyle(document.documentElement).zoom) || 1; d.style.left = (e.clientX / z) + 'px'; d.style.top = (e.clientY / z) + 'px'; }, true);
   addEventListener('mousedown', () => { const d = document.getElementById('kcur'); if (d) d.style.transform = 'scale(.6)'; }, true);
   addEventListener('mouseup', () => { const d = document.getElementById('kcur'); if (d) d.style.transform = 'scale(1)'; }, true); })();
 """
@@ -67,9 +67,9 @@ with sync_playwright() as p:
     if MODE == "dry":
         pg.screenshot(path=str(REC / "dry_end.png")); print(json.dumps(ev, indent=1)); c.close(); b.close(); sys.exit(0)
     reg = pg.get_by_role("button", name="Register patient"); press(reg); mark("8_click_register")
-    pg.wait_for_selector("text=registered", timeout=30000); mark("8_toast"); time.sleep(4.0); pg.screenshot(path=str(REC / "s8_toast.png"))
+    pg.wait_for_selector("text=/registered as/", timeout=30000); mark("8_toast"); time.sleep(4.0); pg.screenshot(path=str(REC / "s8_toast.png"))
     close = pg.locator("button[aria-label='Close modal']"); press(close); mark("9_closed"); time.sleep(2.0)
     box = pg.locator("input[placeholder^='Search patients']").first; press(box, rest=1.0)
-    pg.keyboard.type("Priya Sharma", delay=170); mark("10_typed"); time.sleep(5.5); pg.screenshot(path=str(REC / "s10_search.png")); mark("10_end")
+    pg.keyboard.type("Anita Verma", delay=170); mark("10_typed"); time.sleep(5.5); pg.screenshot(path=str(REC / "s10_search.png")); mark("10_end")
     vid = pg.video; c.close(); path = vid.path(); b.close()
     (REC / f"take{TAKE}.json").write_text(json.dumps({"events": ev, "video": str(path)}, indent=1)); print("video", path)
