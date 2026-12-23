@@ -89,3 +89,10 @@ The brief tags each fact: **[SITE]** is safe to use, **[CONFIRM]** must not be u
   - 10 s holds about 20 spoken words in three short lines. "Pachees / chhabbees" is over a second shorter than "twenty twenty-five / twenty-six", with the full years on screen.
   - `tools/stt_sarvam.py` crashes on Hindi output in a Windows console: set `PYTHONIOENCODING=utf-8`.
 - Four more ideas pitched the same day, not made: agent red flags ("If an agent says this, walk away"), DataFlow ("Where does your degree go?"), name mismatch across documents, and a hospital-side roster reel.
+
+**"Agent red flags" reel (2026-12-23), the fifth reel:**
+- Reel Lab project `6895cec1-6aec-4851-b485-a6973f98e99b`. Files are in `clients/Axiona/Week - 3-10 jan/Reel - Agent Red Flags/` (teammate). Full v1: 33.2 s, ₹6.34, Ishan in calm Hinglish (language "hi", stability 0.5, no tag).
+- A made-up chat window: messages pop in and get a red flag as the true line is spoken. `flags.py` times everything from `vo.json`, so new voice takes re-time the picture (run `flags.py render`, `bed.py`, and refresh `times.json`).
+- Red (#C8453B) is used only for the flags, as the brief asks.
+- Open: Axiona must be happy to be held to it; their older posts say "Fast-Track Approval".
+- Ideas pitched and not made yet: DataFlow, name mismatch across documents, hospital-side roster.
