@@ -1,6 +1,6 @@
 # Vasant Vihar: who must NOT get this clip
 
-ChatGPT's recorded answer (rec/answer.txt) names: Dr. Shahida, Prof. Dr. Sanjeev Bagai, Dr. Rahul Nagpal, Dr. Manu Agarwal, Best Gynaecologist, Prof. Dr. Sanjeev Bagai Nephron Clinic, Dr. Anubha Singh or Dr. Shahida. Dr. Sanjeev Bagai..
+ChatGPT's recorded answer (rec/answer.txt) names: Dr. Shahida, Prof. Dr. Sanjeev Bagai, Dr. Rahul Nagpal, Dr. Manu Agarwal, Best Gynaecologist, Prof. Dr. Sanjeev Bagai Nephron Clinic, Dr. Sanjeev Bagai.
 
 C3 targets in Vasant Vihar: 74. Matched by name or clinic: 1.
 

@@ -35,18 +35,26 @@
 "x1": 310.0500068664551,
 "y0": 1788.5999755859375,
 "y1": 1822.1999759674072
+},
+{
+"n": 5,
+"label": "Dr Malik's Prime Clinic",
+"x0": 190.97500610351562,
+"x1": 333.88751220703125,
+"y0": 2370.925048828125,
+"y1": 2402.925048828125
 }
 ],
 "frames_dir": "frames",
 "strip": "canvas.png",
-"n": 4,
+"n": 5,
 "panel_geo": {
-"x": 499.4581367274466,
+"x": 380.1872802686231,
 "y": 784.0,
-"w": 536.5418632725534,
+"w": 655.8127197313769,
 "h": 640,
 "icon": {
-"x": 639.2290683637234,
+"x": 552.5936401343115,
 "y": 1318.88,
 "r": 35.2
 }
@@ -5251,7 +5259,7 @@
 "p": 0.0
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 9.533,
 "panel": -1,
@@ -5274,7 +5282,7 @@
 "p": 0.133
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 9.567,
 "panel": -1,
@@ -5297,7 +5305,7 @@
 "p": 0.267
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 9.6,
 "panel": -1,
@@ -5320,7 +5328,7 @@
 "p": 0.4
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 9.633,
 "panel": -1,
@@ -5343,7 +5351,7 @@
 "p": 0.533
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 9.667,
 "panel": -1,
@@ -5366,7 +5374,7 @@
 "p": 0.667
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 9.7,
 "panel": -1,
@@ -5389,7 +5397,7 @@
 "p": 0.8
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 9.733,
 "panel": -1,
@@ -5412,7 +5420,7 @@
 "p": 0.933
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 9.767,
 "panel": -1,
@@ -5435,7 +5443,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 9.8,
 "panel": -1,
@@ -5458,7 +5466,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 9.833,
 "panel": -1,
@@ -5481,7 +5489,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 9.867,
 "panel": -1,
@@ -5504,7 +5512,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 9.9,
 "panel": -1,
@@ -5527,7 +5535,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 9.933,
 "panel": -1,
@@ -5550,7 +5558,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 9.967,
 "panel": -1,
@@ -5573,7 +5581,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.0,
 "panel": -1,
@@ -5596,7 +5604,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.033,
 "panel": -1,
@@ -5619,7 +5627,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.067,
 "panel": -1,
@@ -5642,7 +5650,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.1,
 "panel": -1,
@@ -5665,7 +5673,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.133,
 "panel": -1,
@@ -5688,7 +5696,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.167,
 "panel": -1,
@@ -5711,7 +5719,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.2,
 "panel": -1,
@@ -5734,7 +5742,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.233,
 "panel": -1,
@@ -5757,7 +5765,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.267,
 "panel": -1,
@@ -5780,7 +5788,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.3,
 "panel": -1,
@@ -5803,7 +5811,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.333,
 "panel": -1,
@@ -5826,7 +5834,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.367,
 "panel": -1,
@@ -5849,7 +5857,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.4,
 "panel": -1,
@@ -5872,7 +5880,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.433,
 "panel": -1,
@@ -5895,7 +5903,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.467,
 "panel": -1,
@@ -5918,7 +5926,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.5,
 "panel": -1,
@@ -5941,7 +5949,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.533,
 "panel": -1,
@@ -5964,7 +5972,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.567,
 "panel": -1,
@@ -5987,7 +5995,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.6,
 "panel": -1,
@@ -6010,7 +6018,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.633,
 "panel": -1,
@@ -6033,7 +6041,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.667,
 "panel": -1,
@@ -6056,7 +6064,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.7,
 "panel": -1,
@@ -6079,7 +6087,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.733,
 "panel": -1,
@@ -6102,7 +6110,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.767,
 "panel": -1,
@@ -6125,7 +6133,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.8,
 "panel": -1,
@@ -6148,7 +6156,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.833,
 "panel": -1,
@@ -6171,7 +6179,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.867,
 "panel": -1,
@@ -6194,7 +6202,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.9,
 "panel": -1,
@@ -6217,7 +6225,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.933,
 "panel": -1,
@@ -6240,7 +6248,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 10.967,
 "panel": -1,
@@ -6263,7 +6271,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.0,
 "panel": -1,
@@ -6286,7 +6294,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.033,
 "panel": -1,
@@ -6309,7 +6317,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.067,
 "panel": -1,
@@ -6332,7 +6340,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.1,
 "panel": -1,
@@ -6355,7 +6363,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.133,
 "panel": -1,
@@ -6378,7 +6386,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.167,
 "panel": -1,
@@ -6401,7 +6409,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.2,
 "panel": -1,
@@ -6424,7 +6432,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.233,
 "panel": -1,
@@ -6447,7 +6455,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.267,
 "panel": -1,
@@ -6470,7 +6478,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.3,
 "panel": -1,
@@ -6493,7 +6501,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.333,
 "panel": -1,
@@ -6516,7 +6524,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.367,
 "panel": -1,
@@ -6539,7 +6547,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.4,
 "panel": -1,
@@ -6562,7 +6570,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.433,
 "panel": -1,
@@ -6585,7 +6593,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.467,
 "panel": -1,
@@ -6608,7 +6616,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.5,
 "panel": -1,
@@ -6631,7 +6639,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.533,
 "panel": -1,
@@ -6654,7 +6662,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.567,
 "panel": -1,
@@ -6677,7 +6685,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.6,
 "panel": -1,
@@ -6700,7 +6708,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.633,
 "panel": -1,
@@ -6723,7 +6731,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.667,
 "panel": -1,
@@ -6746,7 +6754,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.7,
 "panel": -1,
@@ -6769,7 +6777,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.733,
 "panel": -1,
@@ -6792,7 +6800,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.767,
 "panel": -1,
@@ -6815,7 +6823,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.8,
 "panel": -1,
@@ -6838,7 +6846,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.833,
 "panel": -1,
@@ -6861,7 +6869,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.867,
 "panel": -1,
@@ -6884,7 +6892,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.9,
 "panel": -1,
@@ -6907,7 +6915,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.933,
 "panel": -1,
@@ -6930,7 +6938,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 11.967,
 "panel": -1,
@@ -6953,7 +6961,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.0,
 "panel": -1,
@@ -6976,7 +6984,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.033,
 "panel": -1,
@@ -6999,7 +7007,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.067,
 "panel": -1,
@@ -7022,7 +7030,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.1,
 "panel": -1,
@@ -7045,7 +7053,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.133,
 "panel": -1,
@@ -7068,7 +7076,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.167,
 "panel": -1,
@@ -7091,7 +7099,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.2,
 "panel": -1,
@@ -7114,7 +7122,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.233,
 "panel": -1,
@@ -7137,7 +7145,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.267,
 "panel": -1,
@@ -7160,7 +7168,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.3,
 "panel": -1,
@@ -7183,7 +7191,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.333,
 "panel": -1,
@@ -7206,7 +7214,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.367,
 "panel": -1,
@@ -7229,7 +7237,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.4,
 "panel": -1,
@@ -7252,7 +7260,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.433,
 "panel": -1,
@@ -7279,7 +7287,7 @@
 "p": 0.0
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.467,
 "panel": -1,
@@ -7306,7 +7314,7 @@
 "p": 0.133
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.5,
 "panel": -1,
@@ -7333,7 +7341,7 @@
 "p": 0.267
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.533,
 "panel": -1,
@@ -7360,7 +7368,7 @@
 "p": 0.4
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.567,
 "panel": -1,
@@ -7387,7 +7395,7 @@
 "p": 0.533
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.6,
 "panel": -1,
@@ -7414,7 +7422,7 @@
 "p": 0.667
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.633,
 "panel": -1,
@@ -7441,7 +7449,7 @@
 "p": 0.8
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.667,
 "panel": -1,
@@ -7468,7 +7476,7 @@
 "p": 0.933
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.7,
 "panel": -1,
@@ -7495,7 +7503,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.733,
 "panel": -1,
@@ -7522,7 +7530,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.767,
 "panel": -1,
@@ -7549,7 +7557,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.8,
 "panel": -1,
@@ -7576,7 +7584,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.833,
 "panel": -1,
@@ -7603,7 +7611,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.867,
 "panel": -1,
@@ -7630,7 +7638,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.9,
 "panel": -1,
@@ -7657,7 +7665,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.933,
 "panel": -1,
@@ -7684,7 +7692,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 12.967,
 "panel": -1,
@@ -7711,7 +7719,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.0,
 "panel": -1,
@@ -7738,7 +7746,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.033,
 "panel": -1,
@@ -7765,7 +7773,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.067,
 "panel": -1,
@@ -7792,7 +7800,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.1,
 "panel": -1,
@@ -7819,7 +7827,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.133,
 "panel": -1,
@@ -7846,7 +7854,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.167,
 "panel": -1,
@@ -7873,7 +7881,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.2,
 "panel": -1,
@@ -7900,7 +7908,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.233,
 "panel": -1,
@@ -7927,7 +7935,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.267,
 "panel": -1,
@@ -7954,7 +7962,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.3,
 "panel": -1,
@@ -7981,7 +7989,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.333,
 "panel": -1,
@@ -8008,7 +8016,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.367,
 "panel": -1,
@@ -8035,7 +8043,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.4,
 "panel": -1,
@@ -8062,7 +8070,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.433,
 "panel": -1,
@@ -8089,7 +8097,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.467,
 "panel": -1,
@@ -8116,7 +8124,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.5,
 "panel": -1,
@@ -8143,7 +8151,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.533,
 "panel": -1,
@@ -8170,7 +8178,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.567,
 "panel": -1,
@@ -8197,7 +8205,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.6,
 "panel": -1,
@@ -8224,7 +8232,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.633,
 "panel": -1,
@@ -8251,7 +8259,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.667,
 "panel": -1,
@@ -8278,7 +8286,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.7,
 "panel": -1,
@@ -8305,7 +8313,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.733,
 "panel": -1,
@@ -8332,7 +8340,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.767,
 "panel": -1,
@@ -8359,7 +8367,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.8,
 "panel": -1,
@@ -8386,7 +8394,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.833,
 "panel": -1,
@@ -8413,7 +8421,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.867,
 "panel": -1,
@@ -8440,7 +8448,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.9,
 "panel": -1,
@@ -8467,7 +8475,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.933,
 "panel": -1,
@@ -8494,7 +8502,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 13.967,
 "panel": -1,
@@ -8521,7 +8529,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.0,
 "panel": -1,
@@ -8548,7 +8556,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.033,
 "panel": -1,
@@ -8575,7 +8583,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.067,
 "panel": -1,
@@ -8602,7 +8610,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.1,
 "panel": -1,
@@ -8629,7 +8637,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.133,
 "panel": -1,
@@ -8656,7 +8664,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.167,
 "panel": -1,
@@ -8683,7 +8691,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.2,
 "panel": -1,
@@ -8710,7 +8718,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.233,
 "panel": -1,
@@ -8737,7 +8745,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.267,
 "panel": -1,
@@ -8764,7 +8772,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.3,
 "panel": -1,
@@ -8791,7 +8799,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.333,
 "panel": -1,
@@ -8818,7 +8826,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.367,
 "panel": -1,
@@ -8845,7 +8853,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.4,
 "panel": -1,
@@ -8872,7 +8880,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.433,
 "panel": -1,
@@ -8899,7 +8907,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.467,
 "panel": -1,
@@ -8926,7 +8934,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.5,
 "panel": -1,
@@ -8953,7 +8961,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.533,
 "panel": -1,
@@ -8980,7 +8988,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.567,
 "panel": -1,
@@ -9007,7 +9015,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.6,
 "panel": -1,
@@ -9038,7 +9046,7 @@
 "p": 0.0
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.633,
 "panel": -1,
@@ -9069,7 +9077,7 @@
 "p": 0.133
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.667,
 "panel": -1,
@@ -9100,7 +9108,7 @@
 "p": 0.267
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.7,
 "panel": -1,
@@ -9131,7 +9139,7 @@
 "p": 0.4
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.733,
 "panel": -1,
@@ -9162,7 +9170,7 @@
 "p": 0.533
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.767,
 "panel": -1,
@@ -9193,7 +9201,7 @@
 "p": 0.667
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.8,
 "panel": -1,
@@ -9224,7 +9232,7 @@
 "p": 0.8
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.833,
 "panel": -1,
@@ -9255,7 +9263,7 @@
 "p": 0.933
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.867,
 "panel": -1,
@@ -9286,7 +9294,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.9,
 "panel": -1,
@@ -9317,7 +9325,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.933,
 "panel": -1,
@@ -9348,7 +9356,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 14.967,
 "panel": -1,
@@ -9379,7 +9387,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.0,
 "panel": -1,
@@ -9410,7 +9418,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.033,
 "panel": -1,
@@ -9441,7 +9449,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.067,
 "panel": -1,
@@ -9472,7 +9480,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.1,
 "panel": -1,
@@ -9503,7 +9511,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.133,
 "panel": -1,
@@ -9534,7 +9542,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.167,
 "panel": -1,
@@ -9565,7 +9573,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.2,
 "panel": -1,
@@ -9596,7 +9604,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.233,
 "panel": -1,
@@ -9627,7 +9635,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.267,
 "panel": -1,
@@ -9658,7 +9666,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.3,
 "panel": -1,
@@ -9689,7 +9697,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.333,
 "panel": -1,
@@ -9720,7 +9728,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.367,
 "panel": -1,
@@ -9751,7 +9759,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.4,
 "panel": -1,
@@ -9782,7 +9790,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.433,
 "panel": -1,
@@ -9813,7 +9821,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.467,
 "panel": -1,
@@ -9844,7 +9852,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.5,
 "panel": -1,
@@ -9875,7 +9883,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.533,
 "panel": -1,
@@ -9906,7 +9914,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.567,
 "panel": -1,
@@ -9937,7 +9945,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.6,
 "panel": -1,
@@ -9968,7 +9976,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.633,
 "panel": -1,
@@ -9978,9 +9986,9 @@
 {
 "t": 15.6667,
 "mode": "strip",
-"k": 2.769022982634408,
-"X0": 0.0064851450611627115,
-"Y0": 924.6181343476047,
+"k": 2.768949482474196,
+"X0": 0.01584633287285442,
+"Y0": 924.6277485831017,
 "boxes": [
 {
 "n": 1,
@@ -9995,7 +10003,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.667,
 "panel": -1,
@@ -10005,9 +10013,9 @@
 {
 "t": 15.7,
 "mode": "strip",
-"k": 2.7596045122366513,
-"X0": 0.29979524389926837,
-"Y0": 922.4123887905682,
+"k": 2.7562072706059277,
+"X0": 0.7332507432551267,
+"Y0": 922.8568366497616,
 "boxes": [
 {
 "n": 1,
@@ -10022,7 +10030,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.7,
 "panel": -1,
@@ -10032,9 +10040,9 @@
 {
 "t": 15.7333,
 "mode": "strip",
-"k": 2.7369357125444216,
-"X0": 1.0004501040776006,
-"Y0": 917.0557343623882,
+"k": 2.725601840116385,
+"X0": 2.4527225704226794,
+"Y0": 918.5388723441783,
 "boxes": [
 {
 "n": 1,
@@ -10049,7 +10057,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.733,
 "panel": -1,
@@ -10059,9 +10067,9 @@
 {
 "t": 15.7667,
 "mode": "strip",
-"k": 2.7021967187138385,
-"X0": 2.058984329238683,
-"Y0": 908.7130099671963,
+"k": 2.6788742050151884,
+"X0": 5.066723171606583,
+"Y0": 911.7650310792698,
 "boxes": [
 {
 "n": 1,
@@ -10076,7 +10084,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.767,
 "panel": -1,
@@ -10086,9 +10094,9 @@
 {
 "t": 15.8,
 "mode": "strip",
-"k": 2.656691312497483,
-"X0": 3.415790826130035,
-"Y0": 897.5310248257573,
+"k": 2.6179856560970447,
+"X0": 8.448642240636104,
+"Y0": 902.592583088575,
 "boxes": [
 {
 "n": 1,
@@ -10103,7 +10111,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.8,
 "panel": -1,
@@ -10113,9 +10121,9 @@
 {
 "t": 15.8333,
 "mode": "strip",
-"k": 2.60180143047106,
-"X0": 5.003236011738153,
-"Y0": 883.6423188437036,
+"k": 2.5450300199403997,
+"X0": 12.456273783267534,
+"Y0": 891.0510729379458,
 "boxes": [
 {
 "n": 1,
@@ -10130,7 +10138,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.833,
 "panel": -1,
@@ -10140,9 +10148,9 @@
 {
 "t": 15.8667,
 "mode": "strip",
-"k": 2.538944874585976,
-"X0": 6.747553545858068,
-"Y0": 867.1685292472173,
+"k": 2.462152390299491,
+"X0": 16.934839970087836,
+"Y0": 877.1476952640446,
 "boxes": [
 {
 "n": 1,
@@ -10157,7 +10165,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.867,
 "panel": -1,
@@ -10167,9 +10175,9 @@
 {
 "t": 15.9,
 "mode": "strip",
-"k": 2.4695374568973913,
-"X0": 8.570593633095058,
-"Y0": 848.2235004532532,
+"k": 2.37147740422391,
+"X0": 21.71974614450903,
+"Y0": 860.872192566334,
 "boxes": [
 {
 "n": 1,
@@ -10184,7 +10192,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.9,
 "panel": -1,
@@ -10194,9 +10202,9 @@
 {
 "t": 15.9333,
 "mode": "strip",
-"k": 2.3949604077485955,
-"X0": 10.391490055757743,
-"Y0": 826.9162476835727,
+"k": 2.275049044018479,
+"X0": 26.639218111036172,
+"Y0": 842.2015437195535,
 "boxes": [
 {
 "n": 1,
@@ -10211,7 +10219,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.933,
 "panel": -1,
@@ -10221,9 +10229,9 @@
 {
 "t": 15.9667,
 "mode": "strip",
-"k": 2.316533499475646,
-"X0": 12.128294836176593,
-"Y0": 803.3538630310871,
+"k": 2.174782927497093,
+"X0": 31.516948445692066,
+"Y0": 821.1046685255842,
 "boxes": [
 {
 "n": 1,
@@ -10238,7 +10246,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 15.967,
 "panel": -1,
@@ -10248,9 +10256,9 @@
 {
 "t": 16.0,
 "mode": "strip",
-"k": 2.235494004443584,
-"X0": 13.69961978863492,
-"Y0": 777.644433774401,
+"k": 2.0724311665368798,
+"X0": 36.17485890075966,
+"Y0": 797.5473386552151,
 "boxes": [
 {
 "n": 1,
@@ -10265,7 +10273,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.0,
 "panel": -1,
@@ -10275,9 +10283,9 @@
 {
 "t": 16.0333,
 "mode": "strip",
-"k": 2.152981328713679,
-"X0": 15.026314412723394,
-"Y0": 749.9000252993314,
+"k": 1.9695591655019207,
+"X0": 40.436068531161936,
+"Y0": 771.49745431726,
 "boxes": [
 {
 "n": 1,
@@ -10292,7 +10300,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.033,
 "panel": -1,
@@ -10302,9 +10310,9 @@
 {
 "t": 16.0667,
 "mode": "strip",
-"k": 2.070026946398518,
-"X0": 16.033199961161927,
-"Y0": 720.2397638861537,
+"k": 1.8675332111699672,
+"X0": 44.128139837953825,
+"Y0": 742.9308151803295,
 "boxes": [
 {
 "n": 1,
@@ -10319,7 +10327,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.067,
 "panel": -1,
@@ -10329,9 +10337,9 @@
 {
 "t": 16.1,
 "mode": "strip",
-"k": 1.9875491050481962,
-"X0": 16.65086957367589,
-"Y0": 688.7930369475848,
+"k": 1.76751736987487,
+"X0": 47.08665616042805,
+"Y0": 711.8374801810004,
 "boxes": [
 {
 "n": 1,
@@ -10346,7 +10354,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.1,
 "panel": -1,
@@ -10356,9 +10364,9 @@
 {
 "t": 16.1333,
 "mode": "strip",
-"k": 1.9063516754044338,
-"X0": 16.817553709871277,
-"Y0": 655.702809353922,
+"k": 1.6704780373610773,
+"X0": 49.159161129502365,
+"Y0": 678.2287709965306,
 "boxes": [
 {
 "n": 1,
@@ -10373,7 +10381,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.133,
 "panel": -1,
@@ -10383,9 +10391,9 @@
 {
 "t": 16.1667,
 "mode": "strip",
-"k": 1.8271264728884862,
-"X0": 16.481038464178994,
-"Y0": 621.1290337706922,
+"k": 1.5771944553764228,
+"X0": 50.20946383441719,
+"Y0": 642.1449256745148,
 "boxes": [
 {
 "n": 1,
@@ -10400,7 +10408,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.167,
 "panel": -1,
@@ -10410,9 +10418,9 @@
 {
 "t": 16.2,
 "mode": "strip",
-"k": 1.7504583748972034,
-"X0": 15.600611564240126,
-"Y0": 585.2521102113664,
+"k": 1.488273585343075,
+"X0": 50.1222803670758,
+"Y0": 603.663350267296,
 "boxes": [
 {
 "n": 1,
@@ -10427,7 +10435,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.2,
 "panel": -1,
@@ -10437,9 +10445,9 @@
 {
 "t": 16.2333,
 "mode": "strip",
-"k": 1.6768325883291004,
-"X0": 14.148996954392658,
-"Y0": 548.276325296861,
+"k": 1.404167882323829,
+"X0": 48.80814292458814,
+"Y0": 562.9073461253479,
 "boxes": [
 {
 "n": 1,
@@ -10454,7 +10462,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.233,
 "panel": -1,
@@ -10464,9 +10472,9 @@
 {
 "t": 16.2667,
 "mode": "strip",
-"k": 1.6066434768374824,
-"X0": 12.114224042237765,
-"Y0": 510.43317536057646,
+"k": 1.325194713207594,
+"X0": 46.208461573691636,
+"Y0": 520.0551085896084,
 "boxes": [
 {
 "n": 1,
@@ -10481,7 +10489,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.267,
 "panel": -1,
@@ -10491,9 +10499,9 @@
 {
 "t": 16.3,
 "mode": "strip",
-"k": 1.5402044289125914,
-"X0": 9.501362340284857,
-"Y0": 471.9844502557346,
+"k": 1.2515563870484276,
+"X0": 42.300571772517685,
+"Y0": 475.3487003634774,
 "boxes": [
 {
 "n": 1,
@@ -10508,7 +10516,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.3,
 "panel": -1,
@@ -10518,9 +10526,9 @@
 {
 "t": 16.3333,
 "mode": "strip",
-"k": 1.4777583289412153,
-"X0": 6.334036999966997,
-"Y0": 433.2249276381027,
+"k": 1.1833599933578975,
+"X0": 37.102544425778774,
+"Y0": 429.1026027220712,
 "boxes": [
 {
 "n": 1,
@@ -10535,7 +10543,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.333,
 "panel": -1,
@@ -10545,9 +10553,9 @@
 {
 "t": 16.3667,
 "mode": "strip",
-"k": 1.4194882781041702,
-"X0": 2.6556264933006446,
-"Y0": 394.484502177805,
+"k": 1.1206364616542692,
+"X0": 30.677477383876635,
+"Y0": 381.711344843937,
 "boxes": [
 {
 "n": 1,
@@ -10562,7 +10570,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.367,
 "panel": -1,
@@ -10572,9 +10580,9 @@
 {
 "t": 16.4,
 "mode": "strip",
-"k": 1.3655282959602557,
-"X0": -1.469968421309943,
-"Y0": 356.1295526096676,
+"k": 1.0633584534125962,
+"X0": 23.136931932820346,
+"Y0": 333.6556131264957,
 "boxes": [
 {
 "n": 1,
@@ -10589,7 +10597,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.4,
 "panel": -1,
@@ -10599,9 +10607,9 @@
 {
 "t": 16.4333,
 "mode": "strip",
-"k": 1.3159738137811114,
-"X0": -5.9581039487854355,
-"Y0": 318.56333417814926,
+"k": 1.011456870714014,
+"X0": 14.643130337241814,
+"Y0": 285.50615792914846,
 "boxes": [
 {
 "n": 1,
@@ -10616,7 +10624,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.433,
 "panel": -1,
@@ -10626,9 +10634,9 @@
 {
 "t": 16.4667,
 "mode": "strip",
-"k": 1.2708918453369902,
-"X0": -10.70384383586088,
-"Y0": 282.2251776089397,
+"k": 0.9648359128561093,
+"X0": 5.409497503615285,
+"Y0": 237.92475653014264,
 "boxes": [
 {
 "n": 1,
@@ -10643,7 +10651,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.467,
 "panel": -1,
@@ -10653,9 +10661,9 @@
 {
 "t": 16.5,
 "mode": "strip",
-"k": 1.2303307891718493,
-"X0": -15.58320134500849,
-"Y0": 247.5882811552948,
+"k": 0.9233867341857803,
+"X0": -4.300881119663927,
+"Y0": 191.66147161557092,
 "boxes": [
 {
 "n": 1,
@@ -10670,7 +10678,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.5,
 "panel": -1,
@@ -10680,9 +10688,9 @@
 {
 "t": 16.5333,
 "mode": "strip",
-"k": 1.1943298786772956,
-"X0": -20.45528136845246,
-"Y0": 215.15590239536516,
+"k": 0.8869998567141246,
+"X0": -14.179294216406788,
+"Y0": 147.5474785253923,
 "boxes": [
 {
 "n": 1,
@@ -10697,7 +10705,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.533,
 "panel": -1,
@@ -10707,9 +10715,9 @@
 {
 "t": 16.5667,
 "mode": "strip",
-"k": 1.1629283535141606,
-"X0": -25.165410396268555,
-"Y0": 185.45579384445284,
+"k": 0.8555765743982028,
+"X0": -23.878283948695184,
+"Y0": 106.48283530485946,
 "boxes": [
 {
 "n": 1,
@@ -10724,7 +10732,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.567,
 "panel": -1,
@@ -10734,9 +10742,9 @@
 {
 "t": 16.6,
 "mode": "strip",
-"k": 1.1361744798818445,
-"X0": -29.549310254618774,
-"Y0": 159.03278297592271,
+"k": 0.8290396581384546,
+"X0": -33.02162149240826,
+"Y0": 69.41874841913523,
 "boxes": [
 {
 "n": 1,
@@ -10751,7 +10759,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.6,
 "panel": -1,
@@ -10761,9 +10769,9 @@
 {
 "t": 16.6333,
 "mode": "strip",
-"k": 1.1141346001934769,
-"X0": -33.43832849843818,
-"Y0": 136.43947374532866,
+"k": 0.8073437382410855,
+"X0": -41.21748223409975,
+"Y0": 37.33415018108121,
 "boxes": [
 {
 "n": 1,
@@ -10778,7 +10786,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.633,
 "panel": -1,
@@ -10788,9 +10796,9 @@
 {
 "t": 16.6667,
 "mode": "strip",
-"k": 1.0969024479349907,
-"X0": -36.66568442637242,
-"Y0": 118.22514256384329,
+"k": 0.7904858119414153,
+"X0": -48.07472894750322,
+"Y0": 11.206750881896596,
 "boxes": [
 {
 "n": 1,
@@ -10805,7 +10813,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.667,
 "panel": -1,
@@ -10815,9 +10823,9 @@
 {
 "t": 16.7,
 "mode": "strip",
-"k": 1.0846090246687135,
-"X0": -39.07362625478959,
-"Y0": 104.92301443336066,
+"k": 0.7785164063560477,
+"X0": -53.22197457924585,
+"Y0": -8.020850605689247,
 "boxes": [
 {
 "n": 1,
@@ -10832,7 +10840,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.7,
 "panel": -1,
@@ -10842,9 +10850,9 @@
 {
 "t": 16.7333,
 "mode": "strip",
-"k": 1.0774334080100942,
-"X0": -40.52132459153415,
-"Y0": 97.0362301042569,
+"k": 0.7715520324100427,
+"X0": -56.32882981037892,
+"Y0": -19.47894027015036,
 "boxes": [
 {
 "n": 1,
@@ -10859,7 +10867,7 @@
 "p": 1
 }
 ],
-"bar": "4 eye & ENT practices recommended",
+"bar": "5 eye & ENT practices recommended",
 "hook": 0.0,
 "hook_t": 16.733,
 "panel": -1,
@@ -10869,9 +10877,9 @@
 {
 "t": 16.7667,
 "mode": "strip",
-"k": 1.0755339394930867,
-"X0": -40.90986676190724,
-"Y0": 94.93308054416661,
+"k": 0.7697111579523727,
+"X0": -57.16425425175072,
+"Y0": -22.541741861547507,
 "boxes": [
 {
 "n": 1,
@@ -10896,9 +10904,9 @@
 {
 "t": 16.8,
 "mode": "strip",
-"k": 1.0755457228558762,
-"X0": -40.90728220275125,
-"Y0": 94.94432621391434,
+"k": 0.7697195907739548,
+"X0": -57.16149161430329,
+"Y0": -22.526028045577732,
 "boxes": [
 {
 "n": 1,
@@ -10923,9 +10931,9 @@
 {
 "t": 16.8333,
 "mode": "strip",
-"k": 1.075574866718335,
-"X0": -40.9008900401987,
-"Y0": 94.97213913855671,
+"k": 0.7697404477225795,
+"X0": -57.15465902639485,
+"Y0": -22.487164448369185,
 "boxes": [
 {
 "n": 1,
@@ -10950,9 +10958,9 @@
 {
 "t": 16.8667,
 "mode": "strip",
-"k": 1.075621077853545,
-"X0": -40.89075519982572,
-"Y0": 95.01623682056038,
+"k": 0.7697735189489602,
+"X0": -57.14382588702813,
+"Y0": -22.425545809795494,
 "boxes": [
 {
 "n": 1,
@@ -10977,9 +10985,9 @@
 {
 "t": 16.9,
 "mode": "strip",
-"k": 1.075684063034589,
-"X0": -40.87694294543485,
-"Y0": 95.07633529073519,
+"k": 0.7698185946038092,
+"X0": -57.12906195673642,
+"Y0": -22.34156892610804,
 "boxes": [
 {
 "n": 1,
@@ -11004,9 +11012,9 @@
 {
 "t": 16.9333,
 "mode": "strip",
-"k": 1.0757635290345486,
-"X0": -40.8595188586047,
-"Y0": 95.1521491972162,
+"k": 0.7698754648378399,
+"X0": -57.11043733572393,
+"Y0": -22.235632525597794,
 "boxes": [
 {
 "n": 1,
@@ -11031,9 +11039,9 @@
 {
 "t": 16.9667,
 "mode": "strip",
-"k": 1.0758591826265065,
-"X0": -40.838548818528295,
-"Y0": 95.24339189318971,
+"k": 0.7699439198017649,
+"X0": -57.08802244231535,
+"Y0": -22.10813714601727,
 "boxes": [
 {
 "n": 1,
@@ -11058,9 +11066,9 @@
 {
 "t": 17.0,
 "mode": "strip",
-"k": 1.0759707305835444,
-"X0": -40.81409898214915,
-"Y0": 95.3497755233218,
+"k": 0.7700237496462972,
+"X0": -57.06188799172307,
+"Y0": -21.959485013809854,
 "boxes": [
 {
 "n": 1,
@@ -11085,9 +11093,9 @@
 {
 "t": 17.0333,
 "mode": "strip",
-"k": 1.076097879678745,
-"X0": -40.786235764604214,
-"Y0": 95.4710111088541,
+"k": 0.7701147445221498,
+"X0": -57.03210497514257,
+"Y0": -21.7900799252036,
 "boxes": [
 {
 "n": 1,
@@ -11112,9 +11120,9 @@
 {
 "t": 17.0667,
 "mode": "strip",
-"k": 1.07624033668519,
-"X0": -40.755025819982166,
-"Y0": 95.6068086313253,
+"k": 0.7702166945800354,
+"X0": -56.998744639185105,
+"Y0": -21.600327129225434,
 "boxes": [
 {
 "n": 1,
@@ -11139,9 +11147,9 @@
 {
 "t": 17.1,
 "mode": "strip",
-"k": 1.076397808375962,
-"X0": -40.72053602240459,
-"Y0": 95.75687711489013,
+"k": 0.770329389970667,
+"X0": -56.961878465655246,
+"Y0": -21.390633212676676,
 "boxes": [
 {
 "n": 1,
@@ -11166,9 +11174,9 @@
 {
 "t": 17.1333,
 "mode": "strip",
-"k": 1.0765700015241426,
-"X0": -40.68283344743867,
-"Y0": 95.92092470719331,
+"k": 0.7704526208447574,
+"X0": -56.92157815168301,
+"Y0": -21.161405987124454,
 "boxes": [
 {
 "n": 1,
@@ -11193,9 +11201,9 @@
 {
 "t": 17.1667,
 "mode": "strip",
-"k": 1.0767566229028147,
-"X0": -40.641985353847446,
-"Y0": 96.09865875877654,
+"k": 0.7705861773530198,
+"X0": -56.87791559021653,
+"Y0": -20.913054377944263,
 "boxes": [
 {
 "n": 1,
@@ -11220,9 +11228,9 @@
 {
 "t": 17.2,
 "mode": "strip",
-"k": 1.0769573792850602,
-"X0": -40.598059165685584,
-"Y0": 96.28978590098154,
+"k": 0.7707298496461669,
+"X0": -56.83096285088439,
+"Y0": -20.645988315466184,
 "boxes": [
 {
 "n": 1,
@@ -11247,9 +11255,9 @@
 {
 "t": 17.2333,
 "mode": "strip",
-"k": 1.077171977443961,
-"X0": -40.55112245474595,
-"Y0": 96.4940121223267,
+"k": 0.7708834278749113,
+"X0": -56.78079216123257,
+"Y0": -20.360618628250904,
 "boxes": [
 {
 "n": 1,
@@ -11274,9 +11282,9 @@
 {
 "t": 17.2667,
 "mode": "strip",
-"k": 1.0774001241525994,
-"X0": -40.50124292336346,
-"Y0": 96.7110428433291,
+"k": 0.7710467021899664,
+"X0": -56.72747588834352,
+"Y0": -20.05735693853876,
 "boxes": [
 {
 "n": 1,
@@ -11301,9 +11309,9 @@
 {
 "t": 17.3,
 "mode": "strip",
-"k": 1.077641526184058,
-"X0": -40.44848838758199,
-"Y0": 96.94058298974733,
+"k": 0.7712194627420449,
+"X0": -56.67108652084343,
+"Y0": -19.73661555990816,
 "boxes": [
 {
 "n": 1,
@@ -11328,9 +11336,9 @@
 {
 "t": 17.3333,
 "mode": "strip",
-"k": 1.0778958903114184,
-"X0": -40.39292676068891,
-"Y0": 97.18233706422325,
+"k": 0.7714014996818596,
+"X0": -56.61169665130208,
+"Y0": -19.398807397166365,
 "boxes": [
 {
 "n": 1,
@@ -11355,9 +11363,9 @@
 {
 "t": 17.3667,
 "mode": "strip",
-"k": 1.0781629233077632,
-"X0": -40.33462603712255,
-"Y0": 97.436009216304,
+"k": 0.7715926031601235,
+"X0": -56.54937895903157,
+"Y0": -19.044345848508556,
 "boxes": [
 {
 "n": 1,
@@ -11382,9 +11390,9 @@
 {
 "t": 17.4,
 "mode": "strip",
-"k": 1.0784423319461744,
-"X0": -40.273654276756474,
-"Y0": 97.70130331082089,
+"k": 0.7717925633275494,
+"X0": -56.484206193287775,
+"Y0": -18.673644709968585,
 "boxes": [
 {
 "n": 1,
@@ -11409,9 +11417,9 @@
 {
 "t": 17.4333,
 "mode": "strip",
-"k": 1.0787338229997343,
-"X0": -40.210079589565055,
-"Y0": 97.97792299461173,
+"k": 0.7720011703348505,
+"X0": -56.416251156879326,
+"Y0": -18.287118082187362,
 "boxes": [
 {
 "n": 1,
@@ -11436,9 +11444,9 @@
 {
 "t": 17.4667,
 "mode": "strip",
-"k": 1.079037103241525,
-"X0": -40.14397012067357,
-"Y0": 98.26557176156962,
+"k": 0.7722182143327394,
+"X0": -56.34558669018779,
+"Y0": -17.885180279518863,
 "boxes": [
 {
 "n": 1,
@@ -11463,9 +11471,9 @@
 {
 "t": 17.5,
 "mode": "strip",
-"k": 1.0793518794446284,
-"X0": -40.07539403579625,
-"Y0": 98.56395301600287,
+"k": 0.772443485471929,
+"X0": -56.27228565560222,
+"Y0": -17.46824574149673,
 "boxes": [
 {
 "n": 1,
@@ -11490,9 +11498,9 @@
 {
 "t": 17.5333,
 "mode": "strip",
-"k": 1.0796778583821274,
-"X0": -40.00441950706528,
-"Y0": 98.8727701342948,
+"k": 0.7726767739031324,
+"X0": -56.1964209223718,
+"Y0": -17.036728946673293,
 "boxes": [
 {
 "n": 1,
@@ -11517,9 +11525,9 @@
 {
 "t": 17.5667,
 "mode": "strip",
-"k": 1.0800147468271035,
-"X0": -39.9311146992533,
-"Y0": 99.19172652485076,
+"k": 0.7729178697770623,
+"X0": -56.11806535187915,
+"Y0": -16.591044328856697,
 "boxes": [
 {
 "n": 1,
@@ -11544,9 +11552,9 @@
 {
 "t": 17.6,
 "mode": "strip",
-"k": 1.0803622515526392,
-"X0": -39.8555477563913,
-"Y0": 99.52052568632519,
+"k": 0.7731665632444318,
+"X0": -56.03729178333603,
+"Y0": -16.131606195747963,
 "boxes": [
 {
 "n": 1,
@@ -11571,9 +11579,9 @@
 {
 "t": 17.6333,
 "mode": "strip",
-"k": 1.0807200793318166,
-"X0": -39.77778678878431,
-"Y0": 99.85887126411706,
+"k": 0.7734226444559534,
+"X0": -55.95417301990469,
+"Y0": -15.658828649998668,
 "boxes": [
 {
 "n": 1,
@@ -11598,9 +11606,9 @@
 {
 "t": 17.6667,
 "mode": "strip",
-"k": 1.081087936937718,
-"X0": -39.69789986042619,
-"Y0": 100.20646710513017,
+"k": 0.7736859035623406,
+"X0": -55.86878181524506,
+"Y0": -15.17312551269356,
 "boxes": [
 {
 "n": 1,
@@ -11625,9 +11633,9 @@
 {
 "t": 17.7,
 "mode": "strip",
-"k": 1.0814655311434254,
-"X0": -39.61595497681506,
-"Y0": 100.56301731078884,
+"k": 0.7739561307143058,
+"X0": -55.78119086049114,
+"Y0": -14.67491024927017,
 "boxes": [
 {
 "n": 1,
@@ -11652,9 +11660,9 @@
 {
 "t": 17.7333,
 "mode": "strip",
-"k": 1.0818525687220213,
-"X0": -39.53202007316969,
-"Y0": 100.92822628830993,
+"k": 0.7742331160625622,
+"X0": -55.691472771655185,
+"Y0": -14.16459589787587,
 "boxes": [
 {
 "n": 1,
@@ -11679,9 +11687,9 @@
 {
 "t": 17.7667,
 "mode": "strip",
-"k": 1.0822487564465875,
-"X0": -39.44616300304861,
-"Y0": 101.30179880022183,
+"k": 0.7745166497578225,
+"X0": -55.5997000774627,
+"Y0": -13.64259500017306,
 "boxes": [
 {
 "n": 1,
@@ -11706,9 +11714,9 @@
 {
 "t": 17.8,
 "mode": "strip",
-"k": 1.0826538010902063,
-"X0": -39.358451527371216,
-"Y0": 101.68344001213461,
+"k": 0.7748065219507996,
+"X0": -55.505945207617344,
+"Y0": -13.109319534590213,
 "boxes": [
 {
 "n": 1,
@@ -11733,9 +11741,9 @@
 {
 "t": 17.8333,
 "mode": "strip",
-"k": 1.0830674094259598,
-"X0": -39.26895330384198,
-"Y0": 102.07285553875693,
+"k": 0.7751025227922066,
+"X0": -55.41028048149593,
+"Y0": -12.565180852019694,
 "boxes": [
 {
 "n": 1,
@@ -11760,9 +11768,9 @@
 {
 "t": 17.8667,
 "mode": "strip",
-"k": 1.0834892882269307,
-"X0": -39.17773587677701,
-"Y0": 102.46975148816148,
+"k": 0.7754044424327563,
+"X0": -55.31277809727473,
+"Y0": -12.010589613967113,
 "boxes": [
 {
 "n": 1,
@@ -11787,9 +11795,9 @@
 {
 "t": 17.9,
 "mode": "strip",
-"k": 1.0839191442662004,
-"X0": -39.084866667333074,
-"Y0": 102.87383450429866,
+"k": 0.7757120710231614,
+"X0": -55.213510121484575,
+"Y0": -11.44595573314291,
 "boxes": [
 {
 "n": 1,
@@ -11814,9 +11822,9 @@
 {
 "t": 17.9333,
 "mode": "strip",
-"k": 1.0843566843168515,
-"X0": -38.99041296413779,
-"Y0": 103.2848118077668,
+"k": 0.7760251987141351,
+"X0": -55.112548478995905,
+"Y0": -10.871688316496375,
 "boxes": [
 {
 "n": 1,
@@ -11841,9 +11849,9 @@
 {
 "t": 17.9667,
 "mode": "strip",
-"k": 1.0848016151519664,
-"X0": -38.89444191432108,
-"Y0": 103.70239123483407,
+"k": 0.7763436156563901,
+"X0": -55.009964943432294,
+"Y0": -10.28819561068758,
 "boxes": [
 {
 "n": 1,
@@ -11868,9 +11876,9 @@
 {
 "t": 18.0,
 "mode": "strip",
-"k": 1.085253643544627,
-"X0": -38.79702051494624,
-"Y0": 104.12628127472362,
+"k": 0.7766671120006395,
+"X0": -54.90583112801065,
+"Y0": -9.695884949988113,
 "boxes": [
 {
 "n": 1,
@@ -11895,9 +11903,9 @@
 {
 "t": 18.0333,
 "mode": "strip",
-"k": 1.0857124762679156,
-"X0": -38.69821560483928,
-"Y0": 104.55619110516409,
+"k": 0.7769954778975962,
+"X0": -54.800218476808254,
+"Y0": -9.095162706607198,
 "boxes": [
 {
 "n": 1,
@@ -11922,9 +11930,9 @@
 {
 "t": 18.0667,
 "mode": "strip",
-"k": 1.086177820094914,
-"X0": -38.59809385681581,
-"Y0": 104.99183062621216,
+"k": 0.7773285034979726,
+"X0": -54.693198256453485,
+"Y0": -8.486434243428903,
 "boxes": [
 {
 "n": 1,
@@ -11949,9 +11957,9 @@
 {
 "t": 18.1,
 "mode": "strip",
-"k": 1.0866493817987048,
-"X0": -38.4967217703024,
-"Y0": 105.43291049235643,
+"k": 0.7776659789524821,
+"X0": -54.58484154823918,
+"Y0": -7.870103869152672,
 "boxes": [
 {
 "n": 1,
@@ -11976,9 +11984,9 @@
 {
 "t": 18.1333,
 "mode": "strip",
-"k": 1.0871268681523703,
-"X0": -38.394165664352755,
-"Y0": 105.87914214290618,
+"k": 0.7780076944118376,
+"X0": -54.475219240657395,
+"Y0": -7.24657479583243,
 "boxes": [
 {
 "n": 1,
@@ -12003,9 +12011,9 @@
 {
 "t": 18.1667,
 "mode": "strip",
-"k": 1.0876099859289925,
-"X0": -38.29049167105447,
-"Y0": 106.33023783067836,
+"k": 0.7783534400267519,
+"X0": -54.364402022351925,
+"Y0": -6.616249098789922,
 "boxes": [
 {
 "n": 1,
@@ -12030,9 +12038,9 @@
 {
 "t": 18.2,
 "mode": "strip",
-"k": 1.088098441901653,
-"X0": -38.185765729325794,
-"Y0": 106.7859106489883,
+"k": 0.7787030059479376,
+"X0": -54.2524603754878,
+"Y0": -5.979527678899331,
 "boxes": [
 {
 "n": 1,
@@ -12057,9 +12065,9 @@
 {
 "t": 18.2333,
 "mode": "strip",
-"k": 1.0885919428434352,
-"X0": -38.080053579098944,
-"Y0": 107.2458745569594,
+"k": 0.7790561823261082,
+"X0": -54.13946456953363,
+"Y0": -5.33681022722476,
 "boxes": [
 {
 "n": 1,
@@ -12084,9 +12092,9 @@
 {
 "t": 18.2667,
 "mode": "strip",
-"k": 1.0890901955274204,
-"X0": -37.97342075588915,
-"Y0": 107.70984440315317,
+"k": 0.7794127593119761,
+"X0": -54.02548465545655,
+"Y0": -4.68849519199739,
 "boxes": [
 {
 "n": 1,
@@ -12111,9 +12119,9 @@
 {
 "t": 18.3,
 "mode": "strip",
-"k": 1.0895929067266907,
-"X0": -37.86593258574479,
-"Y0": 108.17753594754197,
+"k": 0.7797725270562543,
+"X0": -53.910590460324414,
+"Y0": -4.0349797479152585,
 "boxes": [
 {
 "n": 1,
@@ -12138,9 +12146,9 @@
 {
 "t": 18.3333,
 "mode": "strip",
-"k": 1.0900997832143289,
-"X0": -37.75765418057753,
-"Y0": 108.64866588182804,
+"k": 0.7801352757096557,
+"X0": -53.79485158231421,
+"Y0": -3.3766597677506525,
 "boxes": [
 {
 "n": 1,
@@ -12165,9 +12173,9 @@
 {
 "t": 18.3667,
 "mode": "strip",
-"k": 1.0906105317634167,
-"X0": -37.648650433869165,
-"Y0": 109.1229518481232,
+"k": 0.7805007954228934,
+"X0": -53.67833738612288,
+"Y0": -2.7139297962471574,
 "boxes": [
 {
 "n": 1,
@@ -12192,9 +12200,9 @@
 {
 "t": 18.4,
 "mode": "strip",
-"k": 1.0911248591470364,
-"X0": -37.53898601675209,
-"Y0": 109.6001124560031,
+"k": 0.7808688763466801,
+"X0": -53.56111699877812,
+"Y0": -2.047183026290895,
 "boxes": [
 {
 "n": 1,
@@ -12219,9 +12227,9 @@
 {
 "t": 18.4333,
 "mode": "strip",
-"k": 1.0916424721382705,
-"X0": -37.428725374460555,
-"Y0": 110.07986729794868,
+"k": 0.7812393086317289,
+"X0": -53.44325930584483,
+"Y0": -1.376811277333445,
 "boxes": [
 {
 "n": 1,
@@ -12246,9 +12254,9 @@
 {
 "t": 18.4667,
 "mode": "strip",
-"k": 1.0921630775102007,
-"X0": -37.31793272315002,
-"Y0": 110.56193696318508,
+"k": 0.7816118824287525,
+"X0": -53.32483294802532,
+"Y0": -0.7032049760539394,
 "boxes": [
 {
 "n": 1,
@@ -12273,9 +12281,9 @@
 {
 "t": 18.5,
 "mode": "strip",
-"k": 1.0926863820359094,
-"X0": -37.206672047080474,
-"Y0": 111.04604304993711,
+"k": 0.7819863878884638,
+"X0": -53.20590631814875,
+"Y0": -0.02675313923509748,
 "boxes": [
 {
 "n": 1,
@@ -12300,9 +12308,9 @@
 {
 "t": 18.5333,
 "mode": "strip",
-"k": 1.093212092488479,
-"X0": -37.09500709616168,
-"Y0": 111.53190817611016,
+"k": 0.7823626151615759,
+"X0": -53.08654755854707,
+"Y0": 0.6521566411629465,
 "boxes": [
 {
 "n": 1,
@@ -12327,9 +12335,9 @@
 {
 "t": 18.5667,
 "mode": "strip",
-"k": 1.0937399156409913,
-"X0": -36.98300138385662,
-"Y0": 112.01925598841342,
+"k": 0.7827403543988014,
+"X0": -52.966824558814096,
+"Y0": 1.3331382107483023,
 "boxes": [
 {
 "n": 1,
@@ -12354,9 +12362,9 @@
 {
 "t": 18.6,
 "mode": "strip",
-"k": 1.0942695582665287,
-"X0": -36.87071818543916,
-"Y0": 112.50781116993937,
+"k": 0.7831193957508535,
+"X0": -52.846804953943064,
+"Y0": 2.015806863291118,
 "boxes": [
 {
 "n": 1,
@@ -12381,9 +12389,9 @@
 {
 "t": 18.6333,
 "mode": "strip",
-"k": 1.0948007271381732,
-"X0": -36.758220536604114,
-"Y0": 112.99729944621322,
+"k": 0.7834995293684449,
+"X0": -52.726556122840975,
+"Y0": 2.699779349173923,
 "boxes": [
 {
 "n": 1,
@@ -12408,9 +12416,9 @@
 {
 "t": 18.6667,
 "mode": "strip",
-"k": 1.0953331290290074,
-"X0": -36.64557123242446,
-"Y0": 113.4874475897285,
+"k": 0.7838805454022885,
+"X0": -52.606145187214025,
+"Y0": 3.384673881731487,
 "boxes": [
 {
 "n": 1,
@@ -12435,9 +12443,9 @@
 {
 "t": 18.7,
 "mode": "strip",
-"k": 1.0958664707121129,
-"X0": -36.5328328266543,
-"Y0": 113.9779834229812,
+"k": 0.7842622340030974,
+"X0": -52.48563901082224,
+"Y0": 4.070110141489749,
 "boxes": [
 {
 "n": 1,
@@ -12462,9 +12470,9 @@
 {
 "t": 18.7333,
 "mode": "strip",
-"k": 1.0964004589605723,
-"X0": -36.42006763137232,
-"Y0": 114.46863582002095,
+"k": 0.7846443853215841,
+"X0": -52.36510419909891,
+"Y0": 4.755709278331551,
 "boxes": [
 {
 "n": 1,
@@ -12489,9 +12497,9 @@
 {
 "t": 18.7667,
 "mode": "strip",
-"k": 1.0969348005474675,
-"X0": -36.3073377169637,
-"Y0": 114.95913470652886,
+"k": 0.7850267895084618,
+"X0": -52.244607099130604,
+"Y0": 5.441093911609187,
 "boxes": [
 {
 "n": 1,
@@ -12516,9 +12524,9 @@
 {
 "t": 18.8,
 "mode": "strip",
-"k": 1.0974692022458812,
-"X0": -36.19470491243621,
-"Y0": 115.44921105844332,
+"k": 0.7854092367144435,
+"X0": -52.12421379999569,
+"Y0": 6.12588812822014,
 "boxes": [
 {
 "n": 1,
@@ -12543,9 +12551,9 @@
 {
 "t": 18.8333,
 "mode": "strip",
-"k": 1.098003370828895,
-"X0": -36.08223080606791,
-"Y0": 115.93859689914098,
+"k": 0.785791517090242,
+"X0": -52.003990133456,
+"Y0": 6.8097174786717005,
 "boxes": [
 {
 "n": 1,
@@ -12570,9 +12578,9 @@
 {
 "t": 18.8667,
 "mode": "strip",
-"k": 1.0985370130695913,
-"X0": -35.96997674638186,
-"Y0": 116.4270252951959,
+"k": 0.78617342078657,
+"X0": -51.88400167499938,
+"Y0": 7.492208971151513,
 "boxes": [
 {
 "n": 1,
@@ -12597,9 +12605,9 @@
 {
 "t": 18.9,
 "mode": "strip",
-"k": 1.0990698357410524,
-"X0": -35.85800384344586,
-"Y0": 116.91423035072444,
+"k": 0.7865547379541407,
+"X0": -51.76431374522849,
+"Y0": 8.17299106362816,
 "boxes": [
 {
 "n": 1,
@@ -12624,9 +12632,9 @@
 {
 "t": 18.9333,
 "mode": "strip",
-"k": 1.0996015456163604,
-"X0": -35.74637297049301,
-"Y0": 117.39994720033371,
+"k": 0.7869352587436668,
+"X0": -51.644991411593196,
+"Y0": 8.8516936539977,
 "boxes": [
 {
 "n": 1,
@@ -12651,9 +12659,9 @@
 {
 "t": 18.9667,
 "mode": "strip",
-"k": 1.1001318494685974,
-"X0": -35.63514476586002,
-"Y0": 117.88391200068838,
+"k": 0.7873147733058612,
+"X0": -51.52609949046237,
+"Y0": 9.527948068297974,
 "boxes": [
 {
 "n": 1,
@@ -12678,9 +12686,9 @@
 {
 "t": 19.0,
 "mode": "strip",
-"k": 1.1006604540708458,
-"X0": -35.524379635239995,
-"Y0": 118.36586192070786,
+"k": 0.787693071791437,
+"X0": -51.40770254953199,
+"Y0": 10.201387047012759,
 "boxes": [
 {
 "n": 1,
@@ -12705,9 +12713,9 @@
 {
 "t": 19.0333,
 "mode": "strip",
-"k": 1.1011870661961876,
-"X0": -35.41413775424684,
-"Y0": 118.84553513040873,
+"k": 0.7880699443511068,
+"X0": -51.28986491056625,
+"Y0": 10.87164472948075,
 "boxes": [
 {
 "n": 1,
@@ -12732,9 +12740,9 @@
 {
 "t": 19.0667,
 "mode": "strip",
-"k": 1.101711392617705,
-"X0": -35.304479071287545,
-"Y0": 119.32267078840721,
+"k": 0.7884451811355836,
+"X0": -51.17265065246761,
+"Y0": 11.538356636431217,
 "boxes": [
 {
 "n": 1,
@@ -12759,9 +12767,9 @@
 {
 "t": 19.1,
 "mode": "strip",
-"k": 1.10223314010848,
-"X0": -35.19546331073997,
-"Y0": 119.79700902809213,
+"k": 0.7888185722955805,
+"X0": -51.056123614673425,
+"Y0": 12.201159650665886,
 "boxes": [
 {
 "n": 1,
@@ -12786,9 +12794,9 @@
 {
 "t": 19.1333,
 "mode": "strip",
-"k": 1.1027520154415953,
-"X0": -35.08714997643227,
-"Y0": 120.26829094248546,
+"k": 0.7891899079818102,
+"X0": -50.94034740087574,
+"Y0": 12.859691995899766,
 "boxes": [
 {
 "n": 1,
@@ -12813,9 +12821,9 @@
 {
 "t": 19.1667,
 "mode": "strip",
-"k": 1.1032677253901324,
-"X0": -34.97959835542255,
-"Y0": 120.73625856779711,
+"k": 0.7895589783449856,
+"X0": -50.82538538306045,
+"Y0": 13.513593213787317,
 "boxes": [
 {
 "n": 1,
@@ -12840,9 +12848,9 @@
 {
 "t": 19.2,
 "mode": "strip",
-"k": 1.1037799767271743,
-"X0": -34.87286752207365,
-"Y0": 121.20065486569501,
+"k": 0.7899255735358197,
+"X0": -50.71130070586358,
+"Y0": 14.16250413914372,
 "boxes": [
 {
 "n": 1,
@@ -12867,9 +12875,9 @@
 {
 "t": 19.2333,
 "mode": "strip",
-"k": 1.1042884762258025,
-"X0": -34.76701634242295,
-"Y0": 121.66122370429127,
+"k": 0.7902894837050254,
+"X0": -50.598156291241736,
+"Y0": 14.806066873379223,
 "boxes": [
 {
 "n": 1,
@@ -12894,9 +12902,9 @@
 {
 "t": 19.2667,
 "mode": "strip",
-"k": 1.1047929306590991,
-"X0": -34.66210347884214,
-"Y0": 122.11770983786732,
+"k": 0.7906504990033153,
+"X0": -50.48601484345323,
+"Y0": 15.443924756166098,
 "boxes": [
 {
 "n": 1,
@@ -12921,9 +12929,9 @@
 {
 "t": 19.3,
 "mode": "strip",
-"k": 1.1052930468001472,
-"X0": -34.55818739498608,
-"Y0": 122.5698588853412,
+"k": 0.7910084095814028,
+"X0": -50.374938854347704,
+"Y0": 16.075722335353248,
 "boxes": [
 {
 "n": 1,
@@ -12948,9 +12956,9 @@
 {
 "t": 19.3333,
 "mode": "strip",
-"k": 1.105788531422028,
-"X0": -34.455326361028,
-"Y0": 123.01741730748824,
+"k": 0.7913630055900004,
+"X0": -50.26499060896222,
+"Y0": 16.701105335134343,
 "boxes": [
 {
 "n": 1,
@@ -12975,9 +12983,9 @@
 {
 "t": 19.3667,
 "mode": "strip",
-"k": 1.1062790912978244,
-"X0": -34.35357845917761,
-"Y0": 123.46013238293165,
+"k": 0.7917140771798213,
+"X0": -50.15623219141932,
+"Y0": 17.319720622499062,
 "boxes": [
 {
 "n": 1,
@@ -13002,9 +13010,9 @@
 {
 "t": 19.4,
 "mode": "strip",
-"k": 1.106764433200618,
-"X0": -34.2530015894819,
-"Y0": 123.89775218290231,
+"k": 0.7920614145015781,
+"X0": -50.048725491127755,
+"Y0": 17.931216171965616,
 "boxes": [
 {
 "n": 1,
@@ -13029,9 +13037,9 @@
 {
 "t": 19.4333,
 "mode": "strip",
-"k": 1.1072442639034912,
-"X0": -34.153653475904235,
-"Y0": 124.33002554478799,
+"k": 0.7924048077059838,
+"X0": -49.94253220928039,
+"Y0": 18.53524102861911,
 "boxes": [
 {
 "n": 1,
@@ -13056,9 +13064,9 @@
 {
 "t": 19.4667,
 "mode": "strip",
-"k": 1.1077182901795262,
-"X0": -34.055591672682255,
-"Y0": 124.75670204447033,
+"k": 0.7927440469437514,
+"X0": -49.8377138656499,
+"Y0": 19.13144526945848,
 "boxes": [
 {
 "n": 1,
@@ -13083,9 +13091,9 @@
 {
 "t": 19.5,
 "mode": "strip",
-"k": 1.1081862188018055,
-"X0": -33.958873570960435,
-"Y0": 125.17753196746446,
+"k": 0.793078922365594,
+"X0": -49.73433180567892,
+"Y0": 19.719479963068125,
 "boxes": [
 {
 "n": 1,
@@ -13110,9 +13118,9 @@
 {
 "t": 19.5333,
 "mode": "strip",
-"k": 1.108647756543411,
-"X0": -33.863556405697835,
-"Y0": 125.59226627886414,
+"k": 0.7934092241222239,
+"X0": -49.632447207863095,
+"Y0": 20.29899712762267,
 "boxes": [
 {
 "n": 1,
@@ -13137,9 +13145,9 @@
 {
 "t": 19.5667,
 "mode": "strip",
-"k": 1.1091026101774246,
-"X0": -33.769697262847416,
-"Y0": 126.00065659210304,
+"k": 0.7937347423643544,
+"X0": -49.532121091425296,
+"Y0": 20.869649687236006,
 "boxes": [
 {
 "n": 1,
@@ -13164,9 +13172,9 @@
 {
 "t": 19.6,
 "mode": "strip",
-"k": 1.109550486476929,
-"X0": -33.6773530868071,
-"Y0": 126.40245513653451,
+"k": 0.7940552672426985,
+"X0": -49.43341432428019,
+"Y0": 21.43109142666026,
 "boxes": [
 {
 "n": 1,
@@ -13191,9 +13199,9 @@
 {
 "t": 19.6333,
 "mode": "strip",
-"k": 1.1099910922150058,
-"X0": -33.58658068814108,
-"Y0": 126.7974147238358,
+"k": 0.7943705889079686,
+"X0": -49.336387631287494,
+"Y0": 21.982976944340407,
 "boxes": [
 {
 "n": 1,
@@ -13218,9 +13226,9 @@
 {
 "t": 19.6667,
 "mode": "strip",
-"k": 1.1104241341647378,
-"X0": -33.497436751569296,
-"Y0": 127.18528871324474,
+"k": 0.7946804975108783,
+"X0": -49.24110160279179,
+"Y0": 22.52496160384021,
 "boxes": [
 {
 "n": 1,
@@ -13245,9 +13253,9 @@
 {
 "t": 19.7,
 "mode": "strip",
-"k": 1.1108493190992068,
-"X0": -33.40997784422592,
-"Y0": 127.56583097562623,
+"k": 0.79498478320214,
+"X0": -49.14761670345021,
+"Y0": 23.056701483630604,
 "boxes": [
 {
 "n": 1,
@@ -13272,9 +13280,9 @@
 {
 "t": 19.7333,
 "mode": "strip",
-"k": 1.111266353791495,
-"X0": -33.3242604241845,
-"Y0": 127.93879585637876,
+"k": 0.7952832361324667,
+"X0": -49.05599328134497,
+"Y0": 23.577853325258047,
 "boxes": [
 {
 "n": 1,
@@ -13299,9 +13307,9 @@
 {
 "t": 19.7667,
 "mode": "strip",
-"k": 1.1116749450146848,
-"X0": -33.240340849250344,
-"Y0": 128.30393813717774,
+"k": 0.7955756464525714,
+"X0": -48.966291577381185,
+"Y0": 24.088074479889883,
 "boxes": [
 {
 "n": 1,
@@ -13326,9 +13334,9 @@
 {
 "t": 19.8,
 "mode": "strip",
-"k": 1.1120747995418585,
-"X0": -33.158275386019056,
-"Y0": 128.66101299656066,
+"k": 0.795861804313167,
+"X0": -48.87857173497025,
+"Y0": 24.587022853235112,
 "boxes": [
 {
 "n": 1,
@@ -13353,9 +13361,9 @@
 {
 "t": 19.8333,
 "mode": "strip",
-"k": 1.1124656241460977,
-"X0": -33.07812021920202,
-"Y0": 129.0097759693516,
+"k": 0.7961414998649661,
+"X0": -48.79289380999717,
+"Y0": 25.07435684885081,
 "boxes": [
 {
 "n": 1,
@@ -13380,9 +13388,9 @@
 {
 "t": 19.8667,
 "mode": "strip",
-"k": 1.112847125600485,
-"X0": -32.9999314612173,
-"Y0": 129.3499829049298,
+"k": 0.796414523258682,
+"X0": -48.7093177810726,
+"Y0": 25.54973530982943,
 "boxes": [
 {
 "n": 1,
@@ -13407,9 +13415,9 @@
 {
 "t": 19.9,
 "mode": "strip",
-"k": 1.1132190106781026,
-"X0": -32.92376516204803,
-"Y0": 129.681389924335,
+"k": 0.7966806646450274,
+"X0": -48.62790356007045,
+"Y0": 26.01281745885899,
 "boxes": [
 {
 "n": 1,
@@ -13434,9 +13442,9 @@
 {
 "t": 19.9333,
 "mode": "strip",
-"k": 1.1135809861520325,
-"X0": -32.849677319367174,
-"Y0": 130.00375337621358,
+"k": 0.7969397141747152,
+"X0": -48.54871100295034,
+"Y0": 26.46326283666781,
 "boxes": [
 {
 "n": 1,
@@ -13461,9 +13469,9 @@
 {
 "t": 19.9667,
 "mode": "strip",
-"k": 1.1139327587953571,
-"X0": -32.777723888930325,
-"Y0": 130.31682979159848,
+"k": 0.7971914619984585,
+"X0": -48.47179992086629,
+"Y0": 26.900731238837125,
 "boxes": [
 {
 "n": 1,
@@ -13488,9 +13496,9 @@
 {
 "t": 20.0,
 "mode": "strip",
-"k": 1.1142740353811584,
-"X0": -32.70796079523694,
-"Y0": 130.62037583752135,
+"k": 0.7974356982669697,
+"X0": -48.39723009156265,
+"Y0": 27.324882650981408,
 "boxes": [
 {
 "n": 1,
@@ -13515,9 +13523,9 @@
 {
 "t": 20.0333,
 "mode": "strip",
-"k": 1.1146045226825188,
-"X0": -32.64044394246088,
-"Y0": 130.9141482694522,
+"k": 0.7976722131309624,
+"X0": -48.32506127105762,
+"Y0": 27.735377182293405,
 "boxes": [
 {
 "n": 1,
@@ -13542,9 +13550,9 @@
 {
 "t": 20.0667,
 "mode": "strip",
-"k": 1.11492392747252,
-"X0": -32.57522922565229,
-"Y0": 131.19790388255944,
+"k": 0.7979007967411489,
+"X0": -48.25535320561721,
+"Y0": 28.13187499743549,
 "boxes": [
 {
 "n": 1,
@@ -13569,9 +13577,9 @@
 {
 "t": 20.1,
 "mode": "strip",
-"k": 1.1152319565242446,
-"X0": -32.51237254221144,
-"Y0": 131.47139946178584,
+"k": 0.7981212392482423,
+"X0": -48.188165644019364,
+"Y0": 28.514036246782325,
 "boxes": [
 {
 "n": 1,
@@ -13596,9 +13604,9 @@
 {
 "t": 20.1333,
 "mode": "strip",
-"k": 1.1155283166107748,
-"X0": -32.451929803637,
-"Y0": 131.73439173073052,
+"k": 0.7983333308029555,
+"X0": -48.12355835011192,
+"Y0": 28.881520994991888,
 "boxes": [
 {
 "n": 1,
@@ -13623,9 +13631,9 @@
 {
 "t": 20.1667,
 "mode": "strip",
-"k": 1.1158127145051928,
-"X0": -32.39395694755052,
-"Y0": 131.98663729932946,
+"k": 0.7985368615560017,
+"X0": -48.06159111566535,
+"Y0": 29.233989147898,
 "boxes": [
 {
 "n": 1,
@@ -13650,9 +13658,9 @@
 {
 "t": 20.2,
 "mode": "strip",
-"k": 1.1160848569805806,
-"X0": -32.33850994999932,
-"Y0": 132.22789261032426,
+"k": 0.7987316216580933,
+"X0": -48.002323773523614,
+"Y0": 29.571100377710763,
 "boxes": [
 {
 "n": 1,
@@ -13677,9 +13685,9 @@
 {
 "t": 20.2333,
 "mode": "strip",
-"k": 1.1163444508100202,
-"X0": -32.285644838040184,
-"Y0": 132.4579138845096,
+"k": 0.7989174012599435,
+"X0": -47.94581621105456,
+"Y0": 29.892514046508268,
 "boxes": [
 {
 "n": 1,
@@ -13704,9 +13712,9 @@
 {
 "t": 20.2667,
 "mode": "strip",
-"k": 1.1165912027665943,
-"X0": -32.235417702606895,
-"Y0": 132.6764570647449,
+"k": 0.799093990512265,
+"X0": -47.89212838390438,
+"Y0": 30.197889128003908,
 "boxes": [
 {
 "n": 1,
@@ -13731,9 +13739,9 @@
 {
 "t": 20.3,
 "mode": "strip",
-"k": 1.1168248196233848,
-"X0": -32.187884711664736,
-"Y0": 132.88327775871812,
+"k": 0.799261179565771,
+"X0": -47.84132033005818,
+"Y0": 30.486884127569056,
 "boxes": [
 {
 "n": 1,
@@ -13758,9 +13766,9 @@
 {
 "t": 20.3333,
 "mode": "strip",
-"k": 1.1170450081534737,
-"X0": -32.143102123654785,
-"Y0": 133.07813118044783,
+"k": 0.7994187585711742,
+"X0": -47.79345218421082,
+"Y0": 30.759157000492223,
 "boxes": [
 {
 "n": 1,
@@ -13785,9 +13793,9 @@
 {
 "t": 20.3667,
 "mode": "strip",
-"k": 1.1172514751299434,
-"X0": -32.10112630123223,
-"Y0": 133.26077209050743,
+"k": 0.7995665176791874,
+"X0": -47.7485841924516,
+"Y0": 31.014365068453117,
 "boxes": [
 {
 "n": 1,
@@ -13812,9 +13820,9 @@
 {
 "t": 20.4,
 "mode": "strip",
-"k": 1.117443927325876,
-"X0": -32.06201372530185,
-"Y0": 133.43095473495407,
+"k": 0.7997042470405237,
+"X0": -47.706776727267,
+"Y0": 31.25216493418725,
 "boxes": [
 {
 "n": 1,
@@ -13839,9 +13847,9 @@
 {
 "t": 20.4333,
 "mode": "strip",
-"k": 1.1176220715143543,
-"X0": -32.02582100935584,
-"Y0": 133.58843278294478,
+"k": 0.7998317368058959,
+"X0": -47.66809030286632,
+"Y0": 31.472212394314283,
 "boxes": [
 {
 "n": 1,
@@ -13866,9 +13874,9 @@
 {
 "t": 20.4667,
 "mode": "strip",
-"k": 1.1177856144684593,
-"X0": -31.99260491411772,
-"Y0": 133.73295926301796,
+"k": 0.7999487771260169,
+"X0": -47.63258559083434,
+"Y0": 31.674162350305323,
 "boxes": [
 {
 "n": 1,
@@ -13893,9 +13901,9 @@
 {
 "t": 20.5,
 "mode": "strip",
-"k": 1.117934262961274,
-"X0": -31.962422362496824,
-"Y0": 133.86428649802633,
+"k": 0.8000551581515997,
+"X0": -47.60032343611667,
+"Y0": 31.857668717560273,
 "boxes": [
 {
 "n": 1,
@@ -13920,9 +13928,9 @@
 {
 "t": 20.5333,
 "mode": "strip",
-"k": 1.1180677237658805,
-"X0": -31.935330454860065,
-"Y0": 133.98216603868707,
+"k": 0.8001506700333569,
+"X0": -47.57136487334333,
+"Y0": 32.02238433255752,
 "boxes": [
 {
 "n": 1,
@@ -13947,9 +13955,9 @@
 {
 "t": 20.5667,
 "mode": "strip",
-"k": 1.118185703655361,
-"X0": -31.91138648462436,
-"Y0": 134.08634859573772,
+"k": 0.800235102922002,
+"X0": -47.54577114349564,
+"Y0": 32.167960858054585,
 "boxes": [
 {
 "n": 1,
@@ -13974,9 +13982,9 @@
 {
 "t": 20.6,
 "mode": "strip",
-"k": 1.1182879094027973,
-"X0": -31.890647954177552,
-"Y0": 134.17658397066316,
+"k": 0.8003082469682472,
+"X0": -47.52360371092411,
+"Y0": 32.29404868629081,
 "boxes": [
 {
 "n": 1,
@@ -14001,9 +14009,9 @@
 {
 "t": 20.6333,
 "mode": "strip",
-"k": 1.118374047781272,
-"X0": -31.873172591131862,
-"Y0": 134.25262098497478,
+"k": 0.8003698923228059,
+"X0": -47.504924280721866,
+"Y0": 32.40029684016622,
 "boxes": [
 {
 "n": 1,
@@ -14028,9 +14036,9 @@
 {
 "t": 20.6667,
 "mode": "strip",
-"k": 1.1184438255638671,
-"X0": -31.85901836491871,
-"Y0": 134.31420740800502,
+"k": 0.8004198291363906,
+"X0": -47.48979481646276,
+"Y0": 32.486352872349926,
 "boxes": [
 {
 "n": 1,
@@ -14055,9 +14063,9 @@
 {
 "t": 20.7,
 "mode": "strip",
-"k": 1.118496949523665,
-"X0": -31.848243503729776,
-"Y0": 134.3610898831953,
+"k": 0.8004578475597146,
+"X0": -47.4782775583096,
+"Y0": 32.551862762278915,
 "boxes": [
 {
 "n": 1,
@@ -14082,9 +14090,9 @@
 {
 "t": 20.7333,
 "mode": "strip",
-"k": 1.1185331264337475,
-"X0": -31.840906511812705,
-"Y0": 134.39301385284,
+"k": 0.8004837377434906,
+"X0": -47.47043504150176,
+"Y0": 32.59647081100161,
 "boxes": [
 {
 "n": 1,
@@ -14109,9 +14117,9 @@
 {
 "t": 20.7667,
 "mode": "strip",
-"k": 1.1185520630671968,
-"X0": -31.837066187128897,
-"Y0": 134.40972348125695,
+"k": 0.8004972898384314,
+"X0": -47.46633011522937,
+"Y0": 32.61981953382201,
 "boxes": [
 {
 "n": 1,
@@ -14136,9 +14144,9 @@
 {
 "t": 20.8,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14163,9 +14171,9 @@
 {
 "t": 20.8333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14190,9 +14198,9 @@
 {
 "t": 20.8667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14217,9 +14225,9 @@
 {
 "t": 20.9,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14244,9 +14252,9 @@
 {
 "t": 20.9333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14271,9 +14279,9 @@
 {
 "t": 20.9667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14298,9 +14306,9 @@
 {
 "t": 21.0,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14325,9 +14333,9 @@
 {
 "t": 21.0333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14352,9 +14360,9 @@
 {
 "t": 21.0667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14379,9 +14387,9 @@
 {
 "t": 21.1,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14406,9 +14414,9 @@
 {
 "t": 21.1333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14433,9 +14441,9 @@
 {
 "t": 21.1667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14460,9 +14468,9 @@
 {
 "t": 21.2,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14487,9 +14495,9 @@
 {
 "t": 21.2333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14514,9 +14522,9 @@
 {
 "t": 21.2667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14541,9 +14549,9 @@
 {
 "t": 21.3,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14568,9 +14576,9 @@
 {
 "t": 21.3333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14595,9 +14603,9 @@
 {
 "t": 21.3667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14622,9 +14630,9 @@
 {
 "t": 21.4,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14649,9 +14657,9 @@
 {
 "t": 21.4333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14676,9 +14684,9 @@
 {
 "t": 21.4667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14703,9 +14711,9 @@
 {
 "t": 21.5,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14730,9 +14738,9 @@
 {
 "t": 21.5333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14757,9 +14765,9 @@
 {
 "t": 21.5667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14784,9 +14792,9 @@
 {
 "t": 21.6,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14811,9 +14819,9 @@
 {
 "t": 21.6333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14838,9 +14846,9 @@
 {
 "t": 21.6667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14865,9 +14873,9 @@
 {
 "t": 21.7,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14892,9 +14900,9 @@
 {
 "t": 21.7333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14919,9 +14927,9 @@
 {
 "t": 21.7667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14946,9 +14954,9 @@
 {
 "t": 21.8,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -14973,9 +14981,9 @@
 {
 "t": 21.8333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15000,9 +15008,9 @@
 {
 "t": 21.8667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15027,9 +15035,9 @@
 {
 "t": 21.9,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15054,9 +15062,9 @@
 {
 "t": 21.9333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15081,9 +15089,9 @@
 {
 "t": 21.9667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15108,9 +15116,9 @@
 {
 "t": 22.0,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15135,9 +15143,9 @@
 {
 "t": 22.0333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15162,9 +15170,9 @@
 {
 "t": 22.0667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15189,9 +15197,9 @@
 {
 "t": 22.1,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15216,9 +15224,9 @@
 {
 "t": 22.1333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15243,9 +15251,9 @@
 {
 "t": 22.1667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15270,9 +15278,9 @@
 {
 "t": 22.2,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15297,9 +15305,9 @@
 {
 "t": 22.2333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15324,9 +15332,9 @@
 {
 "t": 22.2667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15351,9 +15359,9 @@
 {
 "t": 22.3,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15378,9 +15386,9 @@
 {
 "t": 22.3333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15405,9 +15413,9 @@
 {
 "t": 22.3667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15432,9 +15440,9 @@
 {
 "t": 22.4,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15459,9 +15467,9 @@
 {
 "t": 22.4333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15486,9 +15494,9 @@
 {
 "t": 22.4667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15513,9 +15521,9 @@
 {
 "t": 22.5,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15540,9 +15548,9 @@
 {
 "t": 22.5333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15567,9 +15575,9 @@
 {
 "t": 22.5667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15594,9 +15602,9 @@
 {
 "t": 22.6,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15621,9 +15629,9 @@
 {
 "t": 22.6333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15648,9 +15656,9 @@
 {
 "t": 22.6667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15675,9 +15683,9 @@
 {
 "t": 22.7,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15702,9 +15710,9 @@
 {
 "t": 22.7333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15729,9 +15737,9 @@
 {
 "t": 22.7667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15756,9 +15764,9 @@
 {
 "t": 22.8,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15783,9 +15791,9 @@
 {
 "t": 22.8333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15810,9 +15818,9 @@
 {
 "t": 22.8667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15837,9 +15845,9 @@
 {
 "t": 22.9,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15864,9 +15872,9 @@
 {
 "t": 22.9333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15891,9 +15899,9 @@
 {
 "t": 22.9667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15918,9 +15926,9 @@
 {
 "t": 23.0,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15945,9 +15953,9 @@
 {
 "t": 23.0333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15972,9 +15980,9 @@
 {
 "t": 23.0667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -15999,9 +16007,9 @@
 {
 "t": 23.1,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16026,9 +16034,9 @@
 {
 "t": 23.1333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16053,9 +16061,9 @@
 {
 "t": 23.1667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16080,9 +16088,9 @@
 {
 "t": 23.2,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16107,9 +16115,9 @@
 {
 "t": 23.2333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16134,9 +16142,9 @@
 {
 "t": 23.2667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16161,9 +16169,9 @@
 {
 "t": 23.3,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16188,9 +16196,9 @@
 {
 "t": 23.3333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16215,9 +16223,9 @@
 {
 "t": 23.3667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16242,9 +16250,9 @@
 {
 "t": 23.4,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16269,9 +16277,9 @@
 {
 "t": 23.4333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16296,9 +16304,9 @@
 {
 "t": 23.4667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16323,9 +16331,9 @@
 {
 "t": 23.5,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16350,9 +16358,9 @@
 {
 "t": 23.5333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16377,9 +16385,9 @@
 {
 "t": 23.5667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16404,9 +16412,9 @@
 {
 "t": 23.6,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16431,9 +16439,9 @@
 {
 "t": 23.6333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16458,9 +16466,9 @@
 {
 "t": 23.6667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16485,9 +16493,9 @@
 {
 "t": 23.7,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16512,9 +16520,9 @@
 {
 "t": 23.7333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16539,9 +16547,9 @@
 {
 "t": 23.7667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16566,9 +16574,9 @@
 {
 "t": 23.8,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16593,9 +16601,9 @@
 {
 "t": 23.8333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16620,9 +16628,9 @@
 {
 "t": 23.8667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16647,9 +16655,9 @@
 {
 "t": 23.9,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16674,9 +16682,9 @@
 {
 "t": 23.9333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16701,9 +16709,9 @@
 {
 "t": 23.9667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16728,9 +16736,9 @@
 {
 "t": 24.0,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16755,9 +16763,9 @@
 {
 "t": 24.0333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16782,9 +16790,9 @@
 {
 "t": 24.0667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16809,9 +16817,9 @@
 {
 "t": 24.1,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16836,9 +16844,9 @@
 {
 "t": 24.1333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16863,9 +16871,9 @@
 {
 "t": 24.1667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16890,9 +16898,9 @@
 {
 "t": 24.2,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16917,9 +16925,9 @@
 {
 "t": 24.2333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16944,9 +16952,9 @@
 {
 "t": 24.2667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16971,9 +16979,9 @@
 {
 "t": 24.3,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -16998,9 +17006,9 @@
 {
 "t": 24.3333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17025,9 +17033,9 @@
 {
 "t": 24.3667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17052,9 +17060,9 @@
 {
 "t": 24.4,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17079,9 +17087,9 @@
 {
 "t": 24.4333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17106,9 +17114,9 @@
 {
 "t": 24.4667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17133,9 +17141,9 @@
 {
 "t": 24.5,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17160,9 +17168,9 @@
 {
 "t": 24.5333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17187,9 +17195,9 @@
 {
 "t": 24.5667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17214,9 +17222,9 @@
 {
 "t": 24.6,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17241,9 +17249,9 @@
 {
 "t": 24.6333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17268,9 +17276,9 @@
 {
 "t": 24.6667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17295,9 +17303,9 @@
 {
 "t": 24.7,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17322,9 +17330,9 @@
 {
 "t": 24.7333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17349,9 +17357,9 @@
 {
 "t": 24.7667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17376,9 +17384,9 @@
 {
 "t": 24.8,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17403,9 +17411,9 @@
 {
 "t": 24.8333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17430,9 +17438,9 @@
 {
 "t": 24.8667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17457,9 +17465,9 @@
 {
 "t": 24.9,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17484,9 +17492,9 @@
 {
 "t": 24.9333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17511,9 +17519,9 @@
 {
 "t": 24.9667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17538,9 +17546,9 @@
 {
 "t": 25.0,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17565,9 +17573,9 @@
 {
 "t": 25.0333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17592,9 +17600,9 @@
 {
 "t": 25.0667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17619,9 +17627,9 @@
 {
 "t": 25.1,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17646,9 +17654,9 @@
 {
 "t": 25.1333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17673,9 +17681,9 @@
 {
 "t": 25.1667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17700,9 +17708,9 @@
 {
 "t": 25.2,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17727,9 +17735,9 @@
 {
 "t": 25.2333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17754,9 +17762,9 @@
 {
 "t": 25.2667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17781,9 +17789,9 @@
 {
 "t": 25.3,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17808,9 +17816,9 @@
 {
 "t": 25.3333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17835,9 +17843,9 @@
 {
 "t": 25.3667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17862,9 +17870,9 @@
 {
 "t": 25.4,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17889,9 +17897,9 @@
 {
 "t": 25.4333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17916,9 +17924,9 @@
 {
 "t": 25.4667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17943,9 +17951,9 @@
 {
 "t": 25.5,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17970,9 +17978,9 @@
 {
 "t": 25.5333,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,
@@ -17997,9 +18005,9 @@
 {
 "t": 25.5667,
 "mode": "strip",
-"k": 1.118555031273191,
-"X0": -31.836464250594048,
-"Y0": 134.41234256601035,
+"k": 0.8004994140496616,
+"X0": -47.46568670476293,
+"Y0": 32.62347923722314,
 "boxes": [
 {
 "n": 1,

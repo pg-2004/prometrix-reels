@@ -1,6 +1,6 @@
 # Safdarjung Enclave: who must NOT get this clip
 
-ChatGPT's recorded answer (rec/answer.txt) names: Dr. Pankaj Sareen, Dr. Saurabh Kumar Goyal, Dr. Rakesh Gupta, Dr Sudhir Kumar, Dr. Sudhir Kumar.
+ChatGPT's recorded answer (rec/answer.txt) names: Dr. Pankaj Sareen, Dr. Saurabh Kumar Goyal, Dr. Rakesh Gupta, Dr Sudhir Kumar.
 
 C6 targets in Safdarjung Enclave: 24. Matched by name or clinic: 0.
 

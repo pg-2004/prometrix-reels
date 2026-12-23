@@ -41,6 +41,8 @@ def _row(it):
 
 anchors = sorted((it for it in layout["items"]
                   if ((re.fullmatch(r"(\d+\.|Dr\.?)", (it["own"] or "").strip()) and 125 <= it["x"] <= 260)
+                      or (C.get("combined") and re.fullmatch(r"\d+\.", (it["own"] or "").strip()) and 10 <= it["x"] < 125
+                          and any(re.match(r"Dr\b", x["own"] or "") for x in layout["items"] if abs(x["y"] - it["y"]) < 3 and x["x"] > it["x"]))
                       or (C.get("combined") and re.match(r"(Dr\b|Prof\.)", it["own"] or "") and len(it["own"]) < 110 and "|" not in it["own"]
                           and it["tag"] in ("SPAN", "STRONG", "B", "H3", "H4", "P", "LI", "A", "DIV") and 20 <= it["x"] <= 260 and it["w"] > 40))
                   and it["y"] < layout["msgBottom"] - 200), key=lambda it: it["y"])
@@ -65,6 +67,14 @@ if C.get("combined"):
         names.append({"n": len(names) + 1, "label": lab.strip(),
                       "x0": it["x"] - 7, "x1": max(x["x"] + x["w"] for x in row) + 7,
                       "y0": it["y"] - 6, "y1": it["y"] + it["h"] + 6})
+    # the written list ends at a gap of > 450 px after 3+ names (what follows is the map card / sources, not the answer)
+    cut = []
+    for b in names:
+        gaps = sorted(cut[k + 1]["y0"] - cut[k]["y0"] for k in range(len(cut) - 1))
+        if len(cut) >= 3 and b["y0"] - cut[-1]["y0"] > max(450, 1.8 * gaps[len(gaps) // 2]):
+            break
+        cut.append(b)
+    names = [dict(b, n=k + 1) for k, b in enumerate(cut)]
 else:
     names = []
     for it in layout["items"]:

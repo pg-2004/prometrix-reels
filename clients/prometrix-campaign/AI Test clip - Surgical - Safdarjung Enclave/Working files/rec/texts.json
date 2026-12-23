@@ -36,12 +36,12 @@
   },
   {
    "id": "t03",
-   "text": "2 surgical practices recommended",
+   "text": "3 surgical practices recommended",
    "start": 9.511,
    "end": 16.761,
    "x": 0.5,
    "y": 0.0943,
-   "w": 0.9606,
+   "w": 0.9617,
    "em": 0.0444,
    "align": "center",
    "font": "poppins",
@@ -223,12 +223,12 @@
   },
   {
    "id": "t14",
-   "text": "2",
+   "text": "3",
    "start": 17.161,
    "end": 20.336,
    "x": 0.7424,
    "y": 0.5163,
-   "w": 0.1737,
+   "w": 0.178,
    "em": 0.1778,
    "align": "center",
    "font": "poppins",
@@ -496,5 +496,5 @@
  ],
  "frames": 768,
  "seconds": 25.59,
- "n": 2
+ "n": 3
 }

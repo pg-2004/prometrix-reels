@@ -7,23 +7,31 @@
 {
 "n": 1,
 "label": "Dr. Pankaj Sareen",
-"x0": 73.58125305175781,
-"x1": 188.98125457763672,
-"y0": 1262.8499755859375,
-"y1": 1294.8499755859375
+"x0": 8.600000381469727,
+"x1": 164.5500030517578,
+"y0": 598.6000366210938,
+"y1": 632.2000370025635
 },
 {
 "n": 2,
-"label": "Dr Sudhir Kumar",
-"x0": 203.28750610351562,
-"x1": 313.30001068115234,
-"y0": 1434.237548828125,
-"y1": 1466.237548828125
+"label": "Dr. Saurabh Kumar Goyal",
+"x0": 8.600000381469727,
+"x1": 220.8125,
+"y0": 778.6000366210938,
+"y1": 812.2000370025635
+},
+{
+"n": 3,
+"label": "Dr. Rakesh Gupta",
+"x0": 8.600000381469727,
+"x1": 163.2750015258789,
+"y0": 958.6000366210938,
+"y1": 992.2000370025635
 }
 ],
 "frames_dir": "frames",
 "strip": "canvas.png",
-"n": 2,
+"n": 3,
 "panel_geo": {
 "x": 567.5,
 "y": 784.0,
@@ -5230,7 +5238,7 @@
 "X0": 0.0,
 "Y0": 28.66666666666663,
 "boxes": [],
-"bar": "2 surgical practices recommended",
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 9.533,
 "panel": -1,
@@ -5248,7 +5256,7 @@
 "X0": 0.0,
 "Y0": 32.66666666666663,
 "boxes": [],
-"bar": "2 surgical practices recommended",
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 9.567,
 "panel": -1,
@@ -5266,7 +5274,7 @@
 "X0": 0.0,
 "Y0": 36.66666666666663,
 "boxes": [],
-"bar": "2 surgical practices recommended",
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 9.6,
 "panel": -1,
@@ -5284,7 +5292,7 @@
 "X0": 0.0,
 "Y0": 40.66666666666663,
 "boxes": [],
-"bar": "2 surgical practices recommended",
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 9.633,
 "panel": -1,
@@ -5302,7 +5310,7 @@
 "X0": 0.0,
 "Y0": 40.66666666666663,
 "boxes": [],
-"bar": "2 surgical practices recommended",
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 9.667,
 "panel": -1,
@@ -5320,7 +5328,7 @@
 "X0": 0.0,
 "Y0": 44.66666666666663,
 "boxes": [],
-"bar": "2 surgical practices recommended",
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 9.7,
 "panel": -1,
@@ -5338,7 +5346,7 @@
 "X0": 0.0,
 "Y0": 48.66666666666663,
 "boxes": [],
-"bar": "2 surgical practices recommended",
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 9.733,
 "panel": -1,
@@ -5356,7 +5364,7 @@
 "X0": 0.0,
 "Y0": 52.66666666666663,
 "boxes": [],
-"bar": "2 surgical practices recommended",
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 9.767,
 "panel": -1,
@@ -5374,7 +5382,7 @@
 "X0": 0.0,
 "Y0": 54.99999999999996,
 "boxes": [],
-"bar": "2 surgical practices recommended",
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 9.8,
 "panel": -1,
@@ -5392,7 +5400,7 @@
 "X0": 0.0,
 "Y0": 58.99999999999996,
 "boxes": [],
-"bar": "2 surgical practices recommended",
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 9.833,
 "panel": -1,
@@ -5410,7 +5418,7 @@
 "X0": 0.0,
 "Y0": 62.999999999999964,
 "boxes": [],
-"bar": "2 surgical practices recommended",
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 9.867,
 "panel": -1,
@@ -5428,7 +5436,7 @@
 "X0": 0.0,
 "Y0": 66.99999999999997,
 "boxes": [],
-"bar": "2 surgical practices recommended",
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 9.9,
 "panel": -1,
@@ -5446,7 +5454,7 @@
 "X0": 0.0,
 "Y0": 70.99999999999997,
 "boxes": [],
-"bar": "2 surgical practices recommended",
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 9.933,
 "panel": -1,
@@ -5464,7 +5472,7 @@
 "X0": 0.0,
 "Y0": 70.99999999999997,
 "boxes": [],
-"bar": "2 surgical practices recommended",
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 9.967,
 "panel": -1,
@@ -5482,7 +5490,7 @@
 "X0": 0.0,
 "Y0": 74.99999999999997,
 "boxes": [],
-"bar": "2 surgical practices recommended",
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.0,
 "panel": -1,
@@ -5499,8 +5507,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 78.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 0.0
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.033,
 "panel": -1,
@@ -5517,8 +5530,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 82.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 0.133
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.067,
 "panel": -1,
@@ -5535,8 +5553,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 86.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 0.267
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.1,
 "panel": -1,
@@ -5553,8 +5576,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 86.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 0.4
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.133,
 "panel": -1,
@@ -5571,8 +5599,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 90.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 0.533
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.167,
 "panel": -1,
@@ -5589,8 +5622,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 94.99999999999996,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 0.667
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.2,
 "panel": -1,
@@ -5607,8 +5645,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 98.99999999999996,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 0.8
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.233,
 "panel": -1,
@@ -5625,8 +5668,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 102.99999999999996,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 0.933
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.267,
 "panel": -1,
@@ -5643,8 +5691,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 102.99999999999996,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.3,
 "panel": -1,
@@ -5661,8 +5714,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 106.99999999999996,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.333,
 "panel": -1,
@@ -5679,8 +5737,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 108.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.367,
 "panel": -1,
@@ -5697,8 +5760,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 112.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.4,
 "panel": -1,
@@ -5715,8 +5783,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 116.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.433,
 "panel": -1,
@@ -5733,8 +5806,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 120.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.467,
 "panel": -1,
@@ -5751,8 +5829,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 122.99999999999996,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.5,
 "panel": -1,
@@ -5769,8 +5852,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 126.99999999999996,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.533,
 "panel": -1,
@@ -5787,8 +5875,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 128.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.567,
 "panel": -1,
@@ -5805,8 +5898,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 132.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.6,
 "panel": -1,
@@ -5823,8 +5921,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 134.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.633,
 "panel": -1,
@@ -5841,8 +5944,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 138.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.667,
 "panel": -1,
@@ -5859,8 +5967,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 142.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.7,
 "panel": -1,
@@ -5877,8 +5990,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 142.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.733,
 "panel": -1,
@@ -5895,8 +6013,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 146.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.767,
 "panel": -1,
@@ -5913,8 +6036,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 150.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.8,
 "panel": -1,
@@ -5931,8 +6059,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 154.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.833,
 "panel": -1,
@@ -5949,8 +6082,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 158.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.867,
 "panel": -1,
@@ -5967,8 +6105,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 162.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.9,
 "panel": -1,
@@ -5985,8 +6128,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 166.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.933,
 "panel": -1,
@@ -6003,8 +6151,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 170.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 10.967,
 "panel": -1,
@@ -6021,8 +6174,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 172.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.0,
 "panel": -1,
@@ -6039,8 +6197,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 172.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.033,
 "panel": -1,
@@ -6057,8 +6220,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 176.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.067,
 "panel": -1,
@@ -6075,8 +6243,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 178.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.1,
 "panel": -1,
@@ -6093,8 +6266,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 182.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.133,
 "panel": -1,
@@ -6111,8 +6289,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 186.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.167,
 "panel": -1,
@@ -6129,8 +6312,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 188.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.2,
 "panel": -1,
@@ -6147,8 +6335,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 192.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.233,
 "panel": -1,
@@ -6165,8 +6358,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 196.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.267,
 "panel": -1,
@@ -6183,8 +6381,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 196.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.3,
 "panel": -1,
@@ -6201,8 +6404,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 200.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.333,
 "panel": -1,
@@ -6219,8 +6427,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 204.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.367,
 "panel": -1,
@@ -6237,8 +6450,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 208.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.4,
 "panel": -1,
@@ -6255,8 +6473,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 212.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.433,
 "panel": -1,
@@ -6273,8 +6496,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 214.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.467,
 "panel": -1,
@@ -6291,8 +6519,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 218.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.5,
 "panel": -1,
@@ -6309,8 +6542,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 218.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.533,
 "panel": -1,
@@ -6327,8 +6565,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 222.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.567,
 "panel": -1,
@@ -6345,8 +6588,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 226.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.6,
 "panel": -1,
@@ -6363,8 +6611,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 232.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.633,
 "panel": -1,
@@ -6381,8 +6634,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 234.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.667,
 "panel": -1,
@@ -6399,8 +6657,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 234.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.7,
 "panel": -1,
@@ -6417,8 +6680,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 240.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.733,
 "panel": -1,
@@ -6435,8 +6703,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 240.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.767,
 "panel": -1,
@@ -6453,8 +6726,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 244.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.8,
 "panel": -1,
@@ -6471,8 +6749,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 246.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.833,
 "panel": -1,
@@ -6489,8 +6772,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 250.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.867,
 "panel": -1,
@@ -6507,8 +6795,13 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 254.99999999999997,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.9,
 "panel": -1,
@@ -6525,8 +6818,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 259.0,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 0.0
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.933,
 "panel": -1,
@@ -6543,8 +6845,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 263.0,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 0.133
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 11.967,
 "panel": -1,
@@ -6561,8 +6872,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 263.0,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 0.267
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.0,
 "panel": -1,
@@ -6579,8 +6899,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 267.0,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 0.4
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.033,
 "panel": -1,
@@ -6597,8 +6926,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 271.0,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 0.533
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.067,
 "panel": -1,
@@ -6615,8 +6953,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 272.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 0.667
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.1,
 "panel": -1,
@@ -6633,8 +6980,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 276.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 0.8
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.133,
 "panel": -1,
@@ -6651,8 +7007,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 280.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 0.933
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.167,
 "panel": -1,
@@ -6669,8 +7034,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 284.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.2,
 "panel": -1,
@@ -6687,8 +7061,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 288.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.233,
 "panel": -1,
@@ -6705,8 +7088,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 288.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.267,
 "panel": -1,
@@ -6723,8 +7115,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 290.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.3,
 "panel": -1,
@@ -6741,8 +7142,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 294.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.333,
 "panel": -1,
@@ -6759,8 +7169,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 298.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.367,
 "panel": -1,
@@ -6777,8 +7196,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 302.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.4,
 "panel": -1,
@@ -6795,8 +7223,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 306.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.433,
 "panel": -1,
@@ -6813,8 +7250,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 310.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.467,
 "panel": -1,
@@ -6831,8 +7277,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 310.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.5,
 "panel": -1,
@@ -6849,8 +7304,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 314.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.533,
 "panel": -1,
@@ -6867,8 +7331,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 318.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.567,
 "panel": -1,
@@ -6885,8 +7358,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 322.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.6,
 "panel": -1,
@@ -6903,8 +7385,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 326.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.633,
 "panel": -1,
@@ -6921,8 +7412,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 330.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.667,
 "panel": -1,
@@ -6939,8 +7439,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 334.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.7,
 "panel": -1,
@@ -6957,8 +7466,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 338.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.733,
 "panel": -1,
@@ -6975,8 +7493,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 338.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.767,
 "panel": -1,
@@ -6993,8 +7520,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 340.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.8,
 "panel": -1,
@@ -7011,8 +7547,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 344.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.833,
 "panel": -1,
@@ -7029,8 +7574,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 348.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.867,
 "panel": -1,
@@ -7047,8 +7601,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 352.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.9,
 "panel": -1,
@@ -7065,8 +7628,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 356.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.933,
 "panel": -1,
@@ -7083,8 +7655,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 356.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 12.967,
 "panel": -1,
@@ -7101,8 +7682,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 358.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.0,
 "panel": -1,
@@ -7119,8 +7709,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 362.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.033,
 "panel": -1,
@@ -7137,8 +7736,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 366.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.067,
 "panel": -1,
@@ -7155,8 +7763,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 368.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.1,
 "panel": -1,
@@ -7173,8 +7790,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 372.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.133,
 "panel": -1,
@@ -7191,8 +7817,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 372.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.167,
 "panel": -1,
@@ -7209,8 +7844,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 376.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.2,
 "panel": -1,
@@ -7227,8 +7871,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 380.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.233,
 "panel": -1,
@@ -7245,8 +7898,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 384.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.267,
 "panel": -1,
@@ -7263,8 +7925,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 388.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.3,
 "panel": -1,
@@ -7281,8 +7952,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 392.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.333,
 "panel": -1,
@@ -7299,8 +7979,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 394.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.367,
 "panel": -1,
@@ -7317,8 +8006,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 394.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.4,
 "panel": -1,
@@ -7335,8 +8033,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 398.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.433,
 "panel": -1,
@@ -7353,8 +8060,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 402.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.467,
 "panel": -1,
@@ -7371,8 +8087,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 406.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.5,
 "panel": -1,
@@ -7389,8 +8114,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 410.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.533,
 "panel": -1,
@@ -7407,8 +8141,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 414.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.567,
 "panel": -1,
@@ -7425,8 +8168,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 414.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.6,
 "panel": -1,
@@ -7443,8 +8195,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 418.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.633,
 "panel": -1,
@@ -7461,8 +8222,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 422.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.667,
 "panel": -1,
@@ -7479,8 +8249,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 426.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.7,
 "panel": -1,
@@ -7497,8 +8276,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 430.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.733,
 "panel": -1,
@@ -7515,8 +8303,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 434.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.767,
 "panel": -1,
@@ -7533,8 +8330,17 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 434.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.8,
 "panel": -1,
@@ -7551,8 +8357,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 438.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 0.0
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.833,
 "panel": -1,
@@ -7569,8 +8388,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 442.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 0.133
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.867,
 "panel": -1,
@@ -7587,8 +8419,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 446.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 0.267
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.9,
 "panel": -1,
@@ -7605,8 +8450,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 448.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 0.4
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.933,
 "panel": -1,
@@ -7623,8 +8481,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 452.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 0.533
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 13.967,
 "panel": -1,
@@ -7641,8 +8512,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 456.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 0.667
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.0,
 "panel": -1,
@@ -7659,8 +8543,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 460.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 0.8
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.033,
 "panel": -1,
@@ -7677,8 +8574,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 464.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 0.933
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.067,
 "panel": -1,
@@ -7695,8 +8605,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 468.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.1,
 "panel": -1,
@@ -7713,8 +8636,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 468.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.133,
 "panel": -1,
@@ -7731,8 +8667,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 472.66666666666663,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.167,
 "panel": -1,
@@ -7749,8 +8698,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 474.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.2,
 "panel": -1,
@@ -7767,8 +8729,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 478.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.233,
 "panel": -1,
@@ -7785,8 +8760,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 482.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.267,
 "panel": -1,
@@ -7803,8 +8791,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 486.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.3,
 "panel": -1,
@@ -7821,8 +8822,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 486.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.333,
 "panel": -1,
@@ -7839,8 +8853,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 490.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.367,
 "panel": -1,
@@ -7857,8 +8884,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 494.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.4,
 "panel": -1,
@@ -7875,8 +8915,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 498.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.433,
 "panel": -1,
@@ -7893,8 +8946,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 502.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.467,
 "panel": -1,
@@ -7911,8 +8977,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 506.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.5,
 "panel": -1,
@@ -7929,8 +9008,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 506.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.533,
 "panel": -1,
@@ -7947,8 +9039,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 510.99999999999994,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.567,
 "panel": -1,
@@ -7965,8 +9070,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 515.0,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.6,
 "panel": -1,
@@ -7983,8 +9101,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 519.0,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.633,
 "panel": -1,
@@ -8001,8 +9132,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 523.0,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.667,
 "panel": -1,
@@ -8019,8 +9163,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 523.0,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.7,
 "panel": -1,
@@ -8037,8 +9194,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 527.0,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.733,
 "panel": -1,
@@ -8055,8 +9225,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 531.0,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.767,
 "panel": -1,
@@ -8073,8 +9256,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 532.6666666666666,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.8,
 "panel": -1,
@@ -8091,8 +9287,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 536.6666666666666,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.833,
 "panel": -1,
@@ -8109,8 +9318,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 539.0,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.867,
 "panel": -1,
@@ -8127,8 +9349,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 543.0,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.9,
 "panel": -1,
@@ -8145,8 +9380,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 544.6666666666666,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.933,
 "panel": -1,
@@ -8163,8 +9411,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 548.6666666666666,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 14.967,
 "panel": -1,
@@ -8181,8 +9442,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 551.0,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.0,
 "panel": -1,
@@ -8199,8 +9473,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 555.0,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.033,
 "panel": -1,
@@ -8217,8 +9504,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 559.0,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.067,
 "panel": -1,
@@ -8235,8 +9535,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 559.0,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.1,
 "panel": -1,
@@ -8253,8 +9566,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 563.0,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.133,
 "panel": -1,
@@ -8271,8 +9597,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 567.0,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.167,
 "panel": -1,
@@ -8289,8 +9628,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 571.0,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.2,
 "panel": -1,
@@ -8307,8 +9659,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 573.3333333333333,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.233,
 "panel": -1,
@@ -8325,8 +9690,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 573.3333333333333,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.267,
 "panel": -1,
@@ -8343,8 +9721,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 573.3333333333333,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.3,
 "panel": -1,
@@ -8361,8 +9752,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 573.3333333333333,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.333,
 "panel": -1,
@@ -8379,8 +9783,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 573.3333333333333,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.367,
 "panel": -1,
@@ -8397,8 +9814,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 573.3333333333333,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.4,
 "panel": -1,
@@ -8415,8 +9845,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 573.3333333333333,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.433,
 "panel": -1,
@@ -8433,8 +9876,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 573.3333333333333,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.467,
 "panel": -1,
@@ -8451,8 +9907,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 573.3333333333333,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.5,
 "panel": -1,
@@ -8469,8 +9938,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 573.3333333333333,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.533,
 "panel": -1,
@@ -8487,8 +9969,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 573.3333333333333,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.567,
 "panel": -1,
@@ -8505,8 +10000,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 573.3333333333333,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.6,
 "panel": -1,
@@ -8523,8 +10031,21 @@
 "k": 2.769230769230769,
 "X0": 0.0,
 "Y0": 573.3333333333333,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.633,
 "panel": -1,
@@ -8536,9 +10057,22 @@
 "mode": "strip",
 "k": 2.7690560090933722,
 "X0": 0.0037041910534014733,
-"Y0": 573.3363948901231,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 573.2912385135062,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.667,
 "panel": -1,
@@ -8550,9 +10084,22 @@
 "mode": "strip",
 "k": 2.761132357821644,
 "X0": 0.1710797501605441,
-"Y0": 573.4739535576662,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 571.3784005692496,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.7,
 "panel": -1,
@@ -8564,9 +10111,22 @@
 "mode": "strip",
 "k": 2.742043695298409,
 "X0": 0.5696212815643662,
-"Y0": 573.7951318410287,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 566.7357593139207,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.733,
 "panel": -1,
@@ -8578,9 +10138,22 @@
 "mode": "strip",
 "k": 2.712742232603737,
 "X0": 1.1680926756193912,
-"Y0": 574.2592287620306,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 559.5126609269968,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.767,
 "panel": -1,
@@ -8592,9 +10165,22 @@
 "mode": "strip",
 "k": 2.6742687511949264,
 "X0": 1.9281673660652245,
-"Y0": 574.8129380862878,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 549.8458463317523,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.8,
 "panel": -1,
@@ -8606,9 +10192,22 @@
 "mode": "strip",
 "k": 2.627721204799218,
 "X0": 2.8059921274944486,
-"Y0": 575.3931284075992,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 537.8622312796437,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.833,
 "panel": -1,
@@ -8620,9 +10219,22 @@
 "mode": "strip",
 "k": 2.574225501746039,
 "X0": 3.753600260543436,
-"Y0": 575.929355477175,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 523.6814186795382,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.867,
 "panel": -1,
@@ -8634,9 +10246,22 @@
 "mode": "strip",
 "k": 2.5149091979238056,
 "X0": 4.720220754832269,
-"Y0": 576.3461896044188,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 507.41802599849734,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.9,
 "panel": -1,
@@ -8648,9 +10273,22 @@
 "mode": "strip",
 "k": 2.450878600915606,
 "X0": 5.653520615250727,
-"Y0": 576.565424236991,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 489.18389384183916,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.933,
 "panel": -1,
@@ -8662,9 +10300,22 @@
 "mode": "strip",
 "k": 2.383199570644517,
 "X0": 6.500809572139616,
-"Y0": 576.5082176677984,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 469.0902276601283,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 15.967,
 "panel": -1,
@@ -8676,9 +10327,22 @@
 "mode": "strip",
 "k": 2.3128821102570125,
 "X0": 7.2102293545050316,
-"Y0": 576.0972072984864,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 447.24971201266754,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.0,
 "panel": -1,
@@ -8690,9 +10354,22 @@
 "mode": "strip",
 "k": 2.2408686789749734,
 "X0": 7.731943180384093,
-"Y0": 575.2586242889777,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 423.77862521703577,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.033,
 "panel": -1,
@@ -8704,9 +10381,22 @@
 "mode": "strip",
 "k": 2.1680260292708646,
 "X0": 8.01933479006044,
-"Y0": 573.9244251720775,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 398.7989709637,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.067,
 "panel": -1,
@@ -8718,9 +10408,22 @@
 "mode": "strip",
 "k": 2.0951402744487257,
 "X0": 8.030219971407064,
-"Y0": 572.0344456763052,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 372.44063213883203,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.1,
 "panel": -1,
@@ -8732,9 +10435,22 @@
 "mode": "strip",
 "k": 2.0229148280130618,
 "X0": 7.728066927436771,
-"Y0": 569.5385702682071,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 344.8435403666409,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.133,
 "panel": -1,
@@ -8746,9 +10462,22 @@
 "mode": "strip",
 "k": 1.95197082007809,
 "X0": 7.083214909317917,
-"Y0": 566.3988986110501,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 316.1598424680459,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.167,
 "panel": -1,
@@ -8760,9 +10489,22 @@
 "mode": "strip",
 "k": 1.882849584572527,
 "X0": 6.074073252749201,
-"Y0": 562.5918771850444,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 286.5560320809203,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.2,
 "panel": -1,
@@ -8774,9 +10516,22 @@
 "mode": "strip",
 "k": 1.816016819717501,
 "X0": 4.68827536157238,
-"Y0": 558.1103508137645,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 256.2150011864909,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.233,
 "panel": -1,
@@ -8788,9 +10543,22 @@
 "mode": "strip",
 "k": 1.7518680487078975,
 "X0": 2.9237544186326545,
-"Y0": 552.9654750390148,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 225.33795248422484,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.267,
 "panel": -1,
@@ -8802,9 +10570,22 @@
 "mode": "strip",
 "k": 1.69073504344022,
 "X0": 0.7896999056457048,
-"Y0": 547.1884166005902,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 194.1460998715695,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.3,
 "panel": -1,
@@ -8816,9 +10597,22 @@
 "mode": "strip",
 "k": 1.6328929176759133,
 "X0": -1.692653280988111,
-"Y0": 540.8317563088375,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 162.88207131653473,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.333,
 "panel": -1,
@@ -8830,9 +10624,22 @@
 "mode": "strip",
 "k": 1.57856764395401,
 "X0": -4.489457781519377,
-"Y0": 533.9704971311673,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 131.8109169441832,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.367,
 "panel": -1,
@@ -8844,9 +10651,22 @@
 "mode": "strip",
 "k": 1.5279437982677244,
 "X0": -7.553968520004901,
-"Y0": 526.7025713082243,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 101.22061615282257,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.4,
 "panel": -1,
@@ -8858,9 +10678,22 @@
 "mode": "strip",
 "k": 1.4811723860548032,
 "X0": -10.826602033516224,
-"Y0": 519.1487348797377,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 71.42197213983479,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.433,
 "panel": -1,
@@ -8872,9 +10705,22 @@
 "mode": "strip",
 "k": 1.43837865112883,
 "X0": -14.235403536986837,
-"Y0": 511.451737347016,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 42.74778156419052,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.467,
 "panel": -1,
@@ -8886,9 +10732,22 @@
 "mode": "strip",
 "k": 1.3996698151068379,
 "X0": -17.696981852124566,
-"Y0": 503.7746595771017,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": 15.551172450585568,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.5,
 "panel": -1,
@@ -8900,9 +10759,22 @@
 "mode": "strip",
 "k": 1.3651427385308061,
 "X0": -21.117965240428703,
-"Y0": 496.29832565518586,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": -9.79698395812909,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.533,
 "panel": -1,
@@ -8914,9 +10786,22 @@
 "mode": "strip",
 "k": 1.3348915365991232,
 "X0": -24.397019455332668,
-"Y0": 489.2177152363548,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": -32.911660849207806,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.567,
 "panel": -1,
@@ -8928,9 +10813,22 @@
 "mode": "strip",
 "k": 1.3090152230463428,
 "X0": -27.427452567077694,
-"Y0": 482.737332745814,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": -53.39830663979092,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.6,
 "panel": -1,
@@ -8942,9 +10840,22 @@
 "mode": "strip",
 "k": 1.2876254965057847,
 "X0": -30.100409174348272,
-"Y0": 477.0655287804251,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": -70.858523575356,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.633,
 "panel": -1,
@@ -8956,9 +10867,22 @@
 "mode": "strip",
 "k": 1.2708548263860076,
 "X0": -32.308629700002996,
-"Y0": 472.4078169162964,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": -84.89675092214009,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.667,
 "panel": -1,
@@ -8970,9 +10894,22 @@
 "mode": "strip",
 "k": 1.2588650421183154,
 "X0": -33.95071919595591,
-"Y0": 468.95928472232583,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": -95.12785395358492,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.7,
 "panel": -1,
@@ -8984,9 +10921,22 @@
 "mode": "strip",
 "k": 1.2518566834163154,
 "X0": -34.93583555616783,
-"Y0": 466.896259159329,
-"boxes": [],
-"bar": "2 surgical practices recommended",
+"Y0": -101.18545855121943,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
+"bar": "3 surgical practices recommended",
 "hook": 0.0,
 "hook_t": 16.733,
 "panel": -1,
@@ -8998,8 +10948,21 @@
 "mode": "strip",
 "k": 1.2500002970345803,
 "X0": -35.1999452981247,
-"Y0": 466.3439720797344,
-"boxes": [],
+"Y0": -102.79975331546825,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 16.767,
@@ -9012,8 +10975,21 @@
 "mode": "strip",
 "k": 1.2500139918204405,
 "X0": -35.19742329518991,
-"Y0": 466.3536481570237,
-"boxes": [],
+"Y0": -102.79007723817892,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 16.8,
@@ -9026,8 +11002,21 @@
 "mode": "strip",
 "k": 1.2500478632171417,
 "X0": -35.19118584743015,
-"Y0": 466.37757914686483,
-"boxes": [],
+"Y0": -102.7661462483378,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 16.833,
@@ -9040,8 +11029,21 @@
 "mode": "strip",
 "k": 1.250101570432338,
 "X0": -35.181296308974225,
-"Y0": 466.4155219807669,
-"boxes": [],
+"Y0": -102.72820341443571,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 16.867,
@@ -9054,8 +11056,21 @@
 "mode": "strip",
 "k": 1.2501747726736827,
 "X0": -35.167818363991046,
-"Y0": 466.46723232398654,
-"boxes": [],
+"Y0": -102.6764930712161,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 16.9,
@@ -9068,8 +11083,21 @@
 "mode": "strip",
 "k": 1.250267129148831,
 "X0": -35.15081600673389,
-"Y0": 466.5324646520904,
-"boxes": [],
+"Y0": -102.61126074311221,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 16.933,
@@ -9082,8 +11110,21 @@
 "mode": "strip",
 "k": 1.2503782990654364,
 "X0": -35.130353521867306,
-"Y0": 466.6109723264352,
-"boxes": [],
+"Y0": -102.53275306876742,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 16.967,
@@ -9096,8 +11137,21 @@
 "mode": "strip",
 "k": 1.2505079416311529,
 "X0": -35.10649546508367,
-"Y0": 466.70250766853474,
-"boxes": [],
+"Y0": -102.4412177266679,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.0,
@@ -9110,8 +11164,21 @@
 "mode": "strip",
 "k": 1.250655716053635,
 "X0": -35.079306644019454,
-"Y0": 466.8068220332781,
-"boxes": [],
+"Y0": -102.33690336192456,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.033,
@@ -9124,8 +11191,21 @@
 "mode": "strip",
 "k": 1.2508212815405362,
 "X0": -35.04885209947932,
-"Y0": 466.9236658809664,
-"boxes": [],
+"Y0": -102.22005951423625,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.067,
@@ -9138,8 +11218,21 @@
 "mode": "strip",
 "k": 1.2510042972995108,
 "X0": -35.01519708697529,
-"Y0": 467.05278884814084,
-"boxes": [],
+"Y0": -102.0909365470618,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.1,
@@ -9152,8 +11245,21 @@
 "mode": "strip",
 "k": 1.2512044225382128,
 "X0": -34.978407058589084,
-"Y0": 467.19393981717076,
-"boxes": [],
+"Y0": -101.94978557803188,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.133,
@@ -9166,8 +11272,21 @@
 "mode": "strip",
 "k": 1.2514213164642967,
 "X0": -34.93854764516436,
-"Y0": 467.3468669845761,
-"boxes": [],
+"Y0": -101.79685841062656,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.167,
@@ -9180,8 +11299,21 @@
 "mode": "strip",
 "k": 1.2516546382854163,
 "X0": -34.89568463883566,
-"Y0": 467.5113179280579,
-"boxes": [],
+"Y0": -101.63240746714473,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.2,
@@ -9194,8 +11326,21 @@
 "mode": "strip",
 "k": 1.251904047209225,
 "X0": -34.849883975899985,
-"Y0": 467.68703967221427,
-"boxes": [],
+"Y0": -101.45668572298837,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.233,
@@ -9208,8 +11353,21 @@
 "mode": "strip",
 "k": 1.2521692024433781,
 "X0": -34.80121172003652,
-"Y0": 467.87377875292066,
-"boxes": [],
+"Y0": -101.26994664228198,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.267,
@@ -9222,8 +11380,21 @@
 "mode": "strip",
 "k": 1.252449763195529,
 "X0": -34.74973404588147,
-"Y0": 468.0712812803479,
-"boxes": [],
+"Y0": -101.07244411485476,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.3,
@@ -9236,8 +11407,21 @@
 "mode": "strip",
 "k": 1.2527453886733313,
 "X0": -34.69551722296089,
-"Y0": 468.2792930006061,
-"boxes": [],
+"Y0": -100.86443239459652,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.333,
@@ -9250,8 +11434,21 @@
 "mode": "strip",
 "k": 1.25305573808444,
 "X0": -34.63862759998733,
-"Y0": 468.49755935599376,
-"boxes": [],
+"Y0": -100.64616603920888,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.367,
@@ -9264,8 +11461,21 @@
 "mode": "strip",
 "k": 1.2533804706365088,
 "X0": -34.57913158952513,
-"Y0": 468.72582554383143,
-"boxes": [],
+"Y0": -100.4178998513712,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.4,
@@ -9278,8 +11488,21 @@
 "mode": "strip",
 "k": 1.2537192455371915,
 "X0": -34.51709565302667,
-"Y0": 468.9638365738725,
-"boxes": [],
+"Y0": -100.17988882133011,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.433,
@@ -9292,8 +11515,21 @@
 "mode": "strip",
 "k": 1.2540717219941424,
 "X0": -34.452586286244355,
-"Y0": 469.2113373242727,
-"boxes": [],
+"Y0": -99.93238807092996,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.467,
@@ -9306,8 +11542,21 @@
 "mode": "strip",
 "k": 1.2544375592150157,
 "X0": -34.38567000502135,
-"Y0": 469.4680725961066,
-"boxes": [],
+"Y0": -99.67565279909604,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.5,
@@ -9320,8 +11569,21 @@
 "mode": "strip",
 "k": 1.254816416407465,
 "X0": -34.31641333146342,
-"Y0": 469.73378716642094,
-"boxes": [],
+"Y0": -99.4099382287817,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.533,
@@ -9334,8 +11596,21 @@
 "mode": "strip",
 "k": 1.255207952779145,
 "X0": -34.244882780494834,
-"Y0": 470.0082258398156,
-"boxes": [],
+"Y0": -99.13549955538701,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.567,
@@ -9348,8 +11623,21 @@
 "mode": "strip",
 "k": 1.2556118275377095,
 "X0": -34.171144846800246,
-"Y0": 470.2911334985431,
-"boxes": [],
+"Y0": -98.85259189665953,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.6,
@@ -9362,8 +11650,21 @@
 "mode": "strip",
 "k": 1.2560276998908124,
 "X0": -34.095265992154765,
-"Y0": 470.5822551511186,
-"boxes": [],
+"Y0": -98.56147024408403,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.633,
@@ -9376,8 +11677,21 @@
 "mode": "strip",
 "k": 1.2564552290461077,
 "X0": -34.017312633143206,
-"Y0": 470.8813359794375,
-"boxes": [],
+"Y0": -98.26238941576514,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.667,
@@ -9390,8 +11704,21 @@
 "mode": "strip",
 "k": 1.25689407421125,
 "X0": -33.93735112927024,
-"Y0": 471.1881213843923,
-"boxes": [],
+"Y0": -97.95560401081036,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.7,
@@ -9404,8 +11731,21 @@
 "mode": "strip",
 "k": 1.257343894593893,
 "X0": -33.855447771462536,
-"Y0": 471.50235702998646,
-"boxes": [],
+"Y0": -97.64136836521618,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.733,
@@ -9418,8 +11758,21 @@
 "mode": "strip",
 "k": 1.2578043494016908,
 "X0": -33.771668770962805,
-"Y0": 471.8237888859437,
-"boxes": [],
+"Y0": -97.31993650925892,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.767,
@@ -9432,8 +11785,21 @@
 "mode": "strip",
 "k": 1.2582750978422972,
 "X0": -33.686080248617,
-"Y0": 472.1521632688099,
-"boxes": [],
+"Y0": -96.99156212639275,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.8,
@@ -9446,8 +11812,21 @@
 "mode": "strip",
 "k": 1.2587557991233667,
 "X0": -33.598748224554186,
-"Y0": 472.48722688154794,
-"boxes": [],
+"Y0": -96.6564985136547,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.833,
@@ -9460,8 +11839,21 @@
 "mode": "strip",
 "k": 1.2592461124525534,
 "X0": -33.50973860825957,
-"Y0": 472.8287268516235,
-"boxes": [],
+"Y0": -96.31499854357912,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.867,
@@ -9474,8 +11866,21 @@
 "mode": "strip",
 "k": 1.2597456970375107,
 "X0": -33.41911718903998,
-"Y0": 473.17641076758684,
-"boxes": [],
+"Y0": -95.96731462761579,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.9,
@@ -9488,8 +11893,21 @@
 "mode": "strip",
 "k": 1.2602542120858935,
 "X0": -33.32694962688066,
-"Y0": 473.53002671415106,
-"boxes": [],
+"Y0": -95.61369868105157,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.933,
@@ -9502,8 +11920,21 @@
 "mode": "strip",
 "k": 1.2607713168053554,
 "X0": -33.233301443694245,
-"Y0": 473.88932330576824,
-"boxes": [],
+"Y0": -95.2544020894344,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 17.967,
@@ -9516,8 +11947,21 @@
 "mode": "strip",
 "k": 1.2612966704035506,
 "X0": -33.138238014958574,
-"Y0": 474.2540497187106,
-"boxes": [],
+"Y0": -94.88967567649206,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.0,
@@ -9530,8 +11974,21 @@
 "mode": "strip",
 "k": 1.2618299320881332,
 "X0": -33.04182456174445,
-"Y0": 474.62395572165894,
-"boxes": [],
+"Y0": -94.51976967354369,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.033,
@@ -9544,8 +12001,21 @@
 "mode": "strip",
 "k": 1.262370761066757,
 "X0": -32.94412614313012,
-"Y0": 474.99879170480483,
-"boxes": [],
+"Y0": -94.1449336903978,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.067,
@@ -9558,8 +12028,21 @@
 "mode": "strip",
 "k": 1.2629188165470764,
 "X0": -32.84520764900162,
-"Y0": 475.37830870747337,
-"boxes": [],
+"Y0": -93.76541668772927,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.1,
@@ -9572,8 +12055,21 @@
 "mode": "strip",
 "k": 1.2634737577367456,
 "X0": -32.745133793237756,
-"Y0": 475.7622584442703,
-"boxes": [],
+"Y0": -93.38146695093235,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.133,
@@ -9586,8 +12082,21 @@
 "mode": "strip",
 "k": 1.2640352438434181,
 "X0": -32.64396910727666,
-"Y0": 476.1503933297647,
-"boxes": [],
+"Y0": -92.99333206543793,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.167,
@@ -9600,8 +12109,21 @@
 "mode": "strip",
 "k": 1.2646029340747482,
 "X0": -32.54177793406231,
-"Y0": 476.5424665017149,
-"boxes": [],
+"Y0": -92.60125889348774,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.2,
@@ -9614,8 +12136,21 @@
 "mode": "strip",
 "k": 1.2651764876383906,
 "X0": -32.43862442236909,
-"Y0": 476.938231842842,
-"boxes": [],
+"Y0": -92.20549355236062,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.233,
@@ -9628,8 +12163,21 @@
 "mode": "strip",
 "k": 1.2657555637419984,
 "X0": -32.334572521502025,
-"Y0": 477.3374440011643,
-"boxes": [],
+"Y0": -91.80628139403836,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.267,
@@ -9642,8 +12190,21 @@
 "mode": "strip",
 "k": 1.2663398215932262,
 "X0": -32.22968597636904,
-"Y0": 477.73985840890293,
-"boxes": [],
+"Y0": -91.4038669862997,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.3,
@@ -9656,8 +12217,21 @@
 "mode": "strip",
 "k": 1.2669289203997278,
 "X0": -32.124028322924545,
-"Y0": 478.1452312999637,
-"boxes": [],
+"Y0": -90.99849409523893,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.333,
@@ -9670,8 +12244,21 @@
 "mode": "strip",
 "k": 1.2675225193691575,
 "X0": -32.01766288397968,
-"Y0": 478.55331972601107,
-"boxes": [],
+"Y0": -90.59040566919157,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.367,
@@ -9684,8 +12271,21 @@
 "mode": "strip",
 "k": 1.2681202777091694,
 "X0": -31.91065276537796,
-"Y0": 478.96388157114154,
-"boxes": [],
+"Y0": -90.1798438240611,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.4,
@@ -9698,8 +12298,21 @@
 "mode": "strip",
 "k": 1.2687218546274173,
 "X0": -31.803060852532496,
-"Y0": 479.37667556516897,
-"boxes": [],
+"Y0": -89.76704983003367,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.433,
@@ -9712,8 +12325,21 @@
 "mode": "strip",
 "k": 1.2693269093315558,
 "X0": -31.694949807321848,
-"Y0": 479.7914612955341,
-"boxes": [],
+"Y0": -89.35226409966856,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.467,
@@ -9726,8 +12352,21 @@
 "mode": "strip",
 "k": 1.2699351010292381,
 "X0": -31.586382065342292,
-"Y0": 480.2079992178466,
-"boxes": [],
+"Y0": -88.93572617735606,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.5,
@@ -9740,8 +12379,21 @@
 "mode": "strip",
 "k": 1.2705460889281193,
 "X0": -31.477419833511732,
-"Y0": 480.6260506650783,
-"boxes": [],
+"Y0": -88.51767473012433,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.533,
@@ -9754,8 +12406,21 @@
 "mode": "strip",
 "k": 1.2711595322358524,
 "X0": -31.368125088024385,
-"Y0": 481.0453778554104,
-"boxes": [],
+"Y0": -88.09834753979226,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.567,
@@ -9768,8 +12433,21 @@
 "mode": "strip",
 "k": 1.2717750901600924,
 "X0": -31.258559572650313,
-"Y0": 481.46574389875684,
-"boxes": [],
+"Y0": -87.6779814964458,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.6,
@@ -9782,8 +12460,21 @@
 "mode": "strip",
 "k": 1.2723924219084928,
 "X0": -31.148784797379307,
-"Y0": 481.8869128019686,
-"boxes": [],
+"Y0": -87.25681259323403,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.633,
@@ -9796,8 +12487,21 @@
 "mode": "strip",
 "k": 1.273011186688708,
 "X0": -31.038862037403362,
-"Y0": 482.30864947273653,
-"boxes": [],
+"Y0": -86.8350759224661,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.667,
@@ -9810,8 +12514,21 @@
 "mode": "strip",
 "k": 1.2736310437083918,
 "X0": -30.92885233243632,
-"Y0": 482.7307197222017,
-"boxes": [],
+"Y0": -86.41300567300095,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.7,
@@ -9824,8 +12541,21 @@
 "mode": "strip",
 "k": 1.274251652175198,
 "X0": -30.818816486366217,
-"Y0": 483.15289026629,
-"boxes": [],
+"Y0": -85.99083512891264,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.733,
@@ -9838,8 +12568,21 @@
 "mode": "strip",
 "k": 1.2748726712967815,
 "X0": -30.708815067237254,
-"Y0": 483.5749287257804,
-"boxes": [],
+"Y0": -85.56879666942223,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.767,
@@ -9852,8 +12595,21 @@
 "mode": "strip",
 "k": 1.2754937602807959,
 "X0": -30.59890840755878,
-"Y0": 483.9966036251202,
-"boxes": [],
+"Y0": -85.14712177008244,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.8,
@@ -9866,8 +12622,21 @@
 "mode": "strip",
 "k": 1.276114578334895,
 "X0": -30.489156604936767,
-"Y0": 484.4176843900019,
-"boxes": [],
+"Y0": -84.72604100520073,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.833,
@@ -9880,8 +12649,21 @@
 "mode": "strip",
 "k": 1.2767347846667334,
 "X0": -30.379619523025298,
-"Y0": 484.8379413437127,
-"boxes": [],
+"Y0": -84.30578405148992,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.867,
@@ -9894,8 +12676,21 @@
 "mode": "strip",
 "k": 1.2773540384839648,
 "X0": -30.27035679279473,
-"Y0": 485.2571457022689,
-"boxes": [],
+"Y0": -83.88657969293376,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.9,
@@ -9908,8 +12703,21 @@
 "mode": "strip",
 "k": 1.2779719989942437,
 "X0": -30.161427814112926,
-"Y0": 485.6750695683495,
-"boxes": [],
+"Y0": -83.46865582685314,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.933,
@@ -9922,8 +12730,21 @@
 "mode": "strip",
 "k": 1.2785883254052235,
 "X0": -30.0528917576369,
-"Y0": 486.0914859240386,
-"boxes": [],
+"Y0": -83.05223947116406,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 18.967,
@@ -9936,8 +12757,21 @@
 "mode": "strip",
 "k": 1.279202676924559,
 "X0": -29.9448075670108,
-"Y0": 486.5061686223921,
-"boxes": [],
+"Y0": -82.63755677281051,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.0,
@@ -9950,8 +12784,21 @@
 "mode": "strip",
 "k": 1.2798147127599035,
 "X0": -29.83723396136847,
-"Y0": 486.9188923778365,
-"boxes": [],
+"Y0": -82.22483301736611,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.033,
@@ -9964,8 +12811,21 @@
 "mode": "strip",
 "k": 1.2804240921189116,
 "X0": -29.730229438136007,
-"Y0": 487.3294327554165,
-"boxes": [],
+"Y0": -81.81429263978612,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.067,
@@ -9978,8 +12838,21 @@
 "mode": "strip",
 "k": 1.2810304742092373,
 "X0": -29.623852276132737,
-"Y0": 487.73756615889727,
-"boxes": [],
+"Y0": -81.40615923630537,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.1,
@@ -9992,8 +12865,21 @@
 "mode": "strip",
 "k": 1.2816335182385346,
 "X0": -29.518160538966697,
-"Y0": 488.1430698177377,
-"boxes": [],
+"Y0": -81.00065557746495,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.133,
@@ -10006,8 +12892,21 @@
 "mode": "strip",
 "k": 1.2822328834144576,
 "X0": -29.41321207872207,
-"Y0": 488.545721772942,
-"boxes": [],
+"Y0": -80.59800362226065,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.167,
@@ -10020,8 +12919,21 @@
 "mode": "strip",
 "k": 1.2828282289446602,
 "X0": -29.309064539936315,
-"Y0": 488.945300861802,
-"boxes": [],
+"Y0": -80.19842453340061,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.2,
@@ -10034,8 +12946,21 @@
 "mode": "strip",
 "k": 1.2834192140367966,
 "X0": -29.205775363863296,
-"Y0": 489.3415867015401,
-"boxes": [],
+"Y0": -79.80213869366253,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.233,
@@ -10048,8 +12973,21 @@
 "mode": "strip",
 "k": 1.2840054978985207,
 "X0": -29.10340179302088,
-"Y0": 489.73435967186174,
-"boxes": [],
+"Y0": -79.4093657233409,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.267,
@@ -10062,8 +13000,21 @@
 "mode": "strip",
 "k": 1.2845867397374873,
 "X0": -29.002000876019764,
-"Y0": 490.12340089642896,
-"boxes": [],
+"Y0": -79.02032449877368,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.3,
@@ -10076,8 +13027,21 @@
 "mode": "strip",
 "k": 1.2851625987613493,
 "X0": -28.901629472672113,
-"Y0": 490.50849222326065,
-"boxes": [],
+"Y0": -78.63523317194199,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.333,
@@ -10090,8 +13054,21 @@
 "mode": "strip",
 "k": 1.285732734177762,
 "X0": -28.802344259375786,
-"Y0": 490.8894162040742,
-"boxes": [],
+"Y0": -78.25430919112841,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.367,
@@ -10104,8 +13081,21 @@
 "mode": "strip",
 "k": 1.2862968051943782,
 "X0": -28.704201734775182,
-"Y0": 491.265956072568,
-"boxes": [],
+"Y0": -77.87776932263466,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.4,
@@ -10118,8 +13108,21 @@
 "mode": "strip",
 "k": 1.2868544710188528,
 "X0": -28.607258225692874,
-"Y0": 491.6378957216623,
-"boxes": [],
+"Y0": -77.50582967354035,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.433,
@@ -10132,8 +13135,21 @@
 "mode": "strip",
 "k": 1.2874053908588399,
 "X0": -28.511569893333558,
-"Y0": 492.0050196796976,
-"boxes": [],
+"Y0": -77.13870571550501,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.467,
@@ -10146,8 +13162,21 @@
 "mode": "strip",
 "k": 1.2879492239219934,
 "X0": -28.417192739756644,
-"Y0": 492.3671130856018,
-"boxes": [],
+"Y0": -76.77661230960086,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.5,
@@ -10160,8 +13189,21 @@
 "mode": "strip",
 "k": 1.2884856294159672,
 "X0": -28.324182614616063,
-"Y0": 492.72396166303076,
-"boxes": [],
+"Y0": -76.41976373217187,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.533,
@@ -10174,8 +13216,21 @@
 "mode": "strip",
 "k": 1.2890142665484152,
 "X0": -28.23259522216634,
-"Y0": 493.07535169348955,
-"boxes": [],
+"Y0": -76.06837370171309,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.567,
@@ -10188,8 +13243,21 @@
 "mode": "strip",
 "k": 1.2895347945269922,
 "X0": -28.142486128532994,
-"Y0": 493.42106998843724,
-"boxes": [],
+"Y0": -75.7226554067654,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.6,
@@ -10202,8 +13270,21 @@
 "mode": "strip",
 "k": 1.2900468725593515,
 "X0": -28.05391076924721,
-"Y0": 493.7609038603799,
-"boxes": [],
+"Y0": -75.38282153482271,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.633,
@@ -10216,8 +13297,21 @@
 "mode": "strip",
 "k": 1.2905501598531477,
 "X0": -27.966924457041813,
-"Y0": 494.0946410929595,
-"boxes": [],
+"Y0": -75.04908430224316,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.667,
@@ -10230,8 +13324,21 @@
 "mode": "strip",
 "k": 1.2910443156160345,
 "X0": -27.88158238990988,
-"Y0": 494.4220699100356,
-"boxes": [],
+"Y0": -74.72165548516705,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.7,
@@ -10244,8 +13351,21 @@
 "mode": "strip",
 "k": 1.2915289990556662,
 "X0": -27.797939659423548,
-"Y0": 494.74297894376946,
-"boxes": [],
+"Y0": -74.40074645143318,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.733,
@@ -10258,8 +13378,21 @@
 "mode": "strip",
 "k": 1.2920038693796967,
 "X0": -27.71605125931356,
-"Y0": 495.05715720170656,
-"boxes": [],
+"Y0": -74.08656819349608,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.767,
@@ -10272,8 +13405,21 @@
 "mode": "strip",
 "k": 1.2924685857957805,
 "X0": -27.6359720943087,
-"Y0": 495.3643940328634,
-"boxes": [],
+"Y0": -73.77933136233924,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.8,
@@ -10286,8 +13432,21 @@
 "mode": "strip",
 "k": 1.2929228075115708,
 "X0": -27.557756989235287,
-"Y0": 495.664479092815,
-"boxes": [],
+"Y0": -73.47924630238765,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.833,
@@ -10300,8 +13459,21 @@
 "mode": "strip",
 "k": 1.2933661937347227,
 "X0": -27.48146069837611,
-"Y0": 495.95720230778807,
-"boxes": [],
+"Y0": -73.18652308741457,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.867,
@@ -10314,8 +13486,21 @@
 "mode": "strip",
 "k": 1.2937984036728896,
 "X0": -27.40713791509029,
-"Y0": 496.2423538377535,
-"boxes": [],
+"Y0": -72.90137155744912,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.9,
@@ -10328,8 +13513,21 @@
 "mode": "strip",
 "k": 1.2942190965337255,
 "X0": -27.334843281692883,
-"Y0": 496.5197240385206,
-"boxes": [],
+"Y0": -72.62400135668202,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.933,
@@ -10342,8 +13540,21 @@
 "mode": "strip",
 "k": 1.2946279315248852,
 "X0": -27.264631399596,
-"Y0": 496.78910342282984,
-"boxes": [],
+"Y0": -72.3546219723728,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 19.967,
@@ -10356,8 +13567,21 @@
 "mode": "strip",
 "k": 1.2950245678540218,
 "X0": -27.196556839712287,
-"Y0": 497.05028262043743,
-"boxes": [],
+"Y0": -72.09344277476521,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.0,
@@ -10370,8 +13594,21 @@
 "mode": "strip",
 "k": 1.2954086647287901,
 "X0": -27.13067415312065,
-"Y0": 497.3030523371956,
-"boxes": [],
+"Y0": -71.84067305800704,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.033,
@@ -10384,8 +13621,21 @@
 "mode": "strip",
 "k": 1.295779881356844,
 "X0": -27.067037881997123,
-"Y0": 497.5472033131135,
-"boxes": [],
+"Y0": -71.59652208208911,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.067,
@@ -10398,8 +13648,21 @@
 "mode": "strip",
 "k": 1.2961378769458372,
 "X0": -27.005702570811025,
-"Y0": 497.78252627940174,
-"boxes": [],
+"Y0": -71.3611991158009,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.1,
@@ -10412,8 +13675,21 @@
 "mode": "strip",
 "k": 1.296482310703424,
 "X0": -26.946722777788892,
-"Y0": 498.00881191448934,
-"boxes": [],
+"Y0": -71.1349134807133,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.133,
@@ -10426,8 +13702,21 @@
 "mode": "strip",
 "k": 1.2968128418372586,
 "X0": -26.89015308664773,
-"Y0": 498.2258507990066,
-"boxes": [],
+"Y0": -70.91787459619604,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.167,
@@ -10440,8 +13729,21 @@
 "mode": "strip",
 "k": 1.2971291295549952,
 "X0": -26.836048118600274,
-"Y0": 498.43343336972555,
-"boxes": [],
+"Y0": -70.71029202547709,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.2,
@@ -10454,8 +13756,21 @@
 "mode": "strip",
 "k": 1.2974308330642876,
 "X0": -26.784462544634152,
-"Y0": 498.6313498724487,
-"boxes": [],
+"Y0": -70.51237552275393,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.233,
@@ -10468,8 +13783,21 @@
 "mode": "strip",
 "k": 1.2977176115727898,
 "X0": -26.73545109806807,
-"Y0": 498.81939031383524,
-"boxes": [],
+"Y0": -70.3243350813674,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.267,
@@ -10482,8 +13810,21 @@
 "mode": "strip",
 "k": 1.297989124288156,
 "X0": -26.689068587387453,
-"Y0": 498.9973444121547,
-"boxes": [],
+"Y0": -70.14638098304795,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.3,
@@ -10496,8 +13837,21 @@
 "mode": "strip",
 "k": 1.2982450304180404,
 "X0": -26.64536990936395,
-"Y0": 499.1650015469521,
-"boxes": [],
+"Y0": -69.97872384825052,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.333,
@@ -10510,8 +13864,21 @@
 "mode": "strip",
 "k": 1.2984849891700967,
 "X0": -26.604410062460744,
-"Y0": 499.3221507076163,
-"boxes": [],
+"Y0": -69.82157468758635,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.367,
@@ -10524,8 +13891,21 @@
 "mode": "strip",
 "k": 1.2987086597519792,
 "X0": -26.56624416052867,
-"Y0": 499.4685804408326,
-"boxes": [],
+"Y0": -69.67514495437001,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.4,
@@ -10538,8 +13918,21 @@
 "mode": "strip",
 "k": 1.2989157013713424,
 "X0": -26.530927446796767,
-"Y0": 499.6040787969057,
-"boxes": [],
+"Y0": -69.53964659829694,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.433,
@@ -10552,8 +13945,21 @@
 "mode": "strip",
 "k": 1.2991057732358393,
 "X0": -26.49851530816187,
-"Y0": 499.728433274935,
-"boxes": [],
+"Y0": -69.41529212026762,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.467,
@@ -10566,8 +13972,21 @@
 "mode": "strip",
 "k": 1.299278534553125,
 "X0": -26.46906328978102,
-"Y0": 499.8414307668288,
-"boxes": [],
+"Y0": -69.30229462837383,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.5,
@@ -10580,8 +13999,21 @@
 "mode": "strip",
 "k": 1.299433644530853,
 "X0": -26.44262710997387,
-"Y0": 499.942857500129,
-"boxes": [],
+"Y0": -69.20086789507366,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.533,
@@ -10594,8 +14026,21 @@
 "mode": "strip",
 "k": 1.299570762376678,
 "X0": -26.419262675437324,
-"Y0": 500.03249897963656,
-"boxes": [],
+"Y0": -69.11122641556608,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.567,
@@ -10608,8 +14053,21 @@
 "mode": "strip",
 "k": 1.2996895472982528,
 "X0": -26.399026096781483,
-"Y0": 500.11013992780704,
-"boxes": [],
+"Y0": -69.0335854673956,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.6,
@@ -10622,8 +14080,21 @@
 "mode": "strip",
 "k": 1.299789658503233,
 "X0": -26.381973704389424,
-"Y0": 500.1755642239003,
-"boxes": [],
+"Y0": -68.96816117130231,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.633,
@@ -10636,8 +14107,21 @@
 "mode": "strip",
 "k": 1.2998707551992714,
 "X0": -26.368162064610544,
-"Y0": 500.228554841853,
-"boxes": [],
+"Y0": -68.91517055334964,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.667,
@@ -10650,8 +14134,21 @@
 "mode": "strip",
 "k": 1.2999324965940229,
 "X0": -26.357647996291405,
-"Y0": 500.26889378685496,
-"boxes": [],
+"Y0": -68.87483160834768,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.7,
@@ -10664,8 +14161,21 @@
 "mode": "strip",
 "k": 1.2999745418951412,
 "X0": -26.350488587653103,
-"Y0": 500.2963620305968,
-"boxes": [],
+"Y0": -68.84736336460583,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.733,
@@ -10678,8 +14188,21 @@
 "mode": "strip",
 "k": 1.2999965503102804,
 "X0": -26.346741213521256,
-"Y0": 500.31073944516345,
-"boxes": [],
+"Y0": -68.83298595003919,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.767,
@@ -10692,8 +14215,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.8,
@@ -10706,8 +14242,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.833,
@@ -10720,8 +14269,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.867,
@@ -10734,8 +14296,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.9,
@@ -10748,8 +14323,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.933,
@@ -10762,8 +14350,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 20.967,
@@ -10776,8 +14377,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.0,
@@ -10790,8 +14404,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.033,
@@ -10804,8 +14431,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.067,
@@ -10818,8 +14458,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.1,
@@ -10832,8 +14485,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.133,
@@ -10846,8 +14512,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.167,
@@ -10860,8 +14539,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.2,
@@ -10874,8 +14566,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.233,
@@ -10888,8 +14593,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.267,
@@ -10902,8 +14620,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.3,
@@ -10916,8 +14647,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.333,
@@ -10930,8 +14674,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.367,
@@ -10944,8 +14701,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.4,
@@ -10958,8 +14728,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.433,
@@ -10972,8 +14755,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.467,
@@ -10986,8 +14782,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.5,
@@ -11000,8 +14809,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.533,
@@ -11014,8 +14836,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.567,
@@ -11028,8 +14863,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.6,
@@ -11042,8 +14890,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.633,
@@ -11056,8 +14917,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.667,
@@ -11070,8 +14944,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.7,
@@ -11084,8 +14971,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.733,
@@ -11098,8 +14998,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.767,
@@ -11112,8 +15025,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.8,
@@ -11126,8 +15052,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.833,
@@ -11140,8 +15079,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.867,
@@ -11154,8 +15106,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.9,
@@ -11168,8 +15133,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.933,
@@ -11182,8 +15160,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 21.967,
@@ -11196,8 +15187,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.0,
@@ -11210,8 +15214,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.033,
@@ -11224,8 +15241,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.067,
@@ -11238,8 +15268,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.1,
@@ -11252,8 +15295,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.133,
@@ -11266,8 +15322,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.167,
@@ -11280,8 +15349,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.2,
@@ -11294,8 +15376,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.233,
@@ -11308,8 +15403,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.267,
@@ -11322,8 +15430,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.3,
@@ -11336,8 +15457,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.333,
@@ -11350,8 +15484,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.367,
@@ -11364,8 +15511,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.4,
@@ -11378,8 +15538,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.433,
@@ -11392,8 +15565,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.467,
@@ -11406,8 +15592,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.5,
@@ -11420,8 +15619,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.533,
@@ -11434,8 +15646,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.567,
@@ -11448,8 +15673,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.6,
@@ -11462,8 +15700,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.633,
@@ -11476,8 +15727,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.667,
@@ -11490,8 +15754,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.7,
@@ -11504,8 +15781,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.733,
@@ -11518,8 +15808,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.767,
@@ -11532,8 +15835,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.8,
@@ -11546,8 +15862,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.833,
@@ -11560,8 +15889,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.867,
@@ -11574,8 +15916,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.9,
@@ -11588,8 +15943,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.933,
@@ -11602,8 +15970,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 22.967,
@@ -11616,8 +15997,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.0,
@@ -11630,8 +16024,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.033,
@@ -11644,8 +16051,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.067,
@@ -11658,8 +16078,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.1,
@@ -11672,8 +16105,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.133,
@@ -11686,8 +16132,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.167,
@@ -11700,8 +16159,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.2,
@@ -11714,8 +16186,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.233,
@@ -11728,8 +16213,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.267,
@@ -11742,8 +16240,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.3,
@@ -11756,8 +16267,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.333,
@@ -11770,8 +16294,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.367,
@@ -11784,8 +16321,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.4,
@@ -11798,8 +16348,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.433,
@@ -11812,8 +16375,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.467,
@@ -11826,8 +16402,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.5,
@@ -11840,8 +16429,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.533,
@@ -11854,8 +16456,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.567,
@@ -11868,8 +16483,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.6,
@@ -11882,8 +16510,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.633,
@@ -11896,8 +16537,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.667,
@@ -11910,8 +16564,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.7,
@@ -11924,8 +16591,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.733,
@@ -11938,8 +16618,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.767,
@@ -11952,8 +16645,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.8,
@@ -11966,8 +16672,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.833,
@@ -11980,8 +16699,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.867,
@@ -11994,8 +16726,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.9,
@@ -12008,8 +16753,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.933,
@@ -12022,8 +16780,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 23.967,
@@ -12036,8 +16807,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.0,
@@ -12050,8 +16834,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.033,
@@ -12064,8 +16861,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.067,
@@ -12078,8 +16888,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.1,
@@ -12092,8 +16915,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.133,
@@ -12106,8 +16942,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.167,
@@ -12120,8 +16969,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.2,
@@ -12134,8 +16996,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.233,
@@ -12148,8 +17023,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.267,
@@ -12162,8 +17050,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.3,
@@ -12176,8 +17077,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.333,
@@ -12190,8 +17104,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.367,
@@ -12204,8 +17131,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.4,
@@ -12218,8 +17158,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.433,
@@ -12232,8 +17185,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.467,
@@ -12246,8 +17212,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.5,
@@ -12260,8 +17239,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.533,
@@ -12274,8 +17266,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.567,
@@ -12288,8 +17293,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.6,
@@ -12302,8 +17320,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.633,
@@ -12316,8 +17347,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.667,
@@ -12330,8 +17374,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.7,
@@ -12344,8 +17401,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.733,
@@ -12358,8 +17428,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.767,
@@ -12372,8 +17455,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.8,
@@ -12386,8 +17482,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.833,
@@ -12400,8 +17509,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.867,
@@ -12414,8 +17536,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.9,
@@ -12428,8 +17563,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.933,
@@ -12442,8 +17590,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 24.967,
@@ -12456,8 +17617,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 25.0,
@@ -12470,8 +17644,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 25.033,
@@ -12484,8 +17671,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 25.067,
@@ -12498,8 +17698,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 25.1,
@@ -12512,8 +17725,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 25.133,
@@ -12526,8 +17752,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 25.167,
@@ -12540,8 +17779,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 25.2,
@@ -12554,8 +17806,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 25.233,
@@ -12568,8 +17833,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 25.267,
@@ -12582,8 +17860,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 25.3,
@@ -12596,8 +17887,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 25.333,
@@ -12610,8 +17914,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 25.367,
@@ -12624,8 +17941,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 25.4,
@@ -12638,8 +17968,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 25.433,
@@ -12652,8 +17995,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 25.467,
@@ -12666,8 +18022,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 25.5,
@@ -12680,8 +18049,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 25.533,
@@ -12694,8 +18076,21 @@
 "mode": "strip",
 "k": 1.3,
 "X0": -26.34615384615384,
-"Y0": 500.3129929762621,
-"boxes": [],
+"Y0": -68.83073241894056,
+"boxes": [
+{
+"n": 1,
+"p": 1
+},
+{
+"n": 2,
+"p": 1
+},
+{
+"n": 3,
+"p": 1
+}
+],
 "bar": "Your clinic isn\u2019t one of them.",
 "hook": 0.0,
 "hook_t": 25.567,

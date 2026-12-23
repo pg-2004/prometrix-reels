@@ -1,6 +1,6 @@
 # Hauz Khas: who must NOT get this clip
 
-ChatGPT's recorded answer (rec/answer.txt) names: Dr. Smriti Nagpal Gupta, Dr. Navin Sakhuja, Dr. Girish Raheja, Dr. Arvind Soni, Dr Navin Sakhuja, MD, Dr. Smriti Nagpal Gupta Dr. Smriti Nagpal Gupta, Dr. Navin Sakhuja Dr. Navin Sakhuja, Dr. Girish Raheja Dr. Girish Raheja, Dr. Arvind Soni Dr. Arvind Soni.
+ChatGPT's recorded answer (rec/answer.txt) names: Dr. Smriti Nagpal Gupta, Dr. Navin Sakhuja, Dr. Girish Raheja, Dr. Arvind Soni, Dr Navin Sakhuja, MD, Dr. Smriti Nagpal Gupta Dr. Smriti Nagpal Gupta, Dr. Navin Sakhuja Dr. Navin Sakhuja, Dr. Girish Raheja Dr. Girish Raheja, Dr. Arvind Soni Dr. Arvind Soni, Dr. Gulati Imaging.
 
 C5 targets in Hauz Khas: 14. Matched by name or clinic: 1.
 
