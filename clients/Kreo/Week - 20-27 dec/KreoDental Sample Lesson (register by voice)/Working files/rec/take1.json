@@ -1,0 +1,76 @@
+{
+ "events": [
+  {
+   "t": 9.97,
+   "e": "start_today"
+  },
+  {
+   "t": 17.46,
+   "e": "1_click_new_patient"
+  },
+  {
+   "t": 23.83,
+   "e": "2_click_mic"
+  },
+  {
+   "t": 24.06,
+   "e": "2_listening"
+  },
+  {
+   "t": 37.76,
+   "e": "3_speech_done"
+  },
+  {
+   "t": 43.56,
+   "e": "4_click_mic_again"
+  },
+  {
+   "t": 47.4,
+   "e": "5_filled",
+   "working_seconds": 3.2
+  },
+  {
+   "t": 49.74,
+   "e": "5_values",
+   "patient": "Priya Sharma",
+   "phone": "1234567845",
+   "age": "42",
+   "sex": "Female"
+  },
+  {
+   "t": 63.32,
+   "e": "6_pointer_done"
+  },
+  {
+   "t": 67.43,
+   "e": "6_age_typed",
+   "age": "45"
+  },
+  {
+   "t": 74.02,
+   "e": "7_pointed",
+   "booked": false
+  },
+  {
+   "t": 78.27,
+   "e": "8_click_register"
+  },
+  {
+   "t": 79.67,
+   "e": "8_toast"
+  },
+  {
+   "t": 88.21,
+   "e": "9_closed"
+  },
+  {
+   "t": 95.59,
+   "e": "10_typed"
+  },
+  {
+   "t": 101.28,
+   "e": "10_end"
+  }
+ ],
+ "video": "C:\\Users\\Admin\\Desktop\\CLIENT\\prometrix-reels\\clients\\Kreo\\Week - 20-27 dec\\KreoDental Sample Lesson (register by voice)\\Working files\\rec\\take1\\page@a3821a2523520bd5355995aa849b1cb3.webm"
+}
