@@ -79,3 +79,13 @@ The brief tags each fact: **[SITE]** is safe to use, **[CONFIRM]** must not be u
 - **Lessons:**
   - A 30 fps uploaded picture exports exactly when its length is a whole number of frames (`FULL_END = round(x * 30) / 30`, trim end + 0.001). A 20.92 s sample lost its last frame.
   - `tools/stt_sarvam.py` rejects audio over 30 s: split the export's sound into halves for the transcript check.
+
+**"Next year, pakka" New Year reel (2026-12-23), the fourth reel, first for nurses:**
+- Reel Lab project `2c301e4d-c74f-47c8-9dcd-8899cca4d655`. Files are in `clients/Axiona/Week - 27 dec - 3 jan/Reel - Next Year Pakka/` (made by the teammate, who asked for 10 seconds). Full v1: 10.0 s, ₹55.36.
+- One 7 s Omni clip, cut to a 1.2x closer framing at the turn so it plays as two shots, then a 3.3 s end card (`pic.py`, `endcard.py`).
+- **Recurring nurse:** a gpt-image edit from the DHA reel's `fA.png` kept her face. Use `nurse_ref.png` to bring her back.
+- **Voice:** Kanika, not Ishan, because the line is the nurse's own thought. `eleven_v3`, language "hi", stability 0.5, no tag.
+- **Lessons:**
+  - 10 s holds about 20 spoken words in three short lines. "Pachees / chhabbees" is over a second shorter than "twenty twenty-five / twenty-six", with the full years on screen.
+  - `tools/stt_sarvam.py` crashes on Hindi output in a Windows console: set `PYTHONIOENCODING=utf-8`.
+- Four more ideas pitched the same day, not made: agent red flags ("If an agent says this, walk away"), DataFlow ("Where does your degree go?"), name mismatch across documents, and a hospital-side roster reel.
