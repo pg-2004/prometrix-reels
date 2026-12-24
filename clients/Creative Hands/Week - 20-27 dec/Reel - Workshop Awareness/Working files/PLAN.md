@@ -1,0 +1,42 @@
+# PLAN: Creative Hands, workshop awareness reel (DRAFT, waiting for owner's "go")
+
+**Goal:** make East Delhi parents and art lovers aware of the workshop, and get them to call.
+**Length:** 36 s, 9:16. **Language:** Hinglish, as a Delhi-NCR speaker says it.
+**Reference:** https://www.instagram.com/reel/DVOh5LzCJnh/ (@blinks_gram, "This Jharoka speaks in shades of royalty", gold-leaf craft, soft music). I could NOT watch it, only read its caption and comments. **Owner: please confirm it is a music-led, close-up "satisfying craft process" reel with little speech.** The plan below assumes that.
+
+## Idea
+A hands-only, colour-led reel: a blank page comes alive in watercolour, pastel and pencil, and the studio's rainbow look runs through it. Few words. The last 8 s give the workshop details. No faces, no fake teacher.
+
+## Timed beats
+| Time | Picture | On screen | Voice (draft) |
+|---|---|---|---|
+| 0-3 | Close-up: a hand over a blank white page, one brush stroke of colour | "Har bacha ek artist hai." (Every child is an artist.) | none, music only |
+| 3-10 | Process montage: watercolour wash spreading, soft pastel blending, pencil shading (hands only) | small top-left label per medium: Water Colour / Soft Pastels / Pencil Shading | "Rang, brush aur thodi si imagination." |
+| 10-18 | Small hands and a grown-up hand painting side by side on one page (hands only) | | "Yahan har koi seekhta hai, apni speed se." |
+| 18-27 | The finished painting revealed; the page turns into a colourful wall of art | "Explore. Learn. Express. Create." | "Explore karo, express karo, create karo, full confidence ke saath." |
+| 27-36 | End card: logo, rainbow splash | **Creative Hands Workshop**; **4th to 6th Jan 2027**; **D-244, Vivek Vihar, Phase-1, Delhi 110095**; button: **Call / Book: 98106 42551** | "4 se 6 January. Vivek Vihar mein. Booking ke liye call karein." |
+
+On-screen style follows `playbook/reel-craft-user-style.md`. The logo is the real file, top-left, big on the end card. The details are in big white serif and the phone number sits on a CTA button. The "P" watermark goes on a second file only.
+
+## AI vs real
+- **Real:** the logo, every piece of text, the dates, the address and the phone number are composited by us, never drawn by Omni.
+- **AI (Omni, from controlled first frames):** the hands-only painting footage. Mark "Some scenes made with AI". The art on screen is generic, not her students' work.
+- **Better and cheaper if the client can send them:** real phone clips of Neha's class (hands and artwork only) and photos of student work. If we get them, we replace most AI shots. **Please ask the client.**
+
+## Voice
+ElevenLabs v3, **Kanika** (`C2S5J6WvmHnrQWjUu6Rg`, stability 0.5, no tag), a warm female narrator. 2 takes per line, transcribed. It's a stand-in: if Neha wants her own voice we'd need a clone and her approval of every word. Music: none until you approve a licensed track. The reference's song is not licensed for us.
+
+## Cost (estimate)
+- Omni video, about 30 s of footage at about ₹7/s: about ₹210
+- About 6 first-frame images at about ₹1.5: about ₹10
+- Voice, 4 lines x 2 takes: about ₹20
+- **Total about ₹240. Proposed cap: ₹400**, which leaves room for 1 retake of a bad clip.
+
+## Open items (all must be settled before posting)
+1. What is the workshop? Topic, ages, timings per day, fee and seats are unknown. I will not invent them, so for now the reel says only "Workshop".
+2. Confirm the dates: 4th to 6th Jan 2027, at D-244, Vivek Vihar Phase-1, Delhi 110095, phone 98106 42551 (as you gave them).
+3. Does the client approve AI hands footage? Or will they send real clips?
+4. Experience years: left out, because the sources disagree (12 vs 14).
+
+## Gate
+Plan → **"go" + cap** → 8-10 s opening sample (hook + first montage shot) → full reel → QC → deliver.
