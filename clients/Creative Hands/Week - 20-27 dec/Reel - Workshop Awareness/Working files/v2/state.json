@@ -1,0 +1,42 @@
+{
+  "project_id": "0630208c-efa9-4513-a3ea-d84534b8b972",
+  "project_name": "Creative Hands - Workshop awareness v2 process (9:16)",
+  "assets": {
+    "ff_pencil": "f6027c7a-f3a6-4595-a2f1-e25b7de7defa",
+    "A_last": "091f7eaa-8049-4bf5-bdf6-f39a2c4df622",
+    "B_last": "d8b089e6-d27a-4e3d-9bf8-f105a94f3e9d",
+    "C_last": "cbabbe03-5bdb-49f5-999d-9abe2376adc3",
+    "D_last": "fb94d46e-f104-4415-99b4-d69992913a3b",
+    "E_last": "9043d8f7-8f69-4fcc-b567-78c9d7420ad1",
+    "finished2": "86eb4e3d-be44-47a4-9224-f486f153cc89",
+    "vo_nivaan_l1_1": "93848f14-2b21-48d5-993c-5d9c47cd014d",
+    "vo_nivaan_l2_1": "f8da967d-e065-48a6-90d2-c5e0195c8edc",
+    "vo_nivaan_l3_1": "e4a19491-955e-4beb-be66-6a9f532cf697",
+    "vo_nivaan_l4_1": "c5828d8e-42e6-4136-8332-5a309c1f91fe",
+    "vo_nivaan_l5_1": "7b482af7-9dd5-497f-ab33-dc6330bbc8e3",
+    "vo_nivaan_l6_1": "03abf6c3-573e-4d4d-afc5-16defbfe3f57",
+    "vo_nivaan_l7_1": "c56d4259-8f34-49ac-868e-ad4ac1140b5f",
+    "vo_nivaan_l8_1": "8e96ece5-f5c7-48a5-9d81-5e1c14fe784b",
+    "logo_box": "3f30f2d8-8bf9-4a99-9d10-d17da95b28de",
+    "dates_band": "30635da4-0cda-4303-afe6-32fb724e9ae7",
+    "end_card": "b6e53365-877d-4ae4-9199-8f3e42fd5f7c",
+    "F_last": "88f7bba5-b53f-4b11-9a13-8c9cd6dfbd05",
+    "snd_chime": "707858c9-f3b6-4818-906e-c7938165c44e",
+    "vo_kanika_l1_1": "0d943c25-f13c-41b5-8b50-df33cbeec832",
+    "vo_kanika_l2_1": "eb09b31e-987b-4b4b-be0d-f0c439e3b14b",
+    "vo_kanika_l3_1": "31fff7da-b7f4-4a0c-a0bd-60d94fa77f0d",
+    "vo_kanika_l4_1": "34a0e728-d17b-495f-b049-31e974b0c355",
+    "vo_kanika_l5_1": "ea6a30c4-51ab-43e2-9c66-f1b486f15001",
+    "vo_kanika_l6_1": "1615f2e7-b0e9-4ac5-8531-322acb5e3af3",
+    "vo_kanika_l7_1": "df4f647b-d9c6-4f6c-a592-bbb611e08a5d",
+    "vo_kanika_l8_1": "c71e435e-9de0-4603-8ebd-57548f1d90ac"
+  },
+  "clips": {
+    "A": "402e43e1-4789-46c5-a720-4ad05bfc0f6c",
+    "B": "6c409eec-2166-409d-ac00-e58fc4c1eeee",
+    "C": "3a17c7d8-d25e-4d90-97ac-deea820385dd",
+    "D": "4f5b44b4-a43c-4092-896f-f73ae0c527ac",
+    "E": "b1e655fc-51e8-4039-96d2-9654ca49863b",
+    "F": "3bcff064-34b5-4554-a86c-4367d74189d1"
+  }
+}

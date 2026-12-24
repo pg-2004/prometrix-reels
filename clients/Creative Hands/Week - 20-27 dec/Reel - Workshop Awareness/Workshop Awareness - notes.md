@@ -39,3 +39,28 @@ about ₹240 of the ₹400 cap: clips g1-g3 + reveal (4 x 8 s Omni = about ₹22
 - Hands-only gold leaf on a velvet board animates very well in Omni 1.2 from a controlled first frame; tell it "the hand stays in frame, never disappears" (the watercolour sample lost the hand).
 - Chain clips by the previous clip's last frame (`-sseof -0.1`, -0.05 finds no frame); generate the finished-piece still from the last frame as reference and make the reveal a Frames clip first→last.
 - Hindi lines transcribe word for word with Sarvam (`stt_sarvam.py --lang hi-IN`, run Python with `-X utf8`). Edu's `.wav` sound files are not in git, so synthesise a chime locally.
+
+---
+# VERSION 2: the full craft process (24 Dec 2026, owner's request)
+Owner wanted what the reference shows: **pencil drawing → glue only on the drawing → gold sheet laid on → rubbing with fingers and palm to set it → brushing off the gold dust.** Version 1 above stays as it is.
+
+**Files:** `Workshop Awareness v2 process (Kanika).mp4` (female voice, default) and `... (Nivaan male voice).mp4`, 42.00 s, 1080x1920, 30 fps, 1,260 frames each, -14.1 LUFS, peaks -1.5 / -1.4 dBFS. Cover: `cover v2.jpg`.
+**CAST:** new project `0630208c-efa9-4513-a3ea-d84534b8b972` (timeline = Kanika version; rebuild the other with `python tl.py nivaan` in `Working files/v2`). Version 1 project is untouched.
+
+| Time | Picture | Voice (Kanika) |
+|---|---|---|
+| 0-5 | hand draws a vine, leaves and a flower in white pencil on the red velvet | "सबसे पहले, पेंसिल से डिज़ाइन बनाते हैं।" |
+| 5-10 | a brush puts white glue on the pencil lines only | "फिर, सिर्फ़ डिज़ाइन की लाइनों पर, गोंद लगाते हैं।" |
+| 10-15 | a thin gold sheet is laid over the drawing | "उस पर, सोने की पतली शीट रखते हैं।" |
+| 15-21 | fingers and palm rub the sheet; the sheet is peeled off, the gold design stays, loose gold dust around | "हाथ से हल्का-हल्का रगड़कर, शीट को चिपकाते हैं।" |
+| 21-27 | a soft brush sweeps the dust away | "फिर, ब्रश से, सोने की धूल हटाते हैं।" |
+| 27-33 | pull-back, the board stands up: finished piece | "तैयार है, सोने की कलाकृति।" |
+| 30.5-34.5 | text band: Workshop / 4th - 6th January 2027 / address | "Creative Hands की workshop, चार से छह January, Vivek Vihar में।" |
+| 34.5-42 | end card: logo, WORKSHOP, dates, address, button 98106 42551, AI line | "Booking के लिए call करें: नौ आठ एक शून्य छह, चार दो पाँच पाँच एक।" |
+Every line of both voices transcribed word for word (`Working files/v2/qc/vo_transcripts.txt`, `export_transcript.txt`).
+
+**Cost of v2: about ₹285** (6 Omni clips at 5-6 s plus one redo of the glue clip ≈ ₹266, 2 stills ≈ ₹3, 24 voice takes ≈ ₹15). **Whole job, v1 + v2: about ₹525** (owner said "no cap" for v2).
+
+**Known small flaws:** the glue shows mainly as the white-loaded brush and thicker lines (clear glue was invisible, so the first glue clip was redone with milky white glue); the reveal clip starts on a macro close-up that still shows a few gold flakes; the gold design Omni grew is fuller than the pencil drawing. Same open items as v1 (what the workshop teaches, Neha's voice, music, AI approval).
+
+**Learned:** show a step the camera can't see by changing its colour (clear glue → milky white); Omni can do a whole craft process when each step is its own 5-6 s clip chained by last frame, the hand told to stay in frame, and "only on the drawing lines" said outright.
