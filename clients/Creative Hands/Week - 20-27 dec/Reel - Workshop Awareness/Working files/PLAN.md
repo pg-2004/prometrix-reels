@@ -40,3 +40,13 @@ ElevenLabs v3, **Kanika** (`C2S5J6WvmHnrQWjUu6Rg`, stability 0.5, no tag), a war
 
 ## Gate
 Plan → **"go" + cap** → 8-10 s opening sample (hook + first montage shot) → full reel → QC → deliver.
+
+---
+## Update 24 Dec 2026: after "go", cap ₹400
+**Reference reel, watched in the owner's browser (36 s, @blinks_gram, gold-leaf craft on a red panel):** one continuous, phone-shot macro process, a hand pressing gold leaf and painting a flower, soft song, **no speech, no on-screen text, no logo in the 5 frames I checked** (0-16 s; I did not get frames from 23-36 s). So our reel should stay close to it: long macro process shots, few cuts, mostly sound and music, text only on the end card. The narration lines in the table above are therefore **optional**: keep only the last line over the end card, if the owner agrees.
+
+**Project:** CAST Reel Lab `f9deb0d6-975b-4138-b571-41b7f0a7fac5` (Omni 1.2 Flash, 9:16), see `state.json`.
+
+**Sample c1 (8 s, 24 fps = 192 frames, 720x1280):** first_frame.png (CAST image) → Omni clip. A hand paints a rainbow arc in watercolour. Good: colour, paper texture, no text, no face.
+Defects: (1) at about 1 s the hand disappears for a moment and the brush reappears; (2) Omni audio is almost silent except a loud spike at 7 s, so mute it and add our own bed.
+**Spent so far: about ₹58** (image about ₹1.5 + clip about ₹56). Remaining under the cap: about ₹342.
