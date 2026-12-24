@@ -50,3 +50,11 @@ Plan → **"go" + cap** → 8-10 s opening sample (hook + first montage shot) �
 **Sample c1 (8 s, 24 fps = 192 frames, 720x1280):** first_frame.png (CAST image) → Omni clip. A hand paints a rainbow arc in watercolour. Good: colour, paper texture, no text, no face.
 Defects: (1) at about 1 s the hand disappears for a moment and the brush reappears; (2) Omni audio is almost silent except a loud spike at 7 s, so mute it and add our own bed.
 **Spent so far: about ₹58** (image about ₹1.5 + clip about ₹56). Remaining under the cap: about ₹342.
+
+---
+## Update 24 Dec 2026 (2): owner rejected the watercolour sample, wants the reference's exact type
+Owner: "same exact craft and art video, your created video is very bad". The watercolour sample c1 is **dropped**.
+Reference (frames at 0, 5, 10, 16, 22, 28, 35 s): phone macro of a hand pressing gold leaf onto a crimson velvet board with a gold floral border, then a gold design grows; mid frames show a green-gold floral pattern on red; **the last frames pull back to show the whole finished red-and-gold piece standing against a wall** (a lotus-type centre). No text, no speech, soft song.
+**New direction:** gold-leaf on red velvet. Our own design (gold vine), not a copy of theirs. Shot list: g1 (done) → g2 a second motif/border detail → g3 a flower motif completes → g4 pull-back reveal of the finished piece → 5 s end card with the workshop details.
+**Honesty flag:** the flyer lists Tanjore (which uses gold foil) but not "gold leaf" as a class. The reel must not promise a gold-leaf class unless the workshop really is that. **Ask the client what the workshop teaches.**
+**g1 (8 s, 192 frames, 720x1280):** hand stays in frame, no text, no stray voices (audio very quiet, peak -27 dB, will be replaced by our own bed). Cost: image about ₹1.5 + clip about ₹56. **Total spent so far about ₹117 of ₹400.**

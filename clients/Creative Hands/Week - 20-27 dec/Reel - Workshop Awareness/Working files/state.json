@@ -2,9 +2,11 @@
   "project_id": "f9deb0d6-975b-4138-b571-41b7f0a7fac5",
   "project_name": "Creative Hands - Workshop awareness (9:16)",
   "assets": {
-    "first_frame": "f1fa635f-d5e3-42a0-a0cc-6b0fdf8dc6ad"
+    "first_frame": "f1fa635f-d5e3-42a0-a0cc-6b0fdf8dc6ad",
+    "gold_first": "e6dadc31-f3ea-4920-bba1-ca44ce036bbe"
   },
   "clips": {
-    "c1": "473b858e-353d-476a-986f-05d15bcdfa34"
+    "c1": "473b858e-353d-476a-986f-05d15bcdfa34",
+    "g1": "6e9a77ec-81f5-4fdb-9cd5-fd5db9bdf305"
   }
 }
