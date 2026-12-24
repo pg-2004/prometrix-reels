@@ -1,0 +1,49 @@
+{
+  "project_id": "7c0f8152-e9f8-45bb-9660-02cdbec614c5",
+  "assets": {
+    "bed_a": "e1110ff8-c7d4-45e9-a361-68fa74737646",
+    "bed_b": "487696d7-3f37-4ca7-a74c-a7d9854c8af5",
+    "bed_first": "6b18e525-6a0e-4b07-a005-069bec97c03d",
+    "doc_white": "a9442ed9-3b31-48bc-9644-8f6544b278a5",
+    "bed2_a": "a3a9c78e-7fa5-4368-8e5d-a68b2b39a828",
+    "opd_a": "0d48862f-692e-4e8d-864c-33219653b5fd",
+    "exit_a": "13ad768a-deb8-4a10-a409-e4f2704e5ba6",
+    "doc_close": "283f180a-cf36-4567-8b06-cb64bb352317",
+    "opd_first": "b3f0f171-dd9e-4f9c-919f-72f8baf34445",
+    "exit_first": "5201e9f2-bf42-43d2-a5dc-aafd47499e69"
+  },
+  "clips": {
+    "hook": "4768dfdb-e369-4a17-83d7-25a7779bc7ee",
+    "doc_speaks": "5c844932-121a-43e5-9cc2-8a1fb94bdf82",
+    "sym": "92feef08-3d36-44ac-af61-72ef614fff94",
+    "step": "26c9f530-2004-4094-84dd-689d458d383f",
+    "stage": "d8749bc0-85b0-4739-bd60-1f1acf891aa7",
+    "opd": "37349eca-eb55-48f8-8e70-bacd791fcafe",
+    "exit": "55046132-cf58-4027-ab99-0f3321512acd"
+  },
+  "audio": {
+    "hook_vo": "89a4638e-b71e-4e4b-9c98-05a2036c935a",
+    "speaks_vo": "6f8c4ac9-72cd-4758-9876-ae3f630f3aaa",
+    "bed_sample": "824e9fd4-6c6b-45fb-86ed-05feda7fe169",
+    "sym_vo": "b22f55e2-816c-4585-ad25-9e0469b5d14f",
+    "step_vo": "05548a1c-ccad-446b-96d0-2457aebfef05",
+    "stage_vo": "47999c75-dd16-4271-b24b-196a23aa9e61",
+    "meds_vo": "76e26ecd-0e8a-43e7-ae51-fb85283a4ae7",
+    "cta_vo": "057d8a04-63f4-4f51-858b-f46a37f8c9cc",
+    "bed_full": "a8fd5f5b-17e2-4313-a79d-aec8ab74d46a"
+  },
+  "audio_dur": {
+    "hook_vo": 6.04,
+    "speaks_vo": 8.03,
+    "bed_sample": 11.5,
+    "sym_vo": 8.03,
+    "step_vo": 8.03,
+    "stage_vo": 8.03,
+    "meds_vo": 6.8,
+    "cta_vo": 3.84,
+    "bed_full": 59.0
+  },
+  "clips_up": {
+    "endcard": "d4523a4a-4fc1-4445-88f5-8008a6673c67"
+  }
+}

@@ -23,6 +23,7 @@ When you pick a new voice for a client, **add it here** and in the client's note
 | Dr Pradhan | Dr Pradhan himself | **Pradhan** (his clone) | `DWhzI4BxthACocpV8wdY` | v3, style "calm, warm, reassuring"; speech-to-speech `eleven_multilingual_sts_v2` for lip-sync | he must approve every word |
 | Dr Pradhan | worried father / older man | **Danish Khan – Calm** (library) | `xZp4zaaBzoWhWxxrcAij` | v3, Hindi | Bill was rejected for this role; The First Visit used it by speech-to-speech over Omni's lip-synced clip |
 | Dr Pradhan | son, about 32 (Hindi) | **Nivaan A** (library) | `UksqaCE9jifDW7sC50OM` | speech-to-speech over Omni's clip | The First Visit, 18 Dec |
+| Dr Pradhan | wife, about 58 (Hindi) | **Kanika** (library) | `C2S5J6WvmHnrQWjUu6Rg` | speech-to-speech over Omni's clip | Prostate Or Cancer, 24 Dec; the husband was Danish Khan – Calm |
 | Dr Pradhan | grave Hindi narrator | **Bill** (stock) | `pqHfZKP75CvOlQylNhV4` | v3, style "slow, deep, emotional storyteller" | The Drawer v4 |
 | TCT | narrator (Indian English) | **Vanishree** (library) | `TmPeb2hSxdVrThJLywkg` | v3, en | owner's pick over Alisha |
 | TCT | Blinky (mascot) | **Teddy** (library) | `XjGYkUkzth8BPs29fmcV` | v3; dub over Omni's mouth, mute Omni's speech | Omni changes a mascot's voice between clips |

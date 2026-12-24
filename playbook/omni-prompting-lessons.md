@@ -128,3 +128,8 @@ Omni changed "mic" to "mics" in a list ("Lights, mic, sab tayyar") on two takes 
 - **Fix:** before the conversion, lift the source's hiss band: `ffmpeg -i clip.wav -af "highshelf=f=4000:g=9,alimiter=limit=0.95" clip_bright.wav`. Then make 2–3 takes, because whether the "s" survives varies from take to take.
 - **Check:** `sibilance.py` (in that reel's Working files) lists every "s" (frames where 4–11 kHz dominates) and its sharpness. Compare each take with the source; a lost or dull (< ~6 kHz) "s" will sound lisped.
 - **Gemini doesn't hear lisps.** It rated the lisped take "no lisp, 10/10", so measure instead.
+
+Found 2026-12-24 on [pradhan-prostate-or-cancer-reel](../clients/Dr.%20Pradhan/_notes/pradhan-prostate-or-cancer-reel.md):
+- **The safety filter blocked a married couple in a bedroom** from a first frame with the man in a sleeveless vest and the woman lying in bed. Re-made with both fully dressed (kurta-pyjama; salwar kameez with a shawl, sitting up against the headboard) and "an ordinary family mood": passed first try. For any bed scene, keep people sitting up and fully covered. A blocked clip isn't billed.
+- **One portrait photo can give two angles.** A close crop of the same photo (head and chest) as a second first frame, cut against the wide one, reads as a two-camera interview, and Omni kept the face in both. Saying "his arms stay folded the whole time" stopped it inventing writing under the coat badge when the arms moved.
+- **Dark subtitles on a light, busy background** (a white coat with a blue collar and a badge): ink text with a thin white outline (`stroke 0.005`, `stroke_color #FFFFFF`) reads on all of it. Yellow can't be read on white.
