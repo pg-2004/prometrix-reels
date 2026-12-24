@@ -3,10 +3,25 @@
   "project_name": "Creative Hands - Workshop awareness (9:16)",
   "assets": {
     "first_frame": "f1fa635f-d5e3-42a0-a0cc-6b0fdf8dc6ad",
-    "gold_first": "e6dadc31-f3ea-4920-bba1-ca44ce036bbe"
+    "gold_first": "e6dadc31-f3ea-4920-bba1-ca44ce036bbe",
+    "g1_last": "8b010b17-0e04-4943-a1f1-42aa15534a1c",
+    "g2_last": "b1a3a1f2-1af5-4935-bce4-b70de981acd3",
+    "finished": "1070aa91-02aa-4169-a42a-eadd7d8c01a4",
+    "vo_kanika_l1_1": "427d566b-1560-4452-bbbf-b3d0837afcea",
+    "vo_kanika_l2_2": "2b959024-3449-4ff9-b6db-ac7ab26111e1",
+    "vo_kanika_l3_1": "a12896bb-816f-453f-975a-c2999c6b55f0",
+    "vo_kanika_l4_2": "c8f8cf96-5dea-4a26-b98b-182d5e977352",
+    "vo_kanika_l5_1": "0c09eeef-cf5b-4216-8efc-d598a53c732d",
+    "logo_box": "d7d3e685-b6aa-453e-83aa-0be5caa3a1f2",
+    "end_card": "e448973f-8385-48a8-b0bc-cbb567d7fe0e",
+    "g3_last": "461c01f8-a75b-4796-8ce4-adc1785bfc79",
+    "snd_chime": "a4626eae-a63c-415d-bad0-53ec61a2a38a",
+    "dates_band": "e86cceb0-ac2a-4a1f-8f5b-b964dfeb6845"
   },
   "clips": {
     "c1": "473b858e-353d-476a-986f-05d15bcdfa34",
-    "g1": "6e9a77ec-81f5-4fdb-9cd5-fd5db9bdf305"
+    "g1": "6e9a77ec-81f5-4fdb-9cd5-fd5db9bdf305",
+    "g2": "5cfee7c8-1c90-4bc5-8f25-9f640ab817ce",
+    "g3": "bec6704c-90ca-409a-acab-7b8bd90c1e14"
   }
 }

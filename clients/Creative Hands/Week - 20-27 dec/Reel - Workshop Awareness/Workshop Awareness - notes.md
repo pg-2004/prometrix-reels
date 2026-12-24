@@ -1,0 +1,41 @@
+# Creative Hands: Workshop Awareness reel (24 Dec 2026)
+
+**File:** `Workshop Awareness.mp4`, 38.00 s, 1080x1920, 30 fps, 1,140 frames, -14.0 LUFS, peak -1.5 dBFS. Cover: `cover.jpg`.
+**CAST:** Reel Lab project `f9deb0d6-975b-4138-b571-41b7f0a7fac5` (timeline is editable in the editor, `http://localhost:3001/cast/reel-lab`).
+**Style:** same type as the owner's reference (@blinks_gram gold-leaf reel): phone-style macro of a hand pressing gold leaf onto crimson velvet, a gold vine and flower grow, pull-back reveal of the finished piece. Our own design, not a copy.
+
+## What is on screen when
+| Time | Picture | Voice (Hindi/Hinglish, Kanika) |
+|---|---|---|
+| 0-8 | hand presses gold leaf, a gold vine grows | 0.4 "रंग, सोने की चमक, और आपके हाथों का हुनर।" |
+| 8-16 | second leaf, a gold flower | 8.4 "हर कला की शुरुआत, एक छोटी सी कोशिश से होती है।" |
+| 16-24 | pull-back, the board stands up, finished piece | 16.3 "Creative Hands में, बच्चे और बड़े, सब सीखते हैं, और कुछ नया बनाते हैं।" |
+| 24-28.5 | hold on the finished piece; text band from 22 s: Workshop / 4th - 6th January 2027 / D-244, Vivek Vihar, Phase-1, Delhi 110095 | 22.0 "Creative Hands की workshop, चार से छह January। D-244, Vivek Vihar, Phase-1।" |
+| 28.5-38 | end card: logo, WORKSHOP, dates, address, "For enquiry and booking", button 98106 42551, "Some scenes in this video were made with AI" | 29.8 "Booking और जानकारी के लिए, call करें: नौ आठ एक शून्य छह, चार दो पाँच पाँच एक।" |
+Small logo plate top-left from 0 to 28.5 s. Soft chime at the end card. No music (see open items).
+
+## Caption (paste)
+Rang, sone ki chamak aur aapke haathon ka hunar ✨
+Creative Hands ki art workshop: 4 se 6 January 2027, D-244, Vivek Vihar Phase-1, Delhi 110095.
+Enquiry aur booking ke liye call karein: 98106 42551
+Some scenes in this video were made with AI.
+
+#CreativeHands #ArtWorkshop #ArtClasses #VivekVihar #DelhiArt #ArtClassesForKids #KidsWorkshop #CraftWorkshop #CreativeKids #NehaJain #EastDelhi #WinterWorkshop
+KEYWORDS: art workshop, art classes Vivek Vihar, kids art classes Delhi, craft workshop East Delhi
+
+## CHECK BEFORE POSTING (open items)
+1. **What the workshop teaches is unknown.** The reel shows gold-leaf work, and the flyer lists Tanjore (gold foil) but not gold leaf. Confirm the workshop matches, or the picture misleads. If it doesn't, change the picture.
+2. Workshop topic, ages, daily timings, fee and seats are not in the reel.
+3. Voice is the stock voice **Kanika**, not Neha. Neha's own voice needs a clone and her approval of every word.
+4. No music: needs a licensed track and the owner's OK.
+5. The craft footage and the finished piece are AI-made (label is on the end card). Client must approve AI footage.
+6. Experience years left out (flyer 12, Instagram 14).
+7. Prometrix colour "P" watermark: offer a second file (`tools/add_watermark.py`).
+
+## Cost
+about ₹240 of the ₹400 cap: clips g1-g3 + reveal (4 x 8 s Omni = about ₹224, of which the dropped watercolour sample c1 = ₹56), 3 stills about ₹5, 10 voice takes about ₹10.
+
+## Learned
+- Hands-only gold leaf on a velvet board animates very well in Omni 1.2 from a controlled first frame; tell it "the hand stays in frame, never disappears" (the watercolour sample lost the hand).
+- Chain clips by the previous clip's last frame (`-sseof -0.1`, -0.05 finds no frame); generate the finished-piece still from the last frame as reference and make the reveal a Frames clip first→last.
+- Hindi lines transcribe word for word with Sarvam (`stt_sarvam.py --lang hi-IN`, run Python with `-X utf8`). Edu's `.wav` sound files are not in git, so synthesise a chime locally.
