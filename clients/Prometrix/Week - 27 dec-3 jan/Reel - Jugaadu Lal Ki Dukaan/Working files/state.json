@@ -31,7 +31,14 @@
     "sfx_crickets": "1c00279e-eee2-4409-bc26-64b5c0e77060",
     "sfx_slap": "c3434120-c889-40db-96d1-71b239332bcf",
     "sfx_boing": "e3b34daa-3ed7-429d-aab7-9a4eceff3eb6",
-    "burst_chapak": "9da07e6c-43b3-46fa-9a55-0ac9405918bd"
+    "burst_chapak": "9da07e6c-43b3-46fa-9a55-0ac9405918bd",
+    "vo_bunty_l1_2": "39ecf173-a711-4ae0-87f0-f2661a81dbe1",
+    "vo_bunty_l2_2": "0f4e6482-6795-4232-b04a-0577fdf9cef3",
+    "vo_bunty_l3_1": "d08400fb-8f2b-46d3-8bae-1429f9009c33",
+    "vo_bunty_l4_1": "c0718ce2-84e3-4481-b0e8-35f6bbe2616e",
+    "vo_bunty_l5_2": "17d09d6b-13f0-4afe-9723-910c19e35bbb",
+    "vo_bunty_l6_1": "a1a0aa8a-633e-498c-870c-5d266f2244a6",
+    "vo_bunty_l7_2": "21e38c3b-e3b8-4595-84cd-ea6590d4dd0d"
   },
   "clips": {
     "A": "a18e21cb-b95d-4725-9960-a307964f65a9",
@@ -43,6 +50,7 @@
     "F": "3d28b564-4df2-46cf-a4ce-f75d95139b0a",
     "G": "322f43e1-7239-4f57-9feb-258f1f68bdfd",
     "H": "1b900ae0-0940-4340-a41b-0226d1d2a087",
-    "G_post": "dd6e0caf-d29a-47cd-aa21-434c5cee7063"
+    "G_post": "dd6e0caf-d29a-47cd-aa21-434c5cee7063",
+    "E_phone4": "0a9d500c-8bda-4c70-81b1-304f4f19b8c6"
   }
 }

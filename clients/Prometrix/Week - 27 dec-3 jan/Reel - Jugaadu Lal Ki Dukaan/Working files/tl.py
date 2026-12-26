@@ -1,12 +1,17 @@
 """Timeline for the Jugaadu Lal reel. Part 1 (0-17.5 s): hook chaos -> freeze-frame + iris -> 7 AM shutter gag -> Instagram gag -> '3 views' phone.
 Part 2: Google gag (customer walks past) -> Facebook gag + thumb-photo post -> pamphlets in the wind.
-python tl.py   (uploads local clips, sounds and bursts once; ids kept in state.json)"""
-import json
+python tl.py          -> no narrator (as approved so far)
+VO=1 python tl.py     -> adds the optional cartoon narrator (Bunty), items "a_vo_*"; run without VO=1 to take it out again
+(uploads local clips, sounds and bursts once; ids kept in state.json)"""
+import json, os
 from pathlib import Path
 import httpx
 HERE = Path(__file__).parent; ST = HERE / "state.json"; OUT = HERE / "out"; G = HERE / "graphics"; SFX = HERE / "sfx"
 s = json.loads(ST.read_text()); BASE = f"http://localhost:3001/api/reel-lab/projects/{s['project_id']}"
 c = httpx.Client(timeout=600)
+VO = os.environ.get("VO") == "1"
+# picked takes (Sarvam transcripts checked; bunty_l7_1 rejected: said "pamphle")
+VO_PICK = {"l1": "bunty_l1_2", "l2": "bunty_l2_2", "l3": "bunty_l3_1", "l4": "bunty_l4_1", "l5": "bunty_l5_2", "l6": "bunty_l6_1", "l7": "bunty_l7_2"}
 
 
 def save(): ST.write_text(json.dumps(s, indent=2))
@@ -25,16 +30,18 @@ def up(key, path):
     s["assets"][key] = r.json()["data"]["id"]; save(); print("asset", key); return s["assets"][key]
 
 
-for k, f in (("A_freeze", "A_freeze.mp4"), ("B_iris", "B_iris.mp4"), ("E_phone", "E_phone.mp4"), ("G_post", "G_post.mp4")): up_clip(k, OUT / f)
+for k, f in (("A_freeze", "A_freeze.mp4"), ("B_iris", "B_iris.mp4"), ("E_phone4", "E_phone.mp4"), ("G_post", "G_post.mp4")): up_clip(k, OUT / f)
 for n in ("scratch", "rooster", "trombone", "whoosh", "pop", "bonk", "iris", "ding", "dhad", "crickets", "slap", "boing"): up(f"sfx_{n}", SFX / f"el_{n}.mp3")
 up("music", OUT / "music_1.mp3")
+if VO:
+    for k, f in VO_PICK.items(): up(f"vo_{f}", OUT / "vo" / f"{f}.mp3")
 for n in ("dhad", "dhamm", "bonk", "chapak"): up(f"burst_{n}", G / f"burst_{n}.png")
 
 # ---- picture: (clip key, trim_in, trim_out, transition into it, its length) back to back; a slide overlaps the item before by its length
 SL = 0.3
 VOL = {"B": 0.8, "F": 1.3, "G": 2.0, "H": 1.3}   # part 2 clips are quieter; without this the loudness pass pushes part 1 into clipping
 SEG = [("A", 0.0, 3.6, "cut", 0), ("A_freeze", 0.0, 1.292, "cut", 0), ("B_iris", 0.0, 0.5, "cut", 0), ("B", 1.0, 5.6, "cut", 0), ("D", 0.3, 5.0, "cut", 0),
-       ("E_phone", 0.0, 2.792, "cut", 0),
+       ("E_phone4", 0.0, 4.0 if VO else 2.792, "cut", 0),      # the phone holds longer under the narrator
        ("F", 0.2, 5.0, "slide_left", SL), ("G", 0.8, 5.03, "cut", 0), ("G_post", 0.0, 2.417, "cut", 0), ("H", 0.0, 5.6, "slide_up", SL)]
 starts, ends, t = {}, {}, 0.0
 for k, a, b, _, ov_ in SEG: t = round(t - ov_, 3); starts[k] = t; t = round(t + b - a, 3); ends[k] = t
@@ -48,7 +55,7 @@ video = [{"id": f"v{i}_{k}", "clip_id": s["clips"][k], "trim_in": a, "trim_out":
 KICK, LAND, BONK = at("B", 2.2), at("B", 4.5), at("D", 4.2)
 DOOR, KEY, SLAP = at("F", 3.75), at("G", 3.85), at("H", 4.5)
 P0 = starts["G_post"]
-E0 = starts["E_phone"]; FZ = starts["A_freeze"]
+E0 = starts["E_phone4"]; FZ = starts["A_freeze"]
 
 
 def text(i, txt, a, b, y, em, **kw):
@@ -91,7 +98,7 @@ audio = [snd("m1", "music", 0.0, 0.32, dur=FZ - 0.02, fade_out=0.05),           
          snd("bonk", "sfx_bonk", BONK - 0.02, 0.9),
          snd("ding", "sfx_ding", E0 + 0.05, 0.7),
          snd("pop2", "sfx_pop", E0 + 1.0, 0.6),
-         snd("trombone", "sfx_trombone", E0 + 0.55, 0.85, dur=ends["E_phone"] - E0 - 0.55, fade_out=0.25),
+         snd("trombone", "sfx_trombone", E0 + 0.55, 0.85, dur=ends["E_phone4"] - E0 - 0.55, fade_out=0.25),
          # part 2
          snd("wh1", "sfx_whoosh", starts["F"] - 0.05, 0.7),
          snd("m3", "music", starts["F"] + 0.1, 0.36, dur=P0 - starts["F"] - 0.1, fade_out=0.1, trim_in=24.0),
@@ -103,6 +110,27 @@ audio = [snd("m1", "music", 0.0, 0.32, dur=FZ - 0.02, fade_out=0.05),           
          snd("wh2", "sfx_whoosh", starts["H"] - 0.05, 0.7),
          snd("m4", "music", starts["H"] + 0.2, 0.34, dur=TOTAL - starts["H"] - 0.2, fade_out=0.4, trim_in=40.0),
          snd("slap", "sfx_slap", SLAP - 0.03, 0.9)]
+
+if VO:
+    MD = 0.75                                                    # music a little lower under the narrator
+    next(v for v in video if v["id"] == "v0_A")["volume"] = 0.6   # the hook's ringtones masked "...लाल"
+    for a_ in audio:
+        if a_["id"] in ("a_m1", "a_m2", "a_m3", "a_m4"): a_["volume"] = round(a_["volume"] * MD, 3)
+    def tweak(i, **kw): next(a_ for a_ in audio if a_["id"] == f"a_{i}").update(kw)
+    tweak("iris", start=round(FZ + 0.85, 3), volume=0.3)
+    tweak("rooster", start=round(starts["B_iris"] - 0.3, 3), trim_out=0.75, volume=0.6, fade_out=0.15)
+    tweak("trombone", start=round(E0 + 2.9, 3), trim_out=2.0, volume=0.75, fade_out=0.6)
+    def vo(i, key, start, vol=1.0, trim_in=0.0, trim_out=30.0):
+        return {"id": f"a_vo_{i}", "asset_id": s["assets"][f"vo_{VO_PICK[key]}"], "start": round(start, 3), "trim_in": trim_in, "trim_out": trim_out,
+                "volume": vol, "fade_in": 0.0, "fade_out": 0.0}
+    audio += [vo("l1a", "l1", 0.35, trim_out=2.60),                      # "ये हैं जुगाड़ू लाल। एक आदमी..."
+              vo("l1b", "l1", FZ + 0.12, trim_in=2.65),                  # "...पूरा business!" on the freeze-frame, after the scratch
+              vo("l2", "l2", starts["B_iris"] + 0.4),                    # "सुबह सात बजे..." ends before the kick
+              vo("l3", "l3", starts["D"] + 0.1),
+              vo("l4", "l4", E0 + 0.05),                                 # "तीन views... और एक comment (bubble pops). मम्मी का।" then the trombone
+              vo("l5", "l5", starts["F"] + 0.9),
+              vo("l6", "l6", starts["G"] + 0.15),
+              vo("l7", "l7", starts["H"] + SL + 0.1)]
 
 tl = {"version": 2, "video": video, "text": texts, "audio": audio, "overlay": overlay, "captions": {"enabled": False, "asset_id": None, "style": "clean", "font": "poppins"}}
 r = c.put(f"{BASE}/timeline", json={"timeline": tl}); r.raise_for_status(); d = r.json()["data"]

@@ -103,7 +103,7 @@ def heart(d, x, y, s, fill):
 
 def phone():
     shot = frame_at("D.mp4", 0.4)                        # his proud pose, as the posted reel's picture
-    n = round(2.8 * FPS); frames = []
+    n = round(4.0 * FPS); frames = []
     PW, PH = 480, 880; sw, sh_ = PW - 36, PH - 36; k = max(sw / W, sh_ / H); scr = shot.resize((round(W * k), round(H * k)), Image.LANCZOS); scr = scr.crop(((scr.width - sw) // 2, 0, (scr.width - sw) // 2 + sw, sh_))
     f_big = font("segoeuib.ttf", 44); f_mid = font("segoeuib.ttf", 30); f_sm = font("segoeuib.ttf", 26)
     for i in range(n):
