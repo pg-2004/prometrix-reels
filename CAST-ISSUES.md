@@ -53,3 +53,10 @@ Format:
 
 ## 2026-12-17: Reel Lab export re-normalises a music-only mix, so the audio volume slider does nothing [open]
 When a Reel Lab timeline's only sound is one music item, the export measures the mix and brings it back to -14 LUFS (`reel_render.finish_audio`), so a music volume of 0.25 exports as loud as 1.0. Found making the Prometrix campaign clips (the owner wanted the music at 25 %). Workaround: the final re-encode in `clients/prometrix-campaign/_pipeline/cast_run.py` applies `volume=0.25` after CAST's export. Wanted: a way to keep a quiet mix (for example normalise only when the volume is 1.0, or a "keep my levels" switch on export).
+
+## 2026-12-26: Suno music fails silently, the bridge now wants a callBackUrl [open]
+- Where: `backend/services/audio_providers.py`, `generate_music` (POST `/api/v1/generate`).
+- What happened: the Suno bridge answers HTTP 200 with `{"code":400,"msg":"Please enter callBackUrl.","data":null}`. The code only checks the HTTP status, finds no `taskId`... in my run a script copying its logic then polled `record-info` with `taskId=None` for 16 minutes and exited 0 with no track. Nothing was billed (the submit was refused).
+- Workaround used: Creative Hands Gold Foil teaser, `Working files/music.py` sends the same body plus `"callBackUrl": "http://localhost/suno-callback"` (a dummy, nothing is sent out), then polls `record-info`; it returned two V5 tracks of about 2 minutes in under a minute.
+- Suggested fix: send a `callBackUrl` (configurable, a dummy is fine if polling is used), and treat a body `code` other than 200, or a missing `taskId`, as an error right away instead of polling.
+- Also: Suno generations are not logged in `credit_service` (there is no `record_music`), so they do not show in the shared wallet.

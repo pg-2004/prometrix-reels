@@ -1,0 +1,28 @@
+{
+  "project_id": "8c052a13-a73d-42fa-98dc-4c4d939a07e3",
+  "project_name": "Creative Hands - Gold Foil workshop teaser (9:16)",
+  "assets": {
+    "note_0": "83c5332a-861e-4cc7-9da5-a4afcca4480d",
+    "note_1": "332613ff-9da0-4892-bec2-d0ca4f3cb0c8",
+    "note_2": "ada57ef4-6a04-4fc9-88ef-1511ccf21e14",
+    "note_3": "5fe8fda1-fbcc-46a6-b1f0-f297f8462594",
+    "note_4": "c33bf9c4-b617-415f-a848-cbc43b7f8702",
+    "note_5": "99532eb4-746e-4ab0-b348-810bbd63a03b",
+    "note_6": "5c7bdd41-369e-48d5-b27f-1aacd425df7f",
+    "note_7": "0a10a8c8-8ba6-4741-8b72-35f43e2c6084",
+    "note_8": "523b1e23-2c13-4bb9-be2b-85d678cad3e1",
+    "note_9": "e008d394-ec9c-4292-9858-ce57e4c2cc1f",
+    "logo_box": "bed7336d-01be-4892-b2f9-99f1ca9caccb",
+    "end_frame": "83cc9567-a7e7-45cc-aa22-b9925847809b",
+    "music": "b6024fe6-8905-4861-9435-a8be6e551aa8"
+  },
+  "clips": {
+    "g1": "c30c2499-066b-423a-862b-41d322bb826e",
+    "g2": "523f0a61-918b-4f9c-a735-1a895343ee46",
+    "A": "a57f83f7-ca43-4d57-be76-1c4fdd79f211",
+    "C": "a318f701-f7c0-4866-911c-7ffe36c5b638",
+    "D": "b807a226-7c7c-4453-a47a-1ff6ba016853",
+    "E": "f20b42e1-3c06-4650-ab80-46697fb1cd1a",
+    "F": "eb1ab0ac-0a73-4081-91da-94bdd27bf601"
+  }
+}
