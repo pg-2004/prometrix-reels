@@ -18,7 +18,6 @@
     "vo_nivaan_l7_1": "c56d4259-8f34-49ac-868e-ad4ac1140b5f",
     "vo_nivaan_l8_1": "8e96ece5-f5c7-48a5-9d81-5e1c14fe784b",
     "logo_box": "3f30f2d8-8bf9-4a99-9d10-d17da95b28de",
-    "dates_band": "30635da4-0cda-4303-afe6-32fb724e9ae7",
     "end_card": "b6e53365-877d-4ae4-9199-8f3e42fd5f7c",
     "F_last": "88f7bba5-b53f-4b11-9a13-8c9cd6dfbd05",
     "snd_chime": "707858c9-f3b6-4818-906e-c7938165c44e",
@@ -29,7 +28,8 @@
     "vo_kanika_l5_1": "ea6a30c4-51ab-43e2-9c66-f1b486f15001",
     "vo_kanika_l6_1": "1615f2e7-b0e9-4ac5-8531-322acb5e3af3",
     "vo_kanika_l7_1": "df4f647b-d9c6-4f6c-a592-bbb611e08a5d",
-    "vo_kanika_l8_1": "c71e435e-9de0-4603-8ebd-57548f1d90ac"
+    "vo_kanika_l8_1": "c71e435e-9de0-4603-8ebd-57548f1d90ac",
+    "dates_band": "4dacc7d2-3b1a-4bed-81bf-d9c17d043304"
   },
   "clips": {
     "A": "402e43e1-4789-46c5-a720-4ad05bfc0f6c",

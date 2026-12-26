@@ -38,7 +38,7 @@ for y in range(int(H * 0.66), H):
 d = ImageDraw.Draw(im)
 center(d, int(H * 0.828), "Workshop", F(SERB, 84), (255, 214, 110))
 center(d, int(H * 0.875), "4th - 6th January 2027", F(SERB, 92), WHITE)
-center(d, int(H * 0.935), "D-244, Vivek Vihar, Phase-1, Delhi 110095", F(SER, 50), WHITE)
+center(d, int(H * 0.935), "D-244, Vivek Vihar, Phase-1, Delhi 110095", F(SER, 43), WHITE)
 im.save(G / "dates_band.png")
 
 # 3. end card
