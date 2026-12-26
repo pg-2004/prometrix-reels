@@ -1,0 +1,34 @@
+{
+  "project_id": "42155d52-28c6-405f-abed-3e591a5c021a",
+  "project_name": "Prometrix - Jugaadu Lal Ki Dukaan (cartoon, 9:16)",
+  "assets": {
+    "char_sheet": "d56c255f-d8b6-4440-a979-ab0b66691efc",
+    "ff_A_raw": "4002dec4-13ca-42f6-b064-5b45a6ec3402",
+    "ff_B_raw": "3bca32ff-0ba3-4da5-97fc-c0fa9719d988",
+    "ff_D_raw": "fae6f69d-e0c1-4ffb-92ab-429464f71368",
+    "ff_A": "c22001e1-9901-4345-a3b3-19a30c171a7d",
+    "ff_B": "472e0aee-c129-4875-bfa5-49efb1495d52",
+    "ff_D": "2e64ed8e-08e9-46c7-90e3-81d088d8a85e",
+    "sfx_scratch": "42ffcbf0-e6c7-4358-8341-b1226f491520",
+    "sfx_rooster": "b9120dbc-7509-4f80-86fc-973e269749dd",
+    "sfx_trombone": "a1aae8ce-4cf1-48a4-b607-94dfed966c75",
+    "sfx_whoosh": "c205bfd4-4455-4952-858f-eede1bb738a3",
+    "sfx_pop": "9252f066-f1a2-45a8-b1c7-69cc93b2aaae",
+    "sfx_bonk": "c52513a0-6b12-4127-82aa-b80f30b587ab",
+    "sfx_iris": "f9ed5576-0058-4bb7-98a4-cee81741d1dc",
+    "sfx_ding": "cd2f8277-5dbf-4d4f-a90c-8b1dba8552fb",
+    "sfx_dhad": "fcd35dc7-be84-4fe2-93c4-53aa2fbecce7",
+    "music": "d002a3a8-1816-4ee7-a80b-9605622e2c33",
+    "burst_dhad": "b534ab5c-3a80-4273-9769-2037f48d844a",
+    "burst_dhamm": "70f10f30-3c29-4fd5-9053-3a026c4372c5",
+    "burst_bonk": "57094339-31aa-4771-9212-0e539799cdbd"
+  },
+  "clips": {
+    "A": "a18e21cb-b95d-4725-9960-a307964f65a9",
+    "B": "9b3849ee-e435-48d7-b99f-e80e1a861d14",
+    "D": "955d6f3c-b335-4002-bcf6-67b603f8e644",
+    "A_freeze": "5f238ed2-11a7-4bcb-96a8-783094ab1732",
+    "B_iris": "1356ba54-239e-4cac-bfc8-afa35be09ffa",
+    "E_phone": "dfecba85-f6e9-48c9-ae26-acd52d2f4bda"
+  }
+}
