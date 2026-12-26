@@ -1,4 +1,5 @@
-"""Timeline for the Jugaadu Lal opening sample (about 17.5 s): hook chaos -> freeze-frame + iris -> 7 AM shutter gag -> Instagram gag -> '3 views' phone.
+"""Timeline for the Jugaadu Lal reel. Part 1 (0-17.5 s): hook chaos -> freeze-frame + iris -> 7 AM shutter gag -> Instagram gag -> '3 views' phone.
+Part 2: Google gag (customer walks past) -> Facebook gag + thumb-photo post -> pamphlets in the wind.
 python tl.py   (uploads local clips, sounds and bursts once; ids kept in state.json)"""
 import json
 from pathlib import Path
@@ -24,23 +25,29 @@ def up(key, path):
     s["assets"][key] = r.json()["data"]["id"]; save(); print("asset", key); return s["assets"][key]
 
 
-for k, f in (("A_freeze", "A_freeze.mp4"), ("B_iris", "B_iris.mp4"), ("E_phone", "E_phone.mp4")): up_clip(k, OUT / f)
-for n in ("scratch", "rooster", "trombone", "whoosh", "pop", "bonk", "iris", "ding", "dhad"): up(f"sfx_{n}", SFX / f"el_{n}.mp3")
+for k, f in (("A_freeze", "A_freeze.mp4"), ("B_iris", "B_iris.mp4"), ("E_phone", "E_phone.mp4"), ("G_post", "G_post.mp4")): up_clip(k, OUT / f)
+for n in ("scratch", "rooster", "trombone", "whoosh", "pop", "bonk", "iris", "ding", "dhad", "crickets", "slap", "boing"): up(f"sfx_{n}", SFX / f"el_{n}.mp3")
 up("music", OUT / "music_1.mp3")
-for n in ("dhad", "dhamm", "bonk"): up(f"burst_{n}", G / f"burst_{n}.png")
+for n in ("dhad", "dhamm", "bonk", "chapak"): up(f"burst_{n}", G / f"burst_{n}.png")
 
-# ---- picture: (clip key, trim_in, trim_out) played back to back, hard cuts
-SEG = [("A", 0.0, 3.6), ("A_freeze", 0.0, 1.292), ("B_iris", 0.0, 0.5), ("B", 1.0, 5.6), ("D", 0.3, 5.0), ("E_phone", 0.0, 2.792)]
-starts, t = {}, 0.0
-for k, a, b in SEG: starts[k] = t; t = round(t + b - a, 3)
+# ---- picture: (clip key, trim_in, trim_out, transition into it, its length) back to back; a slide overlaps the item before by its length
+SL = 0.3
+VOL = {"B": 0.8, "F": 1.3, "G": 2.0, "H": 1.3}   # part 2 clips are quieter; without this the loudness pass pushes part 1 into clipping
+SEG = [("A", 0.0, 3.6, "cut", 0), ("A_freeze", 0.0, 1.292, "cut", 0), ("B_iris", 0.0, 0.5, "cut", 0), ("B", 1.0, 5.6, "cut", 0), ("D", 0.3, 5.0, "cut", 0),
+       ("E_phone", 0.0, 2.792, "cut", 0),
+       ("F", 0.2, 5.0, "slide_left", SL), ("G", 0.8, 5.03, "cut", 0), ("G_post", 0.0, 2.417, "cut", 0), ("H", 0.0, 5.6, "slide_up", SL)]
+starts, ends, t = {}, {}, 0.0
+for k, a, b, _, ov_ in SEG: t = round(t - ov_, 3); starts[k] = t; t = round(t + b - a, 3); ends[k] = t
 TOTAL = t
 def at(k, src_t):   # reel time of a moment in a clip's own time
-    k0, a = next((kk, aa) for kk, aa, _ in SEG if kk == k); return round(starts[k] + src_t - a, 3)
+    a = next(aa for kk, aa, *_ in SEG if kk == k); return round(starts[k] + src_t - a, 3)
 
-video = [{"id": f"v{i}_{k}", "clip_id": s["clips"][k], "trim_in": a, "trim_out": b, "volume": 1.0, "muted": False, "transition": {"type": "cut", "duration": 0.1}}
-         for i, (k, a, b) in enumerate(SEG)]
+video = [{"id": f"v{i}_{k}", "clip_id": s["clips"][k], "trim_in": a, "trim_out": b, "volume": VOL.get(k, 1.0), "muted": False,
+          "transition": {"type": tr, "duration": d_ if d_ else 0.1}} for i, (k, a, b, tr, d_) in enumerate(SEG)]
 
 KICK, LAND, BONK = at("B", 2.2), at("B", 4.5), at("D", 4.2)
+DOOR, KEY, SLAP = at("F", 3.75), at("G", 3.85), at("H", 4.5)
+P0 = starts["G_post"]
 E0 = starts["E_phone"]; FZ = starts["A_freeze"]
 
 
@@ -53,7 +60,10 @@ def text(i, txt, a, b, y, em, **kw):
 texts = [text("hook1", "Ek aadmi…", 0.25, FZ, 0.88, 0.085),
          text("hook2", "Ek aadmi.\nPoora business.", FZ, FZ + 0.8, 0.86, 0.09, color="#FFD400"),
          text("time", "Subah 7 baje", starts["B_iris"] + 0.15, KICK - 0.3, 0.075, 0.072, x=0.34, w=0.6, align="top", text_align="left"),
-         text("mkt", "Aur marketing?\nWoh bhi khud.", starts["D"] + 0.1, starts["D"] + 1.9, 0.86, 0.075)]
+         text("mkt", "Aur marketing?\nWoh bhi khud.", starts["D"] + 0.1, starts["D"] + 1.9, 0.86, 0.075),
+         text("ggl", "Google pe?\nDikhte hi nahi.", starts["F"] + SL + 0.1, starts["F"] + 2.7, 0.86, 0.075),
+         text("fb", "Facebook bhi khud…", starts["G"] + 0.1, starts["G"] + 2.0, 0.86, 0.075),
+         text("ads", "Aur advertising?\nPamphlet!", starts["H"] + SL + 0.1, starts["H"] + 2.2, 0.86, 0.075)]
 
 
 def ov(i, key, a, b, x, y, w): return {"id": f"o_{i}", "track": 0, "asset_id": s["assets"][key], "full": False, "start": a, "end": b, "x": x, "y": y, "w": w, "opacity": 1.0}
@@ -61,7 +71,9 @@ def ov(i, key, a, b, x, y, w): return {"id": f"o_{i}", "track": 0, "asset_id": s
 
 overlay = [ov("dhad", "burst_dhad", KICK, KICK + 0.45, 0.66, 0.52, 0.42),
            ov("dhamm", "burst_dhamm", LAND, LAND + 0.5, 0.5, 0.74, 0.48),
-           ov("bonk", "burst_bonk", BONK, BONK + 0.45, 0.70, 0.50, 0.40)]
+           ov("bonk", "burst_bonk", BONK, BONK + 0.45, 0.70, 0.50, 0.40),
+           ov("key", "burst_bonk", KEY, KEY + 0.4, 0.28, 0.50, 0.36),
+           ov("chapak", "burst_chapak", SLAP, SLAP + 0.5, 0.72, 0.17, 0.42)]
 
 
 def snd(i, key, start, vol=1.0, dur=None, fade_out=0.0, trim_in=0.0):
@@ -70,17 +82,28 @@ def snd(i, key, start, vol=1.0, dur=None, fade_out=0.0, trim_in=0.0):
 
 
 audio = [snd("m1", "music", 0.0, 0.32, dur=FZ - 0.02, fade_out=0.05),                 # music cut dead by the record scratch
-         snd("scratch", "sfx_scratch", FZ - 0.05, 0.9, dur=0.9),
+         snd("scratch", "sfx_scratch", FZ - 0.05, 0.65, dur=0.9),
          snd("pop", "sfx_pop", FZ + 0.02, 0.6),
-         snd("iris", "sfx_iris", FZ + 0.75, 0.7),
+         snd("iris", "sfx_iris", FZ + 0.75, 0.4),
          snd("rooster", "sfx_rooster", starts["B_iris"] - 0.05, 0.75),
          snd("m2", "music", starts["B_iris"] + 0.9, 0.28, dur=E0 - starts["B_iris"] - 0.9, fade_out=0.15, trim_in=8.0),
-         snd("dhad", "sfx_dhad", KICK - 0.02, 0.8),
+         snd("dhad", "sfx_dhad", KICK - 0.02, 0.55),
          snd("bonk", "sfx_bonk", BONK - 0.02, 0.9),
          snd("ding", "sfx_ding", E0 + 0.05, 0.7),
          snd("pop2", "sfx_pop", E0 + 1.0, 0.6),
-         snd("trombone", "sfx_trombone", E0 + 0.55, 0.85, dur=TOTAL - E0 - 0.55, fade_out=0.25)]
+         snd("trombone", "sfx_trombone", E0 + 0.55, 0.85, dur=ends["E_phone"] - E0 - 0.55, fade_out=0.25),
+         # part 2
+         snd("wh1", "sfx_whoosh", starts["F"] - 0.05, 0.7),
+         snd("m3", "music", starts["F"] + 0.1, 0.36, dur=P0 - starts["F"] - 0.1, fade_out=0.1, trim_in=24.0),
+         snd("boing", "sfx_boing", DOOR + 0.15, 0.7),
+         snd("key", "sfx_bonk", KEY - 0.02, 0.6),
+         snd("ding2", "sfx_ding", P0 + 0.03, 0.7),
+         snd("crickets", "sfx_crickets", P0 + 0.25, 1.2, dur=0.95, fade_out=0.15),
+         snd("pop3", "sfx_pop", P0 + 1.15, 0.6),
+         snd("wh2", "sfx_whoosh", starts["H"] - 0.05, 0.7),
+         snd("m4", "music", starts["H"] + 0.2, 0.34, dur=TOTAL - starts["H"] - 0.2, fade_out=0.4, trim_in=40.0),
+         snd("slap", "sfx_slap", SLAP - 0.03, 0.9)]
 
 tl = {"version": 2, "video": video, "text": texts, "audio": audio, "overlay": overlay, "captions": {"enabled": False, "asset_id": None, "style": "clean", "font": "poppins"}}
 r = c.put(f"{BASE}/timeline", json={"timeline": tl}); r.raise_for_status(); d = r.json()["data"]
-print("duration", d.get("duration_seconds"), "expected", TOTAL, "| kick", KICK, "land", LAND, "bonk", BONK)
+print("duration", d.get("duration_seconds"), "expected", TOTAL, "| starts", starts, "| door", DOOR, "key", KEY, "slap", SLAP)

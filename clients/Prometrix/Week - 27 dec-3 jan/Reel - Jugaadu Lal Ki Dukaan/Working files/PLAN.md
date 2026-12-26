@@ -6,6 +6,13 @@
 - Files: `studio.py` (stills/clips), `fx.py` (free local effects: freeze, iris, phone, bursts), `sfxgen.py` (ElevenLabs SFX), `music.py` (Suno), `tl.py` (timeline), `cast_export.py` (run with `CAST_BACKEND` set).
 - On-screen font is Biryani (chunky, white with a dark outline) instead of the usual Times serif, to look like a cartoon title. Easy to switch back.
 - QC: 524 frames = 17.47 s at 30 fps; −14.0 LUFS, peak −2.6 dBFS; clip audio checked: grunts only ("hmm", "oye"), no words.
+
+**Owner: "good, continue for next 15 seconds".** Part 2 done 26 Dec (about ₹125): `../Jugaadu Lal Ki Dukaan - sample v2 (0-34s).mp4`, the whole reel so far (33.9 s).
+- 17.2 s slide-left whoosh → **Google gag** (F): a customer glued to her phone walks past him into the neighbour's shop; jaw-drop boing; "Google pe? Dikhte hi nahi."
+- 22.0 s **Facebook gag** (G): one-finger typing, the parrot falls asleep, TAKK! on the last key, horror → **post insert** (G_post, local): "Naya stock aa gaya!!!" with a blurry photo of his own thumb, crickets in silence, then "Mummy ♥ Beta, ye kya hai?" (the running Mummy gag).
+- 28.3 s slide-up whoosh → **pamphlet gag** (H): the cyclist ignores him, a gust takes the whole stack, CHAPAK! as one pamphlet slaps onto his face. "Aur advertising? Pamphlet!"
+- QC: 1018 frames = 33.93 s; −14.0 LUFS, peak −1.4 dBFS; clip audio: grunts only.
+- **Lesson:** CAST's export brings the whole reel to −14 LUFS. Adding quieter scenes (part 2) made it raise everything, and part 1's slide-whistle and kick went to −0.1 dBFS. Fix: raise the quiet clips' own volume (`VOL` in `tl.py`) and lower the peaky effects, then re-measure the true peak.
 **Format:** 9:16, about **90 s**. An animated cartoon with a silent-comedy feel, posted as an Instagram collab with clients.
 
 ---

@@ -2,6 +2,7 @@
   python fx.py freeze   -> out/A_freeze.mp4  freeze-frame punch-in on A, then an iris closing on his face
   python fx.py irisB    -> out/B_iris.mp4    B's frames 0.5-1.0 s with an iris opening on him
   python fx.py phone    -> out/E_phone.mp4   his posted reel: '3 views', 'Mummy' comment
+  python fx.py post     -> out/G_post.mp4    his post: blurry thumb photo, Mummy's comment
   python fx.py bursts   -> graphics/burst_*.png  comic sound-word bursts (overlays)"""
 import math, subprocess, sys
 from pathlib import Path
@@ -142,8 +143,50 @@ def phone():
     write("E_phone.mp4", frames)
 
 
+def post():
+    """His social post: a big blurry photo of his own thumb, 'Naya stock aa gaya!!!', then Mummy's comment."""
+    n = round(2.4 * FPS); frames = []
+    CW, CH = 600, 860; PHW, PHH = 552, 470
+    th = Image.new("RGB", (PHW, PHH), (120, 160, 90)); d = ImageDraw.Draw(th)             # shelves behind, then the thumb
+    for k in range(7): d.rectangle((k * 80, 0, k * 80 + 60, PHH), fill=[(230, 80, 60), (250, 200, 60), (70, 140, 220), (90, 190, 90)][k % 4])
+    d.rounded_rectangle((110, 60, 470, 760), 180, fill=(226, 160, 128), outline=(150, 90, 70), width=10)       # thumb
+    d.rounded_rectangle((180, 95, 400, 300), 100, fill=(250, 214, 200), outline=(190, 130, 110), width=6)      # nail
+    for yy in (380, 410): d.arc((150, yy, 430, yy + 60), 200, 340, fill=(170, 105, 85), width=7)               # knuckle creases
+    th = th.filter(ImageFilter.GaussianBlur(7))
+    f_name = font("segoeuib.ttf", 30); f_t = font("segoeui.ttf", 22); f_cap = font("segoeuib.ttf", 34); f_mid = font("segoeuib.ttf", 28); f_sm = font("segoeuib.ttf", 26)
+    for i in range(n):
+        t = i / FPS
+        bg = Image.new("RGB", (W, H), (70, 170, 240)); bd = ImageDraw.Draw(bg); cx, cy = W / 2, H * 0.46
+        for k in range(18):
+            a = t * 0.35 + k * math.pi / 9; b = a + math.pi / 18
+            bd.polygon([(cx, cy), (cx + 1600 * math.cos(a), cy + 1600 * math.sin(a)), (cx + 1600 * math.cos(b), cy + 1600 * math.sin(b))], fill=(50, 140, 220))
+        card = Image.new("RGBA", (CW, CH), (0, 0, 0, 0)); d = ImageDraw.Draw(card)
+        d.rounded_rectangle((0, 0, CW - 1, CH - 1), 34, fill=(255, 255, 255), outline=(40, 22, 12), width=7)
+        d.ellipse((24, 22, 94, 92), fill=(232, 178, 40), outline=(40, 22, 12), width=3)
+        d.text((110, 24), "Lal General Store", font=f_name, fill=(25, 25, 25)); d.text((110, 62), "Just now", font=f_t, fill=(120, 120, 120))
+        d.text((26, 110), "Naya stock aa gaya!!!", font=f_cap, fill=(25, 25, 25))
+        card.paste(th, (24, 168))
+        d.line((24, 660, CW - 24, 660), fill=(225, 225, 225), width=2)
+        heart(d, 46, 694, 1.1, (232, 40, 70)); d.text((76, 676), "1", font=f_mid, fill=(60, 60, 60))
+        if t >= 1.15:                                                                         # Mummy's comment
+            k = ease_out_back((t - 1.15) / 0.3, 1.4)
+            bub = Image.new("RGBA", (CW - 48, 110), (0, 0, 0, 0)); b2 = ImageDraw.Draw(bub)
+            b2.rounded_rectangle((0, 0, CW - 49, 109), 24, fill=(240, 242, 245), outline=(40, 22, 12), width=3)
+            b2.ellipse((14, 22, 76, 84), fill=(244, 150, 170))
+            b2.text((92, 14), "Mummy", font=f_mid, fill=(30, 30, 30)); heart(b2, 92 + b2.textlength("Mummy", font=f_mid) + 24, 32, 0.9, (232, 40, 70))
+            b2.text((92, 56), "Beta, ye kya hai?", font=f_sm, fill=(60, 60, 60))
+            card.alpha_composite(bub, (24, round(730 + (1 - k) * 50)))
+        s = max(0.05, 0.55 + 0.45 * ease_out_back(t / 0.28))
+        cp = card.resize((max(1, round(CW * s)), max(1, round(CH * s))), Image.LANCZOS).rotate(3, expand=True, resample=Image.BICUBIC)
+        sh = Image.new("RGBA", cp.size, (0, 0, 0, 0)); sh.putalpha(Image.eval(cp.getchannel("A"), lambda v: v // 3))
+        x0 = (W - cp.width) // 2; y0 = round(H * 0.47 - cp.height / 2)
+        bg = bg.convert("RGBA"); bg.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)), (x0 + 16, y0 + 22)); bg.alpha_composite(cp, (x0, y0))
+        frames.append(bg)
+    write("G_post.mp4", frames)
+
+
 def bursts():
-    for name, word, rot in (("dhad", "DHAD!", -8), ("dhamm", "DHAMM!", 6), ("bonk", "TAKK!", -6)):
+    for name, word, rot in (("dhad", "DHAD!", -8), ("dhamm", "DHAMM!", 6), ("bonk", "TAKK!", -6), ("chapak", "CHAPAK!", 7)):
         S = 620; img = Image.new("RGBA", (S, S), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
         pts = []; n = 14
         for k in range(n * 2):
@@ -156,4 +199,4 @@ def bursts():
 
 
 if __name__ == "__main__":
-    {"freeze": freeze, "irisB": iris_b, "phone": phone, "bursts": bursts}[sys.argv[1]]()
+    {"freeze": freeze, "irisB": iris_b, "phone": phone, "post": post, "bursts": bursts}[sys.argv[1]]()
