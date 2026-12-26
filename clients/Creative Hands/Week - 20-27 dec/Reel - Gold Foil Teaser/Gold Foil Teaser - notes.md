@@ -24,3 +24,9 @@ Music: Suno V5, instrumental, cut from 19 s of track 1 (the drop), fade-out 0.6 
 - CAST's Suno call is broken (needs `callBackUrl`), see CAST-ISSUES.md 2026-12-26.
 - Reused my own paid clips for a new project: `POST /clips/upload` is free and keeps them editable in the timeline.
 - A typed-text reel is cheapest as cumulative full-frame PNG steps on one overlay track (each step ends where the next begins), no per-word tracks.
+
+## Fix 26 Dec 2026 (owner: "video is blinking, the page looks cut in half")
+- **Blink:** a one-frame dark flash at 1.17, 1.60, 2.20, 3.60 and 4.40 s, where one typed-text image replaced the next (the card briefly vanished), plus a flash at 6.4 s where the card was removed before the poster faded in. Found by measuring the brightness of all 282 frames.
+- **Fix:** the card is now one constant layer; the words are cumulative text-only images on two alternating tracks that overlap by 0.12 s; the card and logo end 0.1 s after the cut and the poster is also an overlay on top, so the poster comes in on a clean cut at 6.6 s (no crossfade). Re-measured: 0 dark frames in both the plain and watermarked exports; the only jump is the intended cut to the poster.
+- **One page:** the centre fold line (and the gradient seam it made) is gone.
+- **Learned:** never butt two overlay images end-to-start on one Reel Lab track (the export can drop a frame at the join): overlap them on alternate tracks, and keep static parts in their own layer.

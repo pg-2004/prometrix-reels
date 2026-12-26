@@ -55,7 +55,7 @@ def card():
     for y in range(CY0, CY1):
         t = (y - CY0) / (CY1 - CY0); gd.line([(CX0, y), (CX1, y)], fill=(int(231 - 12 * t), int(238 - 14 * t), int(216 - 16 * t), 255))
     base.paste(gr, (0, 0), m); im = Image.alpha_composite(im, base)
-    d = ImageDraw.Draw(im); mid = (CY0 + CY1) // 2; d.line([(CX0 + 6, mid), (CX1 - 6, mid)], fill=(150, 160, 130, 35), width=2)
+    d = ImageDraw.Draw(im)
     for cy, up in ((CY0, True), (CY1, False)):                  # binder clips
         x = W // 2 - 95; y = cy - (46 if up else -46)
         d.rounded_rectangle([x, cy - 52 if up else cy - 40, x + 190, cy + 40 if up else cy + 52], 10, fill=(244, 214, 160, 255), outline=(200, 160, 100, 255), width=3)
@@ -77,11 +77,12 @@ STEPS = [  # (time, [(text, font, size, x, y, fill, underline)])
     (5.20, [("Workshop", FONT, 80, 255, 1320, INK, 0)]),
 ]
 def render(upto):
-    im = BASECARD.copy(); d = ImageDraw.Draw(im)
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     for _, items in STEPS[: upto + 1]:
         for t, fn, sz, x, y, fill, ul in items:
             f = F(fn, sz); d.text((x, y), t, font=f, fill=fill)
             if ul: d.line([(x, y + int(sz * 1.45)), (x + d.textlength(t, font=f), y + int(sz * 1.45))], fill=fill, width=6)
     return im
-for i in range(len(STEPS)): render(i).save(G / f"note_{i}.png")
+BASECARD.save(G / "card_base.png")
+for i in range(1, len(STEPS)): render(i).save(G / f"word_{i}.png")
 print("steps", [s[0] for s in STEPS])
