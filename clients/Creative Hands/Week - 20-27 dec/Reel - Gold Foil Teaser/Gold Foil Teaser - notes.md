@@ -30,3 +30,23 @@ Music: Suno V5, instrumental, cut from 19 s of track 1 (the drop), fade-out 0.6 
 - **Fix:** the card is now one constant layer; the words are cumulative text-only images on two alternating tracks that overlap by 0.12 s; the card and logo end 0.1 s after the cut and the poster is also an overlay on top, so the poster comes in on a clean cut at 6.6 s (no crossfade). Re-measured: 0 dark frames in both the plain and watermarked exports; the only jump is the intended cut to the poster.
 - **One page:** the centre fold line (and the gradient seam it made) is gone.
 - **Learned:** never butt two overlay images end-to-start on one Reel Lab track (the export can drop a frame at the join): overlap them on alternate tracks, and keep static parts in their own layer.
+
+---
+# VERSION 2: beat edit on the owner's music (26 Dec 2026)
+Owner: use the exact music file `Downloads\audio\ReelAudio-28140.mp3` (9.40 s); the client did not find v1 creative or engaging, "do some magic".
+**v1 (note card) is replaced.** Files: `Gold Foil Teaser.mp4` (plain), `Gold Foil Teaser + Prometrix watermark.mp4` (also in Videos), 9.40 s, 282 frames, -14.1 LUFS, peak -1.5 dBFS. CAST project `7541625a-0a6e-4b58-a3b1-62dcb45a27f3`: one uploaded clip (the local render) + the owner's music + the P overlay. The music in the export matches the owner's file exactly (envelope correlation 1.000, 0 ms offset), only the level is normalised.
+
+**Music map (measured):** silence to 0.52 s, hits 0.52 · 1.01 · 1.44 · 2.31 · 3.20 · 3.87 · 4.54 · 5.24, a dip 6.00-6.30, the drop at 6.30.
+
+| Time | Picture | Text |
+|---|---|---|
+| 0-1.44 | NEW Omni clip: a hand flips a phone and puts it face down on the red velvet (slow motion, it lands exactly on the 1.44 hit) | "PUT" (0.52) · "THAT PHONE" (1.01) |
+| 1.44-2.31 | shake + small flash on the hit, the phone slides away (speed ramp), hand reaches for the gold sheets | huge gold "DOWN." |
+| 2.31-6.00 | beat cuts at 3x: pencil drawing → glue → gold sheet → rub + peel (gold appears) → brush; punch-in zoom on every hit | "and make" · "something" · gold "that SHINES" (shimmer) |
+| 6.00-6.30 | pull-back darkens (anticipation) | |
+| 6.30-9.40 | white flash on the drop, poster zooms in, light sweep, drifting gold glitter; 7.79 address + "For enquiry and booking" slide up; 8.12 the phone button pops, 8.35 a glint runs across it | |
+Picture is rendered locally by `Working files/v2/render.py` (texts baked in, not editable in CAST; change `TEXT`/`SEG` and re-run, then `tl.py`).
+**Cost:** first frame about ₹1.5 + one 4 s Omni clip about ₹28 = **about ₹30**. Everything else reused.
+**Engagement:** the caption opens with "Tag someone who needs a screen break" and asks people to comment "GOLD" (someone must answer those).
+**Open:** music rights (see the caption's check list), dates 4-7 vs 4-6 January, AI approval.
+**Learned:** for "make it engaging": measure the music's hits and cut every change on them; act the hook line out on screen (the phone going down on "DOWN"); ramp speed (slow-mo into the hit, 3x after); hold one quiet beat of darkness before the drop and land the CTA on the drop with a flash.
