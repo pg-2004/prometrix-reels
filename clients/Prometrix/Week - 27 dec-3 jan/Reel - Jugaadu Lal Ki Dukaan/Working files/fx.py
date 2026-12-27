@@ -4,6 +4,7 @@
   python fx.py phone    -> out/E_phone.mp4   his posted reel: '3 views', 'Mummy' comment
   python fx.py post     -> out/G_post.mp4    his post: blurry thumb photo, Mummy's comment
   python fx.py map      -> out/N_map.mp4     BEACON's work: pin drops on his shop, listing card
+  python fx.py end      -> out/T_end.mp4     end-card base: the four bots bounce in on cream
   python fx.py bursts   -> graphics/burst_*.png  comic sound-word bursts (overlays)"""
 import math, subprocess, sys
 from pathlib import Path
@@ -225,6 +226,36 @@ def mapcard():
     write("N_map.mp4", frames)
 
 
+def endcard():
+    """End card base: cream like the bot sheet, slow soft rays, the four bots (cut from bot_sheet.png's top row) bounce in one by one, then bob.
+    Logo, button text, URL and the AI label go on top as CAST items."""
+    sheet = Image.open(HERE / "bot_sheet.png").convert("RGB"); bgc = sheet.getpixel((10, 10))
+    cols = [(40, 250), (262, 492), (502, 738), (742, 1004)]; top, bot = 185, 705
+    bots = []
+    for x0, x1 in cols:
+        b = sheet.crop((x0, top, x1, bot)).convert("RGBA"); a = np.array(b).astype(int)
+        diff = np.abs(a[:, :, :3] - np.array(bgc)).sum(axis=2); alpha = np.clip((diff - 18) * 6, 0, 255).astype(np.uint8)
+        b.putalpha(Image.fromarray(alpha)); bots.append(b.resize((round(b.width * 0.66), round(b.height * 0.66)), Image.LANCZOS))
+    n = round(5.0 * FPS); frames = []
+    total_w = sum(b.width for b in bots) + 3 * 14; base_y = round(H * 0.60)
+    for i in range(n):
+        t = i / FPS
+        img = Image.new("RGB", (W, H), bgc); d = ImageDraw.Draw(img); cx, cy = W / 2, H * 0.40
+        for k in range(16):
+            a = t * 0.12 + k * math.pi / 8; b2 = a + math.pi / 16
+            d.polygon([(cx, cy), (cx + 1600 * math.cos(a), cy + 1600 * math.sin(a)), (cx + 1600 * math.cos(b2), cy + 1600 * math.sin(b2))], fill=tuple(max(0, c - 8) for c in bgc))
+        img = img.convert("RGBA"); x = (W - total_w) // 2
+        for j, b in enumerate(bots):
+            t0 = 0.25 + j * 0.18; k = (t - t0) / 0.35
+            if k > 0:
+                s = 0.3 + 0.7 * ease_out_back(k, 2.2); bob = math.sin((t - t0) * 4 + j) * 6 if k >= 1 else 0
+                bb = b.resize((max(1, round(b.width * s)), max(1, round(b.height * s))), Image.LANCZOS)
+                img.alpha_composite(bb, (round(x + (b.width - bb.width) / 2), round(base_y - bb.height + bob)))
+            x += b.width + 14
+        frames.append(img)
+    write("T_end.mp4", frames)
+
+
 def bursts():
     for name, word, rot in (("dhad", "DHAD!", -8), ("dhamm", "DHAMM!", 6), ("bonk", "TAKK!", -6), ("chapak", "CHAPAK!", 7)):
         S = 620; img = Image.new("RGBA", (S, S), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
@@ -239,4 +270,4 @@ def bursts():
 
 
 if __name__ == "__main__":
-    {"freeze": freeze, "irisB": iris_b, "phone": phone, "post": post, "map": mapcard, "bursts": bursts}[sys.argv[1]]()
+    {"freeze": freeze, "irisB": iris_b, "phone": phone, "post": post, "map": mapcard, "end": endcard, "bursts": bursts}[sys.argv[1]]()

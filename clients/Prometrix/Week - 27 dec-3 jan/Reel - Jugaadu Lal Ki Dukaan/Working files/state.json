@@ -59,7 +59,27 @@
     "vo_bunty_l8_2": "bc5653b0-d2c0-4f26-9cc1-fe45caea576c",
     "vo_bunty_l9_1": "ef9215c9-a9b0-486e-ad8f-8f2f9a622cb2",
     "vo_bunty_l10_2": "327186d8-9ca0-40dc-9844-b8dde2c19382",
-    "vo_bunty_l11_2": "f4137019-7d9b-41a2-9ea2-20ab6fbb8a31"
+    "vo_bunty_l11_2": "f4137019-7d9b-41a2-9ea2-20ab6fbb8a31",
+    "col_D_bots": "24047b0d-00b2-4359-823f-f89b1ac6f0ec",
+    "col_A_bots": "54829fe6-cd9b-4e8a-8b5d-32093a3b12e3",
+    "col_J_bots": "1da8855b-ef1b-49f2-b888-e26907f2567f",
+    "ff_O_raw": "f47f59cb-3732-4741-a3df-0a76e4a95e38",
+    "ff_P_raw": "978c3f06-c02d-46fe-a66b-abb4eed7986c",
+    "ff_Q_raw": "48e06a35-2e3c-49fd-81a3-f612539dbf4f",
+    "ff_R_raw": "2e6207ee-4991-4a9a-8a95-a3f6cc18ff9b",
+    "ff_Q_raw2": "4f19f189-f287-4aa1-950d-307d2c7c9839",
+    "ff_S_raw": "0be8d8a1-c5f1-4a5a-b736-8f3da37cc665",
+    "ff_O": "b78f87f2-b3a7-48f3-bdca-57cc42011338",
+    "ff_P": "eb401a9c-d25a-4785-a22c-1a0a17c21d55",
+    "ff_Q": "18a7e181-5e07-4827-ae9a-da5be431173f",
+    "ff_R": "008300d0-e45d-4b5b-be75-e909e961cd12",
+    "ff_S": "8c6c56d0-f0f6-43ae-9e5c-7a7a4c9dcc12",
+    "vo_bunty_l12_1": "9458c71f-ce16-4692-acda-145f6227df4a",
+    "vo_bunty_l13_2": "68671699-d032-4d10-917a-475a821986d1",
+    "vo_bunty_l14_2": "624ee126-9267-4637-8fec-ba41fbb51dab",
+    "vo_bunty_l15_2": "f721ffd7-b0d7-4672-818d-a00bc69853c4",
+    "vo_bunty_l16_2": "26897724-062d-4173-b8ca-a797f7b77041",
+    "vo_bunty_l17_2": "b637dc6c-0b33-472f-9e66-7fbe06aee6ea"
   },
   "clips": {
     "A": "a18e21cb-b95d-4725-9960-a307964f65a9",
@@ -77,6 +97,12 @@
     "K": "1ca8321c-12b5-4706-bc15-dc3bcc56047e",
     "L": "9e12b7a9-052e-4f36-9d9b-00894a2b1bd3",
     "M": "3b4a77fa-b758-4d50-9a00-842fc08ddede",
-    "N_map": "05433faf-e33e-45a0-8b40-d225a564982c"
+    "N_map": "05433faf-e33e-45a0-8b40-d225a564982c",
+    "O": "30a1ee9c-c85c-4e09-87b1-944f2ce0e0e2",
+    "P": "49bbea7e-4c80-4626-a4f7-54b2bf642ba5",
+    "Q": "501b8ee4-02d9-43c1-ae20-c887dcae76aa",
+    "R": "bfbe5cbb-9a1a-49ed-b485-1f1923f8f9df",
+    "S": "df24f0d5-030b-48c1-ae01-165de6c2f2d7",
+    "T_end": "d57c2977-bd9a-49f1-baaf-b9331dff2c49"
   }
 }

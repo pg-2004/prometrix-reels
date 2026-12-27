@@ -1,6 +1,6 @@
 # PLAN: "Jugaadu Lal ki Dukaan" (Prometrix animated comedy reel)
 
-**Status:** 26 Dec 2026. The owner said "start the reel" and asked for a 15 s sample with real cartoon feel (funny moments, cartoon transitions, cuts, music, SFX).
+**Status:** 27 Dec 2026: **full v1 done (90.8 s, with narrator)**, waiting for the owner. See `../Jugaadu Lal Ki Dukaan - notes.md`. Earlier: 26 Dec 2026. The owner said "start the reel" and asked for a 15 s sample with real cartoon feel (funny moments, cartoon transitions, cuts, music, SFX).
 **Opening sample v1 done (17.5 s, about ₹135):** `../Jugaadu Lal Ki Dukaan - opening sample v1.mp4`. CAST project `42155d52-28c6-405f-abed-3e591a5c021a`.
 - Beats: hook chaos (A) → record scratch + freeze-frame punch-in "Ek aadmi. Poora business." → iris out/in → "Subah 7 baje" shutter gag with DHAD!/DHAMM! bursts (B) → "Aur marketing? Woh bhi khud." laddoo slip, TAKK! (D) → phone insert "3 views", "Mummy ♥ Bahut badhiya beta!" + sad trombone (E).
 - Files: `studio.py` (stills/clips), `fx.py` (free local effects: freeze, iris, phone, bursts), `sfxgen.py` (ElevenLabs SFX), `music.py` (Suno), `tl.py` (timeline), `cast_export.py` (run with `CAST_BACKEND` set).

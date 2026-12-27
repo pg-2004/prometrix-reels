@@ -30,6 +30,13 @@ LINES = {
     "l9": "[softly] Business बढ़ाना है... पर किसकी help लें?",
     "l10": "[excited] तभी... आया Prometrix!",
     "l11": "[playful] BEACON संभालता है आपकी Google Business Profile.",
+    # part 4 (claims: prometrix.ai/agents, checked 27 Dec)
+    "l12": "[playful] FLARE बनाता है Instagram reels के scripts, captions और hashtags.",
+    "l13": "[playful] PULSE लिखता है, और schedule करता है, आपके Facebook posts.",
+    "l14": "[playful] और REACH संभालता है आपका SEO.",
+    "l15": "[warmly] आप अपना काम कीजिए... marketing हम संभालेंगे।",
+    "l16": "[playful] जुगाड़ नहीं... Prometrix!",
+    "l17": "[excited] Prometrix. आज ही demo book कीजिए!",
 }
 
 
