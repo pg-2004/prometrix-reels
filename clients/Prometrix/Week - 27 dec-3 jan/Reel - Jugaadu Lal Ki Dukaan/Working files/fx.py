@@ -3,6 +3,7 @@
   python fx.py irisB    -> out/B_iris.mp4    B's frames 0.5-1.0 s with an iris opening on him
   python fx.py phone    -> out/E_phone.mp4   his posted reel: '3 views', 'Mummy' comment
   python fx.py post     -> out/G_post.mp4    his post: blurry thumb photo, Mummy's comment
+  python fx.py map      -> out/N_map.mp4     BEACON's work: pin drops on his shop, listing card
   python fx.py bursts   -> graphics/burst_*.png  comic sound-word bursts (overlays)"""
 import math, subprocess, sys
 from pathlib import Path
@@ -185,6 +186,45 @@ def post():
     write("G_post.mp4", frames)
 
 
+def mapcard():
+    """BEACON's work: a cartoon map, a red pin bouncing onto his shop, and his listing card (name, open now, directions/call). No ratings or results."""
+    n = round(2.6 * FPS); frames = []
+    base = Image.new("RGB", (W, H), (246, 236, 210)); d = ImageDraw.Draw(base)
+    d.ellipse((-120, 820, 300, 1180), fill=(176, 220, 150)); d.ellipse((480, 120, 900, 420), fill=(176, 220, 150))       # parks
+    for x in (150, 400, 610): d.line((x, 0, x - 60, H), fill=(255, 255, 255), width=46)
+    for y in (260, 560, 900): d.line((0, y, W, y + 40), fill=(255, 255, 255), width=46)
+    d.line((0, 720, W, 640), fill=(255, 214, 110), width=60)                                                        # main road
+    for x, y in ((90, 120), (300, 400), (520, 760), (240, 1000), (560, 1060)): d.rounded_rectangle((x, y, x + 90, y + 70), 12, fill=(222, 206, 176))
+    sx, sy = 330, 600                                                                                               # his shop
+    f_n = font("segoeuib.ttf", 40); f_s = font("segoeui.ttf", 28); f_b = font("segoeuib.ttf", 28)
+    for i in range(n):
+        t = i / FPS; img = base.copy().convert("RGBA"); d = ImageDraw.Draw(img)
+        d.rounded_rectangle((sx - 55, sy - 40, sx + 55, sy + 40), 14, fill=(232, 178, 40), outline=(40, 22, 12), width=5)   # shop icon
+        d.polygon([(sx - 65, sy - 38), (sx + 65, sy - 38), (sx, sy - 90)], fill=(214, 84, 52), outline=(40, 22, 12))
+        k = min(1, t / 0.45); drop = (1 - ease_out_back(k, 2.4)) * -500; py = sy - 120 + drop                       # pin drops and bounces
+        pr = 62
+        d.ellipse((sx - pr, py - pr * 2.1, sx + pr, py - pr * 0.1), fill=(226, 40, 46), outline=(40, 22, 12), width=6)
+        d.polygon([(sx - pr * 0.72, py - pr * 0.55), (sx + pr * 0.72, py - pr * 0.55), (sx, py + pr * 0.5)], fill=(226, 40, 46))
+        d.ellipse((sx - 24, py - pr * 1.35, sx + 24, py - pr * 0.6), fill="white")
+        if t > 0.45:                                                                                                  # glow rings
+            for r_ in range(3):
+                rr = 40 + ((t - 0.45) * 160 + r_ * 50) % 150
+                d.ellipse((sx - rr, sy + 50 - rr * 0.35, sx + rr, sy + 50 + rr * 0.35), outline=(226, 40, 46, max(0, int(200 - rr))), width=4)
+        if t >= 0.7:                                                                                                  # listing card slides up
+            kk = ease_out_back((t - 0.7) / 0.35, 1.3); cy = 1270 - 420 * kk
+            card = Image.new("RGBA", (640, 330), (0, 0, 0, 0)); cd = ImageDraw.Draw(card)
+            cd.rounded_rectangle((0, 0, 639, 329), 34, fill=(255, 255, 255), outline=(40, 22, 12), width=6)
+            cd.text((36, 30), "Lal General Store", font=f_n, fill=(25, 25, 25))
+            cd.text((36, 88), "Kirana store", font=f_s, fill=(110, 110, 110))
+            cd.text((36, 130), "Open now", font=f_b, fill=(30, 150, 70))
+            for j, lab in enumerate(("Directions", "Call")):
+                x0 = 36 + j * 300; cd.rounded_rectangle((x0, 210, x0 + 260, 286), 38, fill=(40, 120, 230) if j == 0 else (255, 255, 255), outline=(40, 120, 230), width=4)
+                tw = cd.textlength(lab, font=f_b); cd.text((x0 + 130 - tw / 2, 230), lab, font=f_b, fill="white" if j == 0 else (40, 120, 230))
+            img.alpha_composite(card, (40, round(cy)))
+        frames.append(img)
+    write("N_map.mp4", frames)
+
+
 def bursts():
     for name, word, rot in (("dhad", "DHAD!", -8), ("dhamm", "DHAMM!", 6), ("bonk", "TAKK!", -6), ("chapak", "CHAPAK!", 7)):
         S = 620; img = Image.new("RGBA", (S, S), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
@@ -199,4 +239,4 @@ def bursts():
 
 
 if __name__ == "__main__":
-    {"freeze": freeze, "irisB": iris_b, "phone": phone, "post": post, "bursts": bursts}[sys.argv[1]]()
+    {"freeze": freeze, "irisB": iris_b, "phone": phone, "post": post, "map": mapcard, "bursts": bursts}[sys.argv[1]]()

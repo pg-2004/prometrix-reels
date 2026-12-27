@@ -4,8 +4,13 @@ from pathlib import Path
 from dotenv import dotenv_values
 E = dotenv_values(Path(os.environ.get("CAST_BACKEND", "D:/My Agent/CAST/backend")) / ".env")
 base = E["SUNO_API_BASE_URL"].rstrip("/"); key = E["SUNO_API_KEY"]; model = E["SUNO_MODEL"]
-PROMPT = ("Playful silly cartoon comedy instrumental, like a classic animated TV slapstick show: bouncy pizzicato strings, bassoon and tuba oom-pah bass, "
-          "xylophone runs, light snare brushes, mischievous and cheeky, fast tempo around 130 bpm, starts immediately with no intro, no vocals, no singing.")
+import sys
+TAG = sys.argv[1] if len(sys.argv) > 1 else ""
+PROMPTS = {"": ("Playful silly cartoon comedy instrumental, like a classic animated TV slapstick show: bouncy pizzicato strings, bassoon and tuba oom-pah bass, "
+                "xylophone runs, light snare brushes, mischievous and cheeky, fast tempo around 130 bpm, starts immediately with no intro, no vocals, no singing."),
+           "warm_": ("Warm magical hopeful cartoon instrumental, like the moment a kind helper arrives in an animated film: soft glockenspiel and celesta sparkles, "
+                     "warm strings, gentle plucked guitar, light bouncy rhythm building into a happy uplifting melody, 105 bpm, starts softly right away, no vocals, no singing.")}
+PROMPT = PROMPTS[TAG]
 H = {"Authorization": f"Bearer {key}", "Content-Type": "application/json"}
 out = Path("out"); out.mkdir(exist_ok=True)
 with httpx.Client(timeout=120) as c:
@@ -19,7 +24,7 @@ with httpx.Client(timeout=120) as c:
             items = (d.get("response") or {}).get("sunoData") or []
             for i, it in enumerate(items):
                 u = it.get("audioUrl") or it.get("audio_url")
-                if u: (out / f"music_{i+1}.mp3").write_bytes(c.get(u, timeout=300, follow_redirects=True).content); print("saved", f"music_{i+1}.mp3", it.get("duration"))
+                if u: (out / f"{TAG}music_{i+1}.mp3").write_bytes(c.get(u, timeout=300, follow_redirects=True).content); print("saved", f"{TAG}music_{i+1}.mp3", it.get("duration"))
             break
         if st in ("FAILED", "ERROR", "CANCELLED"): raise SystemExit("suno failed")
         time.sleep(8)

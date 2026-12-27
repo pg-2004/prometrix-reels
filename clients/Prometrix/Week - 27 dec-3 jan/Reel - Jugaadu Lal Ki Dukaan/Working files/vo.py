@@ -25,6 +25,11 @@ LINES = {
     "l5": "[playful] Google पे ढूँढो, तो दिखते ही नहीं!",
     "l6": "[playful] Facebook भी ख़ुद ही चलाएँगे...",
     "l7": "[playful] और advertising? Pamphlet!",
+    # part 3
+    "l8": "[playful] फ़ोन, customer, cooker... सब एक साथ!",
+    "l9": "[softly] Business बढ़ाना है... पर किसकी help लें?",
+    "l10": "[excited] तभी... आया Prometrix!",
+    "l11": "[playful] BEACON संभालता है आपकी Google Business Profile.",
 }
 
 

@@ -38,7 +38,28 @@
     "vo_bunty_l4_1": "c0718ce2-84e3-4481-b0e8-35f6bbe2616e",
     "vo_bunty_l5_2": "17d09d6b-13f0-4afe-9723-910c19e35bbb",
     "vo_bunty_l6_1": "a1a0aa8a-633e-498c-870c-5d266f2244a6",
-    "vo_bunty_l7_2": "21e38c3b-e3b8-4595-84cd-ea6590d4dd0d"
+    "vo_bunty_l7_2": "21e38c3b-e3b8-4595-84cd-ea6590d4dd0d",
+    "bot_sheet": "1cc449af-3377-47a9-a252-4f40d3986aee",
+    "ff_J_raw": "7d9dcb7d-46dd-486b-a710-1d3aaf6d6509",
+    "ff_K_raw": "be1fb5f7-7e71-4eb7-90c6-739f79117cc7",
+    "col_K_bots": "e0f73b2f-8662-4f46-af74-afcee98c6539",
+    "col_F_bots": "557589bf-2037-4e3e-90ff-05cc27b0c4af",
+    "L_end_raw": "a36eb16d-47b2-446d-b913-ea67d7de686e",
+    "L_end_raw2": "953f1175-cdcc-4c19-86fc-e3e3c1c8a8a8",
+    "ff_M_raw": "36c54ae0-516e-4fc2-8553-90d4b2f71def",
+    "ff_J": "05e6cf45-7191-4879-9d51-25d81227b363",
+    "ff_K": "f8c9d8f0-0313-46f2-9c80-b8b5e775b7ba",
+    "ff_M": "9ed47464-bc46-4672-b456-db3859e4b618",
+    "L_end": "03a3e27e-9280-4a2d-a9b4-a5e6f76e46de",
+    "K_last": "dc6b5be8-a28b-4fd3-b346-66071d374476",
+    "sfx_magic": "fae19f16-d71f-4896-8172-973f23bde2e2",
+    "sfx_gasp": "6eb402ec-b09f-4be7-9c38-0c78e22144a8",
+    "warm": "374162fd-99eb-4f6d-b687-9b50736d124a",
+    "logo_chip": "7f5c7396-8e3c-4869-9b97-e47d7fe6b433",
+    "vo_bunty_l8_2": "bc5653b0-d2c0-4f26-9cc1-fe45caea576c",
+    "vo_bunty_l9_1": "ef9215c9-a9b0-486e-ad8f-8f2f9a622cb2",
+    "vo_bunty_l10_2": "327186d8-9ca0-40dc-9844-b8dde2c19382",
+    "vo_bunty_l11_2": "f4137019-7d9b-41a2-9ea2-20ab6fbb8a31"
   },
   "clips": {
     "A": "a18e21cb-b95d-4725-9960-a307964f65a9",
@@ -51,6 +72,11 @@
     "G": "322f43e1-7239-4f57-9feb-258f1f68bdfd",
     "H": "1b900ae0-0940-4340-a41b-0226d1d2a087",
     "G_post": "dd6e0caf-d29a-47cd-aa21-434c5cee7063",
-    "E_phone4": "0a9d500c-8bda-4c70-81b1-304f4f19b8c6"
+    "E_phone4": "0a9d500c-8bda-4c70-81b1-304f4f19b8c6",
+    "J": "e3c9d801-3e45-48c3-92a0-df1978118af6",
+    "K": "1ca8321c-12b5-4706-bc15-dc3bcc56047e",
+    "L": "9e12b7a9-052e-4f36-9d9b-00894a2b1bd3",
+    "M": "3b4a77fa-b758-4d50-9a00-842fc08ddede",
+    "N_map": "05433faf-e33e-45a0-8b40-d225a564982c"
   }
 }

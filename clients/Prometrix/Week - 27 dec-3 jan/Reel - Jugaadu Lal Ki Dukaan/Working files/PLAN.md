@@ -123,3 +123,13 @@ The owner said there's no money cap. The repo rule still asks for a number, so t
 3. **Which clients**, and in which editions? Who asks them for consent?
 4. **Closing line:** fully silent, or one human voice line at the end?
 5. **Language of the few on-screen lines:** Hinglish (as written), or English for the editions on non-Hindi clients' profiles?
+
+## Part 3 (27 Dec): 35 → 60.5 s, with music, effects and narrator (about ₹205)
+The owner: "continue next 25 seconds of this reel, with the audio and voice too". Export: `../Jugaadu Lal Ki Dukaan - sample v4 (0-60s) with voiceover.mp4` (1816 frames = 60.53 s, −14.1 LUFS, peak −1.1 dBFS). The CAST timeline holds this VO version.
+- **J, everything at once:** three phones, an impatient old uncle with a stick, the pressure cooker whistles, he juggles the phones and spins with spiral eyes. "Sab kuch… ek saath!" / VO "फ़ोन, customer, cooker... सब एक साथ!". Fast music.
+- **K, night** (fade to black in): asleep on the counter, the parrot lays its handkerchief over him like a blanket. Music stops; clock and crickets only. Yellow text + soft VO "Business बढ़ाना है... पर किसकी help लें?".
+- **L, the turn** (Frames: K's last frame → `L_end` made from a collage of the night frame + `bot_sheet.png`): the phone glows, four light-bots (the logo's four rising bars: ice-blue → cyan, no legs) pop out and line up; smash-cut as he jolts awake (gasp). The real **Prometrix logo chip** (`brand/prometrix_logo_chip.png`, composited) pops in on the word "Prometrix" of VO "तभी... आया Prometrix!". Warm theme (`warm_music_1.mp3`, Suno) starts with the phone's glow.
+- **M, BEACON** (from a collage of the lane frame + bot sheet): the cyan bot polishes his shop board, a red map pin drops onto the roof, thumbs-up, he claps. Text "BEACON / Google Business Profile"; VO "BEACON संभालता है आपकी Google Business Profile." (claim from prometrix.ai/agents).
+- **N_map** (local, `fx.py map`): the pin drops on his shop on a cartoon map; listing card "Lal General Store · Kirana store · Open now · Directions / Call". No ratings, no results.
+- Rejected: `L_end_raw` (he lost his vest; fixed by naming the vest in the prompt), `bunty_l10_1` ("Pro Matrix").
+- Bot assignment so far: BEACON = the tallest cyan bot. Next: FLARE, PULSE, REACH with the other three.
