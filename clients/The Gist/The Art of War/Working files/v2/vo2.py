@@ -13,7 +13,7 @@ HERE = Path(__file__).parent; VOD = HERE / "out" / "vo"; VOD.mkdir(parents=True,
 PID = json.loads((HERE.parent / "state.json").read_text())["project_id"]
 TENANT = dotenv_values(BACKEND / ".env").get("DEV_TENANT_ID") or None
 VOICES = {"mcv": "uju3wxzG5OhpWcoi3SMy", "nathaniel": "z7i51AlFqQJ8JzM16o7e", "bradford": "NNl6r8mD7vthiJatiJt1", "james": "EkK5I93UQWFDigLMpZcX",
-          "george": "JBFqnCBsd6RMkjVDRZzb"}
+          "george": "JBFqnCBsd6RMkjVDRZzb", "marcus": "F3hPNAbHQ6mTZdjfgZdb", "don": "JJCR1UICgHnHljtvu5uF", "severin": "ib8aaABAPZQpTo6hx8Jr", "georgef": "8g3yRGGwQdZMjSh79Uz4", "noxpion": "fcIq3w0vHfdGR6gA3DHr"}
 def scenes():
     """S01..S21 narration from STORYBOARD.md: the tag after the heading + the quoted '>' lines."""
     out = {}; txt = (HERE / "STORYBOARD.md").read_text(encoding="utf-8")
@@ -22,6 +22,7 @@ def scenes():
         out[m.group(1)] = f"{m.group(2)} {body}"
     return out
 SC = scenes()
+SC["AUD"] = "[excited] Then comes the idea that makes this book different from every other book on war! [emphatic] To fight and conquer in all your battles is NOT supreme excellence. [intense] Supreme excellence is breaking the enemy's resistance... without fighting. [confident] Best? Ruin their plan. Next? Break their alliances. Then, beat their army. And worst of all... attack a walled city. [powerful] The real masters? Their rivals gave up before it ever came to a fight!"
 SC["OPEN"] = " ".join(SC[k] for k in ["S01", "S02", "S03", "S04"])
 def log(key, entry):
     d = json.loads(LOG.read_text(encoding="utf-8")) if LOG.exists() else {}
