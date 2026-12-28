@@ -1,0 +1,41 @@
+{
+  "project_id": "ab6fb139-2b84-47a4-b9d2-2d89879e05cc",
+  "assets": {
+    "clinic_mascots": "9d067ddd-4fa4-4799-85bc-41fac9ad915f",
+    "logo": "034a7175-1e85-46f9-9a97-141d9ac96bc0",
+    "clinic_tara": "5a8b4d3f-4c81-4135-b542-465d48e664a6",
+    "sweets": "dbc3a25d-132b-4633-bba4-844bec1a338b",
+    "clinic": "2cd0c7dd-aec9-4d77-afc7-8ba8a349646c",
+    "prometrix_p": "e29185b5-1766-4edd-9cd1-7b8ffb231d08"
+  },
+  "clips": {
+    "sweets": "41ca23e5-b6c1-4074-ba83-267934423c1b",
+    "intro": "36e8c93a-9c8d-4ede-8f0a-20631baa39dd",
+    "t1": "dbf2613c-149f-47a9-9a20-dd0eb4f641c8",
+    "t2": "afaf94f5-c368-40b2-b58c-2f7e99a6c464",
+    "t3": "0de0bd9a-f9bf-4c12-8c19-d7a51e8fc7de",
+    "close": "f052f818-b7b9-4ae4-a627-f526cbc16ffc",
+    "t2_try1": "22f428ff-2140-4193-aaeb-a89491e65e27"
+  },
+  "audio": {
+    "v_sweets": "84accd15-f92c-4339-8f3a-52f7cc418e15",
+    "v_intro": "f3435351-6de2-4c6c-bb80-f1e9a5c5bcf6",
+    "v_t1": "d8b3bf7d-8932-44ef-a0f7-ed4f67ec53c1",
+    "v_t2": "555ea821-146a-4436-b567-e4fcc26dc733",
+    "v_t3": "41210de1-6c4b-40e8-9d67-7ac22a70f3aa",
+    "v_close": "a53da76a-288a-4435-9d4e-50aab89ad5a0",
+    "bed": "7bdf7d22-c168-43ed-b908-21d037264444"
+  },
+  "audio_dur": {
+    "v_sweets": 8.0,
+    "v_intro": 4.67,
+    "v_t1": 5.5,
+    "v_t2": 7.0,
+    "v_t3": 6.67,
+    "v_close": 4.83,
+    "bed": 41.77
+  },
+  "clips_up": {
+    "pic_full": "695254e4-4e0d-4281-b494-35a67db5145f"
+  }
+}

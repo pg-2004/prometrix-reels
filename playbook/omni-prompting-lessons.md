@@ -133,3 +133,12 @@ Found 2026-12-24 on [pradhan-prostate-or-cancer-reel](../clients/Dr.%20Pradhan/_
 - **The safety filter blocked a married couple in a bedroom** from a first frame with the man in a sleeveless vest and the woman lying in bed. Re-made with both fully dressed (kurta-pyjama; salwar kameez with a shawl, sitting up against the headboard) and "an ordinary family mood": passed first try. For any bed scene, keep people sitting up and fully covered. A blocked clip isn't billed.
 - **One portrait photo can give two angles.** A close crop of the same photo (head and chest) as a second first frame, cut against the wide one, reads as a two-camera interview, and Omni kept the face in both. Saying "his arms stay folded the whole time" stopped it inventing writing under the coat badge when the arms moved.
 - **Dark subtitles on a light, busy background** (a white coat with a blue collar and a badge): ink text with a thin white outline (`stroke 0.005`, `stroke_color #FFFFFF`) reads on all of it. Yellow can't be read on white.
+
+## Omni can repeat a word in the spoken line (TCT "Pichhle saal ki mithai", 26 Dec 2026)
+- The line "din bhar thoda-thoda meetha…" came back as "thoda thoda thoda". Speech-to-speech keeps Omni's words, so a later voice
+  swap can't fix it: transcribe every clip's raw audio before converting it, and redo the clip if a word is added or missing.
+- The retake worked with the doubled word written with a space and one plain sentence after the line:
+  `She says "thoda" exactly two times, not three.`
+- A second case (TCT E7, same day): "bina doctor ki, bina doctor ki salah ke". Sarvam on the whole clip wrote the phrase once; only
+  the forced alignment showed it (one word 1.1 s long). Check every aligned word longer than about 0.75 s with a short crop.
+  The retake added `She says the line once, straight through, without repeating any words.` and came out clean.
