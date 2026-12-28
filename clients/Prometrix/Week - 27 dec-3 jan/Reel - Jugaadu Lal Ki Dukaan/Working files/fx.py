@@ -61,19 +61,20 @@ def iris(img, r, cx, cy):
     return out
 
 
-def freeze():
+def freeze(length=1.3, name="A_freeze.mp4"):
+    """length 1.3 s (no narrator) or 2.0 s (narrator: the punchline lands as the iris closes); the iris takes the last 0.5 s."""
     src = frame_at("A.mp4", 3.6); cx, cy = 0.47, 0.30          # his face
-    n = round(1.3 * FPS); frames = []
+    n = round(length * FPS); frames = []; i0 = length - 0.5
     for i in range(n):
         t = i / FPS
         z = 1 + 0.18 * ease_out_back(t / 0.22)
         f = zoom(src, z, cx, cy)
         if t < 2 / FPS: f = Image.blend(f, Image.new("RGB", (W, H), "white"), 0.55)   # camera-snap flash
-        if t >= 0.8:                                                                  # iris closes 0.8-1.3 s
-            k = (t - 0.8) / 0.5; r = 900 * (1 - k) ** 1.6 if k < 0.98 else 0
+        if t >= i0:                                                                   # iris closes over the last 0.5 s
+            k = (t - i0) / 0.5; r = 900 * (1 - k) ** 1.6 if k < 0.98 else 0
             f = iris(f, r, 0.5, 0.36)
         frames.append(f)
-    write("A_freeze.mp4", frames)
+    write(name, frames)
 
 
 def iris_b():
@@ -270,4 +271,4 @@ def bursts():
 
 
 if __name__ == "__main__":
-    {"freeze": freeze, "irisB": iris_b, "phone": phone, "post": post, "map": mapcard, "end": endcard, "bursts": bursts}[sys.argv[1]]()
+    {"freeze": freeze, "freeze2": lambda: freeze(2.0, "A_freeze2.mp4"), "irisB": iris_b, "phone": phone, "post": post, "map": mapcard, "end": endcard, "bursts": bursts}[sys.argv[1]]()

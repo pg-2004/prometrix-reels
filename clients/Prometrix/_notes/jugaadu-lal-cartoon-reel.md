@@ -15,3 +15,8 @@ Folder: `Week - 27 dec-3 jan/Reel - Jugaadu Lal Ki Dukaan/`. CAST project `42155
 **Open:** owner review of full v1; client "street editions" for collab posts (needs each client's OK; at most 5 collaborators per post).
 
 How it was made: see [cartoon-reel-method](../../../playbook/cartoon-reel-method.md).
+
+## Owner feedback on v1 (28 Dec 2026) and what changed in v2
+- **Opening music too loud.** Action-cartoon music under a narrator must sit low: m1/m2 at 0.15 (before the ×0.75 duck), not 0.3. Check the first 15 s by ear, because CAST's −14 LUFS normalizer lifts a quiet mix back up.
+- **The narrator script was "not impactful".** v1 described the scenes ("Ek aadmi… poora business"). v2 gives every scene a **punchline** in short Delhi Hinglish, with the joke word last and timed to the visual gag: "तीन views… और तीनों मम्मी के!", "Pamphlet… और हवा!", "Google पे दिखते नहीं… तो customer पड़ोसी का!". The pain is named once ("मेहनत पूरी… फिर भी business वहीं का वहीं"), the turn is announced ("तभी… entry हुई Prometrix की!"), and the slogan is a flip of the hero's name ("जुगाड़ बंद… Prometrix शुरू!"). On-screen text repeats the same words.
+- Hold a freeze-frame longer (2.0 s) rather than squeeze a punchline into it.

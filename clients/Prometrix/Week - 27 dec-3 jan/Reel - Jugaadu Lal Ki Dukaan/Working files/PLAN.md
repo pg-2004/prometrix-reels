@@ -1,6 +1,7 @@
 # PLAN: "Jugaadu Lal ki Dukaan" (Prometrix animated comedy reel)
 
-**Status:** 27 Dec 2026: **full v1 done (90.8 s, with narrator)**, waiting for the owner. See `../Jugaadu Lal Ki Dukaan - notes.md`. Earlier: 26 Dec 2026. The owner said "start the reel" and asked for a 15 s sample with real cartoon feel (funny moments, cartoon transitions, cuts, music, SFX).
+**Status:** 28 Dec 2026: **full v2 done (91.5 s)**, waiting for the owner. Owner feedback on v1: (1) the opening music (0–15 s) was too loud, so m1/m2 went 0.32/0.28 → 0.15; (2) the narrator script was not impactful, so it was rewritten as punchlines (vo.py keys n1a–n17, picks in tl.py VO_PICK; on-screen texts follow it in VO mode). The freeze was held 2.0 s (fx.py freeze2), the rooster dropped under the voice, the trombone moved after "तीनों मम्मी के!". Voice cost ≈ ₹40.
+Before that: 27 Dec 2026: full v1 done (90.8 s, with narrator). See `../Jugaadu Lal Ki Dukaan - notes.md`. Earlier: 26 Dec 2026. The owner said "start the reel" and asked for a 15 s sample with real cartoon feel (funny moments, cartoon transitions, cuts, music, SFX).
 **Opening sample v1 done (17.5 s, about ₹135):** `../Jugaadu Lal Ki Dukaan - opening sample v1.mp4`. CAST project `42155d52-28c6-405f-abed-3e591a5c021a`.
 - Beats: hook chaos (A) → record scratch + freeze-frame punch-in "Ek aadmi. Poora business." → iris out/in → "Subah 7 baje" shutter gag with DHAD!/DHAMM! bursts (B) → "Aur marketing? Woh bhi khud." laddoo slip, TAKK! (D) → phone insert "3 views", "Mummy ♥ Bahut badhiya beta!" + sad trombone (E).
 - Files: `studio.py` (stills/clips), `fx.py` (free local effects: freeze, iris, phone, bursts), `sfxgen.py` (ElevenLabs SFX), `music.py` (Suno), `tl.py` (timeline), `cast_export.py` (run with `CAST_BACKEND` set).

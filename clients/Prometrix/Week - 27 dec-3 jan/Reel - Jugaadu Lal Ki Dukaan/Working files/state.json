@@ -79,7 +79,24 @@
     "vo_bunty_l14_2": "624ee126-9267-4637-8fec-ba41fbb51dab",
     "vo_bunty_l15_2": "f721ffd7-b0d7-4672-818d-a00bc69853c4",
     "vo_bunty_l16_2": "26897724-062d-4173-b8ca-a797f7b77041",
-    "vo_bunty_l17_2": "b637dc6c-0b33-472f-9e66-7fbe06aee6ea"
+    "vo_bunty_l17_2": "b637dc6c-0b33-472f-9e66-7fbe06aee6ea",
+    "vo_bunty_n1a_2": "08c028fe-61ad-4b42-b5a5-5f873e889a0c",
+    "vo_bunty_n1b_2": "034acbfc-3b96-482e-9f22-0425f5d289b4",
+    "vo_bunty_n3_1": "d3c9cfbb-5335-44ed-9265-dbb4ea42cc7d",
+    "vo_bunty_n4_1": "9168751e-a944-4cba-b0ed-7b3c7975e1e6",
+    "vo_bunty_n5_1": "5adfe6d4-4ac3-4da2-a986-f0e69c2a4e93",
+    "vo_bunty_n6_2": "2ecc5921-9021-4e18-8b18-432a36fc99a5",
+    "vo_bunty_n7_1": "428ffc08-7486-4f3a-9e05-024f7b02ff62",
+    "vo_bunty_n8_1": "52a7ab90-3076-45cd-8cf8-aa5cb2345507",
+    "vo_bunty_n9_1": "3e7a6b16-a585-49bc-b0c5-5b654ca8b338",
+    "vo_bunty_n10_1": "858b1b02-5229-4184-9090-16e0b666ac08",
+    "vo_bunty_n11_2": "edbbc62b-4bd4-4de8-b387-5bcc8e58e04b",
+    "vo_bunty_n12_2": "7b02950e-7610-425c-b753-ec085838a2bc",
+    "vo_bunty_n13_2": "fed279cc-6a7c-4e2c-bc9a-8e5f8b19132f",
+    "vo_bunty_n14_1": "aa8b3377-5798-44ea-8ab0-10efe286febd",
+    "vo_bunty_n15_2": "3a42a85e-80a0-4047-8874-24d2cea7cfe4",
+    "vo_bunty_n16_1": "97b2198a-a3ac-4ba9-86f5-3e2f6cd9f261",
+    "vo_bunty_n17_1": "8402c2c5-98f3-4a32-bd96-cecbf6d79a57"
   },
   "clips": {
     "A": "a18e21cb-b95d-4725-9960-a307964f65a9",
@@ -103,6 +120,7 @@
     "Q": "501b8ee4-02d9-43c1-ae20-c887dcae76aa",
     "R": "bfbe5cbb-9a1a-49ed-b485-1f1923f8f9df",
     "S": "df24f0d5-030b-48c1-ae01-165de6c2f2d7",
-    "T_end": "d57c2977-bd9a-49f1-baaf-b9331dff2c49"
+    "T_end": "d57c2977-bd9a-49f1-baaf-b9331dff2c49",
+    "A_freeze2": "9b6ce261-0266-4d97-9add-a92e6d083087"
   }
 }
