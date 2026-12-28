@@ -1,9 +1,9 @@
 # Jugaadu Lal Ki Dukaan: notes
 
 **Client:** Prometrix (our own reel), to be posted as Instagram collabs with clients.
-**File:** `Jugaadu Lal Ki Dukaan - full v2.mp4` (9:16, 1080×1920, 30 fps, 91.5 s / 2746 frames, with narrator, −14.1 LUFS, true peak −1.1 dBFS). Covers: `cover.jpg`, `cover 3x4-safe.jpg`. (`full v1.mp4` = the first script, replaced.)
+**File:** `Jugaadu Lal Ki Dukaan - full v3.mp4` (9:16, 1080×1920, 30 fps, 91.5 s / 2746 frames, with narrator, −14.1 LUFS, true peak −1.2 dBFS). Covers: `cover.jpg`, `cover 3x4-safe.jpg`. (`full v1` = first script, `full v2` = new script with the old mix; both replaced.)
 **CAST:** Reel Lab project `42155d52-28c6-405f-abed-3e591a5c021a`. The timeline holds the narrator version (`VO=1 python tl.py`; plain `python tl.py` removes the narrator and goes back to the v1 texts).
-**Status:** full v2 waiting for the owner's review (28 Dec 2026). Not yet copied to `Videos\` (only when final).
+**Status:** full v3 waiting for the owner's review (28 Dec 2026). Not yet copied to `Videos\` (only when final).
 
 ## v2 (owner feedback 28 Dec 2026)
 1. "Music in the first 15 s is too loud": the opening music tracks were halved (0.32/0.28 → 0.15, then ducked ×0.75 under the voice).
@@ -26,6 +26,12 @@
 | End | "आज ही demo book कीजिए… prometrix dot AI पे!" |
 
 34 takes, 2 per line, all transcribed word-perfect; picked takes are in `tl.py` `VO_PICK`. The whole mix was transcribed again after export: every word comes through.
+
+## v3 mix (owner feedback 28 Dec 2026: "animation loud, voiceover low, music −10% only")
+- Clip sound set clip by clip from its measured loudness, about 9 dB under the narrator (e.g. G typing 2.0 → 0.5, B shutter 0.8 → 0.4; quiet clips O/P/R/S changed little). The owner's own editor changes were kept: A 0.05, freeze 0.35, iris 0.4, record scratch 0.05, CTA text without padding.
+- Every narrator line levelled to the same loudness (gain 0.94–1.55 per take): the spoken parts now measure −12.1 to −13.6 LUFS everywhere (v2: −11.4 to −16.1).
+- Music 10% under v2 relative to the voice. The sad trombone went 0.75 → 0.4 (it was louder than the voice).
+- Result vs v2: the gaps between lines (clip sound + music) are 3.4 dB quieter on average, and up to 15 dB at the hook.
 
 ## What it is
 An original 2D cartoon with a silent-comedy feel (not Mr. Bean: our own character). Jugaadu Lal runs his shop and all its marketing alone, and every attempt goes wrong. At night the parrot covers him with a handkerchief: "Business badhana hai… par kiski help le?" His phone glows, four light-bots (the four rising bars of the Prometrix logo) appear, and the real Prometrix logo pops in. BEACON, FLARE, PULSE and REACH each take one job. He gets back to his customers: "Aap apna kaam kijiye. Marketing hum sambhalenge." He passes Prometrix to the panicking bakery owner next door ("Jugaad nahi… Prometrix!"). End card: logo, bots, **Demo book kijiye**, prometrix.ai, "Animated with AI".

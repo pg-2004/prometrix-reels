@@ -197,6 +197,20 @@ if VO:
               vo("n16", "n16", starts["S"] + 3.5),                          # "जुगाड़ बंद... Prometrix शुरू!"
               vo("n17", "n17", starts["T_end"] + 1.0)]                      # "आज ही demo book कीजिए... prometrix dot AI पे!"
 
+if VO:   # mix v3 (owner 28 Dec: "animation loud, voiceover low, music -10%"); set clip by clip from measured loudness
+    VOL3 = {"A": 0.05, "A_freeze2": 0.35, "B_iris": 0.4,                                   # owner's own edits in the CAST editor
+            "B": 0.4, "D": 0.46, "F": 0.52, "G": 0.5, "H": 0.48, "J": 0.61, "L": 0.45, "M": 0.49, "O": 0.86, "P": 1.11, "Q": 0.52, "R": 0.79, "S": 0.9}  # each clip ~9 dB under the narrator
+    for v in video:
+        k = v["id"].split("_", 1)[1]
+        if k in VOL3: v["volume"] = VOL3[k]
+    VOV = {"n1a": 0.94, "n1b": 1.41, "n3": 0.99, "n4": 1.38, "n5": 1.24, "n6": 1.38, "n7": 1.04, "n8": 1.3, "n9": 1.33, "n10": 1.35, "n11": 1.32,
+           "n12": 1.12, "n13": 1.22, "n14": 1.23, "n15": 1.55, "n16": 1.22, "n17": 1.19}   # every line to the same loudness (-14 LUFS take level)
+    for a_ in audio:
+        if a_["id"].startswith("a_vo_"): a_["volume"] = VOV[a_["id"][5:]]
+        if a_["id"] in ("a_m1", "a_m2", "a_m3", "a_m4", "a_m5", "a_warm"): a_["volume"] = round(a_["volume"] * 0.9 * 1.25, 3)   # music -10% vs the voice (which went up ~25%)
+    tweak("scratch", volume=0.05); tweak("trombone", volume=0.4)
+    next(x for x in texts if x["id"] == "t_cta")["text"] = "Demo book kijiye"
+
 tl = {"version": 2, "video": video, "text": texts, "audio": audio, "overlay": overlay, "captions": {"enabled": False, "asset_id": None, "style": "clean", "font": "poppins"}}
 r = c.put(f"{BASE}/timeline", json={"timeline": tl}); r.raise_for_status(); d = r.json()["data"]
 print("duration", d.get("duration_seconds"), "expected", TOTAL, "| starts", starts, "| door", DOOR, "key", KEY, "slap", SLAP)
