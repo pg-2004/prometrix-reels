@@ -23,6 +23,7 @@ When you pick a new voice for a client, **add it here** and in the client's note
 | Dr Pradhan | Dr Pradhan himself | **Pradhan** (his clone) | `DWhzI4BxthACocpV8wdY` | v3, style "calm, warm, reassuring"; speech-to-speech `eleven_multilingual_sts_v2` for lip-sync | he must approve every word |
 | Dr Pradhan | worried father / older man | **Danish Khan – Calm** (library) | `xZp4zaaBzoWhWxxrcAij` | v3, Hindi | Bill was rejected for this role; The First Visit used it by speech-to-speech over Omni's lip-synced clip |
 | Dr Pradhan | son, about 32 (Hindi) | **Nivaan A** (library) | `UksqaCE9jifDW7sC50OM` | speech-to-speech over Omni's clip | The First Visit, 18 Dec |
+| Dr Pradhan | wife, about 58 (Hindi) | **Kanika** (library) | `C2S5J6WvmHnrQWjUu6Rg` | speech-to-speech over Omni's clip | Prostate Or Cancer, 24 Dec; the husband was Danish Khan – Calm |
 | Dr Pradhan | grave Hindi narrator | **Bill** (stock) | `pqHfZKP75CvOlQylNhV4` | v3, style "slow, deep, emotional storyteller" | The Drawer v4 |
 | TCT | narrator (Indian English) | **Vanishree** (library) | `TmPeb2hSxdVrThJLywkg` | v3, en | owner's pick over Alisha |
 | TCT | Blinky (mascot) | **Teddy** (library) | `XjGYkUkzth8BPs29fmcV` | v3; dub over Omni's mouth, mute Omni's speech | Omni changes a mascot's voice between clips |
@@ -35,6 +36,7 @@ When you pick a new voice for a client, **add it here** and in the client's note
 | Axiona | narrator (DHA reel) | Irina (library) | `o6qTxWUeRyzRYZyUNDVJ` | v3 | |
 | Axiona Consulting (Three Voices) | woman B / man C | **Maya** `qdIY0qopatSZG5w9Uv0M` / **Nivaan A** `UksqaCE9jifDW7sC50OM` | speech-to-speech over Omni clips (stability 0.35, no noise removal) | stand-ins; A reuses Riya below. 21 Dec |
 | Axiona Consulting | presenter (woman from the client's photo) | **STAND-IN: Riya Rao** | `vYENaCJHl4vFKNDYPr8y` | speech-to-speech over Omni's clips (`eleven_multilingual_sts_v2`, stability 0.5) | not for posting: replace with **her own clone** once she sends a voice note (Workforce Partner reel, 19 Dec) |
+| Axiona | nurse's own thought (New Year reel) | **Kanika** (library) | `C2S5J6WvmHnrQWjUu6Rg` | v3, stability 0.5, language "hi", no tag | Hinglish, calm |
 | Achievers Studio | male / female pair | **Nivaan A** / **Kanika** (library) | `UksqaCE9jifDW7sC50OM` / `C2S5J6WvmHnrQWjUu6Rg` | v3, stability 0.0, inline tags | host reel = Kanika via speech-to-speech; **energetic host: Sia – Excited & Enthusiastic Creator `m8xuPUrPnV7Qel198nAA`**, speech-to-speech, stability 0.3, style 0.5 (Naya Saal v2, 22 Dec; runner-up Saira `vghiSqG5ezdhd8F3tKAD`) |
 | Kreo | narrator / receptionist | **Nivaan A** / **Kanika** | as above | v3 | explainers; Sticky Notes reel used George `JBFqnCBsd6RMkjVDRZzb` |
 | Prometrix / VIDYA | narrator | **Nivaan A** | `UksqaCE9jifDW7sC50OM` | v3, stability 0.0, `[sighs]` `[short pause]` `[warmly]` | VIDYA explainer, staff-room reel |
@@ -47,7 +49,7 @@ When you pick a new voice for a client, **add it here** and in the client's note
 | Jaladhara | Kannada | **Kumaran** | `skuB5EKxDUgzOfSsFjqK` | v3, "kn" | |
 | Jaladhara | Marathi | **Swapnil J** | `sY45IbgHsqwL3lqU9fLk` | v3, "mr" | |
 | Jaladhara | English, Odia | see `clients/Jaladhara/_notes/jaladhaara-survey-howto-reel.md` | | | |
-| Edu Consultancy | calm narrator (Indian English) | **Kanika** (library) | `C2S5J6WvmHnrQWjUu6Rg` | v3, `language_code` "en", **stability 0.5, no tag** | "Is your admission file ready?" reel; teammate picked her over Nivaan A, 22 Dec. Reels 1–2 used Omni's own presenter voice |
+| Edu Consultancy | calm narrator (Indian English) | **Kanika** (library) | `C2S5J6WvmHnrQWjUu6Rg` | v3, **`language_code` "hi" on English text** (Indian accent), **stability 0.5, no tag** | "Is your admission file ready?" reel; teammate picked her over Nivaan A, then asked for an Indian accent ("en" sounded too neutral), 22 Dec. Vanishree misread 2 of 10 lines here. Reels 1–2 used Omni's own presenter voice |
 | RightStep | Hinglish narrator | Sarvam **priya** | (Sarvam speaker) | bulbul v3, pace 1.1 (direct API) | clearest; stock Sarah `EXAVITQu4vr4xnSDxMaL` was v1 |
 | To Clean | warm female narrator (Hinglish) | **Kanika** (library) | `C2S5J6WvmHnrQWjUu6Rg` | v3, stability 0.0, `[warmly]`; write "To Clean" as two words | owner picked her over Nivaan, 14 Dec |
 | RightStep | presenter (psychometric) | **Omni's own voice** | (none) | made with the clip | can't be called by ID. For the same voice later, chain clips from the last frame (it held), or pick an ElevenLabs voice and speech-to-speech every clip into it |

@@ -107,3 +107,20 @@ The brief tags each fact: **[SITE]** is safe to use, **[CONFIRM]** must not be u
 - The woman's and man's selfie/street photos were re-dressed (navy blazer, office) with gpt-image from their photos as the first frame; faces stay recognisable. The user allowed this ("use the face only with professional attire").
 - Each person has a gender-matched stand-in voice via speech-to-speech: Riya Rao (A), **Maya** (B, owner's pick of 6; Vanishree/Kanika "felt fake"), Nivaan A (C). Not postable until each has their own clone.
 - **Lessons:** the owner judged a voice "fake" that the automatic check rated 6/10; audition several and let them pick by ear. For stock voices, loosen speech-to-speech (stability 0.35, noise removal off). Check the export's peak (it was -0.8 dBFS); a light `alimiter` on the audio fixes it.
+
+**"Next year, pakka" New Year reel (2026-12-23), the fourth reel, first for nurses:**
+- Reel Lab project `2c301e4d-c74f-47c8-9dcd-8899cca4d655`. Files are in `clients/Axiona/Week - 27 dec - 3 jan/Reel - Next Year Pakka/` (made by the teammate, who asked for 10 seconds). Full v1: 10.0 s, ₹55.36.
+- One 7 s Omni clip, cut to a 1.2x closer framing at the turn so it plays as two shots, then a 3.3 s end card (`pic.py`, `endcard.py`).
+- **Recurring nurse:** a gpt-image edit from the DHA reel's `fA.png` kept her face. Use `nurse_ref.png` to bring her back.
+- **Voice:** Kanika, not Ishan, because the line is the nurse's own thought. `eleven_v3`, language "hi", stability 0.5, no tag.
+- **Lessons:**
+  - 10 s holds about 20 spoken words in three short lines. "Pachees / chhabbees" is over a second shorter than "twenty twenty-five / twenty-six", with the full years on screen.
+  - `tools/stt_sarvam.py` crashes on Hindi output in a Windows console: set `PYTHONIOENCODING=utf-8`.
+- Four more ideas pitched the same day, not made: agent red flags ("If an agent says this, walk away"), DataFlow ("Where does your degree go?"), name mismatch across documents, and a hospital-side roster reel.
+
+**"Agent red flags" reel (2026-12-23), the fifth reel:**
+- Reel Lab project `6895cec1-6aec-4851-b485-a6973f98e99b`. Files are in `clients/Axiona/Week - 3-10 jan/Reel - Agent Red Flags/` (teammate). Full v1: 33.2 s, ₹6.34, Ishan in calm Hinglish (language "hi", stability 0.5, no tag).
+- A made-up chat window: messages pop in and get a red flag as the true line is spoken. `flags.py` times everything from `vo.json`, so new voice takes re-time the picture (run `flags.py render`, `bed.py`, and refresh `times.json`).
+- Red (#C8453B) is used only for the flags, as the brief asks.
+- Open: Axiona must be happy to be held to it; their older posts say "Fast-Track Approval".
+- Ideas pitched and not made yet: DataFlow, name mismatch across documents, hospital-side roster.

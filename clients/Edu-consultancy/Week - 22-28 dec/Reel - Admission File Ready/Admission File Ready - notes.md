@@ -1,8 +1,9 @@
-# Edu Consultancy: "Is your admission file ready?" reel, full v1 (22 Dec 2026)
+# Edu Consultancy: "Is your admission file ready?" reel, full v2 (22 Dec 2026)
 
 **Files** (not in git; share them through Drive or WhatsApp):
-- `EDU_Reel3_full_v1.mp4`: the clean export. 9:16, 1080×1920, 45.35 s, 1361 frames at 30 fps, −14.0 LUFS, peak −1.5 dBFS.
-- `EDU_Reel3_full_v1 + Prometrix watermark.mp4`: the same reel with the **colour** Prometrix P, bottom-right. 1361 frames. **This is the final** for the owner's `Videos\` library.
+- `EDU_Reel3_full_v2.mp4`: the clean export, **Kanika with an Indian accent**. 9:16, 1080×1920, 45.35 s, 1361 frames at 30 fps, −14.0 LUFS, peak −1.4 dBFS.
+- `EDU_Reel3_full_v2 + Prometrix watermark.mp4`: the same reel with the **colour** Prometrix P, bottom-right. 1361 frames. **This is the final** for the owner's `Videos\` library.
+- `EDU_Reel3_full_v1*.mp4`: the first version, Kanika read as English (not Indian enough for the teammate). Superseded.
 - `EDU_Reel3_opening_v2_kanika.mp4` / `_nivaan.mp4`: the 10 s voice samples. `_v1_` = the first try with blank paper (superseded).
 
 The frame count matches the timeline (42.85 s of picture + 3 s end card − 0.5 s crossfade = 45.35 s), so the export lost no frames.
@@ -34,7 +35,7 @@ The frame count matches the timeline (42.85 s of picture + 3 s end card − 0.5 
 Hashtags: #AdmissionDocuments #CollegeAdmission #Admission2027 #AdmissionTips #DocumentChecklist #UGAdmission #PGAdmission #CareerGuidance #StudentsOfIndia #EduConsultancy
 
 ## What's on screen
-| Time | Picture (top-down desk, hands only) | Voice (Kanika, calm) | Card (top band) |
+| Time | Picture (top-down desk, hands only) | Voice (Kanika, calm, Indian accent) | Card (top band) |
 |---|---|---|---|
 | 0–4.0 s | Closed yellow folder; hands open it | "Admission season is coming. Is your file ready?" | **IS YOUR ADMISSION FILE READY?** |
 | 4.0–10.0 s | Class X and XII marksheets go in | "First, your tenth and twelfth marksheets. Your tenth also proves your date of birth." | ✓ *10th & 12th marksheets* / *10th also proves date of birth* |
@@ -56,8 +57,8 @@ The logo stays top-left until the end card (the plant fills the top-right corner
 - **Chained stills** (`build_stills.py`): each document is pasted onto the sheet in the previous still (multiplied by the paper's own light, so it looks printed), giving s0 to s5. Every Omni clip runs **from one still to the next** (frames mode, first + last frame), so all cuts land on identical frames. The first clip (blank-paper version) was regenerated for the user's "the paper is empty" note.
 - **Crisp overlays:** while no hand is over the stack, a sharp copy of that still's document stack is laid over it (`ov_s1`–`ov_s5`), because Omni's own small print is slightly garbled while things move. The overlay sits exactly on the paper (checked frame by frame).
 - **Holds:** 0.6 s and 0.75 s still images after clips 3 and 5, where the voice line runs longer than the clip; 1.0 s on the closed folder before the end card (CAST caps a crossfade at half a neighbour's length).
-- **Voice:** ElevenLabs v3, **Kanika** (`C2S5J6WvmHnrQWjUu6Rg`), English, stability 0.5, no tags. 2 takes a line, all transcribed. Chosen by the teammate over Nivaan.
-- **Transcript of the export** (`Working files\full_v1_transcript.txt`): word for word.
+- **Voice:** ElevenLabs v3, **Kanika** (`C2S5J6WvmHnrQWjUu6Rg`), stability 0.5, no tags, chosen by the teammate over Nivaan. **v2 reads the English lines with `language_code: "hi"`**, which gives Indian pronunciation (the teammate asked for an Indian accent after v1, read as `"en"`). One take a line, all 10 word for word. Vanishree (`TmPeb2hSxdVrThJLywkg`, Indian English) was also tried: two lines came back wrong ("you are", "and scan").
+- **Transcript of the export** (`Working files\full_v2_transcript.txt`): word for word. Whisper skipped "applies to you" in the full file; that stretch alone transcribes complete.
 - **Clip sound:** no voices; paper rustle, and the prompted phone-camera click (clip 7 at half volume).
 
 ## Claims, checked
@@ -72,12 +73,12 @@ The logo stays top-left until the end card (the plant fills the top-right corner
 4. Optional, free: between 6 and 9 s a hand covers the top marksheet, and Omni's print there is slightly garbled if paused ("Pigsics"). A masked crisp overlay could fix it.
 
 ## Cost
-First frame ₹1.5 · Clip 1 blank-paper version ₹70 (superseded) · Clip 1 printed version ₹70 · clips 2–8 (32 s) ₹224 · voice about ₹12 (24 takes, two voices for the opening): **about ₹378** (cap ₹400, raised from ₹350 by the teammate for the printed-paper redo).
+First frame ₹1.5 · Clip 1 blank-paper version ₹70 (superseded) · Clip 1 printed version ₹70 · clips 2–8 (32 s) ₹224 · voice about ₹22 (44 takes: two voices for the opening, Kanika in English, then Kanika and Vanishree with an Indian accent): **about ₹388** (cap ₹400, raised from ₹350 by the teammate for the printed-paper redo).
 
 ## Files
 - **`Working files\`:**
-  - `PLAN.md`, `state.json` (every CAST id and cost), `prompts\` (first frame and every clip), `opening_transcript.txt`, `full_v1_transcript.txt`.
-  - `studio.py` (`asset`, `gen`, `clip`, `ext`, `fetch`), `vo.py` (voice lines), `tl.py` (opening only), `tl_full.py` (full reel), `cast_export.py` (CAST's export run locally; **give it an absolute output path**, it changes directory to CAST's backend), `make_covers.py`, `build_stills.py`.
+  - `PLAN.md`, `state.json` (every CAST id and cost), `prompts\` (first frame and every clip), `opening_transcript.txt`, `full_v1_transcript.txt`, `full_v2_transcript.txt`.
+  - `studio.py` (`asset`, `gen`, `clip`, `ext`, `fetch`), `vo.py` (voice lines), `tl.py` (opening only), `tl_full.py [kanika|kanika_in]` (full reel), `cast_export.py` (CAST's export run locally; **give it an absolute output path**, it changes directory to CAST's backend), `make_covers.py`, `build_stills.py`.
   - `graphics\mk3.py` (cards, CTA, end card, pop, chime), `graphics\mkdocs.py` (prop documents), `graphics\paste_doc.py`, PNGs in `graphics\gfx\`, stills in `stills\`.
   - Rebuilding with `tl_full.py` drops the watermark. Re-run `tools/add_watermark.py` after it.
 - **CAST project:** "Edu Consultancy - Is your admission file ready? (9:16)", `ec4c62d4-b348-4d65-b708-347731fe16d7`. The timeline holds the watermarked version.

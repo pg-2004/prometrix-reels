@@ -1,0 +1,56 @@
+{
+  "project_id": "0367514d-d365-4a90-a851-59d03dd84ec5",
+  "assets": {
+    "logo_pill": "1145664f-19ce-42db-abf7-863c5d02511e",
+    "fAnchor": "9ea692e9-37c2-4ef1-812a-3650ed83242b",
+    "fAnchor2": "6a002702-a5dc-4de3-a7c0-d5572b636780",
+    "pBill": "adac7949-c6d2-4827-9d28-6dbb30d75224",
+    "pAppl": "95f45e2b-7526-4e8e-b1b6-0cc00463b6fd",
+    "pRoof": "3dbe3655-42b0-4ef4-99a5-da025f90f5ec",
+    "pBen1": "ada5be0f-7fe3-4a93-a415-085aab9e653d",
+    "pHeater": "9f57d3c2-7aad-47dc-8556-92fc05626934",
+    "pClean": "467232ce-b2d8-4df9-bf3f-1afa9bf4835f"
+  },
+  "clips": {
+    "clip1": "ea3c2f9a-7954-4d04-bbf1-68eca8385661",
+    "ext1": "fc708435-18fc-4da9-ae17-ce54e8165b5d",
+    "ext2": "e42e7cf3-a5e7-44c9-9294-9a0a2b595066",
+    "clipB": "697f6ba8-a4d2-4e1e-a978-87e377bc6e65",
+    "clipC": "72d7796d-2cc3-4d3f-8b77-b0a5e3252ebc"
+  },
+  "clips_up": {
+    "pic_sample": "e433bdc7-5b2f-466e-9974-c698679cfe3e",
+    "pic_full": "09efa150-3d24-487e-8ce8-c95387e72656"
+  },
+  "audio": {
+    "bed_sample": "0363e642-a53b-44c6-bb1d-582b0f1c9bbb",
+    "bed_full": "affc2ef7-f350-4053-b81b-2779a6b0550f"
+  },
+  "audio_dur": {
+    "bed_sample": 9.63,
+    "bed_full": 35.05
+  },
+  "clip1_note": "10.03 s, 24 fps, from fAnchor2 with prompts/clip1_f2_v3.txt. Speech L1 0.66-3.70, L2 4.29-7.06, L3 7.54-9.80. She dropped 'suniye' (says 'Toh, Konkan GreenCo lagata hai rooftop solar'). Extend from this clip, do not regenerate.",
+  "blocked_not_billed": [
+    "fAnchor (polished anchor on a news set) blocked 4x as 'prohibited content', with news words, without, with and without the brand name",
+    "fAnchor2 (plain host, light studio) passed first time with the brand name",
+    "ext2 from ext1: blocked 5x: subsidy+EMI with figures (v1), without the figure notes (v2), without 'sarkari' (v3), subsidy only (v4), and 'Toh der kis baat ki? Abhi call kijiye... Konkan Green Co, Panelim!' (v5)",
+    "clipB (fresh, fAnchor2): subsidy+EMI with figures, blocked",
+    "clipC v1 (fresh, fAnchor2): 'Abhi call kijiye... Konkan Green Co, Panelim!' blocked; v2 'Aaj hi apni chhat pe solar lagwaiye!' passed",
+    "ext2 v6 passed: 'Gharon ke liye subsidy ka fayda bhi... aur kaagaz ka kaam, Konkan karega!' + 'Aur aasaan EMI bhi milti hai!' (no figures, no 'sarkari', no call/place)"
+  ],
+  "exports": {
+    "opening_v1": "Solar Khabar - opening sample v1 (10s).mp4 (289 frames, 9.63 s, -14.0 LUFS, peak -1.5 dBFS)",
+    "full_v1": "Solar Khabar - full v1 (35s).mp4 = out/full_v3.mp4 (1052 frames, 35.05 s, -14.0 LUFS, peak -1.4 dBFS)",
+    "full_v1_watermark": "Solar Khabar - full v1 (35s) - watermark.mp4 = out/full_v3_wm.mp4 (1052 frames, colour P in the sand tab)"
+  },
+  "cost_inr": {
+    "gpt_image_8": 12.0,
+    "clip1": 70,
+    "ext1": 70,
+    "ext2": 63,
+    "clipC": 42,
+    "total": 257.0
+  },
+  "ext2_note": "29.03 s (clip1 + ext1 + ext2). Says 'EMI' twice: 25.92-26.42 cut out (pic.SEGS). 'jitni' in B1 (~11.5 s) unclear in STT."
+}

@@ -1,0 +1,27 @@
+{
+  "project_id": "2c301e4d-c74f-47c8-9dcd-8899cca4d655",
+  "assets": {
+    "nurse_ref": "b96e31a0-2e67-44e5-bb0c-4fbe95099b05",
+    "fA": "cc024f6a-ac1c-4543-96fc-5324b99e56ce",
+    "fA_916": "17dcb5e5-b291-42cc-bb15-23e9070b0879",
+    "badge": "aa303bba-cb57-4988-8a93-836176e7af46"
+  },
+  "audio": {
+    "bed": "3662f8a8-a7cd-4a4b-aeb4-302e8c2af411",
+    "l1": "06ee19f9-0ce0-4698-8fe6-e2727f0e065f",
+    "l2": "b763184d-d129-43b2-8004-c6495ccbc06e",
+    "l3": "58d25cd0-7e3e-45b2-87af-acd63f696c07"
+  },
+  "clips": {
+    "cA": "d378d70f-7073-43ea-b076-c75e7ebd9ef1"
+  },
+  "clips_up": {
+    "pic": "e8829f38-3b16-46a2-a83b-8f42560afa61"
+  },
+  "audio_dur": {
+    "bed": 10.0,
+    "l1": 3.28,
+    "l2": 1.84,
+    "l3": 2.96
+  }
+}

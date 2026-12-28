@@ -21,6 +21,7 @@ Plan v1, 22 Dec 2026. Made by the teammate, whose "yes start making it, firstly 
   - Timeline `tl_full.py`: Kanika l1–l10, a card per line, crisp stack overlays `ov_s1`–`ov_s5` only while no hand is over the stack, still holds after c3 (0.6 s), c5 (0.75 s) and c8 (1.0 s; CAST caps a crossfade at half a neighbour), end card 3 s.
   - Exports: `..\EDU_Reel3_full_v1.mp4` and `..\EDU_Reel3_full_v1 + Prometrix watermark.mp4`: 45.35 s, 1361 frames, −14.0 LUFS, peak −1.5 dBFS, transcript word for word. About 5 s over the 40 s plan: the lines keep their natural pauses.
   - **Cost: about ₹378** (cap ₹400). See `..\Admission File Ready - notes.md`.
+- **22 Dec: full v2, Indian accent.** The teammate: "change the accent to an Indian accent". Kanika's lines remade with `language_code: "hi"` (English text, Indian pronunciation), one take each, all word for word; Vanishree tried too (2 lines wrong). `tl_full.py kanika_in` (l2 starts at 3.75 s, l3 at c2 + 0.45 s, CTA pops on "We'll"). Exports `..\EDU_Reel3_full_v2.mp4` and `..\EDU_Reel3_full_v2 + Prometrix watermark.mp4`: 1361 frames, −14.0 LUFS, peak −1.4. **Cost: about ₹388** (cap ₹400).
 
 **Idea:** a saveable checklist of the documents students usually need for admission, placed one by one into a yellow folder. Top-down desk, **hands only**: no AI person, so it doesn't wait on the AI-presenter OK, and no photo-real face saying a sales line (Reel 2's safety blocks).
 

@@ -15,7 +15,10 @@ HERE = Path(__file__).parent; VOD = HERE / "out" / "vo"; VOD.mkdir(parents=True,
 PID = json.loads((HERE / "state.json").read_text())["project_id"]
 TENANT = dotenv_values(BACKEND / ".env").get("DEV_TENANT_ID") or None
 
-VOICES = {"nivaan": "UksqaCE9jifDW7sC50OM", "kanika": "C2S5J6WvmHnrQWjUu6Rg"}   # Nivaan A (male), Kanika (female), library
+VOICES = {"nivaan": "UksqaCE9jifDW7sC50OM", "kanika": "C2S5J6WvmHnrQWjUu6Rg",   # Nivaan A (male), Kanika (female), library
+          "kanika_in": "C2S5J6WvmHnrQWjUu6Rg",                                    # Kanika read with language_code "hi": Indian accent on English text
+          "vanishree": "TmPeb2hSxdVrThJLywkg"}                                    # Indian-English narrator (TCT)
+LANG = {"kanika_in": "hi"}                                                         # default "en"
 LINES = {
     "l1": "Admission season is coming. Is your file ready?",
     "l2": "First, your tenth and twelfth marksheets. Your tenth also proves your date of birth.",
@@ -44,7 +47,7 @@ async def take(c, voice, key, n):
     text = LINES[key]
     r = await c.post(f"{ELEVENLABS_BASE_URL}/text-to-speech/{VOICES[voice]}/with-timestamps", params={"output_format": "mp3_44100_128"},
                      headers=_get_headers(), timeout=180,
-                     json={"text": text, "model_id": "eleven_v3", "language_code": "en",
+                     json={"text": text, "model_id": "eleven_v3", "language_code": LANG.get(voice, "en"),
                            "voice_settings": {"stability": 0.5, "similarity_boost": 0.75}})
     if r.status_code >= 400: print("ELEVEN", r.status_code, r.text[:300]); sys.exit(1)
     d = r.json(); p = VOD / f"{voice}_{key}_{n}.mp3"; p.write_bytes(base64.b64decode(d["audio_base64"]))

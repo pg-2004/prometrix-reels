@@ -44,7 +44,17 @@
     "ov_s4": "95fd54fd-60e2-47c6-a38d-e3892561c975",
     "ov_s5": "eaf96599-842b-4c40-ab84-9c7e7188e1c3",
     "c8_end": "162e4678-ba0b-40fd-a6d1-31c2801f98e7",
-    "snd_chime": "4be53740-c19e-458b-8278-df86f482adea"
+    "snd_chime": "4be53740-c19e-458b-8278-df86f482adea",
+    "vo_kanika_in_l1_1": "c4360a65-1a3f-472f-b8e9-8d41be07c229",
+    "vo_kanika_in_l2_1": "84b4de48-5ccc-4d49-8814-dbc751a75e89",
+    "vo_kanika_in_l3_1": "aa471730-eb94-45d9-b75a-d43519223384",
+    "vo_kanika_in_l4_1": "e3804000-6cc2-4d62-a3f6-2ccc15b4b584",
+    "vo_kanika_in_l5_1": "4833d937-ef47-4cc1-a99d-21991ab2f700",
+    "vo_kanika_in_l6_1": "66f80030-2651-4bd8-b6fb-25bad9ebad55",
+    "vo_kanika_in_l7_1": "e7b6adc1-8910-4363-9ab4-f48fecda9f86",
+    "vo_kanika_in_l8_1": "bbcb09a6-102c-4b3c-be6b-2fb85cbb3d40",
+    "vo_kanika_in_l9_1": "9122ab4f-b9d9-4cf1-9302-301110e5037e",
+    "vo_kanika_in_l10_1": "d783bcbd-30a5-4afb-9291-ea9e83964e7c"
   },
   "clips": {
     "clip1": "52163bb8-339f-4aed-9b81-f12314e65760",
@@ -63,16 +73,19 @@
     "opening_v2_kanika": "EDU_Reel3_opening_v2_kanika.mp4 (printed marksheets; 300 frames, -14.0 LUFS)",
     "opening_v2_nivaan": "EDU_Reel3_opening_v2_nivaan.mp4 (printed marksheets; 300 frames, -14.1 LUFS)",
     "full_v1": "EDU_Reel3_full_v1.mp4 (45.35 s, 1361 frames @30, -14.0 LUFS, peak -1.5, transcript word for word)",
-    "full_v1_wm": "EDU_Reel3_full_v1 + Prometrix watermark.mp4 (1361 frames)"
+    "full_v1_wm": "EDU_Reel3_full_v1 + Prometrix watermark.mp4 (1361 frames)",
+    "full_v2": "EDU_Reel3_full_v2.mp4 (Kanika with Indian pronunciation, language_code hi; 45.35 s, 1361 frames, -14.0 LUFS, peak -1.4; word for word)",
+    "full_v2_wm": "EDU_Reel3_full_v2 + Prometrix watermark.mp4 (1361 frames) = FINAL"
   },
   "cost_inr": {
     "first_frame": 1.5,
     "clip1": 70,
     "vo_l1_l2_8_takes": 5,
-    "total": 377.5,
+    "total": 387.5,
     "clip1b": 70,
     "c2_c8_32s": 224,
-    "vo_l3_l10_16_takes": 7
+    "vo_l3_l10_16_takes": 7,
+    "vo_indian_accent_kanika_in_vanishree_20_takes": 10
   },
-  "note": "Timeline = tl_full.py (Kanika) + o_prometrix_wm watermark overlay (added by tools/add_watermark.py). clip1 (blank sheets) is superseded."
+  "note": "Timeline = tl_full.py kanika_in + o_prometrix_wm watermark overlay. v1 (kanika, en) superseded by the teammate's 'change the accent to an Indian accent'."
 }

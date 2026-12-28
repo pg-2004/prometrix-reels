@@ -56,3 +56,12 @@ ToClean sells home-cleaning products at toclean.in (Shopify). The owner asked fo
 - Young Serif has no ₹ sign: the price PNG takes ₹ from Poppins (`words.py`).
 - Open items for the client: the real list of the 11 layers, whether adapters and tape are in the box, whether the filter carries the print.
 
+
+**Reel 3, essential oil in every bottle, "Har bottle mein"** in `Week - 20-27 dec/Reel - Ek Boond Khushboo/` (week 20–27 Dec). The teammate rejected a 3-in-1 "party ke baad" idea and asked for essential oil as the brand USP: "it is added in each and every product".
+- **The site states essential oil for 6 products only** (checked 23 Dec): Multipurpose and Tiles sprays ("Pure Natural Essential Oils") and the four floor cleaners. Tap & Shower, both handwashes, the glass cleaner and the combo page don't mention it, and no page says "in every product". The reel was made as version A (every product) on the teammate's "go"; **the client must confirm in writing before posting**, otherwise cut to version B (only the 6).
+- Full v1 delivered 24 Dec: 21.3 s, 639 frames, −14.1 LUFS, with the colour P in the main file. ₹35.36 of a ₹70 cap. CAST project `e467cac5-6569-40f7-a45d-34bb01dc3bb2`. Notes and caption in `Har Bottle Mein - notes.md`.
+- Only the opening shot is AI (a golden drop on a leaf, one gpt-image still + one 4 s Omni clip, first take). Everything after is drawn in code on the real cut-outs on a deep green background that matches the hook (`pic.py`).
+- The lavender floor cleaner is a different photo from the other three scents; `cut_lavender.py` traces it by hand (symmetric outline). Cut-out in `Working files/cut/floor_lavender.png`.
+- All eight bottles fit one 9:16 frame as two tiers: four floor cleaners (400 px tall) above, three sprays (450) and the handwash (365) below. Overlapping rows hid the floor labels.
+- Sound: the owner/teammate didn't like a glassy plink for the drops or a plucked groove; v2 is a liquid "bloop" per drop and calm felt piano + pad, no drums (`bed.py`). Use this softer sound for To Clean's premium/natural reels.
+- Kanika slurred "To Clean" at the start of a line twice ("har To Clean bottle"); 2 more takes fixed it. Transcribe every take.

@@ -1,0 +1,43 @@
+{
+  "project_id": "e467cac5-6569-40f7-a45d-34bb01dc3bb2",
+  "assets": {
+    "hook": "c51e7448-531a-4792-a45e-bd80092b5c06",
+    "hook_916": "b59d31fd-f22e-4157-819e-296c52935621",
+    "logo_oval": "786cf897-cc3c-46d5-a6f0-bfb877d0b1f0",
+    "button": "49270fdb-642c-42ff-8a0d-587019660b65",
+    "prometrix_p": "f2f6d41f-3f42-4e27-8b7f-13b642de191b"
+  },
+  "clips": {
+    "c1": "f9ce2026-3816-427a-ba7d-fa62cba03209"
+  },
+  "audio": {
+    "kanika_v1_3": "468fecc6-3dee-4d44-9008-d9202876f071",
+    "kanika_v2_2": "e4c20e1f-d5b1-48c2-826f-75f36dc2cb3d",
+    "kanika_v3_2": "89d3e1bb-65a3-4631-8a7c-1af68a0ab1f3",
+    "kanika_v4_1": "78ccea12-c3f9-4f40-bd87-ebd1a37984d6",
+    "kanika_v5_1": "47af25b1-e892-403a-b9d9-691fb4dbf736",
+    "bed_sample": "cdfde038-8c73-48c0-a29c-0f8f3a174c51",
+    "bed_sample_v2": "cb22fcb1-c333-4464-97d8-435a4e44c178",
+    "kanika_v6_2": "8a247a33-d33a-429f-93dd-6eb37def6406",
+    "kanika_v7_2": "448b95d4-12ee-4b0b-b01b-fbec65251fe2",
+    "bed_full_v2": "f8d65bca-155d-4f9b-9c26-db24cd8f502b"
+  },
+  "dur": {
+    "kanika_v1_3": 2.88,
+    "kanika_v2_2": 1.76,
+    "kanika_v3_2": 2.8,
+    "kanika_v4_1": 2.0,
+    "kanika_v5_1": 2.88,
+    "bed_sample": 11.3,
+    "pic_sample": 11.3,
+    "bed_sample_v2": 11.3,
+    "kanika_v6_2": 3.44,
+    "kanika_v7_2": 6.64,
+    "bed_full_v2": 21.3,
+    "pic_full": 21.3
+  },
+  "clips_up": {
+    "pic_sample": "85aadfe9-bba9-4334-9695-f63d01de6d3f",
+    "pic_full": "92e0ae43-66b7-40b5-8886-437a4c89f737"
+  }
+}
