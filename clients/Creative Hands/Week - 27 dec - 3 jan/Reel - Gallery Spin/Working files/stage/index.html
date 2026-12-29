@@ -23,6 +23,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#f7f1e6
 .line span{display:inline-block;will-change:transform}
 #glow{position:absolute;left:-200px;top:300px;width:1480px;height:1500px;opacity:0;border-radius:50%}
 #mood{font-size:118px}
+#l3{font-size:80px}
 #count{position:absolute;left:0;right:0;top:1640px;text-align:center;font-family:'Jost',sans-serif;font-weight:500;font-size:30px;letter-spacing:10px;color:#8a6d55;z-index:7000}
 #classes{position:absolute;left:0;right:0;top:0;z-index:7000}
 #classes .a{position:absolute;left:0;right:0;top:1010px;text-align:center;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:136px;color:#3a281c;line-height:1}
@@ -241,7 +242,7 @@ function renderRing(t) {
 
 // ---------- words ----------
 function setLine(id, text, y) { const el = document.getElementById(id); el.style.top = y + 'px'; el.innerHTML = text.split(' ').map(w => `<span>${w}</span>`).join(' '); return el; }
-const l1 = setLine('l1', 'Every piece. Made by hand.', 1690), l2 = setLine('l2', 'Painted by Neha Jain', 1690), l3 = setLine('l3', '19 paintings. One pair of hands.', 1690);
+const l1 = setLine('l1', 'Every piece. Made by hand.', 1690), l2 = setLine('l2', 'Painted by Neha Jain', 1690), l3 = setLine('l3', 'One pair of hands. Endless colour.', 1690);
 const moodEl = document.getElementById('mood'), countEl = document.getElementById('count'); moodEl.style.top = '1690px'; let moodJ = -1;
 function renderMood(t) {
   const j = Math.floor((t - T.show) / T.showStep), on = t >= T.show && j >= 0 && j < 7;
