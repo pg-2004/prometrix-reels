@@ -119,3 +119,7 @@ The Prometrix wordmark (top left) and the white-chip P (bottom right) run until 
 - **Kishan's review** by the owner's reviewer. When it is approved: top up ElevenLabs, which needs about 11,500 characters for s2–CTA, then make the takes and re-time.
 - The look of the new scenes. Every scene is in `Working files/stage/scenes.js`, so any one can be changed and only its chunks re-rendered.
 - The 12 reels in 9:16 come after the film is final.
+
+## Voice round 2 (29 Dec 2026)
+
+The owner rejected Kishan: "still not good, I want the exciting, commanding and authority voice". 14 library voices were shortlisted from their free preview clips (₹0), in `Voice options round 2 (commanding, 29 Dec)/` with a README. ElevenLabs is out of characters (134,328 of 130,047 used, renews 17 Jan 2027), so auditions on our script wait for a top-up: approx. ₹4 per voice for the 540-character passage. Running total unchanged: ₹87.30.
