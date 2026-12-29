@@ -212,5 +212,7 @@ if VO:   # mix v3 (owner 28 Dec: "animation loud, voiceover low, music -10%"); s
     next(x for x in texts if x["id"] == "t_cta")["text"] = "Demo book kijiye"
 
 tl = {"version": 2, "video": video, "text": texts, "audio": audio, "overlay": overlay, "captions": {"enabled": False, "asset_id": None, "style": "clean", "font": "poppins"}}
+if VO and os.environ.get("HEAD", "1.15") != "1":   # owner 29 Dec: first 15 s (up to the phone insert) at 1.15x; HEAD=1 turns it off
+    import speedhead; speedhead.apply(tl, starts["E_phone4"], float(os.environ.get("HEAD", "1.15")))
 r = c.put(f"{BASE}/timeline", json={"timeline": tl}); r.raise_for_status(); d = r.json()["data"]
 print("duration", d.get("duration_seconds"), "expected", TOTAL, "| starts", starts, "| door", DOOR, "key", KEY, "slap", SLAP)
