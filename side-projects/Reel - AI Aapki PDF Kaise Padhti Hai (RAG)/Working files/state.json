@@ -1,0 +1,6 @@
+{
+  "project": "side: RAG explainer (not a client, no CAST project)",
+  "voice": {"name": "Nivaan A", "id": "UksqaCE9jifDW7sC50OM", "model": "eleven_v3", "language_code": "hi", "stability": 0.0, "tag": "[excited]"},
+  "picks": "see PICK in timing.py",
+  "cost_inr": {"voice_takes_36": 29.00}
+}

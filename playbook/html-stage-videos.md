@@ -109,3 +109,13 @@ See `clients/Creative Hands/Week - 27 dec - 3 jan/Reel - Gallery Spin/` (notes a
 - **Measure layout only when visible** (a `display:none` parent gives width 0). Run any layout function after the fonts have loaded.
 - **Re-render only changed chunks:** delete the affected `out/chunks/<name>/NNN.mp4` and run again.
 - **Cover:** `render.py cover <t>` renders the frame with the bottom line fully written, so a mid-animation export frame isn't used.
+
+## Lessons from the RAG explainer (9:16 side project, 30 Dec 2026)
+
+See `side-projects/Reel - AI Aapki PDF Kaise Padhti Hai (RAG)/`. It's a format remake of an Instagram tech explainer, done as an HTML stage with an ElevenLabs voice.
+
+- **"Make this exact reel" from someone else's account:** keep the format (structure, order of scenes, look, pacing), but write our own script and on-screen words, swap in our own example (their HR policy became a car-insurance policy), use a generic chat UI instead of a real product's logo, and drop their handle. Watch the reference by seeking a Chrome `<video>` with JS every 3 s and zooming screenshots (the reel's audio can't be heard this way, so the script has to be ours anyway).
+- **3D without WebGL on a 2D canvas:** a `pr(p)` that yaws, pitches and divides by depth (focal ~1150) plus camera keyframes `[t, yaw, pitch, dist, target]` eased between cues was enough for vectors from an origin, a wireframe database cube, 600 clustered points, a query arrow, nearest-neighbour lines and index hops. Sort points by depth, size them by `F/depth`, skip anything closer than 0.6.
+- **Cue words in Devanagari work:** `cue('l14', 'पाँच')` matches the ElevenLabs alignment words directly; `render.py check` lists any misses.
+- **Audio maths on a full-length track:** `np.convolve` with a 0.3 s window over 128 s of 44.1 kHz audio ran for more than 5 minutes; use a cumulative-sum moving average (`movavg` in `mix.py`), which takes milliseconds. Loudness: a voice with sharp peaks loses about 1 dB to the limiter, so loop measure → gain → look-ahead limit (−2 dBFS) until within 0.15 dB of −14 LUFS. `loudnorm` single-pass and `alimiter` both landed about 1 dB short.
+- **PowerShell:** don't name a helper `R`; it's the `Invoke-History` alias, and every call fails. Do multi-string replacements in a small Python script.
