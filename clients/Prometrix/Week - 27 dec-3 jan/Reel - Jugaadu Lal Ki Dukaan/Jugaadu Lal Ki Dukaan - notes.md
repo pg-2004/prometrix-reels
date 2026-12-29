@@ -3,7 +3,7 @@
 **Client:** Prometrix (our own reel), to be posted as Instagram collabs with clients.
 **File:** `Jugaadu Lal Ki Dukaan - full v4.mp4` (9:16, 1080×1920, 30 fps, 89.5 s / 2686 frames, with narrator, −14.0 LUFS, true peak −1.4 dBFS). Covers: `cover.jpg`, `cover 3x4-safe.jpg`. (`full v1` = first script, `full v2` = new script with the old mix, `full v3` = new mix at normal speed.)
 **CAST:** Reel Lab project `42155d52-28c6-405f-abed-3e591a5c021a`. The timeline holds the narrator version (`VO=1 python tl.py`; plain `python tl.py` removes the narrator and goes back to the v1 texts).
-**Status:** full v4 (v3 with the opening sped up) waiting for the owner's review (29 Dec 2026). `Videos\` still holds v3, which was approved as final on 29 Dec, until the owner approves v4.
+**Status:** FINAL: full v4, approved by the owner on 29 Dec 2026. It replaced v3 in `Videos\Prometrix\Week 27 Dec - 3 Jan\Prometrix - Jugaadu Lal Ki Dukaan.mp4` (caption `.txt` beside it).
 
 ## v2 (owner feedback 28 Dec 2026)
 1. "Music in the first 15 s is too loud": the opening music tracks were halved (0.32/0.28 → 0.15, then ducked ×0.75 under the voice).
@@ -92,7 +92,7 @@ This video is animated with AI.
 KEYWORDS: small business marketing, AI marketing agents, Google Business Profile, Instagram reels, Facebook posts, SEO, digital marketing for shops, Prometrix
 
 ## CHECK BEFORE POSTING
-- Final cut: full v3 (approved by the owner on 29 Dec 2026).
+- Final cut: full v4 (approved by the owner on 29 Dec 2026).
 - For collab posts: up to 5 collaborators per post; each client must accept the invite. Client storefront "street editions" are not made yet (they need each client's OK first).
 - The demo link (prometrix.ai/book-demo) should be in the bio or the first comment.
 
