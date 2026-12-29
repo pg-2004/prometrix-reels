@@ -8,7 +8,8 @@ info = {}
 for p in sorted(A.iterdir()):
     if "dup" in p.name: continue                     # 13 is the same peony as 05
     im = ImageOps.exif_transpose(Image.open(p)).convert("RGB"); im.thumbnail((1400, 1400), Image.LANCZOS)
-    nn = p.name[:2]; im.save(O / f"{nn}.jpg", quality=90); info[nn] = {"name": p.stem[3:], "w": im.width, "h": im.height}
+    nn = p.name[:2]; im.save(O / f"{nn}.jpg", quality=90); av = np.asarray(im.resize((32, 32))).reshape(-1, 3).mean(0); g = av.mean(); av = np.clip(g + (av - g) * 1.6, 0, 255)   # average colour, a little more saturated
+    info[nn] = {"name": p.stem[3:], "w": im.width, "h": im.height, "c": "rgb(%d,%d,%d)" % tuple(av)}
 (O / "art.js").write_text("window.ART = " + json.dumps(info, indent=0) + ";\n"); print(len(info), "paintings")
 # cream paper with soft watercolour washes in the corners (static; the stage only drifts it slowly)
 W, H = 1200, 2100; rng = np.random.default_rng(7)

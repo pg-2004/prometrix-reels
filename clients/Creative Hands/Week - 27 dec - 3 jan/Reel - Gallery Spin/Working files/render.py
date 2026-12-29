@@ -1,5 +1,6 @@
 """Render stage/index.html frame by frame in Chrome (Playwright), served from a local http server (CSS masks need http).
   pwenv python render.py stills t1 t2 ...        -> out/st_<t>.jpg
+  pwenv python render.py cover <t>               -> ../cover.jpg (line fully written)
   pwenv python render.py video <seconds> <name> [start]  -> out/<name>.mp4 (1080x1920, 30 fps, 10 s resumable chunks)"""
 import asyncio, functools, os, subprocess, sys, threading
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
@@ -27,7 +28,11 @@ async def main():
         await pg.evaluate("Promise.all([...document.images].map(i => i.decode().catch(() => 0)))")
         ok = await pg.evaluate("fs => fs.map(f => document.fonts.check(f))", FONTS); print("fonts", ok, flush=True)
         if not all(ok): raise SystemExit("fonts did not load (needs internet)")
-        if sys.argv[1] == "stills":
+        await pg.evaluate("window.layoutTags && layoutTags()")
+        if sys.argv[1] == "cover":                      # cover <t>: the frame at t with the bottom line fully written
+            await pg.evaluate(f"render({float(sys.argv[2])}); document.querySelectorAll('#l1 span').forEach(s => {{ s.style.opacity = 1; s.style.transform = 'none'; }})")
+            await pg.wait_for_timeout(30); await pg.screenshot(path=str(HERE.parent / "cover.jpg"), type="jpeg", quality=92); print("cover done")
+        elif sys.argv[1] == "stills":
             for t in sys.argv[2:]:
                 await pg.evaluate(f"render({float(t)})"); await pg.wait_for_timeout(30)
                 await pg.screenshot(path=str(OUT / f"st_{t}.jpg"), type="jpeg", quality=88)

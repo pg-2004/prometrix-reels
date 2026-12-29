@@ -84,3 +84,24 @@ See `clients/Prometrix/_notes/dm-ad-customer-kahan-dhundta.md`.
 - **Keep the screen's active content in the top ~1000 px** of a 1212 px screen. Below that, a navy bottom fade gives the CAST serif lines a clean band.
 - **Build a grid of every screen from stills.** `render.py thumbs` renders each screen at its final state and screenshots `#screen`, with the fades and labels hidden, into `stage/img/g*.png`. Run it before the video render.
 - **Transcribing a mix:** start the window at least a second before the line. A window cut right at the first syllable made Sarvam hear "Prometrix" as "Pro Matrix", while the same mix with lead-in read correctly.
+
+## Lessons from Inside the Patient's Mind (16:9 film, 28 Dec 2026)
+
+See `clients/Prometrix-why_branding/_notes/`.
+
+- **Cues come from the voice, not hand-typed times.** `make_timing.py` places whisper word times (`stt_words.json`) by the VO placements in `tl.py` and writes `stage/words.js`. The stage calls `cue("did this doctor")`, so a new voice or take re-times the whole film by itself.
+- **No per-frame film grain.** Fresh random noise every frame made a 76 s clip **604 MB** (CAST's upload failed with a 500). PNG screenshots of noisy frames also made the render take hours. A temporal denoise (`hqdn3d=4:3:9:7`, CRF 18) rescued that clip at 48 MB.
+- **Render with JPEG screenshots in resumable 10 s chunks** (`render.py video` writes `out/chunks/<name>/NNN.mp4` and joins them). About 0.11 s a frame against several times that with PNG. One render died silently at 61 % under `| tail`, which hid the exit code, so always count the frames before uploading.
+- **Particle head:** sample points inside an SVG profile (`Path2D` + `isPointInPath`) plus points along its outline. They fly in from random positions, and a camera push through them reads as flying into the mind. Fade points as they grow and cap glow radii, or the frame washes out grey.
+
+## Lessons from Creative Hands "Gallery Spin" (9:16 art portfolio reel, 29 Dec 2026)
+
+See `clients/Creative Hands/Week - 27 dec - 3 jan/Reel - Gallery Spin/` (notes and `Working files/`). It is an HTML stage for a real-world business, built from the client's own artwork, with no AI.
+
+- **Logo build from a flat logo file:** `cut_logo.py` keys out the white and cuts the logo into parts. Each pixel goes to the first part that claims it, so the parts stack back into the exact logo. Fill in whatever sits behind other parts (the palette behind the brush) or it shows holes while they fly in. Keep solid light areas opaque.
+- **Beat grid first:** start the music at a bar line (kicks from the 35–160 Hz onset envelope) so every cue is `bt(n) = n × beat`. Then the logo parts, ring steps, swaps and tags all land on the beat.
+- **3D ring without WebGL:** each card is a DOM element placed by JS on a circle (`x = R·sin φ·s`, back cards higher and smaller, `perspective() rotateY`). Step one card per 2 beats, easing into each stop.
+- **CSS `mask-image: url()` needs http**, not `file://`: `render.py` serves `stage/` from a local `ThreadingHTTPServer`.
+- **Measure layout only when visible** (a `display:none` parent gives width 0). Run any layout function after the fonts have loaded.
+- **Re-render only changed chunks:** delete the affected `out/chunks/<name>/NNN.mp4` and run again.
+- **Cover:** `render.py cover <t>` renders the frame with the bottom line fully written, so a mid-animation export frame isn't used.

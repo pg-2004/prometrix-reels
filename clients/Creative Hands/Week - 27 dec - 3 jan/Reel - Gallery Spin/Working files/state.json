@@ -1,7 +1,9 @@
 {
   "project_id": "6ea51c3d-b7c4-4a0f-ae21-d72765d21a75",
   "clips": {
-    "sample20": "342ce1af-5384-480e-97c4-d56a304d9f4b"
+    "sample20": "342ce1af-5384-480e-97c4-d56a304d9f4b",
+    "full60": "066b3cef-b9ec-4a53-9d1d-8bc49b18c1b6",
+    "full60_v2": "7320adfb-519f-481b-8bf9-1e0f3a8256e9"
   },
   "assets": {
     "music_1": "20b94479-578e-4cec-89c7-4b63b8a13925"
