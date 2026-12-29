@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- RightStep "Family Group" reel, 9:16 stage, 10 s. render(t) draws frame t (seconds).
+     A generic family group chat (no app branding), fictional family. Local fonts only (Segoe UI, Times New Roman), no internet needed.
+     The bottom serif lines and the top-right logo are CAST editor items (tl.py), not drawn here, except the end card. -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0b1640;font-family:'Segoe UI','Segoe UI Emoji',sans-serif}
+#bg{position:absolute;inset:0;background:radial-gradient(1200px 900px at 50% 30%,#2a3f93 0%,#142562 45%,#0b1640 100%)}
+#dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1.6px,transparent 1.8px);background-size:34px 34px}
+#phone{position:absolute;left:150px;top:262px;width:780px;height:1330px;border-radius:90px;background:#03060c;transform-origin:50% 0;
+  box-shadow:0 50px 140px rgba(0,0,0,.55),0 0 0 2px rgba(255,255,255,.10)}
+#screen{position:absolute;left:16px;top:16px;width:748px;height:1298px;border-radius:74px;overflow:hidden;background:#ece5dd}
+.notch{position:absolute;left:50%;top:18px;width:170px;height:44px;margin-left:-85px;border-radius:24px;background:#03060c;z-index:9}
+.status{position:absolute;left:0;right:0;top:0;height:78px;display:flex;justify-content:space-between;align-items:flex-end;padding:0 56px 8px;font-size:24px;font-weight:700;color:#fff;z-index:8}
+#head{position:absolute;left:0;right:0;top:0;height:200px;background:#24356f;color:#fff;padding:96px 34px 0;display:flex;align-items:center;gap:20px}
+#head .back{font-size:44px;opacity:.9;margin-top:-6px}
+#head .av{width:76px;height:76px;border-radius:50%;background:#f2c94c;display:flex;align-items:center;justify-content:center;font-size:40px;flex:none}
+#head .nm{font-size:38px;font-weight:700}
+#head .sub{font-size:24px;opacity:.78;margin-top:2px;white-space:nowrap}
+#chat{position:absolute;left:0;right:0;top:200px;bottom:140px;overflow:hidden}
+#chat .wall{position:absolute;inset:0;background-image:radial-gradient(rgba(120,100,80,.08) 2px,transparent 2.2px);background-size:46px 46px}
+.day{position:absolute;left:50%;top:26px;transform:translateX(-50%);background:#dfe8f3;color:#55657a;font-size:20px;font-weight:600;padding:8px 20px;border-radius:14px}
+.msg{position:absolute;left:26px;max-width:660px;background:#fff;border-radius:6px 26px 26px 26px;padding:18px 28px 38px;box-shadow:0 2px 3px rgba(0,0,0,.10);transform-origin:0 0}
+.msg .who{font-size:30px;font-weight:700;margin-bottom:4px}
+.msg .tx{font-size:42px;line-height:1.24;color:#111b21}
+.msg .tm{position:absolute;right:18px;bottom:10px;font-size:20px;color:#8696a0}
+#bar{position:absolute;left:0;right:0;bottom:0;height:140px;background:#f0f2f5;display:flex;align-items:center;gap:16px;padding:0 22px 26px}
+#inp{flex:1;height:90px;border-radius:46px;background:#fff;display:flex;align-items:center;padding:0 32px;font-size:40px;color:#111b21;white-space:nowrap;overflow:hidden}
+#inp .ph{color:#8696a0}
+#caret{display:inline-block;width:3px;height:46px;background:#24356f;margin-left:3px;vertical-align:middle}
+#send{width:78px;height:78px;border-radius:50%;background:#24356f;display:flex;align-items:center;justify-content:center;flex:none}
+/* end card */
+#card{position:absolute;inset:0;opacity:0;display:flex;flex-direction:column;align-items:center}
+#logo{position:absolute;left:50%;top:430px;width:470px;margin-left:-235px}
+#line{position:absolute;left:0;right:0;top:1000px;text-align:center;font-family:'Times New Roman',serif;color:#fff;font-size:80px;line-height:1.12}
+#btn{position:absolute;left:50%;top:1250px;transform:translateX(-50%);background:#5877D1;color:#fff;font-family:'Times New Roman',serif;font-weight:700;font-size:64px;padding:30px 64px;border-radius:80px;white-space:nowrap;box-shadow:0 14px 40px rgba(0,0,0,.35)}
+#url{position:absolute;left:0;right:0;top:1440px;text-align:center;font-family:'Times New Roman',serif;color:#e4e9ff;font-size:50px}
+</style></head><body>
+<div id="bg"></div><div id="dots"></div>
+<div id="phone"><div id="screen">
+  <div class="notch"></div>
+  <div class="status"><span>7:42</span><span>▂▄▆ 🔋</span></div>
+  <div id="head"><span class="back">‹</span><div class="av">🏠</div>
+    <div><div class="nm">Family ❤️</div><div class="sub" id="sub">Papa, Mummy, Mausi, Chacha, Dadi, You</div></div></div>
+  <div id="chat"><div class="wall"></div><div class="day">Today</div></div>
+  <div id="bar"><div id="inp"><span id="typed"></span><span id="caret"></span><span class="ph" id="ph">Message</span></div>
+    <div id="send"><svg width="38" height="38" viewBox="0 0 24 24" fill="#fff"><path d="M3 20.5V14l9-2-9-2V3.5L22 12z"/></svg></div></div>
+</div></div>
+<div id="card"><img id="logo" src="../brand/rs_logo.png">
+  <div id="line">Stream chunne se pehle,</div>
+  <div id="btn">Start Career Assessment</div>
+  <div id="url">rightstep.edumilestones.com</div></div>
+<script>
+// Timing table (seconds). Messages arrive one by one; "typing…" shows in the header before each.
+const MSGS = [
+  {t:0.35, who:"Papa",   c:"#1f7a4d", tx:"95% aaye hain! 🎉 Science hi lena ab."},
+  {t:1.45, who:"Mausi",  c:"#b8457a", tx:"Commerce lo, CA mein bahut scope hai 👍"},
+  {t:2.55, who:"Chacha", c:"#c26a12", tx:"Engineering karo. Sharma ji ka beta bhi kar raha hai."},
+  {t:3.65, who:"Dadi",   c:"#6a4bc4", tx:"Beta doctor banna 🙏"},
+];
+const TYPE = {t0:4.75, t1:6.15, text:"Mujhe toh design pasand hai…"};   // the student types, does not send
+const CARD = 7.0, END = 10.0;
+window.CUES = {msgs: MSGS.map(m => m.t), type: [TYPE.t0, TYPE.t1], card: CARD, end: END,
+  keys: Array.from({length: TYPE.text.length}, (_, i) => +(TYPE.t0 + (TYPE.t1 - TYPE.t0) * i / TYPE.text.length).toFixed(3))};
+const chat = document.getElementById('chat'), els = [];
+MSGS.forEach(m => { const d = document.createElement('div'); d.className = 'msg';
+  d.innerHTML = `<div class="who" style="color:${m.c}">${m.who}</div><div class="tx">${m.tx}</div><div class="tm">7:4${MSGS.indexOf(m) + 2} pm</div>`;
+  chat.appendChild(d); els.push(d); });
+const cl = x => Math.max(0, Math.min(1, x)), eo = x => 1 - Math.pow(1 - cl(x), 3), eio = x => { x = cl(x); return x * x * (3 - 2 * x); };
+const back = (x, s = 1.7) => { x = cl(x) - 1; return 1 + (s + 1) * x * x * x + s * x * x; };
+let heights = null;
+function layout(){ heights = els.map(e => e.offsetHeight); }
+function render(t){
+  if (!heights) layout();
+  // messages: like a real chat, the newest sits at the bottom and pushes the others up (eased), each pops in
+  const H = chat.offsetHeight - 26; let y = H;
+  for (let i = els.length - 1; i >= 0; i--) { const e = els[i], k = (t - MSGS[i].t) / 0.22;
+    y -= (heights[i] + 22) * eo(k * 1.2); e.style.top = y + 'px'; e.style.opacity = cl(k * 1.4);
+    e.style.transform = `scale(${0.9 + 0.1 * back(k)})`; }
+  document.querySelector('.day').style.top = Math.min(26, y - 70) + 'px';
+  // header subtitle: "<name> is typing…" in the 0.6 s before each message
+  const sub = document.getElementById('sub'); let s = 'Papa, Mummy, Mausi, Chacha, Dadi, You';
+  MSGS.forEach(m => { if (t > m.t - 0.6 && t < m.t) s = m.who + ' is typing…'; });
+  if (t > TYPE.t0 && t < CARD) s = 'Papa, Mummy, Mausi, Chacha, Dadi, You';
+  sub.textContent = s;
+  // the student types, letter by letter, then the caret blinks (not sent)
+  const n = Math.round(TYPE.text.length * cl((t - TYPE.t0) / (TYPE.t1 - TYPE.t0)));
+  document.getElementById('typed').textContent = TYPE.text.slice(0, n);
+  document.getElementById('ph').style.display = n ? 'none' : '';
+  const typing = t > TYPE.t0 && t < TYPE.t1;
+  document.getElementById('caret').style.opacity = (t < TYPE.t0 - 0.3) ? 0 : (typing ? 1 : (Math.floor(t * 2.4) % 2 ? 0 : 1));
+  // phone: a slow push-in through the chat, then it drops away for the end card
+  const ph = document.getElementById('phone'), out = eio((t - CARD) / 0.5);
+  ph.style.transform = `translateY(${out * 260}px) scale(${1 + 0.035 * cl(t / CARD) - 0.08 * out})`;
+  ph.style.opacity = 1 - out; ph.style.filter = `blur(${out * 14}px)`;
+  // end card
+  const c = document.getElementById('card'); c.style.opacity = eo((t - CARD - 0.15) / 0.4);
+  const lg = (t - CARD - 0.25) / 0.45; document.getElementById('logo').style.transform = `scale(${0.72 + 0.28 * back(lg)})`;
+  document.getElementById('logo').style.opacity = eo(lg * 1.6);
+  const ln = eo((t - CARD - 0.6) / 0.4); const L = document.getElementById('line'); L.style.opacity = ln; L.style.transform = `translateY(${(1 - ln) * 30}px)`;
+  const b = (t - CARD - 0.95) / 0.4; const B = document.getElementById('btn');
+  B.style.opacity = eo(b * 1.8); B.style.transform = `translateX(-50%) scale(${0.6 + 0.4 * back(b)})`;
+  const u = eo((t - CARD - 1.25) / 0.4); const U = document.getElementById('url'); U.style.opacity = u; U.style.transform = `translateY(${(1 - u) * 30}px)`;
+}
+window.render = render;
+</script></body></html>

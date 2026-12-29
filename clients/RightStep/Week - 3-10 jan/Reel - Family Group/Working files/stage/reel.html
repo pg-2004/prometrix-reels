@@ -1,8 +1,11 @@
 <!DOCTYPE html>
 <html><head><meta charset="utf-8">
-<!-- RightStep "Family Group" reel, 9:16 stage, 10 s. render(t) draws frame t (seconds).
-     A generic family group chat (no app branding), fictional family. Local fonts only (Segoe UI, Times New Roman), no internet needed.
-     The bottom serif lines and the top-right logo are CAST editor items (tl.py), not drawn here, except the end card. -->
+<!-- RightStep "Family Group" reel, 9:16 stage, 30 s. render(t) draws frame t (seconds).
+     A generic family group chat (no app branding), a fictional family, a generic search page, and RightStep's REAL public home page
+     (img/site.png + img/site_boxes.js from capture.py, 390 css px wide at 2x). Local fonts only (Segoe UI, Times New Roman).
+     The bottom serif lines and the top-right logo are CAST editor items (tl.py); only the end card is drawn here.
+     The 10 s first version is kept as reel_v1_10s.html. -->
+<script src="img/site_boxes.js"></script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1920px;overflow:hidden;background:#0b1640;font-family:'Segoe UI','Segoe UI Emoji',sans-serif}
@@ -10,98 +13,183 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0b1640;font-fam
 #dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1.6px,transparent 1.8px);background-size:34px 34px}
 #phone{position:absolute;left:150px;top:262px;width:780px;height:1330px;border-radius:90px;background:#03060c;transform-origin:50% 0;
   box-shadow:0 50px 140px rgba(0,0,0,.55),0 0 0 2px rgba(255,255,255,.10)}
-#screen{position:absolute;left:16px;top:16px;width:748px;height:1298px;border-radius:74px;overflow:hidden;background:#ece5dd}
-.notch{position:absolute;left:50%;top:18px;width:170px;height:44px;margin-left:-85px;border-radius:24px;background:#03060c;z-index:9}
-.status{position:absolute;left:0;right:0;top:0;height:78px;display:flex;justify-content:space-between;align-items:flex-end;padding:0 56px 8px;font-size:24px;font-weight:700;color:#fff;z-index:8}
-#head{position:absolute;left:0;right:0;top:0;height:200px;background:#24356f;color:#fff;padding:96px 34px 0;display:flex;align-items:center;gap:20px}
-#head .back{font-size:44px;opacity:.9;margin-top:-6px}
+#screen{position:absolute;left:16px;top:16px;width:748px;height:1298px;border-radius:74px;overflow:hidden;background:#fff}
+.notch{position:absolute;left:50%;top:18px;width:170px;height:44px;margin-left:-85px;border-radius:24px;background:#03060c;z-index:20}
+.status{position:absolute;left:0;right:0;top:0;height:78px;display:flex;justify-content:space-between;align-items:flex-end;padding:0 56px 8px;font-size:24px;font-weight:700;z-index:15}
+/* ---- chat app ---- */
+#chatApp{position:absolute;inset:0;background:#ece5dd;z-index:5;box-shadow:-20px 0 40px rgba(0,0,0,.18)}
+#chatApp .status{color:#fff}
+#head{position:absolute;left:0;right:0;top:0;height:200px;background:#24356f;color:#fff;padding:96px 34px 0;display:flex;align-items:center;gap:20px;z-index:4}
+#head .back{font-size:52px;opacity:.9;margin-top:-8px;width:30px}
 #head .av{width:76px;height:76px;border-radius:50%;background:#f2c94c;display:flex;align-items:center;justify-content:center;font-size:40px;flex:none}
 #head .nm{font-size:38px;font-weight:700}
 #head .sub{font-size:24px;opacity:.78;margin-top:2px;white-space:nowrap}
 #chat{position:absolute;left:0;right:0;top:200px;bottom:140px;overflow:hidden}
 #chat .wall{position:absolute;inset:0;background-image:radial-gradient(rgba(120,100,80,.08) 2px,transparent 2.2px);background-size:46px 46px}
 .day{position:absolute;left:50%;top:26px;transform:translateX(-50%);background:#dfe8f3;color:#55657a;font-size:20px;font-weight:600;padding:8px 20px;border-radius:14px}
-.msg{position:absolute;left:26px;max-width:660px;background:#fff;border-radius:6px 26px 26px 26px;padding:18px 28px 38px;box-shadow:0 2px 3px rgba(0,0,0,.10);transform-origin:0 0}
+.msg{position:absolute;left:26px;max-width:660px;background:#fff;border-radius:6px 26px 26px 26px;padding:18px 28px 38px;box-shadow:0 2px 3px rgba(0,0,0,.10);transform-origin:0 100%}
+.msg.me{left:auto;right:26px;background:#dbe5ff;border-radius:26px 6px 26px 26px;transform-origin:100% 100%}
 .msg .who{font-size:30px;font-weight:700;margin-bottom:4px}
 .msg .tx{font-size:42px;line-height:1.24;color:#111b21}
 .msg .tm{position:absolute;right:18px;bottom:10px;font-size:20px;color:#8696a0}
-#bar{position:absolute;left:0;right:0;bottom:0;height:140px;background:#f0f2f5;display:flex;align-items:center;gap:16px;padding:0 22px 26px}
-#inp{flex:1;height:90px;border-radius:46px;background:#fff;display:flex;align-items:center;padding:0 32px;font-size:40px;color:#111b21;white-space:nowrap;overflow:hidden}
+.msg .tm b{color:#3b82f6;font-weight:700;margin-left:4px}
+#bar{position:absolute;left:0;right:0;bottom:0;min-height:140px;background:#f0f2f5;display:flex;align-items:flex-end;gap:16px;padding:24px 22px 26px;z-index:3}
+#inp{flex:1;min-height:90px;border-radius:46px;background:#fff;padding:18px 32px;font-size:40px;line-height:1.3;color:#111b21}
 #inp .ph{color:#8696a0}
-#caret{display:inline-block;width:3px;height:46px;background:#24356f;margin-left:3px;vertical-align:middle}
-#send{width:78px;height:78px;border-radius:50%;background:#24356f;display:flex;align-items:center;justify-content:center;flex:none}
-/* end card */
-#card{position:absolute;inset:0;opacity:0;display:flex;flex-direction:column;align-items:center}
+#caret{display:inline-block;width:3px;height:46px;background:#24356f;margin-left:3px;vertical-align:-8px}
+#send{width:90px;height:90px;border-radius:50%;background:#24356f;display:flex;align-items:center;justify-content:center;flex:none}
+/* ---- browser ---- */
+#web{position:absolute;inset:0;background:#fff;z-index:2}
+#web .status{color:#1b2330;background:#fff}
+#url{position:absolute;left:24px;right:24px;top:92px;height:80px;border-radius:40px;background:#f1f3f7;display:flex;align-items:center;gap:16px;padding:0 28px;font-size:36px;color:#1b2330;z-index:6;white-space:nowrap;overflow:hidden}
+#url .caret{display:inline-block;width:3px;height:38px;background:#2a63c9;vertical-align:middle;margin-left:2px}
+#webBody{position:absolute;left:0;right:0;top:190px;bottom:0;overflow:hidden}
+#results{position:absolute;inset:0;padding:10px 0}
+.res{margin:0 34px;padding:26px 12px;border-bottom:1.5px solid #eef0f4;position:relative;border-radius:18px}
+.res .u{display:flex;align-items:center;gap:14px;font-size:30px;color:#4d5666}
+.res .fav{width:50px;height:50px;border-radius:50%;background:#e3e8ef;flex:none;overflow:hidden}
+.res .fav img{width:100%;height:100%}
+.res .tt{font-size:44px;color:#1a4fb5;font-weight:600;margin-top:12px;line-height:1.25}
+.res .sn{font-size:33px;color:#4d5666;margin-top:10px;line-height:1.35}
+.gbar{height:20px;border-radius:10px;background:#eceff4;margin-top:14px}
+#site{position:absolute;left:0;top:0;width:748px;opacity:0}
+#site img{display:block;width:748px}
+#hl{position:absolute;border:6px solid #f2c94c;border-radius:22px;opacity:0}
+.tap{position:absolute;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:50%;border:6px solid rgba(42,99,201,.9);background:rgba(42,99,201,.15);opacity:0;z-index:30;pointer-events:none}
+/* ---- end card ---- */
+#card{position:absolute;inset:0;opacity:0}
 #logo{position:absolute;left:50%;top:430px;width:470px;margin-left:-235px}
 #line{position:absolute;left:0;right:0;top:1000px;text-align:center;font-family:'Times New Roman',serif;color:#fff;font-size:80px;line-height:1.12}
 #btn{position:absolute;left:50%;top:1250px;transform:translateX(-50%);background:#5877D1;color:#fff;font-family:'Times New Roman',serif;font-weight:700;font-size:64px;padding:30px 64px;border-radius:80px;white-space:nowrap;box-shadow:0 14px 40px rgba(0,0,0,.35)}
-#url{position:absolute;left:0;right:0;top:1440px;text-align:center;font-family:'Times New Roman',serif;color:#e4e9ff;font-size:50px}
+#urlc{position:absolute;left:0;right:0;top:1440px;text-align:center;font-family:'Times New Roman',serif;color:#e4e9ff;font-size:50px}
 </style></head><body>
 <div id="bg"></div><div id="dots"></div>
 <div id="phone"><div id="screen">
   <div class="notch"></div>
-  <div class="status"><span>7:42</span><span>▂▄▆ 🔋</span></div>
-  <div id="head"><span class="back">‹</span><div class="av">🏠</div>
-    <div><div class="nm">Family ❤️</div><div class="sub" id="sub">Papa, Mummy, Mausi, Chacha, Dadi, You</div></div></div>
-  <div id="chat"><div class="wall"></div><div class="day">Today</div></div>
-  <div id="bar"><div id="inp"><span id="typed"></span><span id="caret"></span><span class="ph" id="ph">Message</span></div>
-    <div id="send"><svg width="38" height="38" viewBox="0 0 24 24" fill="#fff"><path d="M3 20.5V14l9-2-9-2V3.5L22 12z"/></svg></div></div>
+  <div id="web">
+    <div class="status"><span>7:46</span><span>▂▄▆ 🔋</span></div>
+    <div id="url"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#5b6575" stroke-width="2.4" style="flex:none"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+      <span id="q"></span><span class="caret" id="qc"></span></div>
+    <div id="webBody">
+      <div id="results">
+        <div class="res" id="rA"><div class="u"><span class="fav"></span><span>careers-blog.example</span></div><div class="gbar" style="width:88%;height:26px;margin-top:16px"></div><div class="gbar" style="width:96%"></div><div class="gbar" style="width:70%"></div></div>
+        <div class="res" id="rB"><div class="u"><span class="fav"><img src="../brand/rs_logo.png"></span><span>rightstep.edumilestones.com</span></div>
+          <div class="tt">Right Step Advisors – Comprehensive Career Counselling by Expert</div>
+          <div class="sn">Explore and Find out your Most Suitable Career Path Out of 20 Career Clusters, 160 + Career Paths and 3000+ Occupations</div></div>
+        <div class="res" id="rC"><div class="u"><span class="fav"></span><span>education-news.example</span></div><div class="gbar" style="width:80%;height:26px;margin-top:16px"></div><div class="gbar" style="width:92%"></div><div class="gbar" style="width:60%"></div></div>
+      </div>
+      <div id="site"><img src="img/site.png"><div id="hl"></div></div>
+    </div>
+  </div>
+  <div id="chatApp">
+    <div class="status"><span>7:45</span><span>▂▄▆ 🔋</span></div>
+    <div id="head"><span class="back">‹</span><div class="av">🏠</div>
+      <div><div class="nm">Family ❤️</div><div class="sub" id="sub">Papa, Mummy, Mausi, Chacha, Dadi, You</div></div></div>
+    <div id="chat"><div class="wall"></div><div class="day">Today</div></div>
+    <div id="bar"><div id="inp"><span id="typed"></span><span id="caret"></span><span class="ph" id="ph">Message</span></div>
+      <div id="send"><svg width="42" height="42" viewBox="0 0 24 24" fill="#fff"><path d="M3 20.5V14l9-2-9-2V3.5L22 12z"/></svg></div></div>
+  </div>
+  <div class="tap" id="tap"></div>
 </div></div>
 <div id="card"><img id="logo" src="../brand/rs_logo.png">
   <div id="line">Stream chunne se pehle,</div>
   <div id="btn">Start Career Assessment</div>
-  <div id="url">rightstep.edumilestones.com</div></div>
+  <div id="urlc">rightstep.edumilestones.com</div></div>
 <script>
-// Timing table (seconds). Messages arrive one by one; "typing…" shows in the header before each.
+// ---------------- timing table (seconds) ----------------
 const MSGS = [
-  {t:0.35, who:"Papa",   c:"#1f7a4d", tx:"95% aaye hain! 🎉 Science hi lena ab."},
-  {t:1.45, who:"Mausi",  c:"#b8457a", tx:"Commerce lo, CA mein bahut scope hai 👍"},
-  {t:2.55, who:"Chacha", c:"#c26a12", tx:"Engineering karo. Sharma ji ka beta bhi kar raha hai."},
-  {t:3.65, who:"Dadi",   c:"#6a4bc4", tx:"Beta doctor banna 🙏"},
+  {t:0.35, who:"Papa",   c:"#1f7a4d", tx:"95% aaye hain! 🎉 Science hi lena ab.", tm:"7:42"},
+  {t:1.45, who:"Mausi",  c:"#b8457a", tx:"Commerce lo, CA mein bahut scope hai 👍", tm:"7:42"},
+  {t:2.55, who:"Chacha", c:"#c26a12", tx:"Engineering karo. Sharma ji ka beta bhi kar raha hai.", tm:"7:43"},
+  {t:3.65, who:"Dadi",   c:"#6a4bc4", tx:"Beta doctor banna 🙏", tm:"7:43"},
+  {t:7.05, who:"Mummy",  c:"#2a7fb8", tx:"Pehle admission toh lo 😅", tm:"7:44"},
+  {t:7.85, who:"Papa",   c:"#1f7a4d", tx:"Toh Science final ✅", tm:"7:44"},
+  {t:24.85, me:true,     tx:"Pehle main career assessment karunga, phir decide karte hain 🙂", tm:"7:48"},
+  {t:26.0, who:"Papa",   c:"#1f7a4d", tx:"Theek hai beta 👍", tm:"7:48"},
 ];
-const TYPE = {t0:4.75, t1:6.15, text:"Mujhe toh design pasand hai…"};   // the student types, does not send
-const CARD = 7.0, END = 10.0;
-window.CUES = {msgs: MSGS.map(m => m.t), type: [TYPE.t0, TYPE.t1], card: CARD, end: END,
-  keys: Array.from({length: TYPE.text.length}, (_, i) => +(TYPE.t0 + (TYPE.t1 - TYPE.t0) * i / TYPE.text.length).toFixed(3))};
+const TYPE1 = {t0:4.75, t1:6.15, text:"Mujhe toh design pasand hai…"};       // typed, not sent
+const DEL1  = {t0:8.65, t1:9.35};                                            // he clears it, letter by letter
+const BACK = 9.6, LEAVE = [9.7, 10.1];                                       // taps back; the chat slides away
+const QUERY = {t0:10.3, t1:12.3, text:"10th ke baad stream kaise chunein"};
+const RESULTS = 12.6, TAP_RES = 13.5, SITE_IN = [13.7, 14.1];
+const K = 748 / 390;                                                          // site css px -> stage px
+const BOX = window.SITE_BOXES;
+const CARD_Y = BOX.card.y - 36, HERO_Y = BOX.hero.y - 30;
+const SCROLL = [[14.1, 0], [15.0, 0], [15.9, HERO_Y], [17.6, HERO_Y], [18.6, CARD_Y], [99, CARD_Y]];
+const HL = 19.0, TAP_START = 20.6, RETURN = [21.9, 22.4];
+const TYPE2 = {t0:22.6, t1:24.55, text:MSGS[6].tx}, SEND = 24.75;
+const CARD = 27.0, END = 30.0;
+const keys = (a, b, n) => Array.from({length: n}, (_, i) => +(a + (b - a) * i / n).toFixed(3));
+window.CUES = {msgs: MSGS.map(m => m.t), card: CARD, end: END, taps: [BACK, TAP_RES, TAP_START, SEND],
+  keys: [...keys(TYPE1.t0, TYPE1.t1, TYPE1.text.length), ...keys(QUERY.t0, QUERY.t1, QUERY.text.length), ...keys(TYPE2.t0, TYPE2.t1, TYPE2.text.length)],
+  dels: keys(DEL1.t0, DEL1.t1, 14)};
+// ---------------- build ----------------
 const chat = document.getElementById('chat'), els = [];
-MSGS.forEach(m => { const d = document.createElement('div'); d.className = 'msg';
-  d.innerHTML = `<div class="who" style="color:${m.c}">${m.who}</div><div class="tx">${m.tx}</div><div class="tm">7:4${MSGS.indexOf(m) + 2} pm</div>`;
+MSGS.forEach(m => { const d = document.createElement('div'); d.className = 'msg' + (m.me ? ' me' : '');
+  d.innerHTML = (m.me ? '' : `<div class="who" style="color:${m.c}">${m.who}</div>`) + `<div class="tx">${m.tx}</div><div class="tm">${m.tm} pm${m.me ? '<b>✓✓</b>' : ''}</div>`;
   chat.appendChild(d); els.push(d); });
 const cl = x => Math.max(0, Math.min(1, x)), eo = x => 1 - Math.pow(1 - cl(x), 3), eio = x => { x = cl(x); return x * x * (3 - 2 * x); };
 const back = (x, s = 1.7) => { x = cl(x) - 1; return 1 + (s + 1) * x * x * x + s * x * x; };
+const $ = id => document.getElementById(id);
 let heights = null;
-function layout(){ heights = els.map(e => e.offsetHeight); }
+function tapAt(t, t0, x, y){ const k = (t - t0) / 0.45; const T = $('tap');
+  if (k < 0 || k > 1) return false; T.style.left = x + 'px'; T.style.top = y + 'px';
+  T.style.opacity = 1 - k; T.style.transform = `scale(${0.4 + 0.8 * eo(k)})`; return true; }
+function inputBox(t){
+  // the input box: type 1, pause, clear it letter by letter, (away), type 2, send
+  let txt = '';
+  if (t >= TYPE1.t0 && t < DEL1.t1) { const n1 = Math.round(TYPE1.text.length * cl((t - TYPE1.t0) / (TYPE1.t1 - TYPE1.t0)));
+    const d1 = Math.round(TYPE1.text.length * cl((t - DEL1.t0) / (DEL1.t1 - DEL1.t0))); txt = TYPE1.text.slice(0, Math.max(0, n1 - d1)); }
+  if (t >= TYPE2.t0 && t < SEND) txt = TYPE2.text.slice(0, Math.round(TYPE2.text.length * cl((t - TYPE2.t0) / (TYPE2.t1 - TYPE2.t0))));
+  $('typed').textContent = txt; $('ph').style.display = txt ? 'none' : '';
+  const active = (t > TYPE1.t0 - 0.3 && t < BACK) || (t > TYPE2.t0 - 0.3 && t < SEND);
+  const moving = (t > TYPE1.t0 && t < TYPE1.t1) || (t > DEL1.t0 && t < DEL1.t1) || (t > TYPE2.t0 && t < TYPE2.t1);
+  $('caret').style.opacity = !active ? 0 : (moving ? 1 : (Math.floor(t * 2.4) % 2 ? 0 : 1));
+}
 function render(t){
-  if (!heights) layout();
-  // messages: like a real chat, the newest sits at the bottom and pushes the others up (eased), each pops in
-  const H = chat.offsetHeight - 26; let y = H;
+  if (!heights) heights = els.map(e => e.offsetHeight);
+  // the input box first (it can grow to 3 lines), so the chat above it ends where the box begins, as in a real app
+  inputBox(t);
+  $('chat').style.bottom = $('bar').offsetHeight + 'px';
+  // chat messages: newest at the bottom, pushing the others up
+  const H = $('chat').offsetHeight - 26; let y = H;
   for (let i = els.length - 1; i >= 0; i--) { const e = els[i], k = (t - MSGS[i].t) / 0.22;
     y -= (heights[i] + 22) * eo(k * 1.2); e.style.top = y + 'px'; e.style.opacity = cl(k * 1.4);
     e.style.transform = `scale(${0.9 + 0.1 * back(k)})`; }
   document.querySelector('.day').style.top = Math.min(26, y - 70) + 'px';
-  // header subtitle: "<name> is typing…" in the 0.6 s before each message
-  const sub = document.getElementById('sub'); let s = 'Papa, Mummy, Mausi, Chacha, Dadi, You';
-  MSGS.forEach(m => { if (t > m.t - 0.6 && t < m.t) s = m.who + ' is typing…'; });
-  if (t > TYPE.t0 && t < CARD) s = 'Papa, Mummy, Mausi, Chacha, Dadi, You';
-  sub.textContent = s;
-  // the student types, letter by letter, then the caret blinks (not sent)
-  const n = Math.round(TYPE.text.length * cl((t - TYPE.t0) / (TYPE.t1 - TYPE.t0)));
-  document.getElementById('typed').textContent = TYPE.text.slice(0, n);
-  document.getElementById('ph').style.display = n ? 'none' : '';
-  const typing = t > TYPE.t0 && t < TYPE.t1;
-  document.getElementById('caret').style.opacity = (t < TYPE.t0 - 0.3) ? 0 : (typing ? 1 : (Math.floor(t * 2.4) % 2 ? 0 : 1));
-  // phone: a slow push-in through the chat, then it drops away for the end card
-  const ph = document.getElementById('phone'), out = eio((t - CARD) / 0.5);
-  ph.style.transform = `translateY(${out * 260}px) scale(${1 + 0.035 * cl(t / CARD) - 0.08 * out})`;
-  ph.style.opacity = 1 - out; ph.style.filter = `blur(${out * 14}px)`;
+  let s = 'Papa, Mummy, Mausi, Chacha, Dadi, You';
+  MSGS.forEach(m => { if (!m.me && t > m.t - 0.6 && t < m.t) s = m.who + ' is typing…'; });
+  $('sub').textContent = s;
+  // chat slides away to the right after "back", and slides back in at RETURN
+  const out = eio((t - LEAVE[0]) / (LEAVE[1] - LEAVE[0])) * (1 - eio((t - RETURN[0]) / (RETURN[1] - RETURN[0])));
+  $('chatApp').style.transform = `translateX(${out * 790}px)`;
+  // browser: the query is typed, results come in, he taps the RightStep result, the real site scrolls
+  const nq = Math.round(QUERY.text.length * cl((t - QUERY.t0) / (QUERY.t1 - QUERY.t0)));
+  const onSite = t >= SITE_IN[0];
+  $('q').textContent = onSite ? 'rightstep.edumilestones.com' : QUERY.text.slice(0, nq);
+  $('qc').style.opacity = (!onSite && t > QUERY.t0 - 0.2 && t < RESULTS) ? 1 : 0;
+  ['rA', 'rB', 'rC'].forEach((id, i) => { const k = eo((t - RESULTS - i * 0.12) / 0.3); $(id).style.opacity = k; $(id).style.transform = `translateY(${(1 - k) * 24}px)`; });
+  $('rB').style.background = (t > TAP_RES && t < SITE_IN[1]) ? '#eef3ff' : '';
+  $('site').style.opacity = eo((t - SITE_IN[0]) / (SITE_IN[1] - SITE_IN[0]));
+  let sy = 0; for (let i = 1; i < SCROLL.length; i++) { const [a, ya] = SCROLL[i - 1], [b, yb] = SCROLL[i];
+    if (t >= a) sy = ya + (yb - ya) * eio((t - a) / (b - a)); }
+  $('site').style.transform = `translateY(${-sy * K}px)`;
+  const c = BOX.card, h = eo((t - HL) / 0.35) * (1 - eo((t - RETURN[0]) / 0.3));
+  Object.assign($('hl').style, {left: (c.x * K - 8) + 'px', top: (c.y * K - 8) + 'px', width: (c.w * K + 16) + 'px', height: (c.h * K + 16) + 'px', opacity: h});
+  // taps (screen coordinates)
+  const st = BOX.start, sty = 190 + (st.y + st.h / 2 - CARD_Y) * K;
+  if (!(tapAt(t, BACK, 50, 150) || tapAt(t, TAP_RES, 374, 190 + $('rB').offsetTop + 90) || tapAt(t, TAP_START, (st.x + st.w / 2) * K, sty) ||
+        tapAt(t, SEND, 748 - 22 - 45, 1298 - 26 - 45))) $('tap').style.opacity = 0;
+  // phone: a slow push-in, then it drops away for the end card
+  const ph = $('phone'), o2 = eio((t - CARD) / 0.5);
+  ph.style.transform = `translateY(${o2 * 260}px) scale(${1 + 0.035 * cl(t / CARD) - 0.08 * o2})`;
+  ph.style.opacity = 1 - o2; ph.style.filter = `blur(${o2 * 14}px)`;
   // end card
-  const c = document.getElementById('card'); c.style.opacity = eo((t - CARD - 0.15) / 0.4);
-  const lg = (t - CARD - 0.25) / 0.45; document.getElementById('logo').style.transform = `scale(${0.72 + 0.28 * back(lg)})`;
-  document.getElementById('logo').style.opacity = eo(lg * 1.6);
-  const ln = eo((t - CARD - 0.6) / 0.4); const L = document.getElementById('line'); L.style.opacity = ln; L.style.transform = `translateY(${(1 - ln) * 30}px)`;
-  const b = (t - CARD - 0.95) / 0.4; const B = document.getElementById('btn');
-  B.style.opacity = eo(b * 1.8); B.style.transform = `translateX(-50%) scale(${0.6 + 0.4 * back(b)})`;
-  const u = eo((t - CARD - 1.25) / 0.4); const U = document.getElementById('url'); U.style.opacity = u; U.style.transform = `translateY(${(1 - u) * 30}px)`;
+  $('card').style.opacity = eo((t - CARD - 0.15) / 0.4);
+  const lg = (t - CARD - 0.25) / 0.45; $('logo').style.transform = `scale(${0.72 + 0.28 * back(lg)})`; $('logo').style.opacity = eo(lg * 1.6);
+  const ln = eo((t - CARD - 0.6) / 0.4); $('line').style.opacity = ln; $('line').style.transform = `translateY(${(1 - ln) * 30}px)`;
+  const b = (t - CARD - 0.95) / 0.4; $('btn').style.opacity = eo(b * 1.8); $('btn').style.transform = `translateX(-50%) scale(${0.6 + 0.4 * back(b)})`;
+  const u = eo((t - CARD - 1.25) / 0.4); $('urlc').style.opacity = u; $('urlc').style.transform = `translateY(${(1 - u) * 30}px)`;
 }
 window.render = render;
 </script></body></html>

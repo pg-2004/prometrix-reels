@@ -11,7 +11,7 @@ TB = "C:/Windows/Fonts/timesbd.ttf"
 
 def frame(n):
     p = OUT / f"cover_src_{n}.png"
-    subprocess.run([FFMPEG, "-y", "-loglevel", "error", "-i", str(OUT / "stage_v1.mp4"), "-vf", f"select=eq(n\\,{n})",
+    subprocess.run([FFMPEG, "-y", "-loglevel", "error", "-i", str(OUT / "stage_v2.mp4"), "-vf", f"select=eq(n\\,{n})",
                     "-fps_mode", "passthrough", "-frames:v", "1", str(p)], check=True)
     return Image.open(p).convert("RGBA")
 

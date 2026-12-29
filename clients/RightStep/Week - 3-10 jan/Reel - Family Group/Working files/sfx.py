@@ -24,7 +24,15 @@ def tick():
 
 
 for m in cues["msgs"]: put(m, pop())
-for k in cues["keys"]: put(k + rng.uniform(-0.01, 0.01), tick())
+for k in cues["keys"] + cues.get("dels", []): put(k + rng.uniform(-0.01, 0.01), tick())
+
+
+def click():
+    n = int(0.05 * SR); t = np.arange(n) / SR
+    return np.sin(2 * np.pi * 1700 * t) * np.exp(-t * 90) * 0.28
+
+
+for k in cues.get("taps", []): put(k, click())
 a = np.stack([buf, buf], 1); a = a / np.abs(a).max() * 0.7
 with wave.open(sys.argv[1], "wb") as w:
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((a * 32767).astype(np.int16).tobytes())

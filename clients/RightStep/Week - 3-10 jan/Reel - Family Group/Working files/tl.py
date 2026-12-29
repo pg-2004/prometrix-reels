@@ -13,11 +13,14 @@ HERE = Path(__file__).parent; ST = HERE / "state.json"; API = "http://localhost:
 s = json.loads(ST.read_text())
 def save_state(): ST.write_text(json.dumps(s, indent=2))
 def base(): return f"{API}/{s['project_id']}"
-END, CARD = 10.0, 7.0
+END, CARD = 30.0, 27.0
 LOGO = {"x": 0.875, "y": 0.075, "w": 0.17}
 BED_VOL, SFX_VOL = 0.48, 0.26
 LINES = [("10th ka result aate hi…", 0.25, 4.60, 0.075),
-         ("Sabne bata diya…\ntumse kisi ne poocha?", 4.75, 7.0, 0.07)]
+         ("Sabne bata diya…\ntumse kisi ne poocha?", 4.75, 9.50, 0.07),
+         ("Toh khud se poocho.", 9.90, 13.60, 0.075),
+         ("Kaunsa career path…\nkaunse subjects… tumhare liye.", 18.70, 21.90, 0.066),
+         ("Stream marks se nahi…\ntumse match honi chahiye.", 22.40, 27.00, 0.07)]
 
 
 def dur(p):
