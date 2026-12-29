@@ -106,3 +106,34 @@ Before making the next 60 s I checked the medical claims against public sources 
 
 **Sources checked:** CDC "Bladder Cancer Basics"; Mayo Clinic (smokers about 3 times the risk); AUA/SUFU microhematuria guideline (2020, amended 2025); AUA/SUO early detection of prostate cancer guideline (2023: baseline PSA at 45 to 50, shared decision); EAU patient summary (baseline PSA at about 45 for men at risk); Healio and Harvard Health (BPH and infection raise PSA); NYU Langone summary of the PRECISION trial. Still for a medical reviewer: the final wording of the whole script.
 Moved to the next segment: "Matlab pehle dar nahi, pehle jaanch?" / "Haan. Pehle jaanch, phir faisla."
+
+---
+## v4 update (28 Dec 2026): 1:52 to about 2:50, and the "serious host" rule
+**Owner's feedback (28 Dec):** health is a serious topic, so Piyush must not smile too much. Normal, serious, attentive expression; a smile only in the greeting. All Piyush shots from the first question onward are redone with a serious expression (first frames re-made with a calm serious face, prompts say "no smile").
+
+**Lines (final wording):**
+- P: Matlab pehle darna nahi, pehle jaanch?
+- DR: Haan. Pehle jaanch, phir faisla.
+- *(Topic: Prostate growth)*
+- P: Doctor, kai logon ko raat mein do-teen baar uthna padta hai, aur peshaab ki dhaar bhi patli ho jaati hai. Kya yeh prostate cancer hota hai? *(asked as "many people", not as a claim about Piyush's family)*
+- DR: Zyadatar baar yeh BPH hota hai, yaani umar ke saath prostate ka badhna. Yeh cancer nahi hai, aur isse cancer ka khatra bhi nahi badhta. *(NHS: an enlarged prostate is not caused by cancer and does not increase the risk of it; Cancer Research UK: urinary symptoms are much more likely to be from a non-cancerous condition)*
+- DR: Par lakshan ek jaise ho sakte hain, isliye ek baar doctor ko dikhana zaroori hai. *(NHS: the symptoms can sometimes be caused by other conditions such as prostate cancer; see a doctor)*
+- P: Toh ilaaj kya hota hai?
+- DR: Zyadatar mareezon mein dawai se kaam chal jaata hai. *(AUA guideline: medical therapy is the first-line approach; his site: medicines in most cases)*
+- DR: Operation tab, jab dawai se faayda na ho, ya peshaab rukne lage, baar-baar infection ho, ya bladder mein pathri ban jaaye. *(AUA surgical guideline: refractory retention, recurrent UTI, recurrent bladder stones, gross haematuria, renal insufficiency, or symptoms not controlled by other therapy; card shows four of these)*
+- Card on the cutaway: "Operation kab zaroori hota hai": 1 Dawai se faayda nahi, 2 Peshaab rukna, 3 Baar-baar infection, 4 Bladder mein pathri.
+
+**Not claimed:** no percentages, no "most men", no drug names, no comparison.
+**Sources checked 28 Dec:** NHS (prostate enlargement and prostate cancer symptoms pages), Cancer Research UK, AUA BPH guideline (2021, amended 2023) and AUA surgical management guideline (2018 text used for the indications).
+
+## v5 (28 Dec): last segment, 168 s to the end (video clips made, voices NOT yet made)
+- DR (stones, treatment): Kabhi shock wave se pathri todi jaati hai, kabhi patli doorbeen se nikaali jaati hai, aur badi pathri ke liye peeth mein ek chhota cheera lagta hai. *(NKF/Harvard/NHS: shock wave lithotripsy, ureteroscopy, percutaneous nephrolithotomy through a small cut in the back)* Card: "Pathri ke ilaaj".
+- P: Aur pathri dobara na ho, uske liye kya karein?
+- DR (prevention): Roz zyada paani piyiye, itna ki peshaab halka peela ya saaf rahe. Namak kam khaiye. Garmi mein, ya paseena zyada aaye, toh paani aur badhaiye. *(NKF, Harvard, NHS: fluids until urine is pale, less salt, more fluid when it is hot or when sweating)* Card: "Pathri dobara na ho".
+- P: Aur jab surgery zaroori ho, toh robotic aur open surgery mein kya farak hota hai?
+- DR: Open surgery ke muqable robotic mein khoon kam beh sakta hai, aur cheere chhote hote hain. Hospital mein kam rukna padta hai, aur aam kaam par jaldi laut sakte hain. Recovery har mareez ke hisaab se alag hoti hai. *(robotic vs open: less blood loss, shorter stay in studies and on his site; evidence mostly observational, so the wording is "can" and the card carries the recovery note; no cancer-control or success claim)* Cards: "Robotic surgery mein".
+- P (close): Toh teen baatein yaad rakhiye. Peshaab mein khoon ko kabhi taliye mat. PSA ka sirf ek number poori kahani nahi hai. Aur pathri ho ya prostate, pehle jaanch, phir ilaaj. Card: "Yaad rakhiye" 1-2-3.
+- P: Dr Pradhan, bahut shukriya. DR: Thank you, Piyush. Apna khayal rakhiye.
+- End card (HTML): EPISODE 2 · UROLOGY, Dr. Aditya Pradhan, MBBS, MS, DNB (Urology), Shalby International Hospital, Gurugram, Host: Piyush, Prometrix, "Milte hain agle episode mein." (the first draft said "ek naye doctor ke saath": removed, nothing confirms the next guest), Follow Prometrix.ai, "Health awareness only. This is not a diagnosis. AI-generated video." No registration number, no doctor logo.
+- Spoken end line by the Piyush clone ("Yeh tha The Doctor Is In, by Prometrix. Milte hain agle episode mein.") is still to be made when voices are allowed.
+**Clip transcripts (28 Dec, offline Whisper on each Omni clip) match every line above; no repeated phrases.**

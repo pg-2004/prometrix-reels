@@ -15,3 +15,20 @@
 - A clip can fail without an error message (`failed None`). Retry once with the same prompt; it worked.
 - A cutaway keeps the doctor's voice running over Piyush listening, and the step card sits there (a dark soft card on the left wall, text in CAST). It avoids covering the sign or microphone.
 - The room-tone file is only 60 s: loop it with 0.3 s overlaps for longer episodes.
+
+## Lessons from seconds 112-168
+- **Serious host in health talk** (owner, 28 Dec): the first frame sets the starting expression, so make serious first frames ("lips closed and relaxed, no smile, brows level or drawn together") and write "no smile or grin at any moment" in the prompt. Check smiles on a contact sheet of every host shot. Only the greeting may smile.
+- **Omni can repeat a phrase** inside one line (it said "patli ho jaati hai" twice). Transcribing each clip alone catches it; the final-mix transcript is the last check. Fix: remake the clip with a shorter line and "says the whole line exactly once, never repeats a word or phrase".
+- **ElevenLabs quota:** one speech-to-speech take of a 6 s line costs about 150 credits (about 25 credits per second, two takes per line). Check the balance before a segment; on 28 Dec the quota ran out (5 credits left).
+- Where two sources disagree (his website vs Harvard/NKF on painless kidney stones), say only what both agree on.
+- A cutaway to Piyush with a card works well in a 3-column row (3 steps) or a 2x2 grid (4 items) over his dark shirt; it does not hide his face, the sign or the microphone.
+
+## Lessons from the last segment (28 Dec)
+- **HTML clips are now part of every podcast** (owner): list cards on the side of the doctor shot, recap on Piyush, end card. Ep 2 files: `stage/visual_ep2.html` + `visual_ep2.py`. Time each row from the clip's own speech (ffmpeg silencedetect plus Whisper), because the speech-to-speech voice keeps that timing.
+- **CAST can hiccup:** the studio list call timed out, then clip requests got `409 no_brand` (not billed), then the server restarted and two clips stayed "generating" forever. Retry only on 409/connect errors, never after a timeout (the clip may exist); after a restart, re-queue clips that sit "generating" much longer than the others (about 2 min each).
+- Do not put promises on an end card that nobody confirmed ("with a new doctor").
+- **Overage:** after "credits added" the key still showed 5 credits left; a few minutes later the account showed usage above the limit (overage on) and calls worked. Check `/v1/user/subscription` (character_count vs character_limit) before and after a voice run.
+- Labels on card shots: put "AI-generated video" and the topic label on the side opposite the HTML card, both at x 0.262 (card on the right) or both at the right (card on the left).
+- CAST's Size slider shows em / 0.065 as a percentage and cannot go below 31% (0.02 em). For anything smaller (a tiny disclosure label), make a PNG and use it as an overlay (min width 0.03).
+- Keep the topic label in one fixed corner for the whole video; choose a corner no card uses (top left), and move cards instead.
+- If `tl.py render` dies with a connection error, check GET /render before posting a second render.
