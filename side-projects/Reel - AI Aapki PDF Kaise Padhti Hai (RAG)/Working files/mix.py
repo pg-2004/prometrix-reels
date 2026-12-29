@@ -67,6 +67,13 @@ def whoosh():
     return (lo * .6 + hi * .25) * env * .5
 
 
+def video_len(vid):
+    import re
+    e = subprocess.run([FF, "-hide_banner", "-i", vid, "-map", "0:v", "-c", "copy", "-f", "null", "-"], capture_output=True, text=True).stderr
+    n = int(re.findall(r"frame=\s*(\d+)", e)[-1]); fps = float(re.findall(r"(\d+(?:\.\d+)?) fps", e)[0])
+    return n / fps
+
+
 def main():
     vid, dst = sys.argv[1], sys.argv[2]
     pl = json.loads((OUT / "placements.json").read_text()); at = {p["key"]: p["at"] for p in pl["lines"]}
@@ -82,7 +89,8 @@ def main():
     mix = vo + b * duck * .9 + fx * .55
     t0 = float(sys.argv[3]) if len(sys.argv) > 3 else 0.0
     t1 = float(sys.argv[4]) if len(sys.argv) > 4 else n / SR
-    seg = mix[int(t0 * SR):int(t1 * SR)]
+    vlen = video_len(vid); t1 = min(t1, t0 + vlen)                      # audio = exactly the video's length, padded with silence
+    seg = mix[int(t0 * SR):int(t1 * SR)]; need = int(round(vlen * SR)); seg = np.concatenate([seg, np.zeros(max(0, need - len(seg)), np.float32)])[:need]
     fade = int(.6 * SR); seg[-fade:] *= np.linspace(1, 0, fade)
     raw = OUT / "mix_raw.wav"
     with wave.open(str(raw), "wb") as f: f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes((np.clip(seg, -1, 1) * 32767).astype("<i2").tobytes())
@@ -98,7 +106,7 @@ def main():
         thr = 10 ** (-2 / 20); pk = maximum_filter1d(np.abs(seg), int(.01 * SR)); gain = np.minimum(1, thr / np.maximum(pk, 1e-9))
         seg = seg * np.minimum(gain, movavg(gain, int(.005 * SR))); wr(seg)
     subprocess.run([FF, "-v", "error", "-y", "-i", vid, "-i", str(raw), "-map", "0:v", "-map", "1:a", "-c:v", "copy",
-                    "-af", "aresample=48000", "-ac", "2", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", dst], check=True)
+                    "-af", "aresample=48000", "-ac", "2", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", dst], check=True)
     print("wrote", dst)
 
 

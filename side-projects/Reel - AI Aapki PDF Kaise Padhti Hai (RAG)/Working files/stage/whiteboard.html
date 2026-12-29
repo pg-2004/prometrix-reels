@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Permanent+Marker&display=block" rel="stylesheet">
+<style>*{margin:0;padding:0}html,body{width:1080px;height:1920px;overflow:hidden;background:#f6f2e9}canvas{position:absolute;left:0;top:0}</style>
+</head><body>
+<canvas id="bg" width="1080" height="1920"></canvas>
+<canvas id="cv" width="1080" height="1920"></canvas>
+<script src="words.js"></script>
+<script>
+/* Whiteboard-sketch version of the RAG explainer. Same voice timeline (words.js), everything drawn on one canvas:
+   hand-wobbled strokes that draw themselves, handwriting that writes in, highlighter swipes, sticky notes, and a marker pen at the active stroke. */
+const W = 1080, H = 1920, $ = id => document.getElementById(id);
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), P = (t, a, b) => cl((t - a) / (b - a)), lerp = (a, b, x) => a + (b - a) * x;
+const eo = x => 1 - Math.pow(1 - x, 3), eio = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const back = x => { const c = 1.7; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+window.CUE_MISS = [];
+const L = k => VO.lines[k];
+function cue(k, sub, nth = 0) {
+  const ws = (L(k) || {words: []}).words.filter(w => w[0].includes(sub));
+  if (!ws.length) { if (!CUE_MISS.includes(k + ':' + sub)) CUE_MISS.push(k + ':' + sub); return L(k) ? L(k).start : 0; }
+  return ws[Math.min(nth < 0 ? ws.length + nth : nth, ws.length - 1)][1];
+}
+function hash(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619); return h >>> 0; }
+function srand(seed) { let s = seed || 1; return () => (s = (s * 16807) % 2147483647) / 2147483647; }
+const ink = {k: '#1f2023', b: '#1f5fd1', r: '#de3a2f', g: '#1d9a55', o: '#e8890c', p: '#c2418f', grey: '#8a8a8a'};
+const HLC = {y: 'rgba(255,214,0,.55)', b: 'rgba(90,170,255,.40)', g: 'rgba(80,220,140,.42)', r: 'rgba(255,110,110,.40)', p: 'rgba(230,140,255,.40)'};
+const STICKY = {y: '#ffe36b', p: '#ffadc6', b: '#a8d8ff', g: '#b5efc0', o: '#ffc98a'};
+const HAND = "Kalam", MARK = "'Permanent Marker'";
+
+/* ---------- paper ---------- */
+(() => {
+  const g = $('bg').getContext('2d'); g.fillStyle = '#f6f2e9'; g.fillRect(0, 0, W, H);
+  const r = srand(11); for (let i = 0; i < 26000; i++) { g.fillStyle = `rgba(120,100,70,${r() * .06})`; g.fillRect(r() * W, r() * H, 1.5, 1.5); }
+  g.fillStyle = 'rgba(70,110,170,.13)'; for (let y = 230; y < H; y += 48) for (let x = 24; x < W; x += 48) { g.beginPath(); g.arc(x, y, 2, 0, 7); g.fill(); }
+  const v = g.createRadialGradient(540, 960, 500, 540, 960, 1300); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(60,40,10,.14)'); g.fillStyle = v; g.fillRect(0, 0, W, H);
+})();
+const cv = $('cv'), ctx = cv.getContext('2d');
+
+/* ---------- sketch engine ---------- */
+const PCACHE = new Map();
+function wob(id, pts, jit = 2.2, stepLen = 16) {          // densified, wobbled polyline (cached per id) with cumulative lengths
+  if (PCACHE.has(id)) return PCACHE.get(id);
+  const r = srand(hash(id)), out = []; let ph = r() * 6, amp = jit * (.6 + r() * .6);
+  for (let i = 0; i < pts.length - 1; i++) {
+    const [x1, y1] = pts[i], [x2, y2] = pts[i + 1], len = Math.hypot(x2 - x1, y2 - y1), n = Math.max(2, Math.ceil(len / stepLen));
+    const nx = -(y2 - y1) / (len || 1), ny = (x2 - x1) / (len || 1), bow = (r() - .5) * Math.min(14, len * .03);
+    for (let j = (i ? 1 : 0); j <= n; j++) { const u = j / n, w = Math.sin(u * Math.PI) * bow + Math.sin(u * 9 + ph) * amp * .5 + (r() - .5) * amp * .5;
+      out.push([lerp(x1, x2, u) + nx * w, lerp(y1, y2, u) + ny * w]); }
+  }
+  const cum = [0]; for (let i = 1; i < out.length; i++) cum.push(cum[i - 1] + Math.hypot(out[i][0] - out[i - 1][0], out[i][1] - out[i - 1][1]));
+  const p = {pts: out, cum, len: cum[cum.length - 1]}; PCACHE.set(id, p); return p;
+}
+let TIP = null;
+function stroke(id, pts, prog, col = ink.k, w = 6, jit = 2.2, alpha = 1) {
+  if (prog <= 0 || alpha <= 0) return; const p = wob(id, pts, jit), L0 = p.len * cl(prog);
+  ctx.save(); ctx.globalAlpha *= alpha; ctx.strokeStyle = col; ctx.lineWidth = w; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.beginPath();
+  let last = p.pts[0]; ctx.moveTo(last[0], last[1]);
+  for (let i = 1; i < p.pts.length; i++) {
+    if (p.cum[i] <= L0) { ctx.lineTo(p.pts[i][0], p.pts[i][1]); last = p.pts[i]; }
+    else { const u = (L0 - p.cum[i - 1]) / (p.cum[i] - p.cum[i - 1]); last = [lerp(p.pts[i - 1][0], p.pts[i][0], u), lerp(p.pts[i - 1][1], p.pts[i][1], u)]; ctx.lineTo(last[0], last[1]); break; }
+  }
+  ctx.stroke(); ctx.globalAlpha *= .25; ctx.lineWidth = w * .45; ctx.translate(1.2, .8); ctx.stroke(); ctx.restore();
+  if (prog < 1) TIP = {x: last[0], y: last[1], col, m: ctx.getTransform()};
+}
+const rectP = (x, y, w, h) => [[x - 5, y + 3], [x + w + 4, y - 1], [x + w, y + h + 4], [x + 2, y + h - 1], [x - 2, y - 4]];
+const ellP = (cx, cy, rx, ry, turns = 1.12, a0 = -2.2) => { const o = []; const n = 48; for (let i = 0; i <= n * turns; i++) { const a = a0 + i / n * Math.PI * 2, k = 1 + (i / n) * .04; o.push([cx + Math.cos(a) * rx * k, cy + Math.sin(a) * ry * k]); } return o; };
+const rrP = (x, y, w, h, r) => { const o = []; const arc = (cx, cy, a0) => { for (let i = 0; i <= 6; i++) { const a = a0 + i / 6 * Math.PI / 2; o.push([cx + Math.cos(a) * r, cy + Math.sin(a) * r]); } };
+  arc(x + w - r, y + r, -Math.PI / 2); arc(x + w - r, y + h - r, 0); arc(x + r, y + h - r, Math.PI / 2); arc(x + r, y + r, Math.PI); o.push([x + w - r + 4, y - 1]); return o; };
+function box(id, x, y, w, h, prog, col = ink.k, lw = 5) { stroke(id, rectP(x, y, w, h), prog, col, lw); }
+function arrow(id, x1, y1, x2, y2, prog, col = ink.k, lw = 5, bend = .12) {
+  const mx = (x1 + x2) / 2 - (y2 - y1) * bend, my = (y1 + y2) / 2 + (x2 - x1) * bend, pts = [];
+  for (let i = 0; i <= 12; i++) { const u = i / 12; pts.push([(1 - u) * (1 - u) * x1 + 2 * u * (1 - u) * mx + u * u * x2, (1 - u) * (1 - u) * y1 + 2 * u * (1 - u) * my + u * u * y2]); }
+  stroke(id, pts, cl(prog / .8), col, lw);
+  const hp = cl((prog - .8) / .2); if (hp <= 0) return;
+  const a = Math.atan2(y2 - pts[10][1], x2 - pts[10][0]), hs = 26 + lw * 2;
+  stroke(id + 'h1', [[x2, y2], [x2 - Math.cos(a - .5) * hs, y2 - Math.sin(a - .5) * hs]], hp * 2, col, lw, 1);
+  stroke(id + 'h2', [[x2, y2], [x2 - Math.cos(a + .5) * hs, y2 - Math.sin(a + .5) * hs]], hp * 2 - 1, col, lw, 1);
+}
+function write(txt, x, y, size, prog, col = ink.k, font = HAND, weight = 700, align = 'left', alpha = 1) {
+  if (prog <= 0 || alpha <= 0) return 0; ctx.save(); ctx.globalAlpha *= alpha; ctx.font = `${weight} ${size}px ${font}`; ctx.fillStyle = col; ctx.textBaseline = 'alphabetic';
+  const w = ctx.measureText(txt).width, x0 = align === 'center' ? x - w / 2 : align === 'right' ? x - w : x;
+  if (prog < 1) { ctx.beginPath(); ctx.rect(x0 - 10, y - size * 1.2, (w + 20) * prog, size * 1.7); ctx.clip(); }
+  ctx.fillText(txt, x0, y); ctx.restore();
+  if (prog < 1) TIP = {x: x0 + w * prog, y: y - size * .3, col, m: ctx.getTransform()};
+  return w;
+}
+function fitSize(txt, size, maxW, font = MARK, weight = 400) { ctx.font = `${weight} ${size}px ${font}`; const w = ctx.measureText(txt).width; return w > maxW ? size * maxW / w : size; }
+function hilite(x, y, w, h, prog, col = HLC.y, alpha = 1) {
+  if (prog <= 0) return; ctx.save(); ctx.globalAlpha *= alpha; ctx.globalCompositeOperation = 'multiply'; ctx.fillStyle = col;
+  ctx.beginPath(); ctx.moveTo(x, y + 4); ctx.lineTo(x + w * prog, y); ctx.lineTo(x + w * prog + 6, y + h - 3); ctx.lineTo(x - 4, y + h); ctx.closePath(); ctx.fill(); ctx.restore();
+}
+function sticky(x, y, w, h, col, rot, prog, draw) {          // drops in with a little bounce; draw(ctx-local) for content
+  if (prog <= 0) return; const s = lerp(1.25, 1, back(cl(prog))), a = cl(prog * 2.5);
+  ctx.save(); ctx.globalAlpha *= a; ctx.translate(x + w / 2, y + h / 2); ctx.rotate(rot); ctx.scale(s, s); ctx.translate(-w / 2, -h / 2);
+  ctx.shadowColor = 'rgba(60,40,10,.28)'; ctx.shadowBlur = 18; ctx.shadowOffsetY = 8; ctx.fillStyle = STICKY[col] || col; ctx.fillRect(0, 0, w, h); ctx.shadowColor = 'transparent';
+  ctx.fillStyle = 'rgba(0,0,0,.06)'; ctx.fillRect(0, 0, w, 18);
+  if (draw) draw(); ctx.restore();
+}
+function tick(id, x, y, s, prog, col = ink.g) { stroke(id, [[x - s * .5, y], [x - s * .1, y + s * .4], [x + s * .6, y - s * .5]], prog, col, 7); }
+function cross(id, x, y, s, prog, col = ink.r, lw = 9) { stroke(id + 'a', [[x - s, y - s], [x + s, y + s]], prog * 2, col, lw); stroke(id + 'b', [[x + s, y - s], [x - s, y + s]], prog * 2 - 1, col, lw); }
+function marker() {                                          // the pen, drawn at the active stroke tip
+  if (!TIP) return; ctx.save(); ctx.setTransform(TIP.m); ctx.translate(TIP.x, TIP.y); ctx.rotate(-.55);
+  ctx.shadowColor = 'rgba(0,0,0,.25)'; ctx.shadowBlur = 14; ctx.shadowOffsetX = 8; ctx.shadowOffsetY = 10;
+  ctx.fillStyle = '#2b2d31'; ctx.beginPath(); ctx.roundRect(4, -14, 210, 28, 10); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.fillStyle = TIP.col; ctx.beginPath(); ctx.roundRect(150, -16, 70, 32, 10); ctx.fill();
+  ctx.fillStyle = '#d9d9d9'; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(12, -9); ctx.lineTo(12, 9); ctx.closePath(); ctx.fill();
+  ctx.fillStyle = TIP.col; ctx.beginPath(); ctx.arc(1, 0, 3.5, 0, 7); ctx.fill(); ctx.restore();
+}
+/* one scene's group: fades + lifts out when it ends */
+function group(t, a, b, fn) {
+  if (t < a - .05 || t > b + .35) return; const out = eio(P(t, b, b + .3));
+  ctx.save(); ctx.globalAlpha = 1 - out; ctx.translate(0, -out * 40); fn(); ctx.restore();
+}
+
+/* ---------- timing ---------- */
+const T = {};
+(() => {
+  for (let i = 1; i <= 18; i++) { const k = 'l' + String(i).padStart(2, '0'); T[k] = L(k).start; } T.end = VO.len;
+  T.hota = cue('l02', 'होता'); T.five = cue('l03', 'पाँच', -1); T.brk = cue('l03', 'टुकड़ों'); T.nahi = cue('l03', 'नहीं');
+  T.rag = cue('l05', 'रैग'); T.search = cue('l05', 'ढूँढो'); T.answer = cue('l05', 'जवाब');
+  T.up1 = cue('l07', 'Upload'); T.srv = cue('l07', 'server'); T.txt1 = cue('l07', 'text'); T.scan = cue('l07', 'scanned'); T.ocr = cue('l07', 'OCR'); T.txt2 = cue('l07', 'text', 1);
+  T.cut = cue('l08', 'काटा'); T.chunks = cue('l08', 'chunks'); T.w400 = cue('l08', 'चार'); T.ovl = cue('l08', 'overlap'); T.line = cue('l08', 'line');
+  T.p500 = cue('l09', 'पाँच'); T.c600 = cue('l09', 'छह');
+  T.ech = cue('l10', 'chunk'); T.emb = cue('l10', 'embedding'); T.out = cue('l10', 'बाहर'); T.num = cue('l10', 'numbers'); T.ye = cue('l10', 'ये'); T.mean = cue('l10', 'मतलब');
+  T.kitne = cue('l11', 'कितने'); T.alag = cue('l11', 'words'); T.paas = cue('l11', 'पास');
+  T.sare = cue('l12', 'सारे'); T.vec = cue('l12', 'vector'); T.db = cue('l12', 'database'); T.up = cue('l12', 'upload'); T.hoJ = cue('l12', 'जाता');
+  T.sawal = cue('l13', 'सवाल'); T.bd = cue('l13', 'बदलता'); T.kaun = cue('l13', 'कौन'); T.close = cue('l13', 'close');
+  T.cmp = cue('l14', 'compare'); T.nahi2 = cue('l14', 'नहीं'); T.idx = cue('l14', 'index'); T.kuch = cue('l14', 'कुछ'); T.top5 = cue('l14', 'पाँच'); T.ms = cue('l14', 'Milliseconds');
+  T.p5 = cue('l15', 'पाँच'); T.sw6 = cue('l15', 'सवाल'); T.bante = cue('l15', 'बनते'); T.prm = cue('l15', 'prompt'); T.only = cue('l15', 'सिर्फ़'); T.llm = cue('l15', 'LLM'); T.yahi = cue('l15', 'यही');
+  T.aata = cue('l16', 'आता'); T.pg16 = cue('l16', 'page');
+  T.g1 = cue('l17', 'गलत'); T.theft = cue('l17', 'theft'); T.to = cue('l17', 'तो'); T.g2 = cue('l17', 'गलत', -1);
+  T.cmt = cue('l18', 'Comment'); T.reel = cue('l18', 'reel'); T.jo = cue('l18', 'जो'); T.ho = cue('l18', 'हो'); T.padh = cue('l18', 'पढ़ाई');
+})();
+const HL = [[.1, '500 page PDF → 3 sec mein answer?', 'y'], [T.l02 - .05, '...aur page number ke saath!', 'b'],
+  [T.l03 - .1, 'AI poori PDF nahi padhti', 'r'], [T.five - .1, 'sirf 5 pieces padhti hai', 'y'], [T.l04 - .1, '600 mein se wahi 5 kaise?', 'b'],
+  [T.l05 - .25, '', 'y'], [T.l06 - .15, 'iske 6 steps', 'y'],
+  [T.l07 - .1, 'upload → server text nikaalta hai', 'b'], [T.scan - .1, 'scanned page? OCR!', 'o'],
+  [T.l08 - .1, 'text → chhote pieces = chunks', 'y'], [T.ovl - .1, 'overlap: line beech mein na kate', 'g'], [T.l09 - .1, '500 pages → ~600 chunks', 'y'],
+  [T.l10 - .1, 'chunk → 1,536 numbers', 'b'], [T.mean - .1, 'numbers = meaning, words nahi', 'y'], [T.alag - .1, 'words alag, numbers close', 'g'],
+  [T.l12 - .1, 'vector database', 'y'], [T.up - .1, 'ye sab upload pe hi!', 'g'],
+  [T.l13 - .1, 'question bhi → numbers', 'y'], [T.kaun - .1, 'sabse close chunks kaunse?', 'b'], [T.l14 - .1, '600 se ek-ek compare? NAHI', 'r'], [T.idx - .1, 'shortcut index → top 5', 'g'],
+  [T.l15 - .1, '5 chunks + question = prompt', 'y'], [T.llm - .1, 'LLM = answer likhne wala model', 'p'],
+  [T.l16 - .2, 'answer → wapas screen pe', 'g'], [T.l17 - .1, 'agar galat chunk aaya?', 'r'], [T.to - .1, 'galat chunk = galat answer', 'r'],
+  [T.l18 - .1, 'isko fix kaise karoge?', 'y'], [T.reel - .15, 'ye reel us dost ko bhejo', 'b'], [T.ho - .1, 'follow karo!', 'y']];
+const STEPS = [[0, 0, ''], [T.l07 - .1, 1, 'PDF → text'], [T.l08 - .1, 2, 'chunks'], [T.l10 - .1, 3, 'embeddings'], [T.l12 - .1, 4, 'vector database'],
+  [T.l13 - .1, 5, 'vector search'], [T.l15 - .1, 6, 'prompt → LLM'], [T.l16 - .2, 0, '']];
+
+/* ---------- header: notebook title, step badge, headline ---------- */
+function header(t) {
+  write('system design: RAG', 52, 250, 34, 1, ink.k, HAND, 700); stroke('ttl', [[50, 262], [372, 258]], 1, ink.r, 4);
+  let s = STEPS[0]; for (const x of STEPS) if (t >= x[0]) s = x;
+  if (s[1]) {
+    const a = eo(P(t, s[0], s[0] + .35));
+    ctx.save(); ctx.globalAlpha = a;
+    write(`STEP ${s[1]}/6`, 600, 252, 42, P(t, s[0], s[0] + .4), ink.b, HAND, 700); write(s[2], 800, 252, 32, P(t, s[0] + .2, s[0] + .6), ink.grey, HAND, 700);
+    for (let i = 0; i < 6; i++) { const x = 604 + i * 48; box('sb' + i, x, 272, 32, 32, 1, ink.k, 3);
+      if (i < s[1] - 1 || (i === s[1] - 1)) { const tp = i < s[1] - 1 ? 1 : P(t, s[0] + .3, s[0] + .6); tick('st' + i + '_' + s[1], x + 15, 288, 28, tp, ink.g); } }
+    ctx.restore();
+  }
+  // headline: written in, highlighter swipe behind, old one fades
+  let i = -1; for (let j = 0; j < HL.length; j++) if (t >= HL[j][0]) i = j;
+  for (const k of [i - 1, i]) {
+    if (k < 0 || !HL[k][1]) continue; const [t0, txt, c] = HL[k], cur = k === i, fade = cur ? 1 : 1 - P(t, HL[i][0], HL[i][0] + .25);
+    if (fade <= 0) continue; const sz = fitSize(txt, 62, 960), y = 380;
+    ctx.save(); ctx.globalAlpha = fade; ctx.font = `400 ${sz}px ${MARK}`; const w = ctx.measureText(txt).width;
+    hilite(540 - w / 2 - 14, y - sz * .62, w + 28, sz * .78, eo(P(t, t0 + .1, t0 + .45)), HLC[c]);
+    write(txt, 540, y, sz, cur ? P(t, t0, t0 + .5) : 1, ink.k, MARK, 400, 'center'); ctx.restore();
+  }
+}
+
+/* ---------- sketched phone ---------- */
+function phone(id, cx, cy, s, a, draw, prog = 1) {
+  if (a <= 0) return; ctx.save(); ctx.globalAlpha *= a; ctx.translate(cx, cy); ctx.scale(s, s); ctx.translate(-240, -470);
+  ctx.fillStyle = 'rgba(255,255,255,.85)'; ctx.beginPath(); ctx.roundRect(0, 0, 480, 940, 60); ctx.fill();
+  stroke(id + 'body', rrP(0, 0, 480, 940, 60), prog, ink.k, 7); stroke(id + 'notch', [[190, 34], [290, 34]], prog * 1.5 - .5, ink.k, 14);
+  write('AI Chat', 40, 110, 34, cl(prog * 2 - 1), ink.k, HAND, 700); stroke(id + 'hl', [[30, 130], [450, 128]], cl(prog * 2 - 1), '#c8c8c8', 3);
+  stroke(id + 'in', rrP(28, 840, 424, 70, 35), cl(prog * 2 - 1), ink.k, 4); write('ask anything...', 56, 886, 26, cl(prog * 2 - 1), ink.grey, HAND, 400);
+  if (draw) draw(); ctx.restore();
+}
+function bubble(id, x, y, w, h, txt, prog, col = ink.k, size = 27, right = true, fill = '#eef3ff') {
+  if (prog <= 0) return; ctx.save(); ctx.globalAlpha *= cl(prog * 3); ctx.fillStyle = fill; ctx.beginPath(); ctx.roundRect(x, y, w, h, 22); ctx.fill(); ctx.restore();
+  stroke(id, rrP(x, y, w, h, 22), prog, col, 4);
+  const lines = txt.split('\n'); lines.forEach((ln, i) => write(ln, x + 22, y + 44 + i * (size + 8), size, P(prog, .3 + i * .2, .7 + i * .2), ink.k, HAND, 700));
+}
+function pdfChip(id, x, y, prog, ready) {
+  if (prog <= 0) return; ctx.save(); ctx.globalAlpha *= cl(prog * 3); ctx.fillStyle = '#fff'; ctx.fillRect(x, y, 330, 88); ctx.restore(); box(id, x, y, 330, 88, prog, ink.k, 4);
+  ctx.save(); ctx.globalAlpha *= cl(prog * 3); ctx.fillStyle = ink.r; ctx.fillRect(x + 16, y + 16, 56, 56); ctx.restore();
+  write('PDF', x + 22, y + 53, 22, cl(prog * 2), '#fff', HAND, 700); write('Car_Insurance.pdf', x + 86, y + 40, 24, P(prog, .3, .8), ink.k, HAND, 700);
+  write(ready ? '500 pages · ready ✓' : '500 pages', x + 86, y + 72, 21, P(prog, .5, 1), ready ? ink.g : ink.grey, HAND, 700);
+}
+
+/* ---------- scenes ---------- */
+function sHook(t) {
+  group(t, 0, T.l03 - .2, () => {
+    const zz = eio(P(t, T.l02 - .3, T.l02 + .3)); ctx.save(); ctx.translate(-260 * zz, 0); ctx.globalAlpha *= 1 - zz * .3;
+    // page stack: pages drop one by one (left), counter
+    for (let i = 0; i < 7; i++) { const a = .05 + i * .4, p = eo(P(t, a, a + .35)); if (p <= 0) continue; const x = 70 + i * 6, y = 1000 - i * 14 + (1 - p) * -200;
+      ctx.save(); ctx.globalAlpha = cl(p * 2) * ctx.globalAlpha; ctx.fillStyle = '#fff'; ctx.fillRect(x, y, 300, 390); ctx.restore(); box('pg' + i, x, y, 300, 390, 1, ink.k, 4);
+      if (i === 6) for (let l = 0; l < 9; l++) stroke('pgl' + l, [[x + 34, y + 70 + l * 34], [x + 34 + (l % 3 === 2 ? 150 : 230), y + 70 + l * 34]], P(t, a + .2 + l * .03, a + .5 + l * .03), '#9a9a9a', 4); }
+    const n = Math.round(lerp(1, 500, eio(P(t, .2, 3.2)))); write(`pages: ${n}/500`, 100, 1490, 40, P(t, .2, .5), ink.r, HAND, 700); ctx.restore();
+    // phone on the right; zooms forward on line 2
+    const z = eio(P(t, T.l02 - .3, T.l02 + .3));
+    phone('ph1', lerp(800, 600, z), lerp(1060, 1080, z), lerp(.72, .98, z), 1, () => {
+      write('kya madad karun?', 240, 470, 32, 1 - P(t, T.l02 - .2, T.l02), ink.grey, HAND, 700, 'center');
+      pdfChip('c1', 120, 170, P(t, T.l02 - .1, T.l02 + .4));
+      bubble('q1', 40, 290, 420, 70, 'Claim kitne din mein file karna hai?', P(t, T.l02 + .2, T.l02 + .9), ink.b, 22);
+      bubble('a1', 28, 400, 420, 150, 'Claim: 7 din ke andar.\nAccident ke baad 7 din.', P(t, T.hota - .2, T.hota + .6), ink.k, 26, false, '#fffbea');
+      write('page 214', 64, 610, 34, P(t, T.hota + .3, T.hota + .7), ink.r, HAND, 700); stroke('c214', ellP(130, 598, 100, 36), P(t, T.hota + .6, T.hota + 1.1), ink.r, 5);
+    }, P(t, 0, .8));
+  });
+}
+const GX = 150, GY = 600, GC = 24, GR = 25, CW = 32, CH = 30;
+const PICK5 = [[3, 4, 'p.213'], [16, 9, 'p.214'], [17, 9, 'p.214'], [7, 16, 'p.212'], [19, 20, 'p.215']];
+function sGrid(t) {
+  group(t, T.l03 - .2, T.l05 - .3, () => {
+    const pageA = 1 - P(t, T.brk - .05, T.brk + .2);
+    if (pageA > 0) { ctx.save(); ctx.globalAlpha *= pageA; ctx.fillStyle = '#fff'; ctx.fillRect(330, 640, 420, 560);
+      box('bigpg', 330, 640, 420, 560, P(t, T.l03 - .1, T.l03 + .5), ink.k, 5); write('PDF', 360, 700, 40, P(t, T.l03 + .2, T.l03 + .5), ink.r, HAND, 700);
+      for (let l = 0; l < 11; l++) stroke('bpl' + l, [[370, 760 + l * 38], [370 + (l % 4 === 3 ? 200 : 320), 760 + l * 38]], P(t, T.l03 + .3 + l * .04, T.l03 + .6 + l * .04), '#9a9a9a', 4);
+      cross('bx', 540, 920, 160, P(t, T.nahi - .05, T.nahi + .4), ink.r, 14); ctx.restore(); }
+    // grid drawn as wobbly lines, fast
+    const g = P(t, T.brk, T.brk + 1.0);
+    for (let r = 0; r <= GR; r++) stroke('gr' + r, [[GX, GY + r * CH], [GX + GC * CW, GY + r * CH]], P(g, r / GR * .6, r / GR * .6 + .4), '#4b6fb5', 3, 1.2);
+    for (let c = 0; c <= GC; c++) stroke('gc' + c, [[GX + c * CW, GY], [GX + c * CW, GY + GR * CH]], P(g, .2 + c / GC * .5, .5 + c / GC * .5), '#4b6fb5', 3, 1.2);
+    write('500 pages = ~600 pieces', 540, 1430, 40, P(t, T.brk + .8, T.brk + 1.3), ink.b, HAND, 700, 'center');
+    PICK5.forEach(([c, r, lab], i) => { const a = T.five - .05 + i * .1, x = GX + c * CW, y = GY + r * CH;
+      hilite(x + 2, y + 2, CW - 4, CH - 4, eo(P(t, a, a + .25)), 'rgba(255,200,0,.9)');
+      write(lab, x + CW + 6, y + 24, 26, P(t, a + .15, a + .45), ink.k, HAND, 700); });
+    write('sirf ye 5 padhe ✓', 540, 1510, 44, P(t, T.five + .5, T.five + 1.0), ink.g, HAND, 700, 'center', 1 - P(t, T.l04 - .1, T.l04 + .2));
+    // question sticky + arrows to the 5
+    sticky(330, 470, 420, 96, 'y', -.02, P(t, T.l04 - .1, T.l04 + .3), () => write('Claim kitne din mein?', 210, 62, 34, 1, ink.k, HAND, 700, 'center'));
+    PICK5.forEach(([c, r], i) => { const x = GX + c * CW + CW / 2, y = GY + r * CH + CH / 2; arrow('qa' + i, 540, 570, x, y - 4, P(t, T.l04 + .3 + i * .12, T.l04 + .9 + i * .12), ink.b, 4, (i - 2) * .06); });
+    write('kaunse 5?? kaise pata??', 540, 1510, 46, P(t, T.l04 + 1.2, T.l04 + 1.8), ink.r, HAND, 700, 'center');
+  });
+}
+function sRag(t) {
+  group(t, T.l05 - .3, T.l06 - .3, () => {
+    write('isko kehte hain', 540, 640, 40, P(t, T.l05 - .2, T.l05 + .3), ink.grey, HAND, 700, 'center');
+    const r = P(t, T.rag - .15, T.rag + .55); write('RAG', 540, 930, 290, r, ink.k, MARK, 400, 'center');
+    stroke('ragu1', [[300, 975], [790, 965]], P(t, T.rag + .5, T.rag + .8), ink.r, 9); stroke('ragu2', [[330, 1000], [760, 994]], P(t, T.rag + .65, T.rag + .95), ink.r, 6);
+    write('Retrieval-Augmented Generation', 540, 1080, 44, P(t, T.rag + .4, T.rag + 1.0), ink.k, HAND, 700, 'center');
+    box('rb1', 110, 1170, 360, 130, P(t, T.search - .15, T.search + .3), ink.b, 6); write('1. SEARCH', 290, 1255, 54, P(t, T.search, T.search + .4), ink.b, MARK, 400, 'center');
+    arrow('rba', 490, 1235, 590, 1235, P(t, T.search + .4, T.answer - .1), ink.k, 6, 0);
+    box('rb2', 610, 1170, 360, 130, P(t, T.answer - .15, T.answer + .3), ink.g, 6); write('2. ANSWER', 790, 1255, 54, P(t, T.answer, T.answer + .4), ink.g, MARK, 400, 'center');
+    write('R = retrieve (dhoondo)', 290, 1360, 30, P(t, T.search + .3, T.search + .7), ink.grey, HAND, 700, 'center');
+    write('G = generate (likho)', 790, 1360, 30, P(t, T.answer + .3, T.answer + .7), ink.grey, HAND, 700, 'center');
+  });
+}
+const SL = ['PDF → text', 'chunks', 'embeddings (numbers)', 'vector database', 'vector search', 'prompt → LLM'];
+function sList(t) {
+  group(t, T.l06 - .3, T.l07 - .25, () => {
+    SL.forEach((s, i) => { const a = T.l06 - .1 + i * .22, y = 620 + i * 130;
+      write(`${i + 1}.`, 170, y, 64, P(t, a, a + .2), ink.b, MARK, 400); write(s, 260, y, 54, P(t, a + .05, a + .45), ink.k, HAND, 700); });
+    stroke('l1c', ellP(320, 600, 210, 62), P(t, T.l06 + 1.5, T.l06 + 2.0), ink.r, 6);
+  });
+}
+const TX1 = ['7.2 Claim Intimation', 'Accident claim 7 din', 'ke andar file karo...'];
+const TX2 = ['7.1 Claim Procedure', 'helpline pe call karo,', 'policy no. ke saath...'];
+function doc(id, x, y, w, h, prog, col = '#fff', tag = 'PDF') {
+  ctx.save(); ctx.globalAlpha *= cl(prog * 3); ctx.fillStyle = col; ctx.fillRect(x, y, w, h); ctx.restore(); box(id, x, y, w, h, prog, ink.k, 4);
+  if (tag) write(tag, x + 16, y + 40, 28, P(prog, .4, .7), ink.r, HAND, 700);
+  for (let l = 0; l < 5; l++) stroke(id + 'l' + l, [[x + 18, y + 70 + l * 30], [x + w - 22 - (l % 2) * 40, y + 70 + l * 30]], P(prog, .4 + l * .1, .7 + l * .1), '#9a9a9a', 4);
+}
+function sStep1(t) {
+  group(t, T.l07 - .1, T.l08 - .25, () => {
+    doc('d1', 60, 600, 190, 240, P(t, T.l07 + .1, T.l07 + .7)); write('500 pages', 155, 885, 30, P(t, T.l07 + .5, T.l07 + .9), ink.grey, HAND, 700, 'center');
+    arrow('s1a', 270, 720, 350, 720, P(t, T.srv - .4, T.srv), ink.k, 5, 0);
+    box('srv', 370, 610, 190, 220, P(t, T.srv - .1, T.srv + .4), ink.b, 5);
+    for (let i = 0; i < 4; i++) { stroke('srvl' + i, [[395, 650 + i * 45], [535, 650 + i * 45]], P(t, T.srv + .2 + i * .08, T.srv + .45 + i * .08), ink.b, 5);
+      if (t > T.srv + .5 && t < T.txt1 + 1) { ctx.fillStyle = Math.floor(t * 8) % 4 === i ? ink.g : '#bbb'; ctx.beginPath(); ctx.arc(530, 650 + i * 45, 6, 0, 7); ctx.fill(); } }
+    write('server', 465, 880, 32, P(t, T.srv + .2, T.srv + .6), ink.b, HAND, 700, 'center');
+    arrow('s1b', 580, 720, 650, 720, P(t, T.txt1 - .3, T.txt1), ink.k, 5, 0);
+    TX1.forEach((s, i) => write(s, 670, 660 + i * 44, 30, P(t, T.txt1 + i * .35, T.txt1 + .4 + i * .35), ink.k, HAND, 700));
+    write('TEXT', 690, 850, 40, P(t, T.txt1 + 1.1, T.txt1 + 1.3), ink.g, MARK, 400); tick('t1ok', 820, 834, 40, P(t, T.txt1 + 1.3, T.txt1 + 1.6));
+    // scanned photo with tape
+    const sp = P(t, T.scan - .2, T.scan + .4);
+    if (sp > 0) { ctx.save(); ctx.translate(155, 1140); ctx.rotate(-.06); ctx.translate(-155, -1140); doc('d2', 60, 1020, 190, 240, sp, '#e6dcc3', ''); ctx.restore();
+      ctx.save(); ctx.globalAlpha *= cl(sp * 2); ctx.fillStyle = 'rgba(255,240,170,.8)'; ctx.translate(80, 1016); ctx.rotate(-.5); ctx.fillRect(-30, -12, 70, 24); ctx.restore(); }
+    write('scanned photo', 155, 1310, 30, P(t, T.scan, T.scan + .4), ink.grey, HAND, 700, 'center');
+    arrow('s1c', 270, 1140, 350, 1140, P(t, T.ocr - .5, T.ocr - .1), ink.k, 5, 0);
+    stroke('ocrc', ellP(460, 1130, 95, 95), P(t, T.ocr - .2, T.ocr + .3), ink.o, 7); stroke('ocrh', [[528, 1198], [585, 1255]], P(t, T.ocr + .2, T.ocr + .4), ink.o, 12);
+    write('OCR', 460, 1150, 60, P(t, T.ocr, T.ocr + .35), ink.o, MARK, 400, 'center');
+    arrow('s1d', 590, 1140, 650, 1140, P(t, T.txt2 - .5, T.txt2 - .2), ink.k, 5, 0);
+    TX2.forEach((s, i) => write(s, 670, 1085 + i * 44, 30, P(t, T.txt2 - .2 + i * .3, T.txt2 + .2 + i * .3), ink.k, HAND, 700));
+    sticky(300, 1400, 480, 170, 'o', .03, P(t, T.ocr + .45, T.ocr + .8), () => { write('OCR =', 30, 70, 46, 1, ink.k, MARK, 400); write('photo se text padhna', 30, 128, 38, 1, ink.k, HAND, 700); });
+  });
+}
+const CHK = [['chunk 212', 'p.213', 'y'], ['chunk 213', 'p.213', 'p'], ['chunk 214', 'p.214', 'b'], ['chunk 215', 'p.214', 'g'], ['chunk 216', 'p.215', 'o']];
+function sStep2(t) {
+  group(t, T.l08 - .1, T.l10 - .25, () => {
+    const ov = eio(P(t, T.ovl - .15, T.ovl + .25)), a1 = 1 - ov;
+    ctx.save(); ctx.globalAlpha *= a1;
+    ctx.save(); ctx.globalAlpha *= cl(P(t, T.l08, T.l08 + .3) * 3); ctx.fillStyle = '#fff'; ctx.fillRect(70, 520, 400, 920); ctx.restore();
+    box('p2', 70, 520, 400, 920, P(t, T.l08, T.l08 + .6), ink.k, 5);
+    for (let l = 0; l < 26; l++) stroke('p2l' + l, [[100, 560 + l * 34], [100 + (l % 5 === 4 ? 200 : 320), 560 + l * 34]], P(t, T.l08 + .2 + l * .02, T.l08 + .5 + l * .02), '#a3a3a3', 3, 1);
+    for (let c = 0; c < 4; c++) { const y = 700 + c * 184, p = P(t, T.cut - .1 + c * .22, T.cut + .25 + c * .22);
+      ctx.save(); ctx.setLineDash([14, 10]); stroke('cut' + c, [[40, y], [500, y]], p, ink.r, 4, 1); ctx.restore(); write('✂', 20, y + 14, 40, p > 0 ? 1 : 0, ink.r, 'Segoe UI Symbol', 400); }
+    CHK.forEach(([n, pg, col], i) => sticky(560, 520 + i * 184, 450, 150, col, (i % 2 ? .03 : -.025), P(t, T.chunks - .2 + i * .15, T.chunks + .3 + i * .15), () => {
+      write(`${n} · ${pg}`, 24, 54, 34, 1, ink.k, HAND, 700); for (let l = 0; l < 2; l++) { ctx.fillStyle = 'rgba(0,0,0,.18)'; ctx.fillRect(24, 80 + l * 28, l ? 260 : 380, 9); } }));
+    write('1 chunk ≈ 400 words', 785, 1490, 40, P(t, T.w400 - .1, T.w400 + .4), ink.b, HAND, 700, 'center'); arrow('c4a', 760, 1450, 800, 980, P(t, T.w400 + .2, T.w400 + .6), ink.b, 4, .15);
+    ctx.restore();
+    // overlap: two notes with the same line highlighted
+    const o2 = 1 - eio(P(t, T.l09 - .3, T.l09 + .1));
+    ctx.save(); ctx.globalAlpha *= o2;
+    sticky(50, 560, 470, 560, 'b', -.02, ov, () => { write('chunk 214 · p.214', 26, 60, 34, 1, ink.k, HAND, 700);
+      ['7.2 Claim Intimation', 'Accident claim 7 din', 'ke andar file karo.', 'Valid reason ho toh', 'late claim bhi ok'].forEach((s, i) => { if (i === 4) hilite(18, 130 + i * 58 - 34, 290, 44, P(t, T.line - .2, T.line + .2), HLC.y); write(s, 26, 130 + i * 58, 32, 1, ink.k, HAND, 700); }); });
+    sticky(560, 560, 470, 560, 'g', .025, P(t, T.ovl, T.ovl + .4), () => { write('chunk 215 · p.214', 26, 60, 34, 1, ink.k, HAND, 700);
+      ['late claim bhi ok', 'company decide karegi.', '7.3 Documents:', 'FIR copy, repair', 'bills ready rakho.'].forEach((s, i) => { if (i === 0) hilite(18, 96, 290, 44, P(t, T.line - .2, T.line + .2), HLC.y); write(s, 26, 130 + i * 58, 32, 1, ink.k, HAND, 700); }); });
+    write('same line, dono chunks mein!', 540, 1230, 44, P(t, T.line, T.line + .5), ink.g, HAND, 700, 'center', ov);
+    ctx.restore();
+    // 500 -> 600
+    write('500 pages', 540, 880, 110, P(t, T.p500 - .2, T.p500 + .4), ink.k, MARK, 400, 'center');
+    arrow('56a', 540, 920, 540, 1110, P(t, T.p500 + .5, T.c600 - .1), ink.k, 8, 0);
+    write('~600 chunks', 540, 1230, 110, P(t, T.c600 - .15, T.c600 + .45), ink.b, MARK, 400, 'center');
+    stroke('600c', ellP(540, 1195, 390, 110), P(t, T.c600 + .4, T.c600 + .9), ink.r, 6);
+  });
+}
+/* the meaning map: 2D sketch plot used for steps 3-5 */
+const OX = 150, OY = 1430;
+const VA = [730, 830], VB = [790, 880], VC = [330, 760], VQ = [760, 850];
+const CLU = [[[745, 860], 55, 100], [[330, 780], 75, 130], [[860, 1260], 70, 110], [[420, 1260], 75, 130], [[600, 1060], 65, 130]];
+const PTS = []; (() => { const r = srand(5); const gs = () => { let u = r() || 1e-9, v = r(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
+  CLU.forEach(([c, s, n]) => { for (let i = 0; i < n; i++) PTS.push([cl(c[0] + gs() * s, 175, 990), cl(c[1] + gs() * s, 640, 1405)]); });
+  for (let i = PTS.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [PTS[i], PTS[j]] = [PTS[j], PTS[i]]; } })();
+const NEAR = PTS.map((p, i) => [Math.hypot(p[0] - VQ[0], p[1] - VQ[1]), i]).sort((a, b) => a[0] - b[0]).slice(0, 5).map(x => x[1]);
+const nearTo = q => PTS.map((p, i) => [Math.hypot(p[0] - q[0], p[1] - q[1]), i]).sort((a, b) => a[0] - b[0])[0][1];
+const HOPS = [nearTo([420, 1260]), nearTo([600, 1060]), nearTo([690, 950]), NEAR[1], NEAR[0]];
+function sStep3(t) {
+  // part A: chunk -> embedding model -> numbers
+  group(t, T.l10 - .1, T.ye - .2, () => {
+    sticky(280, 500, 520, 200, 'b', -.02, P(t, Math.min(T.ech - .25, T.l10 + .3), Math.min(T.ech - .25, T.l10 + .3) + .4), () => {
+      write('chunk 214 · p.214', 24, 56, 34, 1, ink.k, HAND, 700); write('Accident claim 7 din', 24, 110, 32, 1, ink.k, HAND, 700); write('ke andar file karo.', 24, 154, 32, 1, ink.k, HAND, 700); });
+    arrow('e1', 540, 730, 540, 830, P(t, T.emb - .5, T.emb - .1), ink.k, 6, 0);
+    box('emb', 220, 850, 640, 150, P(t, T.emb - .15, T.emb + .4), ink.b, 6); write('embedding model', 540, 945, 60, P(t, T.emb, T.emb + .5), ink.b, MARK, 400, 'center');
+    stroke('gear', ellP(820, 860, 34, 34), P(t, T.emb + .4, T.emb + .8), ink.o, 5);
+    arrow('e2', 540, 1020, 540, 1110, P(t, T.out - .4, T.out), ink.k, 6, 0);
+    write('[0.021, -0.483, 0.917,', 110, 1200, 54, P(t, T.out + .1, T.out + .9), ink.k, HAND, 700); write(' 0.106, -0.215, ...]', 110, 1270, 54, P(t, T.out + .9, T.num), ink.k, HAND, 700);
+    stroke('vbr1', [[95, 1150], [80, 1150], [80, 1290], [95, 1290]], P(t, T.out, T.out + .3), ink.k, 5);
+    const n = Math.round(lerp(0, 1536, eio(P(t, T.out + .1, T.num + .2)))); write(`${n.toLocaleString('en-IN')} numbers!`, 540, 1420, 60, P(t, T.out + .1, T.out + .4), ink.r, MARK, 400, 'center');
+  });
+}
+function plot(t, a) {                                          // axes + vectors + points, all steps 3-5
+  if (a <= 0) return; ctx.save(); ctx.globalAlpha *= a;
+  arrow('ax', OX, OY, 1000, OY, P(t, T.ye - .2, T.ye + .4), ink.k, 5, 0); arrow('ay', OX, OY, OX, 600, P(t, T.ye, T.ye + .5), ink.k, 5, 0);
+  write('meaning map', OX + 20, 630, 30, P(t, T.ye + .3, T.ye + .7), ink.grey, HAND, 700);
+  // database box + points (step 4)
+  box('dbb', 110, 560, 900, 890, P(t, T.vec - .2, T.vec + .8), ink.o, 5); write('vector database', 560, 545, 40, P(t, T.vec + .2, T.vec + .8), ink.o, MARK, 400, 'center');
+  const n = Math.floor(lerp(0, PTS.length, eio(P(t, T.sare - .1, T.db + .6)))), hi = P(t, T.kaun - .1, T.kaun + .3) * (1 - P(t, T.l15 - .4, T.l15));
+  for (let i = 0; i < n; i++) { const [x, y] = PTS[i], isN = NEAR.includes(i) && hi > 0; ctx.fillStyle = isN ? ink.o : '#3a3d44'; ctx.beginPath(); ctx.arc(x, y, isN ? 9 : 5, 0, 7); ctx.fill(); }
+  // vectors
+  const dv = 1 - .55 * P(t, T.bd, T.bd + .5);
+  ctx.save(); ctx.globalAlpha *= dv;
+  arrow('vc', OX, OY, VC[0], VC[1], P(t, T.l11 - .1, T.l11 + .6), ink.p, 6, .05);
+  arrow('va', OX, OY, VA[0], VA[1], P(t, T.mean - .15, T.mean + .55), ink.b, 6, .04);
+  arrow('vb', OX, OY, VB[0], VB[1], P(t, T.kitne - .15, T.kitne + .55), ink.b, 6, .02);
+  ctx.restore();
+  const lab = 1 - P(t, T.l12 + .2, T.l12 + .7);
+  if (lab > 0) { ctx.save(); ctx.globalAlpha *= lab;
+    write('"claim kab tak karna hai?"', 600, 760, 32, P(t, T.mean + .3, T.mean + .9), ink.b, HAND, 700, 'center');
+    write('"kitne din mein report karna hai?"', 610, 990, 32, P(t, T.kitne + .3, T.kitne + 1.0), ink.b, HAND, 700, 'center');
+    write('"car ka colour kaunsa hai?"', 360, 690, 32, P(t, T.l11 + .3, T.l11 + .9), ink.p, HAND, 700, 'center');
+    stroke('closec', ellP(762, 856, 95, 75), P(t, T.paas - .1, T.paas + .4), ink.g, 6); write('close!', 900, 790, 44, P(t, T.paas + .2, T.paas + .5), ink.g, MARK, 400);
+    write('door', 470, 820, 40, P(t, T.alag, T.alag + .4), ink.p, MARK, 400); ctx.restore(); }
+  // query + nearest + compare + hops (step 5)
+  const qa = P(t, T.bd - .05, T.bd + .6);
+  if (qa > 0) {
+    arrow('vq', OX, OY, VQ[0], VQ[1], qa, ink.o, 8, .03);
+    write('tumhara question', 830, 960, 34, P(t, T.bd + .4, T.bd + .9) * (1 - P(t, T.kaun - .2, T.kaun)), ink.o, HAND, 700, 'center');
+    NEAR.forEach((ni, j) => { const [x, y] = PTS[ni]; stroke('nl' + j, [[VQ[0], VQ[1]], [x, y]], P(t, T.kaun + j * .08, T.kaun + .35 + j * .08), ink.o, 3, .5); });
+    stroke('nc', ellP(VQ[0], VQ[1] + 8, 110, 95), P(t, T.close - .2, T.close + .3), ink.o, 5);
+    write('top 5', VQ[0] + 125, VQ[1] - 60, 44, P(t, T.close, T.close + .3), ink.o, MARK, 400);
+    const rc = P(t, T.cmp - .3, T.cmp + .3) * (1 - P(t, T.nahi2 + .3, T.nahi2 + .8));
+    if (rc > 0) { ctx.save(); ctx.globalAlpha *= rc * .35; ctx.strokeStyle = ink.r; ctx.lineWidth = 1.3; for (let i = 0; i < PTS.length; i += 3) { ctx.beginPath(); ctx.moveTo(VQ[0], VQ[1]); ctx.lineTo(PTS[i][0], PTS[i][1]); ctx.stroke(); } ctx.restore(); }
+    const cx = P(t, T.nahi2 - .05, T.nahi2 + .3) * (1 - P(t, T.idx - .3, T.idx)); if (cx > 0) { ctx.save(); ctx.globalAlpha *= cx; cross('nahi', 560, 1000, 170, cx, ink.r, 16); write('NAHI!', 560, 1270, 90, 1, ink.r, MARK, 400, 'center'); ctx.restore(); }
+    if (t > T.idx) for (let h = 0; h < HOPS.length - 1; h++) { const a2 = PTS[HOPS[h]], b2 = PTS[HOPS[h + 1]];
+      arrow('hop' + h, a2[0], a2[1], b2[0], b2[1], P(t, T.kuch - .5 + h * .4, T.kuch - .1 + h * .4), ink.g, 6, .2); }
+    write('index: kuch hops → top 5', 560, 1530, 44, P(t, T.ms - .4, T.ms + .2), ink.g, HAND, 700, 'center');
+    write('milliseconds mein!', 560, 1590, 40, P(t, T.ms, T.ms + .5), ink.g, HAND, 700, 'center');
+  }
+  ctx.restore();
+}
+function sMap(t) {
+  group(t, T.ye - .3, T.l15 - .3, () => {
+    const phOn = (t > T.up - .3 && t < T.bd + .4);
+    const dim = phOn ? lerp(1, .25, P(t, T.l13 - .3, T.l13 + .2)) * (1 - P(t, T.bd - .1, T.bd + .3)) + P(t, T.bd - .1, T.bd + .3) : 1;
+    plot(t, dim);
+    write(`${Math.floor(lerp(0, 600, eio(P(t, T.sare - .1, T.db + .6))))} chunks · numbers + page no.`, 560, 1530, 38, P(t, T.sare, T.sare + .4) * (1 - P(t, T.up - .4, T.up - .1)), ink.o, HAND, 700, 'center');
+    // phone: rises on "upload", centre for the question, then shrinks away
+    if (phOn) { const a = eo(P(t, T.up - .3, T.up + .35)), z = eio(P(t, T.l13 - .25, T.l13 + .4)), ex = eio(P(t, T.bd, T.bd + .5));
+      phone('ph2', lerp(540, 200, ex), lerp(lerp(2300, 1350, a), 1080, z) + ex * 400, lerp(.5, .98, z) * (1 - ex * .6), a * (1 - ex), () => {
+        pdfChip('c2', 120, 170, P(t, T.up, T.up + .4), t > T.hoJ);
+        bubble('q2', 40, 290, 420, 70, 'Claim kitne din mein file karna hai?', P(t, T.sawal - .05, T.sawal + .6), ink.b, 22);
+        if (t > T.sawal + .5) { for (let i = 0; i < 3; i++) { ctx.fillStyle = `rgba(60,60,60,${.3 + .7 * (.5 + .5 * Math.sin(t * 9 - i))})`; ctx.beginPath(); ctx.arc(60 + i * 26, 420, 9, 0, 7); ctx.fill(); } }
+      });
+      write(t < T.hoJ ? 'uploading...' : 'ready ✓', 540, 1720, 44, P(t, T.up + .2, T.up + .6) * (1 - P(t, T.l13 - .3, T.l13)), t < T.hoJ ? ink.o : ink.g, MARK, 400, 'center'); }
+  });
+}
+const CTX5 = ['[p.214] ...7 din ke andar file karo...', '[p.214] ...late claim bhi ok...', '[p.213] ...7.1 claim procedure...', '[p.215] ...FIR copy, repair bills...', '[p.212] ..."accident" matlab...'];
+function sStep6(t) {
+  group(t, T.l15 - .2, T.l16 - .3, () => {
+    const sh = eio(P(t, T.llm - .2, T.llm + .4));
+    ['p.214', 'p.214', 'p.213', 'p.215', 'p.212'].forEach((s, i) => { const f = eo(P(t, T.bante - .1 + i * .15, T.bante + .3 + i * .15));
+      ctx.save(); ctx.globalAlpha *= 1 - f; sticky(70 + i * 196, 500 + f * 300, 150, 90, ['y', 'p', 'b', 'g', 'o'][i], (i % 2 ? .05 : -.05), P(t, T.p5 - .1 + i * .08, T.p5 + .3 + i * .08), () => write(s, 75, 58, 36, 1, ink.k, HAND, 700, 'center')); ctx.restore(); });
+    write('+ "Claim kitne din mein?"', 540, 660, 40, P(t, T.sw6 - .1, T.sw6 + .4) * (1 - sh), ink.b, HAND, 700, 'center');
+    ctx.save(); ctx.translate(540, 720); ctx.scale(lerp(1, .62, sh), lerp(1, .62, sh)); ctx.translate(-540, -720 + sh * -150);
+    ctx.save(); ctx.globalAlpha *= cl(P(t, T.l15 + .2, T.l15 + .6) * 3); ctx.fillStyle = '#fffdf6'; ctx.fillRect(90, 720, 900, 700); ctx.restore();
+    box('pbox', 90, 720, 900, 700, P(t, T.l15 + .2, T.l15 + .9), ink.k, 6);
+    write('PROMPT', 130, 800, 66, P(t, T.l15 + .5, T.l15 + .9), ink.k, MARK, 400);
+    write('Answer ONLY from the context.', 130, 870, 38, P(t, T.l15 + .7, T.l15 + 1.3), ink.k, HAND, 700);
+    stroke('onlyu', [[128, 884], [640, 880]], P(t, T.only - .05, T.only + .4), ink.r, 6);
+    write('context:', 130, 945, 34, P(t, T.bante - .2, T.bante + .1), ink.b, HAND, 700);
+    CTX5.forEach((s, i) => write(s, 150, 1000 + i * 56, 32, P(t, T.bante + .2 + i * .15, T.bante + .6 + i * .15), ink.k, HAND, 400));
+    write('question: Claim kitne din mein file karna hai?', 130, 1340, 32, P(t, T.prm - .1, T.prm + .5), ink.b, HAND, 700);
+    ctx.restore();
+    arrow('pl', 540, 1150, 540, 1260, P(t, T.llm + .1, T.llm + .4), ink.k, 7, 0);
+    // brain doodle
+    const bp = P(t, T.llm + .2, T.llm + .9);
+    stroke('brain', ellP(540, 1400, 170, 120, 1.05), bp, ink.p, 7);
+    for (let i = 0; i < 4; i++) stroke('bs' + i, [[430 + i * 60, 1330 + (i % 2) * 20], [450 + i * 60, 1400], [420 + i * 60, 1460 - (i % 2) * 20]], P(bp, .4 + i * .1, .8 + i * .1), ink.p, 5);
+    write('LLM', 540, 1425, 80, P(t, T.llm + .5, T.llm + .9), ink.k, MARK, 400, 'center');
+    write('answer likhne wala model', 540, 1580, 40, P(t, T.llm + .8, T.llm + 1.3), ink.p, HAND, 700, 'center');
+    write('sirf yahi prompt padhta hai!', 540, 1650, 40, P(t, T.yahi - .2, T.yahi + .4), ink.r, HAND, 700, 'center');
+  });
+}
+function sEnd(t) {
+  if (t < T.l16 - .5) return;
+  const a = eo(P(t, T.l16 - .45, T.l16 + .15)), dim = P(t, T.reel - .2, T.reel + .3);
+  ctx.save(); ctx.globalAlpha = 1 - dim * .75;
+  phone('ph3', 540, 1060, lerp(.85, .98, a), a, () => {
+    pdfChip('c3', 120, 170, 1, true); bubble('q3', 40, 290, 420, 70, 'Claim kitne din mein file karna hai?', 1, ink.b, 22);
+    const swap = eio(P(t, T.to - .1, T.to + .3));
+    ctx.save(); ctx.globalAlpha *= 1 - swap * .0;
+    bubble('a3', 28, 400, 420, 150, 'Claim: 7 din ke andar.\nAccident ke baad 7 din.', P(t, T.aata - .25, T.aata + .5), ink.k, 26, false, '#fffbea');
+    const pgo = 1 - P(t, T.to + .15, T.to + .4); ctx.save(); ctx.globalAlpha *= pgo;
+    write('page 214', 64, 610, 34, P(t, T.pg16 - .1, T.pg16 + .3), ink.r, HAND, 700); stroke('c3c', ellP(130, 598, 100, 36), P(t, T.pg16 + .2, T.pg16 + .6), ink.r, 5);
+    ctx.restore(); ctx.restore();
+    // wrong chunk sticky, then the answer is crossed out and rewritten
+    sticky(40, 660, 400, 160, 'p', -.04, P(t, T.g1 - .05, T.g1 + .35), () => { write('galat chunk · p.87', 20, 50, 30, 1, ink.r, HAND, 700);
+      write('theft: 48 ghante mein', 20, 98, 32, 1, ink.k, HAND, 700); write('(sawaal accident ka tha)', 20, 140, 26, 1, ink.k, HAND, 400);
+      if (t > T.theft - .1) stroke('thu', [[20, 108], [300, 106]], P(t, T.theft - .1, T.theft + .3), ink.r, 4); });
+    stroke('a3x1', [[40, 450], [420, 520]], P(t, T.to, T.to + .25), ink.r, 8); stroke('a3x2', [[40, 520], [420, 455]], P(t, T.to + .2, T.to + .45), ink.r, 8);
+    write('48 ghante ke andar ✗', 40, 618, 34, P(t, T.to + .4, T.to + .9), ink.r, MARK, 400);
+    stroke('a3pg', [[60, 600], [240, 600]], 0, ink.r, 1);
+  });
+  ctx.restore();
+  // ending
+  write('💬 comment mein batao!', 540, 1700, 48, P(t, T.cmt - .1, T.cmt + .4) * (1 - P(t, T.reel - .2, T.reel + .1)), ink.k, HAND, 700, 'center');
+  if (t > T.reel - .2) {
+    ctx.save(); ctx.globalAlpha = eo(P(t, T.reel - .2, T.reel + .2));
+    sticky(140, 980, 800, 170, 'y', -.02, P(t, T.reel - .15, T.reel + .25), () => write('ye reel us dost ko bhejo →', 400, 108, 54, 1, ink.k, MARK, 400, 'center'));
+    write('jo har PDF AI ko deke sochta hai...', 540, 1260, 42, P(t, T.jo - .1, T.jo + .8), ink.k, HAND, 700, 'center');
+    write('ho gayi padhai 📚', 540, 1330, 48, P(t, T.ho - .1, T.ho + .5), ink.r, HAND, 700, 'center');
+    const f = P(t, T.padh - .15, T.padh + .25);
+    if (f > 0) { ctx.save(); ctx.translate(540, 1500); const s = lerp(1.3, 1, back(f)) * (1 + .025 * Math.sin(Math.max(0, t - T.padh) * 5)); ctx.scale(s, s); ctx.globalAlpha *= cl(f * 3);
+      ctx.fillStyle = '#4f6bff'; ctx.beginPath(); ctx.roundRect(-230, -70, 460, 140, 34); ctx.fill(); ctx.restore();
+      ctx.save(); ctx.translate(540, 1500); ctx.scale(lerp(1.3, 1, back(f)), lerp(1.3, 1, back(f))); stroke('folb', rrP(-236, -76, 472, 152, 36), P(t, T.padh, T.padh + .5), ink.k, 6);
+      write('FOLLOW', 0, 26, 72, cl(f * 3), '#fff', MARK, 400, 'center'); ctx.restore(); }
+    ctx.restore();
+  }
+}
+
+/* ---------- render ---------- */
+function render(t) {
+  TIP = null; ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, W, H); ctx.globalAlpha = 1;
+  header(t);
+  sHook(t); sGrid(t); sRag(t); sList(t); sStep1(t); sStep2(t); sStep3(t); sMap(t); sStep6(t); sEnd(t);
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; marker();
+}
+window.CUES = {len: VO.len};
+document.fonts.ready.then(() => render(0));
+</script></body></html>

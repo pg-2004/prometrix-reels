@@ -2,7 +2,10 @@
 
 The owner's side project (30 Dec 2026), not for a client. It's a format remake of an Instagram explainer reel (devmonk.preetam, "How ChatGPT works internally", 118 s). We kept the same structure and look, but the script, example, on-screen words and phone UI are our own. As the owner asked: **no brand, no watermark, no handle** on the end card, just a Follow button.
 
-- **File:** `RAG reel.mp4`, 1080×1920, 30 fps, about 128.6 s, H.264 + AAC, −14 LUFS.
+- **Files** (all 1080×1920, 128.6 s, H.264 + AAC, −14 LUFS, the same voice and mix):
+  - `RAG reel.mp4`: dark blueprint style, 30 fps.
+  - `RAG reel (60fps).mp4`: the same, rendered at 60 fps (`FPS=60`).
+  - `RAG reel - whiteboard (60fps).mp4`: a new **whiteboard sketch** style (`stage/whiteboard.html`) on the same voice timeline: cream paper, hand-wobbled strokes that draw themselves, handwriting (Kalam, Permanent Marker), highlighter swipes, sticky notes, a marker pen at the active stroke, and a 2D 'meaning map' instead of 3D. Cover: `cover - whiteboard.jpg`.
 - **Made as:** an HTML stage (`Working files/stage/index.html`, `render(t)`), recorded frame by frame in Chrome. No AI footage.
 - **Voice:** ElevenLabs v3, Nivaan A `UksqaCE9jifDW7sC50OM`, Hindi in Devanagari with English words in Latin, `language_code` hi, stability 0.0, `[excited]` on every line. There are 18 lines × 2 takes. All 36 were transcribed with Sarvam and were word-perfect. The picks are in `timing.py`.
 - **Sound:** a music bed (Am–F–C–G pad, soft arp, soft pulse at 100 BPM) and soft whooshes before scene changes, both made in numpy (`mix.py`), ducked under the voice.
@@ -37,6 +40,7 @@ The owner's side project (30 Dec 2026), not for a client. It's a format remake o
 | ElevenLabs v3, 36 takes (18 lines × 2), 3,626 characters | 29.00 (billed, credit log) |
 | Retakes | 0 |
 | HTML render, music bed, sound effects, mix | 0 |
+| 60 fps re-render + whiteboard version (same voice takes reused) | 0 |
 | **Total** | **₹29.00** (cap ₹100) |
 
 ## Lessons

@@ -6,11 +6,12 @@
 import asyncio, os, subprocess, sys
 from pathlib import Path
 from playwright.async_api import async_playwright
-HERE = Path(__file__).parent; PAGE = (HERE / "stage" / "index.html").resolve().as_uri(); OUT = HERE / "out"; OUT.mkdir(exist_ok=True)
+HERE = Path(__file__).parent; STAGE = os.environ.get("STAGE", "index.html"); PAGE = (HERE / "stage" / STAGE).resolve().as_uri(); OUT = HERE / "out"; OUT.mkdir(exist_ok=True)
 CAST = Path(os.environ.get("CAST_BACKEND", "d:/My Agent/CAST/backend"))
 FF = str(next((CAST / "venv/Lib/site-packages/imageio_ffmpeg/binaries").glob("ffmpeg-win*.exe")))
 FONTS = ["400 40px Anton", "500 40px Inter", "700 40px Inter", "800 40px Inter", "500 40px 'JetBrains Mono'", "700 40px 'JetBrains Mono'", "800 40px 'JetBrains Mono'"]
-FPS = 30
+FONTS = ["400 40px 'Permanent Marker'", "400 40px Kalam", "700 40px Kalam"] if STAGE.startswith("whiteboard") else FONTS
+FPS = int(os.environ.get("FPS", "30"))   # FPS=60 for a 60 fps render
 
 
 async def fonts(pg):
