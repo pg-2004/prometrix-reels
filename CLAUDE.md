@@ -40,6 +40,14 @@ How to read the notes:
    - Get a budget cap before the first paid generation. Omni video costs about ₹7/s, images about ₹1.5, voices a few rupees per line.
    - Report the exact cost after each step. Never go past the cap without asking.
    - Every generation bills the shared wallet.
+   - **Cost report (the owner's standing rule, 29 Dec 2026):** every time anything is generated or made (a clip, an image, a voice line, music, a reel or full video, a re-render or re-export), tell the owner what it cost in ₹, in that same message. Give:
+     - what was made, with its cost (for example "Omni clip B, 6 s: ₹42");
+     - retries and rejected takes, counted too;
+     - the total for this reel so far, against the cap.
+     - Say ₹0 when nothing was billed (HTML renders, local or CAST exports, uploads).
+     - Say so when a cost is outside the wallet log (Suno), and give the best estimate.
+     - Use the real billed amount when the wallet or credit log shows it, otherwise the rates above, marked "approx.".
+     - Also put the final cost in the reel's notes file.
 3. **Real people:**
    - Never invent a real person's face or voice.
    - Use their own photos or footage, or their own cloned voice. They must approve every word the clone says.
