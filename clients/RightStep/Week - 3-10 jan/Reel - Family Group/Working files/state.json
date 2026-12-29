@@ -1,0 +1,18 @@
+{
+  "project_id": "ba3c700d-1538-4e40-8836-3e6f21bf95b7",
+  "assets": {
+    "logo": "5688a4f2-b157-4925-89fd-bf76765f4218"
+  },
+  "clips": {},
+  "clips_up": {
+    "stage": "9e5a16ed-3b17-40f1-af60-b2d1a4c7e75e"
+  },
+  "audio": {
+    "bed": "a4b8781e-be30-469d-abd8-e643c3009465",
+    "sfx": "11435c60-d7d6-41c0-8d27-4366dc5ec7dd"
+  },
+  "audio_dur": {
+    "bed": 10.0,
+    "sfx": 10.0
+  }
+}
