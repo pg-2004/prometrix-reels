@@ -26,6 +26,7 @@ When you pick a new voice for a client, **add it here** and in the client's note
 | Dr Pradhan | wife, about 58 (Hindi) | **Kanika** (library) | `C2S5J6WvmHnrQWjUu6Rg` | speech-to-speech over Omni's clip | Prostate Or Cancer, 24 Dec; the husband was Danish Khan – Calm |
 | Dr Pradhan | grave Hindi narrator | **Bill** (stock) | `pqHfZKP75CvOlQylNhV4` | v3, style "slow, deep, emotional storyteller" | The Drawer v4 |
 | TCT | narrator (Indian English) | **Vanishree** (library) | `TmPeb2hSxdVrThJLywkg` | v3, en | owner's pick over Alisha |
+| TCT | **Dr. Neeraj** (TCT's doctor, Hindi narrator) | **his own clone** "Dr. Neeraj" | `KdfEN0xgjjcg8qq0f1dq` | v3, "hi", stability 0.5, no tag | Inki Aankhon Se Dekhiye, 29 Dec (teammate's pick); 10/10 takes word for word. **He must approve every word.** A second clone "TCT-DoctorNeerajManchanda" `cW9lFlPuxreLcimMqEFr` also exists |
 | TCT | Blinky (mascot) | **Teddy** (library) | `XjGYkUkzth8BPs29fmcV` | v3; dub over Omni's mouth, mute Omni's speech | Omni changes a mascot's voice between clips |
 | TCT | Dr. Tara (animated doctor, Hindi) | **Kanika** (library) | `C2S5J6WvmHnrQWjUu6Rg` | speech-to-speech over Omni's clip (`eleven_multilingual_sts_v2`, stability 0.5) | Nuskhe and Patients Ke Sawaal reels; keeps lip-sync |
 | TCT | Smiley (mascot, Hindi) | **Bholu** (library) | `5krdMTA5HonvWAlY2vSx` | speech-to-speech over Omni's clip | Patients Ke Sawaal, 18 Dec; Kiran `ss0PMu3rEfIwrYgOOl5S` was the other option |
