@@ -129,3 +129,14 @@ The owner rejected Kishan: "still not good, I want the exciting, commanding and 
 The owner picked **Abbott – Expressive sincere authority** (`AtEtJxZcH8TRn1nNhXol`, American) from the round-2 previews. Two takes of the intro paragraph (s0), v3, `language_code` en, stability 0.0 (Creative): A `[confident]` (23.5 s), B `[excited]` (23.8 s). Both word-perfect on Whisper; pitch range 12.4 / 11.7 st against Kishan's 7.5–8.3 on the same paragraph. Files: `Voice options round 2 (commanding, 29 Dec)/Abbott intro - take A/B …` (voice only, and over the film's first 30 s of music at −14 LUFS). One earlier call dropped with no response and was not billed.
 
 Cost: take A ₹3.02, take B ₹3.01 (credit log) = **₹6.03**. Running total **₹93.33**, no cap.
+
+### Abbott energetic takes C/D (30 Dec 2026)
+
+The owner: Abbott's voice is fine, but takes A/B "feel sleepy, too lazy"; the reading must be energetic, exciting and commanding. Same words, redirected with `Working files/vo_energy.py`: CAPS on the stressed words (DON'T, THINK, TWELVE, HOW/WHY/WHAT, YOUR), "!" on the hook and the payoff line, and a short tag per sentence (`[excited]`, `[confident]`, `[excited]`). v3 stability 0.0. The script asserts the words still match `script_lines.json`.
+
+- Result: the voice sits higher (F0 114 Hz against 106) with more pitch movement (12.1–13.8 st), but the stress slowed it down (25.5–26.2 s against 23.5).
+- Fix: both takes sped up 1.10× at the same pitch (atempo), giving 23.2–23.9 s and 2.64–2.72 words/s. Whisper: word-perfect.
+- Files: `Abbott intro - take C/D energetic, faster …`.
+- The film's music bed is a soft ambient pad, which also makes the opening feel calm; an energetic bed is offered separately.
+
+Cost: C ₹3.18, D ₹3.18 = **₹6.36**. Running total **₹99.69**, no cap.
