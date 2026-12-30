@@ -1,0 +1,178 @@
+{
+ "end": 450.95,
+ "plan": [
+  {
+   "section": "s0",
+   "kind": "real",
+   "take": "kishan_s0_2",
+   "start": 3.8,
+   "trim_in": 0.0,
+   "trim_out": null
+  },
+  {
+   "section": "s1",
+   "kind": "real",
+   "take": "kishan_s1_1",
+   "start": 32.8,
+   "trim_in": 0.0,
+   "trim_out": null
+  },
+  {
+   "section": "s2",
+   "kind": "placeholder",
+   "start": 76.89
+  },
+  {
+   "section": "s3",
+   "kind": "placeholder",
+   "start": 114.482
+  },
+  {
+   "section": "s4",
+   "kind": "placeholder",
+   "start": 145.161
+  },
+  {
+   "section": "s5",
+   "kind": "placeholder",
+   "start": 182.352
+  },
+  {
+   "section": "s6",
+   "kind": "placeholder",
+   "start": 216.012
+  },
+  {
+   "section": "s7",
+   "kind": "placeholder",
+   "start": 248.524
+  },
+  {
+   "section": "s8",
+   "kind": "placeholder",
+   "start": 281.854
+  },
+  {
+   "section": "s9",
+   "kind": "placeholder",
+   "start": 308.367
+  },
+  {
+   "section": "s10",
+   "kind": "placeholder",
+   "start": 342.799
+  },
+  {
+   "section": "s11",
+   "kind": "placeholder",
+   "start": 372.072
+  },
+  {
+   "section": "s12",
+   "kind": "placeholder",
+   "start": 403.595
+  },
+  {
+   "section": "close",
+   "kind": "placeholder",
+   "start": 430.862
+  },
+  {
+   "section": "cta",
+   "kind": "placeholder",
+   "start": 440.639
+  }
+ ],
+ "sections": [
+  {
+   "k": "s0",
+   "card": null,
+   "start": 3.8,
+   "end": 28.4
+  },
+  {
+   "k": "s1",
+   "card": 29.55,
+   "start": 32.8,
+   "end": 72.74
+  },
+  {
+   "k": "s2",
+   "card": 73.64,
+   "start": 77.14,
+   "end": 110.332
+  },
+  {
+   "k": "s3",
+   "card": 111.232,
+   "start": 114.732,
+   "end": 141.011
+  },
+  {
+   "k": "s4",
+   "card": 141.911,
+   "start": 145.411,
+   "end": 178.202
+  },
+  {
+   "k": "s5",
+   "card": 179.102,
+   "start": 182.602,
+   "end": 211.862
+  },
+  {
+   "k": "s6",
+   "card": 212.762,
+   "start": 216.262,
+   "end": 244.374
+  },
+  {
+   "k": "s7",
+   "card": 245.274,
+   "start": 248.774,
+   "end": 277.704
+  },
+  {
+   "k": "s8",
+   "card": 278.604,
+   "start": 282.104,
+   "end": 304.217
+  },
+  {
+   "k": "s9",
+   "card": 305.117,
+   "start": 308.617,
+   "end": 338.649
+  },
+  {
+   "k": "s10",
+   "card": 339.549,
+   "start": 343.049,
+   "end": 367.922
+  },
+  {
+   "k": "s11",
+   "card": 368.822,
+   "start": 372.322,
+   "end": 399.445
+  },
+  {
+   "k": "s12",
+   "card": 400.345,
+   "start": 403.845,
+   "end": 429.062
+  },
+  {
+   "k": "close",
+   "card": null,
+   "start": 431.112,
+   "end": 439.639
+  },
+  {
+   "k": "cta",
+   "card": null,
+   "start": 440.889,
+   "end": 446.448
+  }
+ ]
+}

@@ -1,0 +1,372 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Inside the Patient's Mind v2 (after the owner's feedback on sample v1: richer visuals). 16:9 HTML stage, 1920x1080.
+     render(t) draws film time t. Every cue comes from the voice: words.js (make_timing.py) + cue("phrase").
+     Look: particle head that assembles and is flown through, aurora + light shafts + bokeh + grain + vignette,
+     3D glass cube for medical skill, 3D question cards, orbiting "what patients can see", 3D devices that dissolve into the head. -->
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="words.js"></script>
+<style>
+@font-face{font-family:'Cast Serif';src:url(fonts/CastSerif-Regular.ttf)}
+@font-face{font-family:'Cast Serif';font-style:italic;src:url(fonts/CastSerif-Italic.ttf)}
+html,body{margin:0;background:#03070F;overflow:hidden}
+#stage{position:relative;width:1920px;height:1080px;overflow:hidden;background:#03070F;font-family:'Plus Jakarta Sans',sans-serif;color:#fff}
+canvas{position:absolute;inset:0}
+.abs{position:absolute}
+.serif{font-family:'Cast Serif',serif}
+.lab{font:600 22px 'Plus Jakarta Sans';letter-spacing:.34em;text-transform:uppercase;color:#7fdcf5}
+#cam{position:absolute;inset:0;transform-origin:960px 540px}
+.st{position:absolute;left:0;right:0;top:895px;text-align:center;font:400 72px/1.1 'Cast Serif',serif;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.85)}
+.st span{display:inline-block}
+.hl{color:#9fe9ff;font-style:italic}
+.face{position:absolute;width:300px;height:300px;left:0;top:0;box-sizing:border-box;border:2px solid rgba(170,232,255,.55);border-radius:6px;
+  background:linear-gradient(135deg,rgba(150,220,255,.13),rgba(150,220,255,.02) 60%,rgba(150,220,255,.08));box-shadow:inset 0 0 50px rgba(110,210,255,.16)}
+.qc{position:absolute;width:470px;height:290px;border-radius:30px;box-sizing:border-box;padding:40px 40px;
+  background:linear-gradient(160deg,rgba(255,255,255,.11),rgba(255,255,255,.025));border:1.5px solid rgba(160,220,250,.35);
+  box-shadow:0 40px 90px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.16);overflow:hidden;transform-origin:50% 100%}
+.sweep{position:absolute;top:-20%;bottom:-20%;width:40%;background:linear-gradient(100deg,transparent,rgba(190,240,255,.22),transparent)}
+.phone{width:300px;height:610px;border-radius:46px;background:#0a1120;border:2px solid rgba(190,230,255,.45);box-shadow:0 50px 100px rgba(0,0,0,.7),0 0 60px rgba(80,190,240,.15);overflow:hidden;position:relative}
+.phone .scr{position:absolute;inset:12px;border-radius:36px;overflow:hidden;background:#f4f6fa;color:#14223a}
+.chip{display:inline-block;padding:7px 14px;border-radius:999px;border:1.5px solid #c9d6e6;font:600 15px 'Plus Jakarta Sans';color:#1d5d8c;margin:0 6px 8px 0}
+.scan{position:absolute;left:0;right:0;height:120px;background:linear-gradient(transparent,rgba(120,220,255,.45),transparent);mix-blend-mode:screen}
+#logo{left:50%;top:50%;display:flex;align-items:flex-end;font:800 150px/1 'Plus Jakarta Sans';letter-spacing:-3px;transform:translate(-50%,-50%)}
+#logo .pro{color:#fff}#logo .met,#logo .rix{color:#2fb3d9}
+#logo .bars{display:inline-flex;align-items:flex-end;gap:9px;margin:0 12px 16px 10px}#logo .bars i{display:block;width:20px;border-radius:5px;transform-origin:50% 100%}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse 75% 70% at 50% 48%,transparent 55%,rgba(0,0,0,.55) 100%);pointer-events:none}
+.tag{position:absolute;font:italic 400 54px 'Cast Serif',serif;color:#fff}
+</style></head><body>
+<div id="stage">
+<canvas id="bg" width="1920" height="1080"></canvas>
+<div id="cam">
+  <!-- intro title -->
+  <div id="ttl" class="abs" style="left:130px;top:300px;white-space:nowrap">
+    <div id="ttlLab" class="lab">A Prometrix series</div>
+    <div id="ttl1" class="serif" style="font-size:84px;line-height:1.06;margin-top:26px"><span id="tw12" style="color:#9fe9ff">12</span> principles of psychology<br>that build a doctor's brand</div>
+    <div id="ttl2" class="serif" style="font-size:40px;font-style:italic;color:#cdeef9;margin-top:30px">How patients choose, trust and remember their doctor</div>
+  </div>
+  <div id="tagC" class="tag">choose</div><div id="tagT" class="tag">trust</div><div id="tagR" class="tag">remember</div>
+  <div id="nums"></div>
+  <!-- title card -->
+  <div id="card" class="abs" style="left:0;right:0;top:300px;text-align:center">
+    <div id="cardAct" class="lab">How patients choose</div>
+    <div id="cardNo" style="font:600 38px 'Plus Jakarta Sans';color:#d6eef7;margin-top:30px;letter-spacing:.1em">1 of 12</div>
+    <div id="cardName" class="serif" style="font-size:176px;line-height:1.1;margin-top:4px;background:linear-gradient(100deg,#fff 40%,#bdf0ff 50%,#fff 60%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent">Substitution</div>
+    <div id="cardBars" style="display:flex;justify-content:center;align-items:flex-end;gap:14px;margin-top:46px;height:90px"></div>
+  </div>
+  <!-- P1: 3D glass cube of medical skill -->
+  <div id="vault" class="abs" style="left:960px;top:420px;width:0;height:0;perspective:1600px">
+    <div id="cube" style="position:absolute;left:-150px;top:-150px;width:300px;height:300px;transform-style:preserve-3d">
+      <div class="face" style="transform:translateZ(150px)"></div><div class="face" style="transform:rotateY(180deg) translateZ(150px)"></div>
+      <div class="face" style="transform:rotateY(90deg) translateZ(150px)"></div><div class="face" style="transform:rotateY(-90deg) translateZ(150px)"></div>
+      <div class="face" style="transform:rotateX(90deg) translateZ(150px)"></div><div class="face" style="transform:rotateX(-90deg) translateZ(150px)"></div>
+    </div>
+    <div id="core" style="position:absolute;left:-110px;top:-110px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(255,236,200,.95),rgba(255,190,110,.45) 30%,rgba(255,170,80,0) 70%)"></div>
+    <div id="vWords" style="position:absolute;left:-300px;top:-40px;width:600px;text-align:center">
+      <div class="serif" style="font-size:44px;color:#fff3df">Diagnosis</div><div class="serif" style="font-size:40px;color:#fff3df;margin-top:-6px">Surgery · Treatment plan</div></div>
+    <svg id="lock" style="position:absolute;left:-60px;top:-300px;overflow:visible" width="120" height="130" viewBox="0 0 88 96">
+      <path id="shackle" d="M24 46 V30 a20 20 0 0 1 40 0 V46" fill="none" stroke="#bff0ff" stroke-width="7" stroke-linecap="round"/>
+      <rect x="10" y="44" width="68" height="50" rx="12" fill="#0d2240" stroke="#bff0ff" stroke-width="5"/>
+      <circle cx="44" cy="66" r="6" fill="#bff0ff"/><rect x="41" y="68" width="6" height="14" rx="3" fill="#bff0ff"/></svg>
+    <div id="ring1" style="position:absolute;left:0;top:-238px;width:0;height:0;border-radius:50%;border:3px solid #bff0ff"></div>
+    <div id="vLab" class="lab" style="position:absolute;left:-300px;width:600px;top:250px;text-align:center;color:#a9c6d8">Medical skill</div>
+  </div>
+  <div id="orbit"></div>
+  <div id="qm" class="abs serif" style="left:300px;top:95px;font-size:150px;color:#ffc27a;text-shadow:0 0 40px rgba(255,170,80,.7)">?</div>
+  <!-- three easier questions -->
+  <div id="qwrap" class="abs" style="left:0;top:0;width:1920px;height:1080px;perspective:1800px">
+    <div id="q1" class="qc" style="left:205px;top:430px"></div><div id="q2" class="qc" style="left:725px;top:430px"></div><div id="q3" class="qc" style="left:1245px;top:430px"></div>
+  </div>
+  <div id="hardQ" class="abs" style="left:0;right:0;top:150px;text-align:center">
+    <div class="lab" style="color:#ffcf96">The hard question</div>
+    <div class="serif" style="font-size:58px;color:#ffe6c8;margin-top:12px">Is this doctor medically skilled?</div>
+  </div>
+  <svg id="swap" class="abs" style="left:0;top:0;overflow:visible" width="1920" height="1080">
+    <path id="swapP" d="M960 268 C960 330 960 360 960 412" fill="none" stroke="#9fe9ff" stroke-width="5" stroke-linecap="round"/>
+    <path id="swapH" d="M940 392 L960 416 L980 392" fill="none" stroke="#9fe9ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div id="term" class="abs" style="left:0;right:0;top:770px;text-align:center">
+    <div class="lab">Psychologists call this</div>
+    <div id="termW" class="serif" style="font-size:112px;font-style:italic;margin-top:6px;background:linear-gradient(100deg,#fff 40%,#9fe9ff 50%,#fff 60%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent">substitution</div>
+  </div>
+  <!-- devices -->
+  <div id="devs" class="abs" style="left:0;top:0;width:1920px;height:1080px;perspective:1700px">
+    <div id="dev1" class="abs" style="left:250px;top:140px"><div class="phone"><div class="scr">
+      <div style="height:175px;background:linear-gradient(135deg,#dfe8f2,#c9d9ea);position:relative;overflow:hidden">
+        <svg width="276" height="175" style="position:absolute;inset:0"><path d="M-10 120 C60 90 120 140 300 70" stroke="#fff" stroke-width="10" fill="none"/><path d="M90 -10 C110 60 80 120 120 190" stroke="#fff" stroke-width="7" fill="none"/>
+        <path d="M150 74 a16 16 0 1 1 32 0 c0 14 -16 28 -16 28 s-16 -14 -16 -28z" fill="#2fb3d9"/><circle cx="166" cy="74" r="6" fill="#fff"/></svg></div>
+      <div style="padding:18px 20px">
+        <div style="font:700 24px 'Plus Jakarta Sans'">Dr. Your Name</div>
+        <div style="font:500 15px 'Plus Jakarta Sans';color:#5b6b80;margin-top:4px">ENT surgeon · Your Clinic</div>
+        <div style="color:#f2b01e;font-size:22px;letter-spacing:2px;margin-top:8px">★★★★★</div>
+        <div style="font:600 15px 'Plus Jakarta Sans';color:#1f8a4c;margin-top:6px">Open · Closes 8 pm</div>
+        <div style="margin-top:16px"><span class="chip">Call</span><span class="chip">Directions</span><span class="chip">Website</span><span class="chip">Book</span></div>
+        <div style="margin-top:8px;height:10px;border-radius:5px;background:#e3e9f1;width:90%"></div><div style="margin-top:10px;height:10px;border-radius:5px;background:#e3e9f1;width:70%"></div>
+        <div style="margin-top:10px;height:10px;border-radius:5px;background:#e3e9f1;width:80%"></div></div>
+      <div id="sc1" class="scan"></div></div></div></div>
+    <div id="dev2" class="abs" style="left:640px;top:200px;width:640px">
+      <div style="height:400px;border-radius:22px 22px 6px 6px;background:#0a1120;border:2px solid rgba(190,230,255,.45);padding:14px;box-sizing:border-box;box-shadow:0 50px 100px rgba(0,0,0,.7),0 0 60px rgba(80,190,240,.15);position:relative;overflow:hidden">
+        <div style="height:100%;border-radius:10px;background:#f7f9fc;overflow:hidden;color:#14223a">
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:16px 24px;font:700 17px 'Plus Jakarta Sans'"><span>Your Clinic</span>
+            <span style="font:500 13px 'Plus Jakarta Sans';color:#5b6b80;word-spacing:14px">About Conditions Videos Contact</span></div>
+          <div style="display:flex;padding:26px 24px 0">
+            <div style="flex:1.2"><div class="serif" style="font-size:40px;line-height:1.08">Clear answers for ear, nose and throat care.</div>
+              <div style="display:inline-block;margin-top:20px;padding:10px 20px;border-radius:999px;background:#14223a;color:#fff;font:600 14px 'Plus Jakarta Sans'">Book a visit</div></div>
+            <div style="flex:1;margin-left:20px;height:210px;border-radius:12px;background:linear-gradient(135deg,#bfe4f2,#7fc2de 60%,#3c8fb8)"></div></div></div>
+        <div id="sc2" class="scan"></div></div>
+      <div style="height:22px;margin:0 -50px;border-radius:0 0 18px 18px;background:linear-gradient(#2a3548,#141c2b)"></div></div>
+    <div id="dev3" class="abs" style="left:1370px;top:140px"><div class="phone"><div class="scr" style="background:#0b1220;color:#fff">
+      <div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#2c4a6e,#0b1220 70%)"></div>
+      <svg width="276" height="586" style="position:absolute;inset:0"><circle cx="138" cy="210" r="54" fill="#5d7fa6"/><path d="M40 420 C40 330 236 330 236 420 L236 586 L40 586Z" fill="#4a6b92"/></svg>
+      <div style="position:absolute;left:18px;right:18px;top:360px;text-align:center;font:700 23px/1.25 'Plus Jakarta Sans';text-shadow:0 2px 8px #000">Why do ears hurt on flights?</div>
+      <svg width="70" height="70" style="position:absolute;left:103px;top:175px"><circle cx="35" cy="35" r="33" fill="rgba(0,0,0,.35)" stroke="#fff" stroke-width="2"/><path d="M28 22 L50 35 L28 48Z" fill="#fff"/></svg>
+      <div style="position:absolute;left:18px;right:18px;bottom:30px;height:5px;border-radius:3px;background:rgba(255,255,255,.25)"><div id="vbar" style="height:100%;width:30%;border-radius:3px;background:#2fb3d9"></div></div>
+      <div id="sc3" class="scan"></div></div></div></div>
+  </div>
+  <div id="devLab"></div>
+  <!-- clinic door -->
+  <svg id="door" class="abs" style="left:1540px;top:230px;overflow:visible" width="240" height="460" viewBox="0 0 220 420">
+    <defs><radialGradient id="dg"><stop offset="0" stop-color="#ffcf8a" stop-opacity=".45"/><stop offset="1" stop-color="#ffcf8a" stop-opacity="0"/></radialGradient><linearGradient id="dl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffcf8a" stop-opacity="0"/><stop offset="1" stop-color="#ffcf8a" stop-opacity=".55"/></linearGradient></defs>
+    <rect x="20" y="20" width="180" height="380" rx="10" fill="rgba(160,220,255,.05)" stroke="#bff0ff" stroke-width="4"/>
+    <rect x="40" y="40" width="140" height="150" rx="6" fill="none" stroke="#bff0ff" stroke-opacity=".5" stroke-width="3"/>
+    <path d="M95 105 h30 M110 90 v30" stroke="#bff0ff" stroke-width="5" stroke-linecap="round"/><circle cx="165" cy="250" r="7" fill="#bff0ff"/>
+    <rect id="doorGlow" x="24" y="396" width="172" height="4" rx="2" fill="#ffcf8a"/><ellipse cx="110" cy="410" rx="150" ry="18" fill="url(#dg)"/>
+  </svg>
+  <div id="doorLab" class="abs lab" style="left:1540px;top:715px;width:240px;text-align:center;color:#ffd9a8">Your clinic</div>
+</div>
+<canvas id="fg" width="1920" height="1080"></canvas>
+<div id="logo" class="abs"><span class="pro">Pro</span>&#8202;<span class="met">met</span><span class="bars">
+<i style="height:30px;background:#cfe8f0"></i><i style="height:58px;background:#86cde3"></i><i style="height:86px;background:#49bddf"></i><i style="height:116px;background:#22a9d3"></i>
+</span><span class="rix">rix</span></div>
+<div id="s1a" class="st" data-t="Patients can't judge your *medical skill.*"></div>
+<div id="s1b" class="st" data-t="So they judge *what they can see.*"></div>
+<div id="s1c" class="st" data-t="Your brand is *what patients can see.*"></div>
+<div id="flash" class="abs" style="inset:0;background:radial-gradient(circle at 50% 50%,rgba(210,245,255,1),rgba(120,210,255,.6) 40%,rgba(0,0,0,0) 75%);opacity:0"></div>
+<div id="vig"></div>
+<canvas id="grain" width="1920" height="1080"></canvas>
+<div id="black" class="abs" style="inset:0;background:#000;opacity:0"></div>
+<svg width="0" height="0" style="position:absolute"><path id="hp" d="M232 760 C228 700 222 640 196 592 C128 548 92 462 104 368 C118 236 226 148 352 146 C468 144 540 214 556 304 C561 334 560 356 566 376
+ C571 392 586 404 584 416 C582 430 574 436 580 452 C592 480 616 506 622 522 C626 534 614 541 600 543 C592 545 595 556 599 564
+ C603 572 598 578 592 581 C599 588 599 597 590 603 C584 608 586 616 590 628 C595 646 584 664 556 670 C524 676 486 672 466 682 C454 704 452 730 452 762"/></svg>
+</div>
+<script>
+const W = 1920, H = 1080, $ = id => document.getElementById(id);
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const ss = (a, b, t) => { const x = cl((t - a) / (b - a)); return x * x * (3 - 2 * x); };
+const eo = x => 1 - Math.pow(1 - cl(x), 3), io = x => (x = cl(x), x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+const win = (t, a, b, fi = .6, fo = .6) => Math.min(ss(a, a + fi, t), 1 - ss(b - fo, b, t));
+const lerp = (a, b, x) => a + (b - a) * x;
+function set(id, o, tf = "", extra) { const e = typeof id === "string" ? $(id) : id; e.style.opacity = o; e.style.transform = tf; e.style.visibility = o > 0.003 ? "visible" : "hidden"; if (extra) Object.assign(e.style, extra); }
+
+// ---- cues from the voice ----
+const WN = WORDS.map(w => [w[0].toLowerCase().replace(/[^a-z0-9']/g, ""), w[1], w[2]]);
+function cue(ph, from = 0, end = false) {
+  const p = ph.toLowerCase().split(/\s+/).map(x => x.replace(/[^a-z0-9']/g, ""));
+  for (let i = 0; i < WN.length; i++) { if (WN[i][1] < from) continue; let ok = true;
+    for (let j = 0; j < p.length; j++) if (!WN[i + j] || WN[i + j][0] !== p[j]) { ok = false; break; }
+    if (ok) return end ? WN[i + p.length - 1][2] : WN[i][1]; }
+  console.error("cue not found: " + ph); return 0;
+}
+const T = {}; T.vo0 = cue("patients don't choose"); T.series = cue("in this series"); T.twelve = cue("12 principles"); T.psych = cue("psychology");
+T.explain = cue("they explain"); T.choose = cue("choose", T.explain); T.trust = cue("trust"); T.remember = cue("remember"); T.forEach = cue("for each principle");
+T.help = cue("can help", 0, true); T.most = cue("most patients");
+T.push = [T.forEach + .3, T.forEach + 3.9]; T.lights = T.push[1] - 1.1; T.one = T.help + .3; T.card = [T.help + 1.15, T.most + .5];
+T.vault = T.card[1] - .1; T.training = cue("training"); T.so = cue("so without"); T.easier = cue("easier question"); T.q = [cue("did this doctor"), cue("did i understand"), cue("did the clinic")];
+T.psy = cue("psychologists"); T.sub = cue("substitution"); T.forDoc = cue("for a doctor"); T.brand = cue("your brand is"); T.everything = cue("everything patients");
+T.today = cue("today"); T.online = cue("online", T.today); T.gp = cue("google profile"); T.web = cue("your website"); T.vid = cue("the way you explain"); T.short = cue("short video");
+T.seeAll = cue("patients see all"); T.meet = cue("meet you"); T.end = cue("meet you", 0, true) + 1.0; T.len = T.end + 2.0;
+window.CUES = { len: +T.len.toFixed(2), logoIn: +(T.card[1] + .2).toFixed(2), logoOut: +(T.end).toFixed(2), whoosh: [3.4, T.push[0] + 1.2, T.card[0] - .1, T.so + .1, T.today + .2, T.seeAll + .2].map(x => +x.toFixed(2)), T };
+
+// ---- seeded random + layers ----
+let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const bg = $("bg").getContext("2d"), fg = $("fg").getContext("2d"), gr = $("grain").getContext("2d");
+const STARS = Array.from({ length: 260 }, () => ({ x: rnd() * W, y: rnd() * H, z: .1 + rnd() * .9, r: .5 + rnd() * 1.5, ph: rnd() * 6.3, vx: (rnd() - .5) * 5, vy: -1.5 - rnd() * 4 }));
+const BOKEH = Array.from({ length: 16 }, () => ({ x: rnd() * W, y: rnd() * H, r: 25 + rnd() * 70, a: .04 + rnd() * .07, vx: 6 + rnd() * 14, ph: rnd() * 6.3, warm: rnd() < .3 }));
+const NOISE = document.createElement("canvas"); NOISE.width = NOISE.height = 256; { const c = NOISE.getContext("2d"), d = c.createImageData(256, 256);
+  for (let i = 0; i < d.data.length; i += 4) { const v = rnd() * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; } c.putImageData(d, 0, 0); }
+// particle head: points inside + along the profile (svg units -> screen)
+const HX = 1070, HY = 120, HS = 1.02, hp = $("hp"), HL = hp.getTotalLength(), path2 = new Path2D(hp.getAttribute("d") + " Z");
+const oc = document.createElement("canvas").getContext("2d"); const HEAD = [];
+while (HEAD.length < 2300) { const x = 90 + rnd() * 545, y = 140 + rnd() * 625; if (oc.isPointInPath(path2, x, y)) HEAD.push({ x, y, edge: 0 }); }
+for (let i = 0; i < 900; i++) { const p = hp.getPointAtLength(HL * i / 900); HEAD.push({ x: p.x, y: p.y, edge: 1 }); }
+HEAD.forEach(p => { p.sx = rnd() * W; p.sy = rnd() * H; p.z = rnd(); p.d = rnd() * 1.6; p.ph = rnd() * 6.3; p.brain = ((p.x - 335) / 215) ** 2 + ((p.y - 330) / 175) ** 2 < 1 && !p.edge; });
+const hx = p => HX + p.x * HS, hy = p => HY + p.y * HS;
+const NODES = HEAD.filter(p => p.brain).filter((_, i) => i % 9 === 0); const EDGES = [];
+NODES.forEach((p, i) => NODES.map((q, j) => [j, (p.x - q.x) ** 2 + (p.y - q.y) ** 2]).filter(a => a[0] > i).sort((a, b) => a[1] - b[1]).slice(0, 2).forEach(([j]) => EDGES.push([p, NODES[j], rnd()])));
+const LIGHTS = Array.from({ length: 12 }, (_, i) => ({ x: 230 + i * 132, y: 540 - 110 * Math.sin(Math.PI * i / 11) }));
+$("nums").innerHTML = LIGHTS.map((p, i) => `<div class="abs" id="n${i}" style="left:${p.x - 30}px;top:${p.y + 40}px;width:60px;text-align:center;font:700 20px 'Plus Jakarta Sans';color:#a9dcef">${i + 1}</div>`).join("");
+$("cardBars").innerHTML = Array.from({ length: 12 }, (_, i) => `<i id="cb${i}" style="display:block;width:20px;border-radius:5px;height:${22 + i * 6}px;transform-origin:50% 100%;background:${i ? 'rgba(160,215,245,.22)' : 'linear-gradient(#bff0ff,#2fb3d9)'};${i ? '' : 'box-shadow:0 0 24px rgba(80,200,255,.8)'}"></i>`).join("");
+// statements: words revealed one by one, *phrase* highlighted
+document.querySelectorAll(".st").forEach(e => { let hl = false; e.innerHTML = e.dataset.t.split(/(\*)/).map(seg => { if (seg === "*") { hl = !hl; return ""; }
+  return seg.split(/(\s+)/).map(w => w.trim() ? `<span class="${hl ? "hl" : ""}">${w}</span>` : " ").join(""); }).join(""); });
+function stmt(id, a, b, t) { const e = $(id), o = 1 - ss(b - .5, b, t); e.style.visibility = t > a - .1 && t < b ? "visible" : "hidden";
+  [...e.children].filter(s => s.textContent.trim()).forEach((s, i) => { const x = ss(a + i * .07, a + i * .07 + .55, t);
+    s.style.opacity = x * o; s.style.filter = `blur(${(1 - x) * 8}px)`; s.style.transform = `translateY(${(1 - eo(x)) * 22}px)`; }); }
+// questions
+const QS = [["Did this doctor listen to me?", '<path d="M22 52c-4-28 10-44 30-44 18 0 30 13 30 30 0 14-9 20-15 26-5 5-4 16-15 16-7 0-11-5-11-10" fill="none" stroke="#9fe9ff" stroke-width="5" stroke-linecap="round"/><path d="M40 40c0-8 6-13 13-13 6 0 11 5 11 11" fill="none" stroke="#9fe9ff" stroke-width="5" stroke-linecap="round"/>'],
+  ["Did I understand what was said?", '<path d="M12 18h66a8 8 0 0 1 8 8v34a8 8 0 0 1-8 8H40l-16 14v-14H12a8 8 0 0 1-8-8V26a8 8 0 0 1 8-8z" fill="none" stroke="#9fe9ff" stroke-width="5" stroke-linejoin="round"/><path d="M30 44l10 10 20-20" fill="none" stroke="#9fe9ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'],
+  ["Did the clinic feel well run?", '<path d="M10 84V38l35-24 35 24v46z" fill="none" stroke="#9fe9ff" stroke-width="5" stroke-linejoin="round"/><path d="M45 36v24M33 48h24" stroke="#9fe9ff" stroke-width="5" stroke-linecap="round"/><path d="M36 84V68h18v16" fill="none" stroke="#9fe9ff" stroke-width="5"/>']];
+QS.forEach(([q, ic], i) => $("q" + (i + 1)).innerHTML = `<div class="sweep" id="sw${i}"></div><svg width="96" height="96" viewBox="0 0 92 92" id="ic${i}">${ic}</svg><div class="serif" style="font-size:44px;line-height:1.1;margin-top:18px">${q}</div>`);
+document.querySelectorAll("#qwrap path").forEach(p => { const L = p.getTotalLength(); p.style.strokeDasharray = L; p.dataset.L = L; });
+// orbit of what patients can see
+const RG = ["How you listen", "How clearly you explain", "Your reception", "Your waiting room", "Your reviews", "How you follow up"];
+$("orbit").innerHTML = RG.map((r, i) => `<div id="rg${i}" class="abs serif" style="left:0;top:0;width:520px;margin-left:-260px;text-align:center;font-size:46px;font-style:italic;color:#eaf8ff;white-space:nowrap"><span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:#9fe9ff;box-shadow:0 0 14px #6fd3f0;margin-right:16px;vertical-align:middle"></span>${r}</div>`).join("");
+const DL = [["Your Google profile", 400], ["Your website", 960], ["Your short videos", 1520]];
+$("devLab").innerHTML = DL.map(([s, x], i) => `<div id="dl${i}" class="abs lab" style="left:${x - 250}px;width:500px;text-align:center;top:790px;color:#d6eef7">${s}</div>`).join("");
+// particles that carry the screens into the patient's head
+const DEVR = [[262, 152, 276, 586], [654, 214, 612, 372], [1382, 152, 276, 586]];
+const MINI = HEAD.filter((_, i) => i % 3 === 0), MX = 60, MY = 95, MS = .34;
+const STREAM = Array.from({ length: 900 }, (_, i) => { const r = DEVR[i % 3], m = MINI[Math.floor(rnd() * MINI.length)];
+  return { x: r[0] + rnd() * r[2], y: r[1] + rnd() * r[3], tx: MX + m.x * MS, ty: MY + m.y * MS, d: rnd() * .9, cy: 80 + rnd() * 260 }; });
+
+function drawBG(t, cs, F, inside) {
+  bg.setTransform(1, 0, 0, 1, 0, 0); bg.globalCompositeOperation = "source-over";
+  const g0 = bg.createRadialGradient(W * .58, H * .42, 40, W * .5, H * .5, W * .85); g0.addColorStop(0, "#0f2246"); g0.addColorStop(.5, "#071530"); g0.addColorStop(1, "#02050c");
+  bg.fillStyle = g0; bg.fillRect(0, 0, W, H);
+  bg.globalCompositeOperation = "lighter";
+  const neb = (x, y, r, c, a) => { const n = bg.createRadialGradient(x, y, 0, x, y, r); n.addColorStop(0, `rgba(${c},${a})`); n.addColorStop(1, `rgba(${c},0)`); bg.fillStyle = n; bg.fillRect(0, 0, W, H); };
+  neb(1350 + 160 * Math.sin(t * .06), 380 + 80 * Math.cos(t * .05), 760, "40,170,215", .13);
+  neb(420 + 180 * Math.cos(t * .05), 760 + 60 * Math.sin(t * .07), 680, "70,60,200", .11);
+  neb(960 + 300 * Math.sin(t * .03), 140, 520, "255,170,90", .035);
+  neb(F.x, F.y, 900, "40,140,220", .07 * inside);
+  // light shafts from the top right
+  for (let i = 0; i < 4; i++) { const a = -.95 + i * .13 + .03 * Math.sin(t * .2 + i); bg.save(); bg.translate(1700 + i * 60, -120); bg.rotate(a);
+    const sh = bg.createLinearGradient(-90, 0, 90, 0); const al = .035 + .02 * Math.sin(t * .4 + i * 2);
+    sh.addColorStop(0, "rgba(140,220,255,0)"); sh.addColorStop(.5, `rgba(140,220,255,${al})`); sh.addColorStop(1, "rgba(140,220,255,0)"); bg.fillStyle = sh; bg.fillRect(-90, 0, 180, 2200); bg.restore(); }
+  // stars with depth
+  for (const p of STARS) { let x = ((p.x + t * p.vx * p.z) % W + W) % W, y = ((p.y + t * p.vy * p.z) % H + H) % H; const k = 1 + (cs - 1) * p.z * .5;
+    x = F.x + (x - F.x) * k; y = F.y + (y - F.y) * k; if (x < -30 || x > W + 30 || y < -30 || y > H + 30) continue;
+    bg.fillStyle = `rgba(175,230,255,${(.2 + .55 * p.z) * (.55 + .45 * Math.sin(t * 1.2 + p.ph))})`; bg.beginPath(); bg.arc(x, y, p.r * (.7 + .5 * p.z) * Math.min(4, 1 + (cs - 1) * p.z * .3), 0, 6.283); bg.fill(); }
+}
+function drawHead(c, t, cs, F, form, alpha, ox = 0, oy = 0, sc = 1, every = 1) {
+  if (alpha <= 0) return;
+  c.globalCompositeOperation = "lighter";
+  for (let i = 0; i < HEAD.length; i += every) { const p = HEAD[i];
+    const f = eo((form - p.d) / 1.6), wob = 1.3 * Math.sin(t * 1.1 + p.ph);
+    let x = lerp(p.sx, ox + (HX + p.x * HS - ox) * sc + (1 - sc) * 0, f), y = lerp(p.sy, oy + (HY + p.y * HS - oy) * sc, f);
+    if (sc !== 1) { x = lerp(p.sx, ox + p.x * sc, f); y = lerp(p.sy, oy + p.y * sc, f); }
+    x += wob * (1 - p.edge * .7); y += wob * .7;
+    const k = 1 + (cs - 1) * (.55 + p.z * .9); x = F.x + (x - F.x) * k; y = F.y + (y - F.y) * k;
+    if (x < -60 || x > W + 60 || y < -60 || y > H + 60) continue;
+    const r = (p.edge ? 1.9 : .9 + p.z * 1.1) * Math.min(7, Math.pow(k, .7)) * (sc < 1 ? .8 : 1);
+    const a = alpha * (p.edge ? .85 : .22 + .3 * p.z) * (.75 + .25 * Math.sin(t * 2 + p.ph)) * (k > 2.5 ? cl(1 - (k - 2.5) / 3) : 1);
+    c.fillStyle = p.brain && !p.edge ? `rgba(255,214,160,${a * .9})` : `rgba(170,232,255,${a})`;
+    c.beginPath(); c.arc(x, y, r, 0, 6.283); c.fill(); }
+  c.globalCompositeOperation = "source-over";
+}
+
+function render(t) {
+  const pk = io((t - T.push[0]) / (T.push[1] - T.push[0])), cs = 1 + Math.pow(pk, 1.7) * 16, F = { x: HX + 335 * HS, y: HY + 330 * HS };
+  const inside = ss(T.push[1] - 1.4, T.push[1] - .4, t) * (1 - ss(T.card[0] - .1, T.card[0] + .3, t));
+  drawBG(t, cs, F, inside);
+  // ---- foreground canvas ----
+  fg.setTransform(1, 0, 0, 1, 0, 0); fg.clearRect(0, 0, W, H);
+  // the patient's head of light (intro): assembles, network fires, then we fly through it
+  const form = (t - T.vo0 + .4) / 1.0, headA = ss(T.vo0 - .6, T.vo0, t) * (1 - ss(T.push[1] - .8, T.push[1] + .1, t));
+  drawHead(fg, t, cs, F, form, headA);
+  const net = ss(T.psych - .2, T.psych + 1.8, t) * (1 - ss(T.push[0] + 1.2, T.push[0] + 2.4, t));
+  if (net > 0) { fg.globalCompositeOperation = "lighter"; const k = cs;
+    EDGES.forEach(([p, q, ph], n) => { const r = cl(net * 1.4 - n / EDGES.length * .4); if (r <= 0) return;
+      const ax = F.x + (hx(p) - F.x) * k, ay = F.y + (hy(p) - F.y) * k, bx = F.x + (hx(q) - F.x) * k, by = F.y + (hy(q) - F.y) * k;
+      fg.strokeStyle = `rgba(150,225,255,${.2 * r})`; fg.lineWidth = 1.3; fg.beginPath(); fg.moveTo(ax, ay); fg.lineTo(bx, by); fg.stroke();
+      const u = (t * .55 + ph * 3) % 1; if (ph < .22) { const px = lerp(ax, bx, u), py = lerp(ay, by, u), gl = fg.createRadialGradient(px, py, 0, px, py, 7);
+        gl.addColorStop(0, `rgba(255,236,205,${.8 * r})`); gl.addColorStop(1, "rgba(255,236,205,0)"); fg.fillStyle = gl; fg.fillRect(px - 7, py - 7, 14, 14); } });
+    fg.globalCompositeOperation = "source-over"; }
+  // warm core glow in the mind
+  { const a = .25 * headA * (1 - pk) * ss(T.vo0, T.vo0 + 2, t) * (.8 + .2 * Math.sin(t * 1.5)); if (a > 0.002) { const gx = F.x, gy = F.y, gl = fg.createRadialGradient(gx, gy, 0, gx, gy, 260 * Math.min(cs, 1.8));
+    gl.addColorStop(0, `rgba(255,190,110,${a})`); gl.addColorStop(1, "rgba(255,190,110,0)"); fg.globalCompositeOperation = "lighter"; fg.fillStyle = gl; fg.fillRect(0, 0, W, H); fg.globalCompositeOperation = "source-over"; } }
+  // 12 lights inside the mind
+  const z1 = io((t - T.one - .2) / 1.0), ls = 1 + z1 * 7, L0 = LIGHTS[0];
+  if (inside > 0) { fg.save(); fg.setTransform(ls, 0, 0, ls, L0.x * (1 - ls), L0.y * (1 - ls)); fg.globalCompositeOperation = "lighter";
+    fg.strokeStyle = `rgba(140,220,250,${.35 * inside})`; fg.lineWidth = 2; fg.beginPath(); LIGHTS.forEach((p, i) => i ? fg.lineTo(p.x, p.y) : fg.moveTo(p.x, p.y)); fg.stroke();
+    LIGHTS.forEach((p, i) => { const on = ss(T.lights + i * .16, T.lights + i * .16 + .5, t) * inside; if (on <= 0) return; const hot = i === 0 ? ss(T.one, T.one + .3, t) : 0;
+      const gl = fg.createRadialGradient(p.x, p.y, 0, p.x, p.y, 70 + 80 * hot); gl.addColorStop(0, `rgba(130,220,255,${.6 * on})`); gl.addColorStop(1, "rgba(130,220,255,0)");
+      fg.fillStyle = gl; fg.fillRect(p.x - 160, p.y - 160, 320, 320); fg.fillStyle = `rgba(235,250,255,${on})`; fg.beginPath(); fg.arc(p.x, p.y, 10 + 8 * hot, 0, 6.283); fg.fill();
+      fg.strokeStyle = `rgba(180,235,255,${.35 * on})`; fg.lineWidth = 1.5; fg.beginPath(); fg.arc(p.x, p.y, 24 + 10 * Math.sin(t * 2 + i), 0, 6.283); fg.stroke(); });
+    fg.restore(); }
+  LIGHTS.forEach((p, i) => set("n" + i, ss(T.lights + i * .16 + .2, T.lights + i * .16 + .7, t) * inside * (1 - z1)));
+  // P1: small patient head, then the screens streaming into it
+  const miniA = win(t, T.training - .3, T.forDoc + .3, .8, .8), endA = ss(T.seeAll - .2, T.seeAll + .8, t) * (1 - ss(T.end, T.end + 1.2, t));
+  drawHead(fg, t, 1, { x: 0, y: 0 }, miniA > 0 ? (t - T.training + .3) / .8 : (t - T.seeAll + .2) / .8, Math.max(miniA, endA) * .9, MX, MY, MS, 2);
+  const sp = (t - T.seeAll - .1) / 2.0;
+  if (sp > 0 && sp < 1.6) { fg.globalCompositeOperation = "lighter";
+    STREAM.forEach(p => { const u = io((sp - p.d * .5) / .9); if (u <= 0 || u >= 1) return; const x = lerp(lerp(p.x, (p.x + p.tx) / 2, u), lerp((p.x + p.tx) / 2, p.tx, u), u),
+      y = lerp(lerp(p.y, Math.min(p.y, p.ty) - p.cy, u), lerp(Math.min(p.y, p.ty) - p.cy, p.ty, u), u);
+      fg.fillStyle = `rgba(190,238,255,${.75 * Math.sin(Math.PI * u)})`; fg.beginPath(); fg.arc(x, y, 1.8, 0, 6.283); fg.fill(); });
+    fg.globalCompositeOperation = "source-over"; }
+  // bokeh in front
+  fg.globalCompositeOperation = "lighter";
+  BOKEH.forEach(b => { const x = ((b.x + t * b.vx) % (W + 300) + W + 300) % (W + 300) - 150, y = b.y + 30 * Math.sin(t * .3 + b.ph);
+    const gl = fg.createRadialGradient(x, y, 0, x, y, b.r); const c = b.warm ? "255,200,140" : "150,220,255"; gl.addColorStop(0, `rgba(${c},${b.a})`); gl.addColorStop(.7, `rgba(${c},${b.a * .6})`); gl.addColorStop(1, `rgba(${c},0)`);
+    fg.fillStyle = gl; fg.beginPath(); fg.arc(x, y, b.r, 0, 6.283); fg.fill(); });
+  fg.globalCompositeOperation = "source-over";
+  // grain
+  gr.clearRect(0, 0, W, H); if (window.GRAIN) { gr.globalAlpha = window.GRAIN; const fr = Math.floor(t * 30), ox = (fr * 97) % 256, oy = (fr * 61) % 256;
+  for (let x = -ox; x < W; x += 256) for (let y = -oy; y < H; y += 256) gr.drawImage(NOISE, x, y); gr.globalAlpha = 1; }  // off: per-frame grain made a 600 MB clip
+
+  // ---- DOM: gentle camera drift on every scene ----
+  $("cam").style.transform = `scale(${1.015 + .015 * Math.sin(t * .11)}) translate(${6 * Math.sin(t * .13)}px,${4 * Math.cos(t * .1)}px)`;
+  // logo
+  const lo = ss(.2, .6, t) * (1 - ss(2.9, 3.4, t));
+  set("logo", lo, `translate(-50%,-50%) scale(${.94 + .06 * eo((t - .2) / 2) + .08 * ss(2.9, 3.4, t)})`, { filter: `blur(${6 * ss(2.9, 3.4, t)}px) drop-shadow(0 0 ${30 * ss(.8, 2, t)}px rgba(47,179,217,.5))` });
+  document.querySelectorAll("#logo .bars i").forEach((b, i) => b.style.transform = `scaleY(${eo((t - .35 - i * .16) / .55)})`);
+  ["pro", "met", "rix"].forEach((c, i) => { const e = document.querySelector("#logo ." + c), x = ss(1.2 + i * .14, 1.75 + i * .14, t); e.style.opacity = x; e.style.display = "inline-block"; e.style.transform = `translateY(${(1 - eo(x)) * 26}px)`; });
+  // intro title
+  const tOut = 1 - ss(T.forEach - .3, T.forEach + .5, t);
+  set("ttl", 1); set("ttlLab", ss(T.series - .3, T.series + .3, t) * tOut, `translateX(${(1 - eo((t - T.series + .3) / .8)) * -30}px)`);
+  set("ttl1", ss(T.series, T.series + 1, t) * tOut, `translateY(${(1 - eo((t - T.series) / 1.2)) * 26}px)`, { filter: `blur(${(1 - ss(T.series, T.series + .9, t)) * 10}px)` });
+  $("tw12").style.textShadow = `0 0 ${36 * win(t, T.twelve, T.twelve + 1.5, .2, .8)}px rgba(120,220,255,.9)`;
+  set("ttl2", ss(T.explain, T.explain + .8, t) * tOut, `translateY(${(1 - eo((t - T.explain) / 1)) * 16}px)`);
+  [["tagC", T.choose, 1330, 120], ["tagT", T.trust, 1735, 300], ["tagR", T.remember, 1660, 880]].forEach(([id, a, x, y], i) => { const e = $(id); e.style.left = x + "px"; e.style.top = y + "px";
+    set(e, ss(a - .1, a + .5, t) * tOut, `translateY(${Math.sin(t * .9 + i * 2) * 6 + (1 - eo((t - a) / .8)) * 18}px) scale(${1 + .08 * win(t, a, a + 1.2, .2, .8)})`, { textShadow: `0 0 ${16 + 30 * win(t, a, a + 1.4, .3, .9)}px rgba(255,200,130,.85)` }); });
+  // title card (flash in from light 1)
+  set("flash", .85 * win(t, T.card[0] - .2, T.card[0] + .35, .15, .3));
+  const ci = ss(T.card[0], T.card[0] + .7, t), co = 1 - ss(T.card[1] - .6, T.card[1], t);
+  set("card", ci * co, `scale(${1.06 - .06 * eo((t - T.card[0]) / 1.4) + .04 * (1 - co)})`, { filter: `blur(${4 * (1 - co)}px)` });
+  set("cardAct", ss(T.card[0] + .1, T.card[0] + .7, t)); set("cardNo", ss(T.card[0] + .3, T.card[0] + .9, t));
+  set("cardName", ss(T.card[0] + .15, T.card[0] + .9, t), "", { letterSpacing: `${lerp(30, 0, eo((t - T.card[0]) / 1.4))}px`, backgroundPosition: `${lerp(100, 0, ss(T.card[0] + .6, T.card[0] + 2.2, t))}% 0` });
+  for (let i = 0; i < 12; i++) $("cb" + i).style.transform = `scaleY(${eo((t - T.card[0] - .5 - i * .06) / .5)})`;
+  // P1: cube of medical skill
+  const vIn = ss(T.vault, T.vault + 1, t), back = io((t - T.so) / 1.4), front = io((t - T.forDoc) / 1.6), vOut = 1 - ss(T.today, T.today + .8, t);
+  const hide = 1 - win(t, T.psy - .3, T.forDoc + .4, .5, .8), vy = lerp(lerp(0, -175, back), -10, front), vs = lerp(lerp(1, .5, back), .7, front);
+  set("vault", vIn * lerp(lerp(1, .45, back), .75, front) * vOut * hide, `translateY(${vy + (1 - eo((t - T.vault) / 1.2)) * 40}px) scale(${vs * (.9 + .1 * vIn)})`);
+  $("cube").style.transform = `rotateX(${-18 + 4 * Math.sin(t * .3)}deg) rotateY(${t * 14}deg)`;
+  const frost = ss(T.training, T.training + .9, t);
+  $("vWords").style.filter = `blur(${2 + 7 * frost}px)`; $("vWords").style.opacity = 1 - .5 * frost;
+  $("core").style.opacity = (.85 - .4 * frost) * (.85 + .15 * Math.sin(t * 2)); $("core").style.transform = `scale(${1 + .06 * Math.sin(t * 1.4)})`;
+  document.querySelectorAll(".face").forEach(f => f.style.background = `linear-gradient(135deg,rgba(150,220,255,${.13 + .2 * frost}),rgba(150,220,255,${.02 + .12 * frost}) 60%,rgba(150,220,255,${.08 + .15 * frost}))`);
+  $("shackle").setAttribute("transform", `translate(0 ${-16 * (1 - eo((t - T.training) / .3))})`);
+  const rr = ss(T.training + .2, T.training + 1.0, t); set("ring1", (1 - rr) * (rr > 0 ? 1 : 0), `translate(-50%,-50%)`, { width: 40 + 300 * rr + "px", height: 40 + 300 * rr + "px" });
+  set("vLab", 1 - ss(T.everything - .6, T.everything, t));
+  set("qm", ss(T.training + .4, T.training + 1, t) * win(t, T.training, T.forDoc + .3, .1, .8), `scale(${.7 + .3 * eo((t - T.training - .4) / .6)}) translateY(${Math.sin(t * 1.4) * 6}px)`);
+  // three questions flip up
+  const qOut = 1 - ss(T.forDoc + .1, T.forDoc + 1.1, t);
+  T.q.forEach((a, i) => { const x = io((t - a + .2) / .9), hot = win(t, a, a + 2.2, .3, .9);
+    set("q" + (i + 1), ss(a - .2, a + .3, t) * qOut, `rotateX(${lerp(78, 0, x)}deg) translateY(${(1 - qOut) * 60}px) scale(${1 - .06 * (1 - qOut)})`,
+      { boxShadow: `0 40px 90px rgba(0,0,0,.55),0 0 ${60 * hot}px rgba(80,200,255,${.45 * hot}),inset 0 1px 0 rgba(255,255,255,.16)`, borderColor: `rgba(160,220,250,${.35 + .5 * hot})` });
+    $("sw" + i).style.left = lerp(-50, 130, ss(a + .1, a + 1.1, t)) + "%";
+    $("ic" + i).querySelectorAll("path").forEach(p => p.style.strokeDashoffset = p.dataset.L * (1 - eo((t - a) / .9))); });
+  const hq = win(t, T.psy - .1, T.forDoc + .2, .5, .6), sw = ss(T.sub - .2, T.sub + .6, t);
+  set("hardQ", hq * (1 - .6 * sw), `translateY(${(1 - eo((t - T.psy) / .8)) * -20}px) scale(${1 - .08 * sw})`, { filter: `blur(${2 * sw}px)` });
+  set("swap", sw * (1 - ss(T.forDoc, T.forDoc + .6, t))); $("swapP").style.strokeDasharray = 150; $("swapP").style.strokeDashoffset = 150 * (1 - eo((t - T.sub + .2) / .6)); $("swapH").style.opacity = ss(T.sub + .2, T.sub + .4, t);
+  set("term", win(t, T.sub - .1, T.forDoc + .1, .6, .6), `translateY(${(1 - eo((t - T.sub) / .9)) * 20}px)`); $("termW").style.backgroundPosition = `${lerp(100, 0, ss(T.sub + .3, T.sub + 1.8, t))}% 0`;
+  // orbit
+  RG.forEach((r, i) => { const a = T.everything - .4 + i * .2, ang = i / 6 * 6.283 + (t - T.everything) * .22, dz = (Math.sin(ang) + 1) / 2;
+    const x = 960 + 650 * Math.cos(ang), y = 400 + 260 * Math.sin(ang); const e = $("rg" + i); e.style.left = x + "px"; e.style.top = (y - 28) + "px"; e.style.zIndex = Math.round(dz * 10);
+    set(e, ss(a, a + .6, t) * (1 - ss(T.today, T.today + .8, t)) * (.45 + .55 * dz), `scale(${.72 + .35 * dz})`, { filter: `blur(${(1 - dz) * 1.6}px)` }); });
+  // devices in 3D
+  const dOut = 1 - ss(T.seeAll + .1, T.seeAll + 1.4, t);
+  [["dev1", T.gp, 22], ["dev2", T.web, 0], ["dev3", T.vid, -22]].forEach(([id, a, ry], i) => {
+    const pre = ss(T.online - .2, T.online + .8, t) * .4, on = ss(a - .25, a + .5, t), o = Math.max(pre, on) * dOut, z = .82 + .18 * eo((t - a + .25) / .9);
+    set(id, o, `rotateY(${ry + 5 * Math.sin(t * .4 + i)}deg) rotateX(${i === 1 ? 8 : 3}deg) translateY(${Math.sin(t * .8 + i * 1.7) * 8}px) scale(${z * (1 - .1 * (1 - dOut))})`,
+      { filter: on < 1 ? `blur(${(1 - on) * 4}px) brightness(${.5 + .5 * on})` : "none" });
+    const scn = $("sc" + (i + 1)); scn.style.top = lerp(-20, 110, ss(a, a + .9, t)) + "%"; scn.style.opacity = win(t, a, a + 1, .1, .3);
+    set("dl" + i, ss(a + .1, a + .6, t) * dOut); });
+  $("vbar").style.width = (20 + 60 * ss(T.vid, T.short + 1.5, t)) + "%";
+  // clinic door
+  const dA = ss(T.meet - .6, T.meet + .4, t) * (1 - ss(T.end, T.end + 1.2, t));
+  set("door", dA, `translateY(${(1 - eo((t - T.meet + .6) / 1)) * 24}px)`, { filter: `drop-shadow(0 0 ${18}px rgba(120,220,255,.5))` });
+  $("doorGlow").style.opacity = .7 + .3 * Math.sin(t * 3); set("doorLab", ss(T.meet, T.meet + .6, t) * (1 - ss(T.end, T.end + 1.2, t)));
+  // statements
+  stmt("s1a", T.most + .3, T.so - .1, t); stmt("s1b", T.so + .3, T.psy - .2, t); stmt("s1c", T.brand, T.end + .8, t);
+  set("black", ss(T.end + .8, T.len, t));
+}
+window.render = render; render(0);
+</script></body></html>

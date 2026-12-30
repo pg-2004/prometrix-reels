@@ -21,3 +21,5 @@ On 2026-12-11 the user asked for the Prometrix watermark on the RightStep psycho
 - On dark navy or black backgrounds (Axiona, RightStep's galaxy, black end cards), the navy part almost disappears and only the teal bars read. Say so when delivering on dark footage.
 - The user hasn't said every future reel needs it. Offer it at delivery.
 - **Prometrix's own shows: in the main file.** On "The Doctor Is In" Ep 1 (2026-12-14) the owner asked for the watermark in the video itself. The dark studio hid the navy P, so it went on as the colour P on a small white rounded badge (`frames_src/prometrix_P_badge.png` in that episode's working files; 16:9 x 0.957, y 0.932, w 0.032, opacity 0.92), ending where the end card's big logo starts. Subtitles were narrowed to w 0.84 so long lines end before it. The owner's verdict on the badge isn't known yet; the plain colour P is one line in its `tl.py` away.
+
+**On a dark navy film (28 Dec 2026, Inside the Patient's Mind):** the bare colour P's navy bowl disappears, leaving only its bars. Use `brand/prometrix_P_chip.png` (the colour P on its white chip, as on the Prometrix campaign clips) bottom right, w 0.03 on 16:9.

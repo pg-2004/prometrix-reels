@@ -37,6 +37,24 @@ LINES = {
     "l15": "[warmly] आप अपना काम कीजिए... marketing हम संभालेंगे।",
     "l16": "[playful] जुगाड़ नहीं... Prometrix!",
     "l17": "[excited] Prometrix. आज ही demo book कीजिए!",
+    # script v2 (owner, 28 Dec: v1 lines not impactful enough): punchlines, viewer-facing, pain before solution
+    "n1a": "[playful] Owner भी यही... salesman भी यही...",
+    "n1b": "[playful] और marketing team भी... यही!",
+    "n3": "[playful] अब Instagram star भी बनना है!",
+    "n4": "[playful] तीन views... और तीनों मम्मी के!",
+    "n5": "[playful] Google पे दिखते नहीं... तो customer पड़ोसी का!",
+    "n6": "[playful] Facebook post... एक उँगली से!",
+    "n7": "[playful] और advertising? Pamphlet... और हवा!",
+    "n8": "[playful] फ़ोन, customer, cooker... अकेला आदमी, क्या-क्या करे?",
+    "n9": "[softly] मेहनत पूरी... फिर भी business वहीं का वहीं। किसकी help लें?",
+    "n10": "[excited] तभी... entry हुई Prometrix की!",
+    "n11": "[playful] BEACON... Google पे आपकी दुकान, एकदम चमकती हुई!",
+    "n12": "[playful] FLARE... reels का script, caption, hashtags, सब ready!",
+    "n13": "[playful] PULSE... Facebook posts लिखे भी, schedule भी!",
+    "n14": "[playful] REACH... आपका SEO, पूरा set!",
+    "n15": "[warmly] आप दुकान संभालिए... marketing हम संभालेंगे।",
+    "n16": "[playful] जुगाड़ बंद... Prometrix शुरू!",
+    "n17": "[excited] आज ही demo book कीजिए... prometrix dot AI पे!",
 }
 
 

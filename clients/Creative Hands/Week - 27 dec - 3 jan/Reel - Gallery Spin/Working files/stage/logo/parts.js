@@ -1,0 +1,2 @@
+window.LOGO_PARTS = {"butterfly": [284, 158, 129, 114], "brush": [479, 48, 129, 433], "pencil_red": [576, 81, 42, 321], "pencil_green": [610, 111, 63, 308], "pencil_blue": [626, 162, 87, 264], "hand_left": [240, 278, 337, 273], "hand_right": [593, 280, 337, 267], "palette": [378, 169, 441, 275], "byline": [392, 666, 374, 85], "splash_left": [232, 81, 361, 425], "word_creative": [165, 506, 451, 197], "word_hands": [619, 505, 383, 178], "swash": [202, 683, 710, 190], "splash_right": [602, 85, 321, 420]};
+window.LOGO_SIZE = [1170, 964];

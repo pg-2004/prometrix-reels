@@ -41,6 +41,14 @@ How to read the notes:
    - Report the exact cost after each step. Never go past the cap without asking.
    - **Every time you finish a clip, an opening sample, a full reel or any other video, end your message with a cost report for that part.** Give each paid item and its cost (for example: first frame ₹1.5, Clip 1 10 s ₹70, voice ₹3), the total for this part, the running total for the whole reel, and the cap. Write ₹0 for free work (local stills, graphics, music, re-exports). Say so if a figure is an estimate.
    - Every generation bills the shared wallet.
+   - **Cost report (the owner's standing rule, 29 Dec 2026):** every time anything is generated or made (a clip, an image, a voice line, music, a reel or full video, a re-render or re-export), tell the owner what it cost in ₹, in that same message. Give:
+     - what was made, with its cost (for example "Omni clip B, 6 s: ₹42");
+     - retries and rejected takes, counted too;
+     - the total for this reel so far, against the cap.
+     - Say ₹0 when nothing was billed (HTML renders, local or CAST exports, uploads).
+     - Say so when a cost is outside the wallet log (Suno), and give the best estimate.
+     - Use the real billed amount when the wallet or credit log shows it, otherwise the rates above, marked "approx.".
+     - Also put the final cost in the reel's notes file.
 3. **Real people:**
    - Never invent a real person's face or voice.
    - Use their own photos or footage, or their own cloned voice. They must approve every word the clone says.

@@ -13,9 +13,10 @@ s = json.loads(ST.read_text()); BASE = f"http://localhost:3001/api/reel-lab/proj
 c = httpx.Client(timeout=600)
 VO = os.environ.get("VO") == "1"
 # picked takes (Sarvam transcripts checked; bunty_l7_1 rejected: said "pamphle")
-VO_PICK = {"l1": "bunty_l1_2", "l2": "bunty_l2_2", "l3": "bunty_l3_1", "l4": "bunty_l4_1", "l5": "bunty_l5_2", "l6": "bunty_l6_1", "l7": "bunty_l7_2",
-           "l8": "bunty_l8_2", "l9": "bunty_l9_1", "l10": "bunty_l10_2", "l11": "bunty_l11_2",
-           "l12": "bunty_l12_1", "l13": "bunty_l13_2", "l14": "bunty_l14_2", "l15": "bunty_l15_2", "l16": "bunty_l16_2", "l17": "bunty_l17_2"}   # l10_1 rejected: "Pro Matrix"
+# script v2 (owner 28 Dec: v1 not impactful): picked takes, all transcribed word-perfect (vo.py keys n*)
+VO_PICK = {"n1a": "bunty_n1a_2", "n1b": "bunty_n1b_2", "n3": "bunty_n3_1", "n4": "bunty_n4_1", "n5": "bunty_n5_1", "n6": "bunty_n6_2", "n7": "bunty_n7_1",
+           "n8": "bunty_n8_1", "n9": "bunty_n9_1", "n10": "bunty_n10_1", "n11": "bunty_n11_2", "n12": "bunty_n12_2", "n13": "bunty_n13_2", "n14": "bunty_n14_1",
+           "n15": "bunty_n15_2", "n16": "bunty_n16_1", "n17": "bunty_n17_1"}   # l10_1 rejected: "Pro Matrix"
 
 
 def save(): ST.write_text(json.dumps(s, indent=2))
@@ -34,7 +35,7 @@ def up(key, path):
     s["assets"][key] = r.json()["data"]["id"]; save(); print("asset", key); return s["assets"][key]
 
 
-for k, f in (("A_freeze", "A_freeze.mp4"), ("B_iris", "B_iris.mp4"), ("E_phone4", "E_phone.mp4"), ("G_post", "G_post.mp4"), ("N_map", "N_map.mp4"), ("T_end", "T_end.mp4")): up_clip(k, OUT / f)
+for k, f in (("A_freeze", "A_freeze.mp4"), ("A_freeze2", "A_freeze2.mp4"), ("B_iris", "B_iris.mp4"), ("E_phone4", "E_phone.mp4"), ("G_post", "G_post.mp4"), ("N_map", "N_map.mp4"), ("T_end", "T_end.mp4")): up_clip(k, OUT / f)
 for n in ("scratch", "rooster", "trombone", "whoosh", "pop", "bonk", "iris", "ding", "dhad", "crickets", "slap", "boing", "magic", "gasp"): up(f"sfx_{n}", SFX / f"el_{n}.mp3")
 up("music", OUT / "music_1.mp3"); up("warm", OUT / "warm_music_1.mp3")
 up("logo_chip", HERE.parents[4] / "brand" / "prometrix_logo_chip.png")
@@ -45,7 +46,8 @@ for n in ("dhad", "dhamm", "bonk", "chapak"): up(f"burst_{n}", G / f"burst_{n}.p
 # ---- picture: (clip key, trim_in, trim_out, transition into it, its length) back to back; a slide overlaps the item before by its length
 SL = 0.3; WP = 0.25
 VOL = {"B": 0.8, "F": 1.3, "G": 2.0, "H": 0.85, "J": 1.0, "K": 2.0, "L": 0.75, "M": 0.85, "O": 1.0, "P": 1.3, "Q": 1.0, "R": 1.3, "S": 1.0, "T_end": 0.0}   # part 2 clips are quieter; without this the loudness pass pushes part 1 into clipping
-SEG = [("A", 0.0, 3.6, "cut", 0), ("A_freeze", 0.0, 1.292, "cut", 0), ("B_iris", 0.0, 0.5, "cut", 0), ("B", 1.0, 5.6, "cut", 0), ("D", 0.3, 5.0, "cut", 0),
+FZK = "A_freeze2" if VO else "A_freeze"   # the narrator version holds the freeze 2.0 s so "...यही!" lands as the iris closes
+SEG = [("A", 0.0, 3.6, "cut", 0), (FZK, 0.0, 2.0 if VO else 1.292, "cut", 0), ("B_iris", 0.0, 0.5, "cut", 0), ("B", 1.0, 5.6, "cut", 0), ("D", 0.3, 5.0, "cut", 0),
        ("E_phone4", 0.0, 4.0 if VO else 2.792, "cut", 0),      # the phone holds longer under the narrator
        ("F", 0.2, 5.0, "slide_left", SL), ("G", 0.8, 5.03, "cut", 0), ("G_post", 0.0, 2.417, "cut", 0), ("H", 0.0, 5.6, "slide_up", SL),
        ("J", 0.0, 5.6, "cut", 0), ("K", 0.0, 6.04, "fade_black", 0.6), ("L", 0.0, 6.04, "cut", 0), ("M", 0.0, 6.04, "slide_left", SL),
@@ -65,7 +67,7 @@ KICK, LAND, BONK = at("B", 2.2), at("B", 4.5), at("D", 4.2)
 DOOR, KEY, SLAP = at("F", 3.75), at("G", 3.85), at("H", 4.5)
 P0 = starts["G_post"]
 WAKE, LOGO, PIN = at("L", 2.75), at("L", 4.0), at("M", 2.25)
-E0 = starts["E_phone4"]; FZ = starts["A_freeze"]
+E0 = starts["E_phone4"]; FZ = starts[FZK]
 
 
 def text(i, txt, a, b, y, em, **kw):
@@ -98,6 +100,19 @@ texts = [text("hook1", "Ek aadmi…", 0.25, FZ, 0.88, 0.085),
          text("url", "prometrix.ai", starts["T_end"] + 1.3, TOTAL, 0.835, 0.06, color="#2A160C", stroke=0.0, shadow=False),
          text("ai", "Animated with AI", starts["T_end"] + 1.3, TOTAL, 0.955, 0.034, color="#6B5A4A", stroke=0.0, shadow=False)]
 
+if VO:   # on-screen lines follow script v2
+    NEWT = {"t_hook1": ("Owner bhi yahi…\nsalesman bhi yahi…", None), "t_hook2": ("…marketing team\nbhi yahi!", FZ + 1.5),
+            "t_mkt": ("Ab Instagram star\nbhi banna hai!", None), "t_ggl": ("Google pe dikhte nahi…\ncustomer padosi ka!", starts["F"] + 3.6),
+            "t_fb": ("Facebook post…\nek ungli se!", None), "t_ads": ("Advertising?\nPamphlet… aur hawa!", starts["H"] + 3.9),
+            "t_all": ("Akela aadmi…\nkya-kya kare?", starts["J"] + 4.5), "t_help": ("Mehnat poori…\nbusiness wahin ka wahin.", None),
+            "t_promise": ("Aap dukaan sambhaliye.\nMarketing hum sambhalenge.", None), "t_jugaad": ("Jugaad band…\nPrometrix shuru!", None)}
+    for x in texts:
+        if x["id"] in NEWT:
+            x["text"], e = NEWT[x["id"]]
+            if e: x["end"] = round(e, 3)
+    next(x for x in texts if x["id"] == "t_ggl").update(em=0.064, w=0.98)   # 2 lines, not 3
+    next(x for x in texts if x["id"] == "t_jugaad")["start"] = round(starts["S"] + 3.5, 3)
+
 
 def ov(i, key, a, b, x, y, w): return {"id": f"o_{i}", "track": 0, "asset_id": s["assets"][key], "full": False, "start": a, "end": b, "x": x, "y": y, "w": w, "opacity": 1.0}
 
@@ -116,12 +131,12 @@ def snd(i, key, start, vol=1.0, dur=None, fade_out=0.0, trim_in=0.0):
             "volume": vol, "fade_in": 0.0, "fade_out": fade_out}
 
 
-audio = [snd("m1", "music", 0.0, 0.32, dur=FZ - 0.02, fade_out=0.05),                 # music cut dead by the record scratch
+audio = [snd("m1", "music", 0.0, 0.15, dur=FZ - 0.02, fade_out=0.05),                 # music cut dead by the record scratch
          snd("scratch", "sfx_scratch", FZ - 0.05, 0.65, dur=0.9),
          snd("pop", "sfx_pop", FZ + 0.02, 0.6),
          snd("iris", "sfx_iris", FZ + 0.75, 0.4),
          snd("rooster", "sfx_rooster", starts["B_iris"] - 0.05, 0.75),
-         snd("m2", "music", starts["B_iris"] + 0.9, 0.28, dur=E0 - starts["B_iris"] - 0.9, fade_out=0.15, trim_in=8.0),
+         snd("m2", "music", starts["B_iris"] + 0.9, 0.15, dur=E0 - starts["B_iris"] - 0.9, fade_out=0.15, trim_in=8.0),
          snd("dhad", "sfx_dhad", KICK - 0.02, 0.55),
          snd("bonk", "sfx_bonk", BONK - 0.02, 0.9),
          snd("ding", "sfx_ding", E0 + 0.05, 0.7),
@@ -158,31 +173,46 @@ if VO:
     for a_ in audio:
         if a_["id"] in ("a_m1", "a_m2", "a_m3", "a_m4"): a_["volume"] = round(a_["volume"] * MD, 3)
     def tweak(i, **kw): next(a_ for a_ in audio if a_["id"] == f"a_{i}").update(kw)
-    tweak("iris", start=round(FZ + 0.85, 3), volume=0.3)
-    tweak("rooster", start=round(starts["B_iris"] - 0.3, 3), trim_out=0.75, volume=0.6, fade_out=0.15)
-    tweak("trombone", start=round(E0 + 2.9, 3), trim_out=2.0, volume=0.75, fade_out=0.6)
+    tweak("iris", start=round(FZ + 1.45, 3), volume=0.3)                      # iris now closes 1.5-2.0 s into the freeze
+    audio[:] = [a_ for a_ in audio if a_["id"] != "a_rooster"]                  # no room for it under "...marketing team bhi yahi!"; the "Subah 7 baje" label stays
+    tweak("trombone", start=round(E0 + 3.0, 3), trim_out=1.5, volume=0.75, fade_out=0.5)
     def vo(i, key, start, vol=1.0, trim_in=0.0, trim_out=30.0):
         return {"id": f"a_vo_{i}", "asset_id": s["assets"][f"vo_{VO_PICK[key]}"], "start": round(start, 3), "trim_in": trim_in, "trim_out": trim_out,
                 "volume": vol, "fade_in": 0.0, "fade_out": 0.0}
-    audio += [vo("l1a", "l1", 0.35, trim_out=2.60),                      # "ये हैं जुगाड़ू लाल। एक आदमी..."
-              vo("l1b", "l1", FZ + 0.12, trim_in=2.65),                  # "...पूरा business!" on the freeze-frame, after the scratch
-              vo("l2", "l2", starts["B_iris"] + 0.4),                    # "सुबह सात बजे..." ends before the kick
-              vo("l3", "l3", starts["D"] + 0.1),
-              vo("l4", "l4", E0 + 0.05),                                 # "तीन views... और एक comment (bubble pops). मम्मी का।" then the trombone
-              vo("l5", "l5", starts["F"] + 0.9),
-              vo("l6", "l6", starts["G"] + 0.15),
-              vo("l7", "l7", starts["H"] + SL + 0.1, vol=0.85),
-              vo("l8", "l8", starts["J"] + 0.2),                         # "फ़ोन, customer, cooker... सब एक साथ!"
-              vo("l9", "l9", starts["K"] + 1.0),                         # "Business बढ़ाना है... पर किसकी help लें?" in the night silence
-              vo("l10", "l10", LOGO - 1.44),                             # "तभी..." on the wake-up cut, "Prometrix" as the logo pops
-              vo("l11", "l11", starts["M"] + SL + 0.3),
-              vo("l12", "l12", starts["O"] + 0.1),                       # FLARE (4.7 s line, starts as its scene slides in)
-              vo("l13", "l13", starts["P"] + 0.35),                      # PULSE
-              vo("l14", "l14", starts["Q"] + 0.4),                       # REACH
-              vo("l15", "l15", starts["R"] + 1.3),                       # "आप अपना काम कीजिए... marketing हम संभालेंगे।"
-              vo("l16", "l16", starts["S"] + 3.8),                       # "जुगाड़ नहीं... Prometrix!" as the bots pop out for her
-              vo("l17", "l17", starts["T_end"] + 1.0, trim_in=0.96)]     # only "आज ही demo book कीजिए!" (the "Prometrix." before it doubled l16), with the button                  # "BEACON संभालता है आपकी Google Business Profile."
+    audio += [vo("n1a", "n1a", 0.35),                                     # "Owner भी यही... salesman भी यही..."
+              vo("n1b", "n1b", FZ + 0.1),                                   # "और marketing team भी... यही!" ("यही" at 1.76 s = as the iris closes)
+              vo("n3", "n3", starts["D"] + 0.1),                            # "अब Instagram star भी बनना है!"
+              vo("n4", "n4", E0 + 0.05),                                    # "तीन views... और तीनों मम्मी के!" then the trombone
+              vo("n5", "n5", starts["F"] + SL + 0.2),                       # "Google पे दिखते नहीं... तो customer पड़ोसी का!" (ends as her door shuts)
+              vo("n6", "n6", starts["G"] + 0.15),                           # "Facebook post... एक उँगली से!"
+              vo("n7", "n7", starts["H"] + SL + 0.1, vol=0.85),             # "और advertising? Pamphlet... और हवा!" ("हवा" as the papers whirl)
+              vo("n8", "n8", starts["J"] + 0.2),                            # "फ़ोन, customer, cooker... अकेला आदमी, क्या-क्या करे?"
+              vo("n9", "n9", starts["K"] + 0.8),                            # "मेहनत पूरी... फिर भी business वहीं का वहीं। किसकी help लें?"
+              vo("n10", "n10", LOGO - 1.776),                               # "तभी... entry हुई Prometrix की!" ("Prometrix" as the logo pops)
+              vo("n11", "n11", starts["M"] + SL + 0.3),                     # BEACON
+              vo("n12", "n12", starts["O"] + 0.1),                          # FLARE
+              vo("n13", "n13", starts["P"] + 0.35),                         # PULSE
+              vo("n14", "n14", starts["Q"] + 0.4),                          # REACH
+              vo("n15", "n15", starts["R"] + 1.3),                          # "आप दुकान संभालिए... marketing हम संभालेंगे।"
+              vo("n16", "n16", starts["S"] + 3.5),                          # "जुगाड़ बंद... Prometrix शुरू!"
+              vo("n17", "n17", starts["T_end"] + 1.0)]                      # "आज ही demo book कीजिए... prometrix dot AI पे!"
+
+if VO:   # mix v3 (owner 28 Dec: "animation loud, voiceover low, music -10%"); set clip by clip from measured loudness
+    VOL3 = {"A": 0.05, "A_freeze2": 0.35, "B_iris": 0.4,                                   # owner's own edits in the CAST editor
+            "B": 0.4, "D": 0.46, "F": 0.52, "G": 0.5, "H": 0.48, "J": 0.61, "L": 0.45, "M": 0.49, "O": 0.86, "P": 1.11, "Q": 0.52, "R": 0.79, "S": 0.9}  # each clip ~9 dB under the narrator
+    for v in video:
+        k = v["id"].split("_", 1)[1]
+        if k in VOL3: v["volume"] = VOL3[k]
+    VOV = {"n1a": 0.94, "n1b": 1.41, "n3": 0.99, "n4": 1.38, "n5": 1.24, "n6": 1.38, "n7": 1.04, "n8": 1.3, "n9": 1.33, "n10": 1.35, "n11": 1.32,
+           "n12": 1.12, "n13": 1.22, "n14": 1.23, "n15": 1.55, "n16": 1.22, "n17": 1.19}   # every line to the same loudness (-14 LUFS take level)
+    for a_ in audio:
+        if a_["id"].startswith("a_vo_"): a_["volume"] = VOV[a_["id"][5:]]
+        if a_["id"] in ("a_m1", "a_m2", "a_m3", "a_m4", "a_m5", "a_warm"): a_["volume"] = round(a_["volume"] * 0.9 * 1.25, 3)   # music -10% vs the voice (which went up ~25%)
+    tweak("scratch", volume=0.05); tweak("trombone", volume=0.4)
+    next(x for x in texts if x["id"] == "t_cta")["text"] = "Demo book kijiye"
 
 tl = {"version": 2, "video": video, "text": texts, "audio": audio, "overlay": overlay, "captions": {"enabled": False, "asset_id": None, "style": "clean", "font": "poppins"}}
+if VO and os.environ.get("HEAD", "1.15") != "1":   # owner 29 Dec: first 15 s (up to the phone insert) at 1.15x; HEAD=1 turns it off
+    import speedhead; speedhead.apply(tl, starts["E_phone4"], float(os.environ.get("HEAD", "1.15")))
 r = c.put(f"{BASE}/timeline", json={"timeline": tl}); r.raise_for_status(); d = r.json()["data"]
 print("duration", d.get("duration_seconds"), "expected", TOTAL, "| starts", starts, "| door", DOOR, "key", KEY, "slap", SLAP)

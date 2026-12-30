@@ -1,0 +1,40 @@
+{
+  "project_id": "686192c2-aaca-4364-8b15-baa0ed7edb7f",
+  "assets": {
+    "wm": "d73b61d0-5bc3-4352-b75b-0cd7c4d0348f",
+    "logo": "4b200273-4622-4663-9cf1-e2dfb200782c",
+    "wm_chip": "0410e7be-b281-4b01-9d06-208f07441d91"
+  },
+  "audio": {
+    "nivaan_s0_2": "020f596d-83da-446b-89d4-c2ceb631f047",
+    "nivaan_s1_1": "3bd8aa9a-3723-4eec-9806-810084ffff60",
+    "pad_sample": "0429e1d5-563a-48eb-91d1-2f95b54b8b8a",
+    "sfx_sample": "d1bdbd57-99ca-4579-9d52-86ca30bf11d3",
+    "kishan_s0_2": "0965f1ef-a4cd-4f25-b4cd-7e71449f94d4",
+    "kishan_s1_1": "65be667d-789e-40a4-b94d-2266af3d8ee3",
+    "pad_sample_v2": "0e38a0b5-9959-4c01-a98b-c2e1ec923d1e",
+    "sfx_sample_v2": "69af94fd-d45a-469b-85e3-705169b67546",
+    "pad_full": "0bc677e6-0ca7-4966-81c0-19b8d68239ec",
+    "sfx_full": "51e54cc9-6737-494c-a123-319b697cccc3"
+  },
+  "dur": {
+    "nivaan_s0_2": 22.67,
+    "nivaan_s1_1": 39.39,
+    "pad_sample": 72.1,
+    "sfx_sample": 72.1,
+    "stage_sample": 72.0,
+    "kishan_s0_2": 24.76,
+    "kishan_s1_1": 40.2,
+    "pad_sample_v2": 75.84,
+    "sfx_sample_v2": 75.84,
+    "stage_sample_v2": 75.73,
+    "pad_full": 451.08,
+    "sfx_full": 451.08,
+    "stage_full": 450.93
+  },
+  "clips_up": {
+    "stage_sample": "e26ed968-2a3d-4e50-950b-70944c210fe4",
+    "stage_sample_v2": "a15ca4b0-18b7-456a-a2f4-d18cd34f5e77",
+    "stage_full": "1919305a-7b54-484d-86e5-c71992e2e686"
+  }
+}

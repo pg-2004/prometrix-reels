@@ -1,0 +1,80 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=block" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;font-family:Poppins;color:#fff}
+.m{position:absolute;inset:0;display:none}
+.card{position:absolute;overflow:hidden;border-radius:34px;background:radial-gradient(120% 110% at 62% 30%,#12335a 0%,#0a1d38 55%,#061225 100%);box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 2px rgba(77,208,225,.28) inset}
+svg text{font-family:Poppins;fill:#fff}
+.head{position:absolute;left:48px;top:40px;font:600 46px/1.1 Poppins}.rule{position:absolute;left:48px;top:112px;height:3px;width:664px;background:linear-gradient(90deg,#4ddcf0,rgba(77,220,240,.1));transform-origin:0 50%}
+.row{position:absolute;left:48px;width:680px;height:106px;display:flex;align-items:center;gap:28px}
+.row svg{flex:none;width:76px;height:76px}.row b{display:block;font:600 41px/1.15 Poppins}.row span{display:block;font:400 30px/1.25 Poppins;color:#b9d3e6}
+#lnote{position:absolute;left:48px;right:40px;bottom:30px;font:400 27px/1.3 Poppins;color:#ffd76a}
+/* end card */
+#end{background:radial-gradient(90% 100% at 50% 38%,#123a63 0%,#0a1f3c 55%,#050f20 100%)}
+.ec{position:absolute;left:0;right:0;text-align:center}
+#pmx{position:absolute;left:56px;top:44px;display:flex;align-items:center;gap:26px}
+#pmx .bd{width:132px;height:132px;border-radius:30px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 40px rgba(0,0,0,.35)}#pmx .bd img{height:104px}
+#pmx .wm{font:700 84px/1 Poppins;letter-spacing:-2px}#pmx .wm i{font-style:normal;color:#2bb3d1}#pmx .pr{font:600 24px/1 Poppins;letter-spacing:10px;color:#cfe3f2;margin-top:12px}
+#logo{position:absolute;left:700px;top:196px;width:520px;height:267px}
+#ep{top:484px;font:500 28px/1 Poppins;color:#4ddcf0;letter-spacing:6px}
+#gst{position:absolute;left:50%;top:560px;transform:translateX(-50%);text-align:center;white-space:nowrap}
+#guest{font:400 84px/1 "Times New Roman",Times,serif;text-shadow:0 6px 30px rgba(0,0,0,.5)}
+#qual{margin-top:14px;font:400 30px/1.3 Poppins;color:#cfe3f2}#clin{margin-top:6px;font:500 30px/1.3 Poppins;color:#4ddcf0}
+#host{top:758px;font:400 26px/1.3 Poppins;color:#9fb9cc}
+#see{top:816px;font:italic 400 44px/1 "Times New Roman",Times,serif;color:#ffd76a}
+#btn{position:absolute;left:50%;top:880px;transform:translateX(-50%);padding:18px 52px;border-radius:60px;background:#4ddcf0;color:#062038;font:600 32px/1 Poppins;white-space:nowrap;box-shadow:0 10px 40px rgba(77,220,240,.35)}
+#notes{bottom:22px;font:400 20px/1.5 Poppins;color:#9fb9cc}
+</style></head><body>
+<div class="m" id="lst"><div class="card" id="lcard"><div class="head" id="lhead"></div><div class="rule" id="lrule"></div><div id="lnote"></div></div></div>
+<div class="m" id="end">
+ <div id="pmx"><div class="bd"><img src="../frames_src/prometrix_P_color.png"></div><div><div class="wm">Prometrix<i>.ai</i></div><div class="pr">PRESENTS</div></div></div>
+ <svg id="logo" viewBox="0 0 800 410">
+  <g fill="none" stroke="#4ddcf0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+   <path id="steth" d="M70 60 C40 60 30 90 32 140 C36 210 80 250 130 250 C180 250 222 210 226 140 C228 90 218 60 188 60 M130 250 C130 330 160 352 214 352"/>
+   <path id="box" d="M214 262 H500 Q526 262 526 288 V352 Q526 378 500 378 H240 Q214 378 214 352 Z"/>
+   <path id="beat" d="M526 320 H580 L596 296 L612 344 L630 252 L650 372 L668 300 L684 320 H760"/></g>
+  <circle cx="70" cy="60" r="12" fill="#fff"/><circle cx="188" cy="60" r="12" fill="#fff"/>
+  <text x="258" y="92" font-size="76" font-weight="500">The</text><text x="252" y="226" font-size="150" font-weight="700" letter-spacing="-3">Doctor</text>
+  <text x="252" y="358" font-size="104" font-weight="700" style="fill:#4ddcf0">Is In</text></svg>
+ <div class="ec" id="ep">EPISODE 2 · UROLOGY</div>
+ <div id="gst"><div id="guest">Dr. Aditya Pradhan</div><div id="qual">MBBS, MS, DNB (Urology)</div><div id="clin">Shalby International Hospital, Gurugram</div></div>
+ <div class="ec" id="host">Host: Piyush, Prometrix</div>
+ <div class="ec" id="see">Milte hain agle episode mein.</div>
+ <div id="btn">Follow Prometrix.ai</div>
+ <div class="ec" id="notes">Health awareness only. This is not a diagnosis.  ·  AI-generated video.</div>
+</div>
+<script>
+const $=i=>document.getElementById(i),C=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),R=(t,a,b)=>C((t-a)/(b-a)),E=x=>x*x*(3-2*x),O=x=>1-Math.pow(1-x,3),M=(a,b,x)=>a+(b-a)*x;
+const only=(...ids)=>['lst','end'].forEach(k=>$(k).style.display=ids.includes(k)?'block':'none');
+const S='fill="none" stroke="#4ddcf0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"',D='<circle cx="38" cy="38" r="35" fill="rgba(77,220,240,.16)" stroke="#4ddcf0" stroke-width="3.5"/>';
+const IC={ok:D+'<path d="M23 39 L34 50 L54 28" fill="none" stroke="#4ddcf0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>',
+ hm:'<circle cx="38" cy="38" r="35" fill="rgba(255,212,0,.13)" stroke="#ffd400" stroke-width="3.5"/><path d="M38 20 V43" stroke="#ffd400" stroke-width="7" stroke-linecap="round"/><circle cx="38" cy="55" r="4.5" fill="#ffd400"/>',
+ wave:D+`<path ${S} d="M16 38 C20 30 24 30 28 38 C32 46 36 46 40 38"/><path ${S} d="M26 26 C34 20 40 26 40 38 C40 50 34 56 26 50" opacity=".55"/><circle cx="54" cy="38" r="8" fill="#ffd76a" stroke="none"/>`,
+ scope:D+`<path ${S} d="M14 52 C26 52 30 40 40 40 C50 40 52 28 62 24"/><circle cx="62" cy="24" r="4" fill="#ffd76a" stroke="none"/>`,
+ cut:D+`<path ${S} d="M20 46 C28 28 48 28 56 46"/><path d="M38 31 V45" stroke="#ff7a69" stroke-width="5" stroke-linecap="round"/>`,
+ drop:D+`<path d="M38 17 C38 17 24 34 24 43 A14 14 0 0 0 52 43 C52 34 38 17 38 17Z" fill="#4ddcf0" opacity=".85"/>`,
+ salt:D+`<rect x="26" y="30" width="24" height="26" rx="5" fill="none" stroke="#4ddcf0" stroke-width="4"/><path ${S} d="M28 30 L30 22 H46 L48 30"/><path d="M22 60 L54 16" stroke="#ff7a69" stroke-width="4.5" stroke-linecap="round"/>`,
+ sun:D+`<circle cx="38" cy="38" r="9" fill="#ffd76a" stroke="none"/><path d="M38 17 V23 M38 53 V59 M17 38 H23 M53 38 H59 M23 23 L27 27 M49 49 L53 53 M53 23 L49 27 M27 49 L23 53" stroke="#ffd76a" stroke-width="4" stroke-linecap="round"/>`,
+ bed:D+`<path ${S} d="M17 52 V30 M17 44 H60 V52 M60 44 V36 Q60 34 56 34 H34 V44"/><circle cx="26" cy="38" r="5" fill="#4ddcf0" stroke="none"/>`,
+ walk:D+`<circle cx="40" cy="20" r="5" fill="#4ddcf0" stroke="none"/><path ${S} d="M40 27 L36 42 L28 56 M36 42 L46 50 L46 60 M38 31 L28 36 M38 31 L48 38"/>`};
+const num=n=>D+`<text x="38" y="52" text-anchor="middle" font-size="40" font-weight="700" style="fill:#4ddcf0">${n}</text>`;
+// side, title, rows [icon, bold, small, when], card appears at, note [text, when]
+const Q={
+ stones:['right','Pathri ke ilaaj',[['wave','Shock wave','pathri ko todna',1.0],['scope','Patli doorbeen','pathri nikalna',3.4],['cut','Peeth mein chhota cheera','badi pathri ke liye',6.2]],.4,null],
+ prevent:['right','Pathri dobara na ho',[['drop','Paani zyada','peshaab halka peela ya saaf',1.0],['salt','Namak kam','khaane mein',5.1],['sun','Garmi ya paseena','toh paani aur badhaiye',6.6]],.4,null],
+ rob1:['right','Robotic surgery mein',[['drop','Khoon','kam beh sakta hai',3.0],['cut','Cheere','chhote hote hain',4.9]],.4,['Open surgery ke muqable',1.0]],
+ rob2:['right','Robotic surgery mein',[['drop','Khoon','kam beh sakta hai',-9],['cut','Cheere','chhote hote hain',-9],['bed','Hospital mein','kam rukna padta hai',1.0],['walk','Aam kaam par','jaldi laut sakte hain',3.0]],-9,['Recovery har mareez ke hisaab se alag hoti hai.',5.6]],
+ recap:['left','Yaad rakhiye',[[num(1),'Peshaab mein khoon','kabhi mat taliye',1.9],[num(2),'PSA','sirf ek number poori kahani nahi',4.2],[num(3),'Pehle jaanch','phir ilaaj',6.9]],.5,null]};
+let built=null,rows=[];
+function list(t,k){only('lst');const [side,title,R0,A,note]=Q[k];const H=140+R0.length*118+(note?70:34);
+ if(built!=k){built=k;$('lhead').textContent=title;rows.forEach(r=>r.remove());rows=R0.map((r,i)=>{const d=document.createElement('div');d.className='row';d.style.top=(140+i*118)+'px';d.innerHTML=`<svg viewBox="0 0 76 76">${IC[r[0]]||r[0]}</svg><div><b${r[1].length>22?' style="font-size:35px"':''}>${r[1]}</b><span>${r[2]}</span></div>`;$('lcard').appendChild(d);return d});$('lnote').textContent=note?note[0]:''}
+ const c=$('lcard').style,inn=O(R(t,A,A+.5)),dx=(1-inn)*90*(side=='right'?1:-1);c.width=(side=='right'?760:860)+'px';c.height=H+'px';c.top=(side=='right'?58:92)+'px';c.left=((side=='right'?1120:30)+dx)+'px';c.opacity=inn;$('lrule').style.transform=`scaleX(${E(R(t,A+.25,A+.8))})`;
+ $('lnote').style.opacity=note?O(R(t,note[1],note[1]+.5)):0;
+ rows.forEach((r,i)=>{const s=R0[i][3],o=O(R(t,s,s+.4)),nx=i+1<R0.length?R0[i+1][3]:1e9,dim=0;r.style.opacity=o;r.style.transform=`translateX(${(1-o)*36}px)`})}
+// end card: t = seconds from its first frame
+function end(t){only('end');const s=(a,d=.6)=>O(R(t,a,a+d));const lg=s(.15,.7);const pm=s(0,.6);$('pmx').style.opacity=pm;$('pmx').style.transform=`translateX(${(1-pm)*-30}px)`;const tc=s(1.1);$('gst').style.opacity=tc;$('gst').style.transform=`translateX(-50%) translateY(${(1-tc)*20}px)`;$('logo').style.opacity=lg;$('logo').style.transform=`scale(${M(.94,1,lg)})`;
+ for(const [i,a] of [['steth',.25],['box',.55],['beat',.8]]){const p=$(i),L=p.getTotalLength();p.style.strokeDasharray=`${L*E(R(t,a,a+.7))} ${L}`}
+ [['ep',.9],['host',1.7],['see',3.4],['notes',1.9]].forEach(([i,a])=>{$(i).style.opacity=s(a);$(i).style.transform=`translateY(${(1-s(a))*20}px)`});
+ const b=s(4.2,.45);$('btn').style.opacity=b;$('btn').style.transform=`translateX(-50%) scale(${M(.85,1,b)})`}
+window.render=(m,t,k)=>({list,end})[m](t,k);window.ready=Promise.all([document.fonts.load('600 46px Poppins'),document.fonts.load('700 46px Poppins'),document.fonts.load('400 34px Poppins'),...[...document.images].map(i=>i.decode())]).then(()=>1);
+</script></body></html>

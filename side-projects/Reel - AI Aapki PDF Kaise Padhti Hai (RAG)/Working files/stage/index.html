@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700;800&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0b1a34}
+body{font-family:Inter,sans-serif;color:#fff;position:relative}
+canvas{position:absolute;left:0;top:0}
+.abs{position:absolute}
+.mono{font-family:'JetBrains Mono',monospace}
+#topband{position:absolute;left:0;top:0;width:1080px;height:205px;background:linear-gradient(#081127,#0a152d);border-bottom:1px solid rgba(120,160,230,.12)}
+#sys{left:52px;top:228px;font-size:25px;letter-spacing:4px;color:#9fb3d6}
+#sys b{color:#f5c518;font-weight:700}
+#step{left:52px;top:292px;font-size:21px;letter-spacing:3px;color:#9fb3d6;white-space:nowrap}
+#dots{right:52px;top:290px;display:flex;gap:9px}
+#dots i{width:17px;height:17px;border-radius:50%;border:2px solid #f5c518;display:block}
+#dots i.on{background:#f5c518}
+.hl{position:absolute;left:40px;width:1000px;top:330px;text-align:center;font-family:Anton,sans-serif;font-size:66px;letter-spacing:1px;line-height:1.08;text-transform:uppercase;white-space:nowrap}
+#illus{left:0;width:1080px;top:425px;text-align:center;font-size:19px;color:#93a6c8;opacity:0}
+.scene{position:absolute;left:0;top:0;width:1080px;height:1920px;display:none}
+.pill{position:absolute;font-family:'JetBrains Mono',monospace;font-weight:700;letter-spacing:2px;border-radius:10px;padding:10px 22px;white-space:nowrap;transform:translate(-50%,-50%)}
+.pill.y{color:#f5c518;border:2.5px solid #f5c518;background:rgba(10,20,40,.85)}
+.pill.c{color:#4fd8ff;border:2.5px solid #4fd8ff;background:rgba(10,20,40,.85)}
+.pill.w{color:#dfe8ff;border:2px solid #7d95c4;background:rgba(10,20,40,.85)}
+.pill.g{color:#3ee08f;border:2.5px solid #3ee08f;background:rgba(10,20,40,.85)}
+.pill.r{color:#ff5a6e;border:2.5px solid #ff5a6e;background:rgba(10,20,40,.85)}
+.pill.solid{background:#f5c518;color:#1a1400;border:none}
+/* phone */
+#phone{position:absolute;left:0;top:0;width:580px;height:1180px;border-radius:70px;background:#121214;border:9px solid #3a3a40;box-shadow:0 40px 90px rgba(0,0,0,.6),inset 0 0 0 3px #1c1c20;transform-origin:50% 50%}
+#scr{position:absolute;left:12px;top:12px;right:12px;bottom:12px;border-radius:58px;background:#212121;overflow:hidden}
+.stat{position:absolute;top:22px;left:44px;right:40px;height:40px;font:600 24px Inter;color:#eee;display:flex;justify-content:space-between;align-items:center}
+.notch{position:absolute;top:18px;left:50%;width:150px;height:42px;border-radius:24px;background:#000;transform:translateX(-50%)}
+.bat{width:40px;height:20px;border:2px solid #ddd;border-radius:6px;padding:2px}.bat i{display:block;height:100%;background:#ddd;border-radius:2px}
+.phdr{position:absolute;top:88px;left:34px;font:700 30px Inter;color:#f2f2f2;display:flex;align-items:center;gap:12px}
+.spark{width:36px;height:36px}
+#empty{position:absolute;left:0;right:0;top:470px;text-align:center;font:600 30px Inter;color:#eee}
+#empty svg{width:64px;height:64px;display:block;margin:0 auto 22px}
+.inbar{position:absolute;left:24px;right:24px;bottom:28px;height:84px;border-radius:42px;background:#303030;display:flex;align-items:center;padding:0 16px 0 30px;font:500 25px Inter;color:#9a9a9a;gap:14px}
+.inbar .send{margin-left:auto;width:54px;height:54px;border-radius:50%;background:#eee;color:#111;display:flex;align-items:center;justify-content:center;font:800 28px Inter}
+#chip{position:absolute;right:30px;top:180px;width:390px;height:104px;border-radius:24px;background:#2f2f2f;display:flex;align-items:center;gap:18px;padding:0 20px}
+.pdfi{width:64px;height:64px;border-radius:14px;background:#e5484d;color:#fff;font:800 19px Inter;display:flex;align-items:center;justify-content:center;flex:none}
+#chip b{display:block;font:700 22px Inter;color:#f2f2f2}#chip span{font:500 19px Inter;color:#a8a8a8}
+#qb{position:absolute;right:30px;top:302px;max-width:460px;border-radius:28px;background:#303030;padding:18px 26px;font:600 24px Inter;color:#f2f2f2}
+#botav{position:absolute;left:30px;top:405px;width:44px;height:44px}
+#tdots{position:absolute;left:92px;top:417px;display:flex;gap:10px}#tdots i{width:16px;height:16px;border-radius:50%;background:#bbb;display:block}
+#ans{position:absolute;left:30px;right:30px;top:470px}
+#ans h3{font:800 33px Inter;color:#fff;margin-bottom:14px}
+#ans p{font:500 23px/1.45 Inter;color:#d6d6d6;margin-bottom:22px}
+.src{display:inline-flex;align-items:center;gap:10px;border:2px solid #555;border-radius:30px;padding:10px 20px;font:600 21px Inter;color:#e8e8e8}
+.src i{font-style:normal;color:#ff8f8f}
+/* paper stack */
+#stack{position:absolute;left:0;top:0;width:420px;height:560px}
+.sheet{position:absolute;left:0;top:0;width:400px;height:500px;border-radius:6px;background:#f4f4f2;border:1px solid #c9ccd2;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.sheet:before{content:'';position:absolute;left:46px;right:46px;top:66px;bottom:50px;background:repeating-linear-gradient(#f4f4f2 0 26px,#cfd3da 26px 30px)}
+.sheet:after{content:'';position:absolute;left:46px;top:30px;width:120px;height:14px;background:#e5484d;opacity:.85}
+/* RAG */
+#ragT{left:0;width:1080px;top:560px;text-align:center;font:500 25px 'JetBrains Mono';letter-spacing:6px;color:#9fb3d6}
+#rag{left:0;width:1080px;top:600px;text-align:center;font:400 290px/1 Anton;color:#f5c518;text-shadow:0 0 40px rgba(245,197,24,.55),0 0 90px rgba(245,197,24,.3)}
+#ragS{left:0;width:1080px;top:925px;text-align:center;font:500 38px Inter;color:#e6ecf7}
+.bx{position:absolute;width:350px;height:118px;border-radius:16px;display:flex;align-items:center;justify-content:center;font:800 40px 'JetBrains Mono';letter-spacing:1px}
+.bx.c{border:3px solid #4fd8ff;color:#4fd8ff;background:rgba(79,216,255,.07);box-shadow:0 0 30px rgba(79,216,255,.2)}
+.bx.g{border:3px solid #3ee08f;color:#3ee08f;background:rgba(62,224,143,.07);box-shadow:0 0 30px rgba(62,224,143,.2)}
+.sub{position:absolute;width:350px;text-align:center;font:500 19px 'JetBrains Mono';letter-spacing:2px;color:#9fb3d6}
+.chev{position:absolute;font:900 54px Inter;color:#f5c518;letter-spacing:-8px}
+/* steps list */
+.srow{position:absolute;left:100px;width:880px;height:104px;border-radius:14px;border:2px solid rgba(120,160,230,.35);background:rgba(15,30,60,.7);display:flex;align-items:center;gap:34px;padding:0 36px;font:700 34px 'JetBrains Mono';letter-spacing:2px;color:#e8eefc}
+.srow b{font:400 50px Anton;color:#f5c518;width:30px}
+.srow.on{border:3px solid #f5c518;box-shadow:0 0 34px rgba(245,197,24,.3)}
+/* step scenes */
+.doc{background:#fbf8ef;border-radius:8px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.doc .tag{position:absolute;left:20px;top:18px;background:#e5484d;color:#fff;font:800 18px Inter;padding:4px 10px;border-radius:4px}
+.doc .ln{position:absolute;left:20px;right:20px;top:64px;bottom:20px;background:repeating-linear-gradient(#fbf8ef 0 16px,#c9ced8 16px 21px)}
+.scan{background:#d9ceb2;border-radius:6px;box-shadow:0 14px 34px rgba(0,0,0,.45);overflow:hidden;transform:rotate(-2deg)}
+.scan .ln{position:absolute;left:22px;right:30px;top:30px;bottom:24px;background:repeating-linear-gradient(#d9ceb2 0 17px,#8d8572 17px 22px)}
+.scan .sl{position:absolute;left:-10px;right:-10px;height:5px;background:#f5c518;box-shadow:0 0 18px #f5c518}
+.server{border:3px solid #6f8fd0;border-radius:14px;background:rgba(20,40,80,.85);padding:34px 26px;display:flex;flex-direction:column;gap:22px}
+.server i{display:block;height:12px;border-radius:6px;background:#3d5b96}
+.server i.on{background:#4fd8ff;box-shadow:0 0 14px #4fd8ff}
+.txt{font:700 23px/1.65 'JetBrains Mono';color:#fff;white-space:pre}
+.ocrbox{border:4px solid #f5c518;border-radius:16px;background:rgba(245,197,24,.08);box-shadow:0 0 36px rgba(245,197,24,.35);display:flex;align-items:center;justify-content:center;font:400 62px Anton;color:#f5c518}
+.card{position:absolute;border-radius:14px;background:#fbf8ef;color:#1c2333;border:3px solid #4a7dff;padding:16px 22px;font:600 24px/1.55 Inter;overflow:hidden}
+.card h4{font:800 20px 'JetBrains Mono';color:#2f5fe0;margin-bottom:6px;letter-spacing:1px}
+.card .bar{height:11px;border-radius:5px;background:#c9ced8;margin:12px 0}
+.card .hi{background:#ffd84a;border-radius:4px;padding:0 6px;margin:0 -6px}
+.cut{position:absolute;left:40px;width:450px;height:0;border-top:3px dashed #f5c518;transform-origin:0 0}
+.cut span{position:absolute;left:-36px;top:-22px;font-size:30px;color:#f5c518}
+.vch{position:absolute;width:80px;text-align:center;font:900 54px/0.55 Inter;color:#f5c518}
+.ppill{position:absolute;transform:translate(-50%,-50%);background:#fff7d6;color:#1b1b1b;border:3px solid #f5c518;border-radius:12px;font:800 24px 'JetBrains Mono';padding:10px 20px;box-shadow:0 0 24px rgba(245,197,24,.4)}
+.pl{background:#f4f1e6;color:#1c2333;border-radius:6px;font:600 21px 'JetBrains Mono';padding:8px 14px;margin-bottom:10px;white-space:nowrap;overflow:hidden}
+#fol{position:absolute;left:540px;top:1000px;transform:translate(-50%,-50%);background:#4f6bff;color:#fff;font:800 64px Inter;padding:26px 110px;border-radius:30px;box-shadow:0 20px 60px rgba(79,107,255,.55)}
+</style></head><body>
+<canvas id="bg" width="1080" height="1920"></canvas>
+<canvas id="cv" width="1080" height="1920"></canvas>
+<div id="topband"></div>
+<div id="sys" class="abs mono">SYSTEM DESIGN: <b>RAG</b></div>
+<div id="step" class="abs mono"></div>
+<div id="dots" class="abs"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div id="hlA" class="hl"></div><div id="hlB" class="hl"></div>
+<div id="illus" class="abs">(illustrative numbers)</div>
+
+<!-- S1 hook: stack + phone -->
+<div id="s1" class="scene">
+  <div id="stack"></div>
+  <div id="pages" class="pill y" style="font-size:24px">PAGES: 1 / 500</div>
+</div>
+
+<!-- phone (shared by several scenes) -->
+<div id="phone"><div id="scr">
+  <div class="notch"></div>
+  <div class="stat"><span>9:41</span><span class="bat"><i></i></span></div>
+  <div class="phdr"><svg class="spark" viewBox="0 0 24 24"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z" fill="#f2f2f2"/></svg>AI Chat <span style="color:#888;font-size:22px">&#9662;</span></div>
+  <div id="empty"><svg viewBox="0 0 24 24"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z" fill="none" stroke="#eee" stroke-width="1.4"/></svg>What can I help with?</div>
+  <div id="chip"><div class="pdfi">PDF</div><div><b>Car_Insurance_Policy.pdf</b><span id="chipS">PDF · 500 pages</span></div></div>
+  <div id="qb">Claim kitne din mein file karna hai?</div>
+  <svg id="botav" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#2f2f2f" stroke="#555"/><path d="M12 5l1.5 4.5L18 11l-4.5 1.5L12 17l-1.5-4.5L6 11l4.5-1.5z" fill="#eee"/></svg>
+  <div id="tdots"><i></i><i></i><i></i></div>
+  <div id="ans"><h3 id="ansH">Claim: 7 din ke andar.</h3><p id="ansP">Accident ke baad 7 din ke andar claim file karna hota hai.</p><div id="ansS" class="src"><i>&#128196;</i> Car_Insurance_Policy.pdf · page 214</div></div>
+  <div id="ans2" style="position:absolute;left:30px;right:30px;top:470px"><h3 style="font:800 33px Inter;color:#ff5a6e;margin-bottom:14px">Claim: 48 ghante ke andar.</h3><p style="font:500 23px/1.45 Inter;color:#d6d6d6;margin-bottom:22px">Claim 48 ghante mein file karna hota hai, FIR ke saath.</p><div class="src" style="border-color:#ff5a6e"><i>&#128196;</i> Car_Insurance_Policy.pdf · page 87</div></div>
+  <div id="wcard" style="position:absolute;left:24px;right:24px;top:790px;border:3px solid #ff5a6e;border-radius:20px;background:rgba(255,90,110,.13);padding:20px 24px"><div class="mono" style="font-size:20px;color:#ff5a6e;font-weight:800;letter-spacing:1px">GALAT CHUNK MILA · p.87</div><div style="font:700 27px Inter;color:#fff;margin:10px 0 8px">Theft: FIR + claim 48 ghante mein</div><div style="font:500 22px Inter;color:#ff9aa8">(sawaal accident ka tha)</div></div>
+  <div id="stamp" style="position:absolute;left:420px;top:400px;width:120px;height:120px;border:6px solid #ff5a6e;border-radius:18px;color:#ff5a6e;font:900 84px/104px Inter;text-align:center">&#10007;</div>
+  <div class="inbar"><span style="font-size:32px;color:#bbb">+</span>Ask anything<div class="send">&#8593;</div></div>
+</div></div>
+
+<!-- S2 grid -->
+<div id="s2" class="scene">
+  <div id="g600" class="pill w" style="left:540px;top:505px;font-size:24px">500 PAGES = ~600 PIECES</div>
+  <div id="gq" class="pill" style="left:540px;top:505px;font-size:28px;background:#fff7d6;color:#1b1b1b;border:3px solid #f5c518;border-radius:40px;font-family:Inter;letter-spacing:0;font-weight:700">&#10067; Claim kitne din mein file karna hai?</div>
+  <div id="gok" class="pill y" style="left:540px;top:1330px;font-size:28px">SIRF YE 5 PADHE &#10003;</div>
+  <div id="gkp" class="pill c" style="left:540px;top:1330px;font-size:28px">KAUNSE 5? KAISE PATA?</div>
+</div>
+
+<!-- S3 RAG -->
+<div id="s3" class="scene">
+  <div id="ragT" class="abs">THIS IS CALLED</div>
+  <div id="rag" class="abs">RAG</div>
+  <div id="ragS" class="abs">Retrieval-Augmented Generation</div>
+  <div id="bx1" class="bx c" style="left:100px;top:1060px">1 · SEARCH</div>
+  <div id="bxc" class="chev" style="left:494px;top:1083px">&#8250;&#8250;&#8250;</div>
+  <div id="bx2" class="bx g" style="left:630px;top:1060px">2 · ANSWER</div>
+  <div id="sb1" class="sub" style="left:100px;top:1200px">R = RETRIEVE</div>
+  <div id="sb2" class="sub" style="left:630px;top:1200px">G = GENERATE</div>
+</div>
+
+<!-- S4 the 6 steps -->
+<div id="s4" class="scene"></div>
+
+<!-- S5 step 1: PDF -> text, OCR -->
+<div id="s5" class="scene">
+  <div id="d1" class="abs doc" style="left:60px;top:600px;width:200px;height:260px"><div class="tag">PDF</div><div class="ln"></div></div>
+  <div id="d1p" class="pill w" style="left:160px;top:905px;font-size:20px">500 PAGES</div>
+  <div id="ch1" class="chev" style="left:278px;top:690px">&#8250;&#8250;</div>
+  <div id="srv" class="abs server" style="left:360px;top:600px;width:200px;height:260px"><i></i><i></i><i></i><i></i><i></i></div>
+  <div id="srvL" class="abs mono" style="left:360px;width:200px;top:885px;text-align:center;font-size:20px;color:#9fb3d6;letter-spacing:3px">SERVER</div>
+  <div id="ch2" class="chev" style="left:578px;top:690px">&#8250;&#8250;</div>
+  <div id="tx1" class="abs txt" style="left:665px;top:612px;width:400px"></div>
+  <div id="tx1ok" class="pill g" style="left:735px;top:880px;font-size:21px">TEXT &#10003;</div>
+  <div id="d2" class="abs scan" style="left:60px;top:1010px;width:200px;height:260px"><div class="ln"></div><div id="scl" class="sl"></div></div>
+  <div id="d2p" class="pill w" style="left:160px;top:1315px;font-size:20px">&#128247; SCANNED</div>
+  <div id="ch3" class="chev" style="left:278px;top:1100px">&#8250;&#8250;</div>
+  <div id="ocr" class="abs ocrbox" style="left:372px;top:1060px;width:176px;height:160px">OCR</div>
+  <div id="ch4" class="chev" style="left:578px;top:1100px">&#8250;&#8250;</div>
+  <div id="tx2" class="abs txt" style="left:665px;top:1022px;width:400px"></div>
+  <div id="ocrC" class="abs" style="left:190px;top:1400px;width:700px;height:210px;border:3px solid #f5c518;border-radius:16px;background:rgba(10,20,40,.92);text-align:center;padding-top:22px"><div class="mono" style="font-size:21px;letter-spacing:5px;color:#9fb3d6">THIS IS CALLED</div><div style="font:400 92px/1.1 Anton;color:#f5c518">OCR</div><div style="font:500 25px Inter;color:#dfe8ff">photo se text read karna</div></div>
+</div>
+
+<!-- S6 step 2: chunks, overlap, 500 -> 600 -->
+<div id="s6" class="scene">
+  <div id="pg" class="abs doc" style="left:60px;top:520px;width:420px;height:920px"><div class="ln" style="top:40px;background:repeating-linear-gradient(#fbf8ef 0 22px,#c9ced8 22px 28px)"></div></div>
+  <div class="cut" style="top:704px"><span>&#9986;</span></div><div class="cut" style="top:888px"><span>&#9986;</span></div>
+  <div class="cut" style="top:1072px"><span>&#9986;</span></div><div class="cut" style="top:1256px"><span>&#9986;</span></div>
+  <div class="card cc" style="left:540px;top:520px;width:480px;height:150px"><h4>CHUNK 212 · p.213</h4><div class="bar"></div><div class="bar" style="width:70%"></div></div>
+  <div class="card cc" style="left:540px;top:704px;width:480px;height:150px"><h4>CHUNK 213 · p.213</h4><div class="bar"></div><div class="bar" style="width:80%"></div></div>
+  <div class="card cc" style="left:540px;top:888px;width:480px;height:150px"><h4>CHUNK 214 · p.214</h4><div class="bar"></div><div class="bar" style="width:65%"></div></div>
+  <div class="card cc" style="left:540px;top:1072px;width:480px;height:150px"><h4>CHUNK 215 · p.214</h4><div class="bar"></div><div class="bar" style="width:75%"></div></div>
+  <div class="card cc" style="left:540px;top:1256px;width:480px;height:150px"><h4>CHUNK 216 · p.215</h4><div class="bar"></div><div class="bar" style="width:60%"></div></div>
+  <div id="c400" class="pill y" style="left:540px;top:1510px;font-size:27px">1 CHUNK &#8776; 400 WORDS</div>
+  <div id="ovA" class="card" style="left:50px;top:560px;width:478px;height:520px;font-size:30px"><h4>CHUNK 214 · p.214</h4>7.2 Claim Intimation<br>Accident claims must be filed within 7 days of the incident. With a valid reason, a<br><span class="hi">late claim may be accepted</span></div>
+  <div id="ovB" class="card" style="left:552px;top:560px;width:478px;height:520px;font-size:30px"><h4>CHUNK 215 · p.214</h4><span class="hi">late claim may be accepted</span><br>at the company's discretion.<br>7.3 Documents<br>Keep the FIR copy and repair bills ready.</div>
+  <div id="ovP" class="pill y" style="left:540px;top:1175px;font-size:25px">SAME LINE · DONO CHUNKS MEIN</div>
+  <div id="big" class="abs" style="left:120px;top:700px;width:840px;height:540px;border-radius:26px;background:rgba(14,32,70,.97);border:2px solid rgba(120,160,230,.5);text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.6)">
+    <div id="b500" style="font:800 100px Inter;margin-top:56px">500 PAGES</div>
+    <div id="bch" class="vch" style="position:relative;width:auto;margin:22px 0 30px">&#8964;<br>&#8964;<br>&#8964;</div>
+    <div id="b600" style="font:800 104px Inter;color:#f5c518;text-shadow:0 0 30px rgba(245,197,24,.5)">~600 CHUNKS</div>
+  </div>
+</div>
+
+<!-- S7 step 3 (part A): chunk -> embedding model -> numbers -->
+<div id="s7" class="scene">
+  <div id="ecard" class="card" style="left:250px;top:500px;width:580px;height:230px"><h4>CHUNK 214 · p.214</h4>7.2 Claim Intimation<br>Accident claims must be filed<br>within 7 days of the incident.</div>
+  <div id="ech1" class="vch" style="left:500px;top:752px">&#8964;<br>&#8964;</div>
+  <div id="emod" class="bx c" style="left:190px;top:850px;width:700px;height:150px;font-size:44px">EMBEDDING MODEL</div>
+  <div id="ech2" class="vch" style="left:500px;top:1022px">&#8964;<br>&#8964;</div>
+  <div id="evec" class="abs" style="left:70px;top:1110px;width:940px;height:210px;border:3px solid #4fd8ff;border-radius:16px;background:rgba(8,24,48,.92);padding:20px 30px;box-shadow:0 0 34px rgba(79,216,255,.25)"><div class="mono" style="display:flex;justify-content:space-between;font-size:22px;font-weight:700;color:#4fd8ff">CHUNK 214 &#8594;<span style="color:#f5c518">1,536 NUMBERS</span></div><div id="evt" class="txt" style="font-size:36px;margin-top:10px"></div></div>
+  <div id="ecnt" class="pill y" style="left:540px;top:1400px;font-size:30px">0 NUMBERS</div>
+</div>
+
+<!-- S8/S9 overlays on the 3D view -->
+<div id="s8" class="scene">
+  <div id="vdbC" class="pill y" style="left:540px;top:1560px;font-size:25px">0 CHUNKS · NUMBERS + PAGE NO.</div>
+  <div id="procP" class="pill y" style="left:540px;top:1690px;font-size:26px">&#9203; UPLOAD: PROCESSING…</div>
+  <div id="idxP" class="pill g" style="left:540px;top:1560px;font-size:25px">INDEX: KUCH HOPS &#8594; TOP 5 · MILLISECONDS</div>
+</div>
+
+<!-- S10 step 6: prompt -> LLM -->
+<div id="s10" class="scene">
+  <div class="ppill pp" style="left:140px;top:560px">p.214</div><div class="ppill pp" style="left:340px;top:560px">p.214</div>
+  <div class="ppill pp" style="left:540px;top:560px">p.213</div><div class="ppill pp" style="left:740px;top:560px">p.215</div><div class="ppill pp" style="left:940px;top:560px">p.212</div>
+  <div id="pq" class="pill" style="left:540px;top:660px;font-size:28px;background:#fff7d6;color:#1b1b1b;border:3px solid #f5c518;border-radius:40px;font-family:Inter;letter-spacing:0;font-weight:700">&#10067; Claim kitne din mein file karna hai?</div>
+  <div id="pbox" class="abs" style="left:90px;top:730px;width:900px;height:660px;border:3px solid #f5c518;border-radius:18px;background:rgba(10,22,46,.95);padding:26px 34px;transform-origin:50% 0">
+    <div style="font:400 66px/1.1 Anton;color:#f5c518">PROMPT</div>
+    <div id="ponly" class="mono" style="display:inline-block;font-size:25px;color:#c9d4ea;margin:6px 0 18px;padding:4px 10px;margin-left:-10px;border-radius:6px">Answer ONLY from the context.</div>
+    <div class="mono" style="font-size:24px;color:#4fd8ff;font-weight:700;margin-bottom:12px">CONTEXT:</div>
+    <div class="pl">[p.214] …filed within 7 days of the incident…</div>
+    <div class="pl">[p.214] …late claim may be accepted…</div>
+    <div class="pl">[p.213] …7.1 Claim procedure: call the…</div>
+    <div class="pl">[p.215] …documents: FIR copy, repair bills…</div>
+    <div class="pl">[p.212] …definitions: "accident" means…</div>
+    <div id="pqq"><div class="mono" style="font-size:23px;color:#f5c518;font-weight:700;margin-top:14px">QUESTION:</div><div style="font:700 28px Inter;margin-top:4px">Claim kitne din mein file karna hai?</div></div>
+  </div>
+  <div id="lch" class="vch" style="left:500px;top:1150px">&#8964;<br>&#8964;</div>
+  <div id="llm" class="abs" style="left:240px;top:1240px;width:600px;height:230px;border:3px solid #b48cff;border-radius:22px;background:rgba(40,20,80,.65);box-shadow:0 0 50px rgba(180,140,255,.35);display:flex;flex-direction:column;align-items:center;justify-content:center"><div style="font:400 104px/1.1 Anton;color:#d7c2ff">&#129504; LLM</div><div class="mono" style="font-size:23px;color:#cbb8f5;letter-spacing:2px">answer likhne wala model</div></div>
+  <div id="llmP" class="pill" style="left:540px;top:1560px;font-size:25px;color:#b48cff;border:2.5px solid #b48cff;background:rgba(10,20,40,.85)">LLM PADHTA HAI SIRF YE PROMPT</div>
+</div>
+
+<!-- S13 ending overlays -->
+<div id="s13" class="scene">
+  <div id="cmt" class="pill y" style="left:540px;top:1480px;font-size:27px">&#128172; COMMENT: ISKO FIX KAISE KAROGE?</div>
+  <div id="shr" class="pill c" style="left:540px;top:1180px;font-size:32px">YE REEL US DOST KO BHEJO</div>
+  <div id="shr2" class="pill y" style="left:540px;top:1275px;font-size:21px">JO HAR PDF AI KO DEKE SOCHTA HAI… HO GAYI PADHAI &#128218;</div>
+  <div id="fol">FOLLOW</div>
+</div>
+
+<script src="words.js"></script>
+<script>
+const W = 1080, H = 1920, $ = id => document.getElementById(id);
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const P = (t, a, b) => cl((t - a) / (b - a));
+const eo = x => 1 - Math.pow(1 - x, 3), eio = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const back = x => { const c = 1.7; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const lerp = (a, b, x) => a + (b - a) * x;
+window.CUE_MISS = [];
+const L = k => VO.lines[k];
+function cue(k, sub, nth = 0, end = false) {           // time of the nth word in line k that contains sub
+  const ws = (L(k) || {words: []}).words.filter(w => w[0].includes(sub));
+  if (!ws.length) { if (!CUE_MISS.includes(k + ':' + sub)) CUE_MISS.push(k + ':' + sub); return L(k) ? L(k).start : 0; }
+  const w = ws[Math.min(nth < 0 ? ws.length + nth : nth, ws.length - 1)]; return end ? w[2] : w[1];
+}
+let rng = 7; const rnd = () => (rng = (rng * 16807) % 2147483647) / 2147483647;
+
+/* ---------- background: blueprint tiles (static) ---------- */
+(() => {
+  const g = $('bg').getContext('2d'), gr = g.createLinearGradient(0, 0, 0, H);
+  gr.addColorStop(0, '#0c1c3a'); gr.addColorStop(1, '#0a1730'); g.fillStyle = gr; g.fillRect(0, 0, W, H);
+  const s = 36; for (let y = 205; y < H; y += s) for (let x = 0; x < W; x += s) {
+    const v = .05 + rnd() * .06; g.fillStyle = `rgba(90,130,200,${v})`; g.fillRect(x + 2, y + 2, s - 4, s - 4);
+  }
+  const vg = g.createRadialGradient(540, 1000, 300, 540, 1000, 1250); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,.45)');
+  g.fillStyle = vg; g.fillRect(0, 0, W, H);
+})();
+const cv = $('cv'), ctx = cv.getContext('2d');
+
+/* ---------- headline + step header ---------- */
+// [time, text, colour]; colour y c g r p w
+const COL = {y: '#f5c518', c: '#4fd8ff', g: '#3ee08f', r: '#ff5a6e', p: '#b48cff', w: '#ffffff'};
+let HL = [], STEPS = [];
+function headline(t) {
+  let i = -1; for (let j = 0; j < HL.length; j++) if (t >= HL[j][0]) i = j;
+  const A = $('hlA'), B = $('hlB');
+  const set = (el, k, op, dy) => { if (k < 0 || !HL[k][1]) { el.style.opacity = 0; return; } el.textContent = HL[k][1]; el.style.color = COL[HL[k][2]];
+    el.style.opacity = op; el.style.transform = `translateY(${dy}px)`; el.style.textShadow = HL[k][2] === 'w' ? 'none' : `0 0 24px ${COL[HL[k][2]]}55`; };
+  if (i < 0) { set(A, -1); set(B, -1); return; }
+  const p = eo(P(t, HL[i][0], HL[i][0] + .3));
+  set(A, i, p, (1 - p) * 26); set(B, p < 1 ? i - 1 : -1, 1 - p, -p * 26);
+}
+function stepHdr(t) {
+  let s = null; for (const x of STEPS) if (t >= x[0]) s = x;
+  const el = $('step'), d = $('dots');
+  if (!s || !s[1]) { el.style.opacity = 0; d.style.opacity = 0; return; }
+  const p = eo(P(t, s[0], s[0] + .3)); el.textContent = '— ' + s[1]; el.style.opacity = p; d.style.opacity = p;
+  [...d.children].forEach((c, i) => c.classList.toggle('on', i < s[2]));
+}
+function sc(id, on) { $(id).style.display = on ? 'block' : 'none'; return on; }
+function vis(el, op, tf) { el = typeof el === 'string' ? $(el) : el; el.style.opacity = cl(op); if (tf !== undefined) el.style.transform = tf; el.style.visibility = op <= 0.001 ? 'hidden' : 'visible'; }
+const pillT = (x = 0, y = 0, s = 1) => `translate(-50%,-50%) translate(${x}px,${y}px) scale(${s})`;
+
+/* ---------- timing (from the voice) ---------- */
+const T = {};
+function build() {
+  T.l02 = L('l02').start; T.l03 = L('l03').start; T.l04 = L('l04').start; T.l05 = L('l05').start; T.l06 = L('l06').start; T.l07 = L('l07').start;
+  T.five = cue('l03', 'पाँच', -1); T.brk = cue('l03', 'टुकड़ों'); T.nahi = cue('l03', 'नहीं'); T.rag = cue('l05', 'रैग'); T.search = cue('l05', 'ढूँढो'); T.answer = cue('l05', 'जवाब');
+  HL = [[.12, '500 page PDF → 3 sec mein answer?', 'y'], [T.l02 - .05, '3 sec · page number ke saath', 'w'],
+        [T.l03 - .1, 'AI poori PDF nahi padhti', 'w'], [T.five - .1, 'Sirf 5 pieces padhe', 'y'], [T.l04 - .1, '600 mein se wahi 5 kaise?', 'c'],
+        [T.l05 - .25, '', 'w'], [T.l06 - .15, '', 'w']];
+  for (let i = 8; i <= 18; i++) { const k = 'l' + String(i).padStart(2, '0'); T[k] = L(k).start; }
+  T.end = VO.len;
+  // step 1
+  T.up1 = cue('l07', 'Upload'); T.srv = cue('l07', 'server'); T.txt1 = cue('l07', 'text'); T.scan = cue('l07', 'scanned'); T.ocr = cue('l07', 'OCR'); T.txt2 = cue('l07', 'text', 1);
+  // step 2
+  T.cut = cue('l08', 'काटा'); T.chunks = cue('l08', 'chunks'); T.w400 = cue('l08', 'चार'); T.ovl = cue('l08', 'overlap'); T.line = cue('l08', 'line');
+  T.p500 = cue('l09', 'पाँच'); T.c600 = cue('l09', 'छह');
+  // step 3
+  T.ech = cue('l10', 'chunk'); T.emb = cue('l10', 'embedding'); T.out = cue('l10', 'बाहर'); T.num = cue('l10', 'numbers'); T.ye = cue('l10', 'ये'); T.mean = cue('l10', 'मतलब');
+  T.kitne = cue('l11', 'कितने'); T.alag = cue('l11', 'words'); T.paas = cue('l11', 'पास');
+  // step 4
+  T.sare = cue('l12', 'सारे'); T.vec = cue('l12', 'vector'); T.db = cue('l12', 'database'); T.up = cue('l12', 'upload'); T.hoJ = cue('l12', 'जाता');
+  // step 5
+  T.sawal = cue('l13', 'सवाल'); T.bd = cue('l13', 'बदलता'); T.kaun = cue('l13', 'कौन'); T.close = cue('l13', 'close');
+  T.cmp = cue('l14', 'compare'); T.nahi2 = cue('l14', 'नहीं'); T.idx = cue('l14', 'index'); T.kuch = cue('l14', 'कुछ'); T.top5 = cue('l14', 'पाँच'); T.ms = cue('l14', 'Milliseconds');
+  // step 6
+  T.p5 = cue('l15', 'पाँच'); T.sw6 = cue('l15', 'सवाल'); T.bante = cue('l15', 'बनते'); T.prm = cue('l15', 'prompt'); T.only = cue('l15', 'सिर्फ़'); T.llm = cue('l15', 'LLM'); T.yahi = cue('l15', 'यही');
+  // answer, wrong chunk, ending
+  T.aata = cue('l16', 'आता'); T.pg16 = cue('l16', 'page');
+  T.g1 = cue('l17', 'गलत'); T.theft = cue('l17', 'theft'); T.to = cue('l17', 'तो'); T.g2 = cue('l17', 'गलत', -1);
+  T.cmt = cue('l18', 'Comment'); T.reel = cue('l18', 'reel'); T.jo = cue('l18', 'जो'); T.ho = cue('l18', 'हो'); T.padh = cue('l18', 'पढ़ाई');
+  HL.push(
+    [T.l07 - .1, 'Upload → server text nikaalta hai', 'c'], [T.scan - .1, 'Scanned page? OCR = photo → text', 'w'],
+    [T.l08 - .1, 'Text → chhote pieces = chunks', 'y'], [T.ovl - .1, 'Overlap: line beech mein na kate', 'y'], [T.l09 - .1, '500 pages → ~600 chunks', 'w'],
+    [T.l10 - .1, 'Chunk → 1,536 numbers', 'c'], [T.mean - .1, 'Numbers = meaning, words nahi', 'y'], [T.alag - .1, 'Words alag · numbers close', 'g'],
+    [T.l12 - .1, 'Vector database = numbers se search', 'y'], [T.up - .1, 'Ye sab upload pe hi ho jaata hai', 'w'],
+    [T.l13 - .1, 'Tumhara question → numbers', 'y'], [T.kaun - .1, 'Sabse close chunks kaunse?', 'c'], [T.l14 - .1, '600 se ek-ek compare? Nahi', 'r'], [T.idx - .1, 'Shortcut index → top 5', 'g'],
+    [T.l15 - .1, '5 chunks + question = prompt', 'y'], [T.llm - .1, 'LLM = answer likhne wala model', 'p'],
+    [T.l16 - .2, 'Answer → wapas screen pe', 'w'], [T.l17 - .1, 'Agar search galat chunk laaye?', 'r'], [T.to - .1, 'Galat chunk = galat answer', 'r'],
+    [T.l18 - .1, 'Isko fix kaise karoge? Comment karo', 'y'], [T.reel - .15, 'Ye reel us dost ko bhejo', 'c'], [T.ho - .1, 'Follow karo', 'y']);
+  STEPS = [[0, null], [T.l07 - .1, 'STEP 1/6 · PDF → TEXT', 1], [T.l08 - .1, 'STEP 2/6 · CHUNKS', 2], [T.l10 - .1, 'STEP 3/6 · EMBEDDINGS', 3],
+           [T.l12 - .1, 'STEP 4/6 · VECTOR DATABASE', 4], [T.l13 - .1, 'STEP 5/6 · VECTOR SEARCH', 5], [T.l15 - .1, 'STEP 6/6 · PROMPT → LLM', 6], [T.l16 - .2, null]];
+}
+
+/* ---------- S1: paper stack + phone ---------- */
+const NS = 9;
+(() => { const st = $('stack'); for (let i = 0; i < NS; i++) { const d = document.createElement('div'); d.className = 'sheet'; st.appendChild(d); } })();
+function phoneAt(cx, cy, s, op = 1) { const p = $('phone'); p.style.left = (cx - 290) + 'px'; p.style.top = (cy - 590) + 'px'; p.style.transform = `scale(${s})`; vis(p, op); }
+function chat(t, o) {   // o: times {chip, q, dots, ans, ready}
+  vis('empty', 1 - P(t, o.chip - .2, o.chip));
+  vis('chip', eo(P(t, o.chip, o.chip + .3)), `translateY(${(1 - eo(P(t, o.chip, o.chip + .3))) * 30}px)`);
+  $('chipS').textContent = (o.ready !== undefined && t >= o.ready) ? 'PDF · 500 pages · ✓ ready' : 'PDF · 500 pages';
+  vis('qb', eo(P(t, o.q, o.q + .3)), `translateY(${(1 - eo(P(t, o.q, o.q + .3))) * 30}px)`);
+  const dOn = t >= o.dots && t < o.ans; vis('tdots', dOn ? 1 : 0); vis('botav', t >= o.dots ? 1 : 0);
+  [...$('tdots').children].forEach((d, i) => d.style.opacity = .35 + .65 * (.5 + .5 * Math.sin(t * 9 - i * 1.1)));
+  const a = P(t, o.ans, o.ans + .35); vis('ans', eo(a), `translateY(${(1 - eo(a)) * 24}px)`);
+  vis('ansS', eo(P(t, o.src, o.src + .3)), `scale(${lerp(.85, 1, back(P(t, o.src, o.src + .3)))})`);
+}
+function s1(t) {
+  if (!sc('s1', t < T.l03 + .5)) return;
+  const out = P(t, T.l03 - .2, T.l03 + .35);          // leave
+  const z = eio(P(t, T.l02 - .35, T.l02 + .25));       // camera to the phone
+  // paper stack lands sheet by sheet, then slides left
+  const sx = lerp(50, -170, z) - out * 300, sy = lerp(1000, 980, z);
+  $('stack').style.transform = `translate(${sx}px,${sy}px)`; $('stack').style.opacity = 1 - out;
+  [...$('stack').children].forEach((d, i) => { const a = .05 + i * .32, p = eo(P(t, a, a + .4));
+    d.style.transform = `translate(${(NS - i) * 4 + (1 - p) * -260}px,${-i * 16 + (1 - p) * -380}px) rotate(${(i % 2 ? -1 : 1) * (2 + i % 3) * (1 - p * .6)}deg)`; d.style.opacity = p; });
+  const n = Math.round(lerp(1, 500, eio(P(t, .2, 3.3)))); $('pages').textContent = `PAGES: ${n} / 500`;
+  vis('pages', P(t, .1, .35) * (1 - z), pillT(0, 0, 1)); $('pages').style.left = (sx + 220) + 'px'; $('pages').style.top = (sy + 470) + 'px';
+}
+function phone(t) {
+  // which scenes use the phone: S1 (0 → l03)
+  if (t < T.l03 + .4) {
+    const z = eio(P(t, T.l02 - .35, T.l02 + .25)), out = eio(P(t, T.l03 - .2, T.l03 + .35));
+    const enter = eo(P(t, 0, .5));
+    phoneAt(lerp(800, 560, z) + (1 - enter) * 200 + out * 420, lerp(1060, 1080, z), lerp(.78, 1.0, z) * (1 - out * .15), enter * (1 - out));
+    const q = T.l02 + .1;
+    chat(t, {chip: T.l02 - .15, q, dots: q + .45, ans: cue('l02', 'होता') - .1, src: cue('l02', 'होता') + .25});
+    wrongState(t, false); return;
+  }
+  // step 4/5: small phone rises during "upload", comes to centre for the question, then shrinks away into the 3D view
+  if (t > T.up - .4 && t < T.bd + .8) {
+    const a = eo(P(t, T.up - .3, T.up + .35)), z = eio(P(t, T.l13 - .25, T.l13 + .4)), ex = eio(P(t, T.bd, T.bd + .6));
+    let cx = 540, cy = lerp(lerp(2400, 1330, a), 1080, z), s = lerp(.56, 1, z);
+    cx = lerp(cx, 200, ex); cy = lerp(cy, 1560, ex); s *= 1 - ex * .6;
+    phoneAt(cx, cy, s, a * (1 - ex));
+    chat(t, {chip: T.up - .1, ready: T.hoJ, q: T.sawal - .05, dots: T.sawal + .5, ans: 1e9, src: 1e9});
+    wrongState(t, false); return;
+  }
+  // answer back on the phone, then the wrong chunk, then the ending (phone dims)
+  if (t > T.l16 - .5) {
+    const a = eo(P(t, T.l16 - .45, T.l16 + .15)), dim = P(t, T.reel - .2, T.reel + .3);
+    phoneAt(540, 1080, lerp(.88, 1, a), a * (1 - dim * .68));
+    chat(t, {chip: -1, ready: -1, q: -1, dots: T.l16 - .3, ans: T.aata - .25, src: T.pg16 - .05});
+    const pulse = P(t, T.pg16 - .05, T.pg16 + .5); if (pulse > 0 && t < T.g1) $('ansS').style.boxShadow = `0 0 ${30 * Math.sin(pulse * Math.PI)}px rgba(255,255,255,.6)`; else $('ansS').style.boxShadow = 'none';
+    wrongState(t, true); return;
+  }
+  vis('phone', 0);
+}
+function wrongState(t, on) {
+  if (!on) { ['ans2', 'wcard', 'stamp'].forEach(id => vis(id, 0)); return; }
+  const w = eo(P(t, T.g1 - .05, T.g1 + .3)), swap = eio(P(t, T.to - .1, T.to + .3));
+  vis('wcard', w * (1 - swap * .0), `translateY(${(1 - w) * 30}px) scale(${lerp(.92, 1, back(P(t, T.g1 - .05, T.g1 + .3)))})`);
+  $('wcard').style.boxShadow = t > T.theft - .05 && t < T.theft + .6 ? '0 0 30px rgba(255,90,110,.55)' : 'none';
+  if (swap > 0) { vis('ans', 1 - swap); }
+  vis('ans2', swap, `translateY(${(1 - swap) * 14}px)`);
+  const st = P(t, T.g2 - .1, T.g2 + .15); vis('stamp', eo(st), `rotate(-12deg) scale(${lerp(2.2, 1, eo(st))})`);
+}
+
+/* ---------- S2: 600 tiles ---------- */
+const GC = 24, GR = 25, GX = 112, GY = 600, TW = 30, TH = 24, GAPX = 7, GAPY = 6;   // grid 24x25 = 600
+const PICK5 = [[3, 4, 'p.213'], [17, 9, 'p.214'], [17, 10, 'p.214'], [7, 15, 'p.212'], [19, 19, 'p.215']];
+const tilePos = (c, r) => [GX + c * (TW + GAPX), GY + r * (TH + GAPY)];
+const tileSeed = Array.from({length: GC * GR}, () => rnd());
+function s2(t) {
+  if (!sc('s2', t > T.l03 - .4 && t < T.l05 + .2)) return;
+  const out = eio(P(t, T.l05 - .3, T.l05 + .1));
+  const lit = eo(P(t, T.five - .05, T.five + .45)), ask = eio(P(t, T.l04 - .1, T.l04 + .5));
+  ctx.save(); ctx.globalAlpha = 1 - out;
+  // one big PDF page first ("AI poori PDF padhti hi nahi"), crossed out, then it breaks into 600 tiles
+  const PX = 330, PY = 650, PWd = 420, PHt = 560, pin = eo(P(t, T.l03 - .2, T.l03 + .3)), brk = T.brk;
+  const pageA = pin * (1 - P(t, brk, brk + .25));
+  if (pageA > 0) {
+    ctx.globalAlpha = pageA; ctx.save(); ctx.translate(PX + PWd / 2, PY + PHt / 2); ctx.scale(lerp(.8, 1, pin), lerp(.8, 1, pin));
+    ctx.shadowColor = 'rgba(0,0,0,.5)'; ctx.shadowBlur = 40; ctx.fillStyle = '#f4f4f2'; ctx.fillRect(-PWd / 2, -PHt / 2, PWd, PHt); ctx.shadowBlur = 0;
+    ctx.fillStyle = '#e5484d'; ctx.fillRect(-PWd / 2 + 40, -PHt / 2 + 36, 90, 40); ctx.fillStyle = '#fff'; ctx.font = '800 22px Inter'; ctx.fillText('PDF', -PWd / 2 + 63, -PHt / 2 + 64);
+    ctx.fillStyle = '#c7ccd5'; for (let i = 0; i < 15; i++) ctx.fillRect(-PWd / 2 + 40, -PHt / 2 + 110 + i * 28, (PWd - 80) * (i % 4 === 3 ? .6 : .95), 7);
+    const x = eo(P(t, T.nahi - .05, T.nahi + .3));
+    if (x > 0) { ctx.strokeStyle = '#ff5a6e'; ctx.lineWidth = 16; ctx.lineCap = 'round'; ctx.shadowColor = '#ff5a6e'; ctx.shadowBlur = 20; const d = 150 * x;
+      ctx.beginPath(); ctx.moveTo(-d, -d); ctx.lineTo(d, d); ctx.moveTo(d, -d); ctx.lineTo(-d, d); ctx.stroke(); ctx.shadowBlur = 0; }
+    ctx.restore();
+  }
+  for (let r = 0; r < GR; r++) for (let c = 0; c < GC; c++) {
+    const sd = tileSeed[r * GC + c], a = eio(P(t, brk + sd * .45, brk + .55 + sd * .45)); if (t < brk) continue;
+    const [gx, gy] = tilePos(c, r), sx = PX + (c + .5) / GC * PWd - TW / 2, sy = PY + (r + .5) / GR * PHt - TH / 2;
+    const x = lerp(sx, gx, a), y = lerp(sy, gy, a) - Math.sin(a * Math.PI) * 60 * (sd - .3);
+    ctx.globalAlpha = (1 - out) * (1 - lit * .45);
+    ctx.fillStyle = a < 1 ? `rgb(${lerp(240, 79, a) | 0},${lerp(240, 120, a) | 0},${lerp(238, 196, a) | 0})` : '#4f78c4';
+    ctx.fillRect(x, y, TW * lerp(.6, 1, a), TH * lerp(.6, 1, a));
+    if (a >= 1) { ctx.fillStyle = 'rgba(160,190,240,.35)'; ctx.fillRect(x, y, TW, 3); }
+  }
+  // the 5 picked tiles
+  PICK5.forEach(([c, r, lab], i) => {
+    const p = eo(P(t, T.five - .05 + i * .08, T.five + .35 + i * .08)); if (p <= 0) return;
+    const [x, y] = tilePos(c, r), s = 1 + p * .5, w = TW * s, h = TH * s;
+    ctx.globalAlpha = (1 - out); ctx.shadowColor = '#f5c518'; ctx.shadowBlur = 30 * p;
+    ctx.fillStyle = '#f5c518'; ctx.beginPath(); ctx.roundRect(x + TW / 2 - w / 2, y + TH / 2 - h / 2, w, h, 5); ctx.fill(); ctx.shadowBlur = 0;
+    ctx.globalAlpha = (1 - out) * p; ctx.font = '700 17px JetBrains Mono'; ctx.strokeStyle = 'rgba(245,197,24,.6)'; ctx.lineWidth = 1.5;
+    const tx = x + TW / 2 + w / 2 + 8; ctx.fillStyle = 'rgba(8,16,34,.9)'; ctx.fillRect(tx, y + 1, 76, 24); ctx.strokeRect(tx, y + 1, 76, 24);
+    ctx.fillStyle = '#f5c518'; ctx.fillText(lab, tx + 8, y + 19);
+  });
+  // lines from the question to the 5 tiles
+  if (ask > 0) PICK5.forEach(([c, r], i) => {
+    const [x, y] = tilePos(c, r), p = eo(P(t, T.l04 + .2 + i * .1, T.l04 + .8 + i * .1)); if (p <= 0) return;
+    const x0 = 540, y0 = 530, x1 = lerp(x0, x + TW / 2, p), y1 = lerp(y0, y + TH / 2, p);
+    ctx.globalAlpha = (1 - out) * .95; ctx.strokeStyle = '#f5c518'; ctx.lineWidth = 2.2; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
+  });
+  ctx.restore();
+  vis('g600', P(t, T.brk + .6, T.brk + .9) * (1 - ask) * (1 - out), pillT(0, 0, 1));
+  vis('gq', ask * (1 - out), pillT(0, (1 - ask) * -20, lerp(.9, 1, ask)));
+  const ok = eo(P(t, T.five + .5, T.five + .8)); vis('gok', ok * (1 - ask) * (1 - out), pillT(0, 0, lerp(.85, 1, back(P(t, T.five + .5, T.five + .8)))));
+  const kp = P(t, T.l04 + 1.3, T.l04 + 1.6); vis('gkp', kp * (1 - out), pillT(0, 0, lerp(.85, 1, back(kp))));
+}
+
+/* ---------- S3: RAG ---------- */
+function s3(t) {
+  if (!sc('s3', t > T.l05 - .4 && t < T.l06 + .2)) return;
+  const out = eio(P(t, T.l06 - .3, T.l06 + .05));
+  vis('ragT', P(t, T.l05 - .2, T.l05 + .1) * (1 - out));
+  const r = P(t, T.rag - .15, T.rag + .3);
+  vis('rag', eo(r) * (1 - out), `scale(${lerp(1.6, 1, eo(r)) * (1 + .012 * Math.sin(t * 3))})`);
+  $('rag').style.filter = `blur(${(1 - eo(r)) * 14}px)`;
+  vis('ragS', P(t, T.rag + .25, T.rag + .55) * (1 - out));
+  const b1 = P(t, T.search - .1, T.search + .25), b2 = P(t, T.answer - .1, T.answer + .25);
+  vis('bx1', eo(b1) * (1 - out), `scale(${lerp(.7, 1, back(b1))})`); vis('sb1', b1 * (1 - out));
+  vis('bx2', eo(b2) * (1 - out), `scale(${lerp(.7, 1, back(b2))})`); vis('sb2', b2 * (1 - out));
+  const ch = P(t, T.search + .2, T.answer); vis('bxc', ch * (1 - out)); $('bxc').style.color = `rgba(245,197,24,${.4 + .6 * (.5 + .5 * Math.sin(t * 8))})`;
+}
+
+/* ---------- S4: the 6 steps ---------- */
+const SL = ['PDF → TEXT', 'CHUNKS', 'EMBEDDINGS (NUMBERS)', 'VECTOR DATABASE', 'VECTOR SEARCH', 'PROMPT → LLM'];
+(() => { const s = $('s4'); const h = document.createElement('div'); h.id = 's4h'; h.className = 'abs mono'; h.style.cssText = 'left:52px;top:292px;font-size:21px;letter-spacing:3px;color:#9fb3d6'; h.textContent = '— ISKA SYSTEM DESIGN'; s.appendChild(h);
+  SL.forEach((x, i) => { const d = document.createElement('div'); d.className = 'srow'; d.style.top = (520 + i * 136) + 'px'; d.innerHTML = `<b>${i + 1}</b>${x}`; s.appendChild(d); }); })();
+function s4(t) {
+  if (!sc('s4', t > T.l06 - .4 && t < T.l07 + .3)) return;
+  const out = eio(P(t, T.l07 - .25, T.l07 + .15));
+  vis('s4h', P(t, T.l06 - .2, T.l06 + .1) * (1 - out));
+  [...$('s4').querySelectorAll('.srow')].forEach((d, i) => { const a = T.l06 - .15 + i * .2, p = eo(P(t, a, a + .3));
+    vis(d, p * (1 - out), `translateX(${(1 - p) * -60}px)`); d.classList.toggle('on', i === 0 && t > T.l06 + 1.6); });
+  const d = $('dots'); d.style.opacity = P(t, T.l06, T.l06 + .3) * (1 - out); [...d.children].forEach(c => c.classList.remove('on'));
+}
+
+/* ---------- helpers for typing + pop ---------- */
+const typeText = (s, p) => s.slice(0, Math.round(s.length * cl(p)));
+const pop = (t, a, d = .3) => { const p = P(t, a, a + d); return [eo(p), lerp(.8, 1, back(p))]; };
+function popEl(id, t, a, k = 1, extra = '') { const [o, s] = pop(t, a); vis(id, o * k, `${extra} scale(${s})`); }
+function popPill(id, t, a, k = 1) { const [o, s] = pop(t, a); vis(id, o * k, pillT(0, 0, s)); }
+
+/* ---------- S5: step 1 ---------- */
+const TX1 = '7.2 Claim Intimation\nAccident claims must\nbe filed within 7\ndays of the incident…';
+const TX2 = '7.1 Claim Procedure\nCall the helpline and\nshare the policy no.\nwithin 24 hours…';
+function s5(t) {
+  if (!sc('s5', t > T.l07 - .4 && t < T.l08 + .2)) return;
+  const k = 1 - eio(P(t, T.l08 - .3, T.l08 + .05));
+  popEl('d1', t, Math.min(T.up1 - .3, T.l07 + .15), k); popPill('d1p', t, T.up1 - .1, k);
+  vis('ch1', P(t, T.srv - .4, T.srv - .1) * k); popEl('srv', t, T.srv - .25, k); vis('srvL', P(t, T.srv, T.srv + .3) * k);
+  const busy = t > T.srv && t < T.txt1 + .9;
+  [...$('srv').children].forEach((b, i) => b.classList.toggle('on', busy ? Math.floor(t * 8) % 5 === i : (t > T.txt1 + .9 && i === 2)));
+  vis('ch2', P(t, T.txt1 - .3, T.txt1) * k); vis('tx1', k); $('tx1').textContent = typeText(TX1, P(t, T.txt1, T.txt1 + 1.1));
+  popPill('tx1ok', t, T.txt1 + 1.15, k);
+  popEl('d2', t, T.scan - .2, k, 'rotate(-2deg)'); popPill('d2p', t, T.scan, k);
+  $('scl').style.top = (20 + 220 * (.5 - .5 * Math.cos(Math.max(0, t - T.scan) * 3))) + 'px'; $('scl').style.opacity = t > T.scan + .2 ? 1 : 0;
+  vis('ch3', P(t, T.ocr - .5, T.ocr - .2) * k); popEl('ocr', t, T.ocr - .2, k);
+  $('ocr').style.boxShadow = `0 0 ${30 + 20 * Math.sin(t * 6)}px rgba(245,197,24,.4)`;
+  vis('ch4', P(t, T.txt2 - .5, T.txt2 - .2) * k); vis('tx2', k); $('tx2').textContent = typeText(TX2, P(t, T.txt2 - .2, T.txt2 + .9));
+  popEl('ocrC', t, T.ocr + .45, k);
+  [1, 2, 3, 4].forEach(i => $('ch' + i).style.color = `rgba(245,197,24,${.45 + .55 * (.5 + .5 * Math.sin(t * 8 - i))})`);
+}
+
+/* ---------- S6: step 2 ---------- */
+function s6(t) {
+  if (!sc('s6', t > T.l08 - .4 && t < T.l10 + .2)) return;
+  const k = 1 - eio(P(t, T.l10 - .3, T.l10 + .05)), ov = eio(P(t, T.ovl - .15, T.ovl + .3));
+  const a1 = 1 - ov;
+  const pin = eo(P(t, T.l08 - .2, T.l08 + .3)); vis('pg', pin * a1 * k, `translateY(${(1 - pin) * 40}px)`);
+  [...$('s6').querySelectorAll('.cut')].forEach((c, i) => { const p = eo(P(t, T.cut - .1 + i * .22, T.cut + .25 + i * .22));
+    vis(c, (p > 0 ? 1 : 0) * a1 * k, `scaleX(${p})`); });
+  [...$('s6').querySelectorAll('.cc')].forEach((c, i) => { const p = eo(P(t, T.chunks - .2 + i * .15, T.chunks + .25 + i * .15));
+    vis(c, p * a1 * k, `translateX(${(1 - p) * -160}px)`); c.style.borderColor = (i === 2 && t > T.w400 - .1) ? '#f5c518' : '#4a7dff'; });
+  popPill('c400', t, T.w400 - .1, a1 * k);
+  const o2 = 1 - eio(P(t, T.l09 - .3, T.l09 + .1)) * .7;
+  vis('ovA', ov * k * o2, `translateY(${(1 - ov) * 50}px)`); vis('ovB', ov * k * o2, `translateY(${(1 - ov) * 50}px)`);
+  popPill('ovP', t, T.line - .1, ov * k * o2);
+  const b = eo(P(t, T.l09 - .25, T.l09 + .15)); vis('big', b * k, `scale(${lerp(.85, 1, back(P(t, T.l09 - .25, T.l09 + .15)))})`);
+  vis('b500', P(t, T.p500 - .2, T.p500 + .1)); vis('bch', P(t, T.p500 + .5, T.c600 - .1)); popEl('b600', t, T.c600 - .15);
+}
+
+/* ---------- S7: step 3 part A ---------- */
+const VEC = '[0.021, −0.483, 0.917,\n 0.106, −0.215, 0.388, …]';
+function s7(t) {
+  if (!sc('s7', t > T.l10 - .4 && t < T.ye + .4)) return;
+  const k = 1 - eio(P(t, T.ye - .2, T.ye + .25));
+  popEl('ecard', t, Math.min(T.ech - .25, T.l10 + .3), k); vis('ech1', P(t, T.emb - .5, T.emb - .2) * k); popEl('emod', t, T.emb - .2, k);
+  $('emod').style.boxShadow = `0 0 ${30 + 25 * Math.sin(t * 7)}px rgba(79,216,255,.35)`;
+  vis('ech2', P(t, T.out - .4, T.out - .1) * k); popEl('evec', t, T.out - .15, k);
+  $('evt').textContent = typeText(VEC, P(t, T.out + .1, T.num));
+  const n = Math.round(lerp(0, 1536, eio(P(t, T.out + .1, T.num + .2)))); $('ecnt').textContent = `${n.toLocaleString('en-IN')} NUMBERS`;
+  popPill('ecnt', t, T.out + .1, k);
+}
+
+/* ---------- 3D: vectors, the database cube, search ---------- */
+const F3 = 1150, CY3 = 1060; let CAM = {};
+const gauss = () => { let u = rnd() || 1e-9, v = rnd(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
+const O3 = [-2, -2, 0], VA = [1.1, 1.05, 1.85], VB = [1.4, .85, 1.6], VC = [-1.15, 1.25, 2.35], VQ = [1.28, .98, 1.72];
+const CL = [[[1.25, .95, 1.7], .28, 100], [[-1.2, 1.1, 2.2], .35, 130], [[1.3, -1.0, 2.4], .33, 110], [[-1.0, -.9, .9], .35, 130], [[.5, 1.3, .6], .33, 130]];
+const PTS = []; CL.forEach(([c, s, n]) => { for (let i = 0; i < n; i++) PTS.push([cl(c[0] + gauss() * s, -1.95, 1.95), cl(c[1] + gauss() * s, -1.95, 1.95), cl(c[2] + gauss() * s, .05, 2.95)]); });
+for (let i = PTS.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [PTS[i], PTS[j]] = [PTS[j], PTS[i]]; }   // pour in mixed order
+const d3 = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
+const NEAR = PTS.map((p, i) => [d3(p, VQ), i]).sort((a, b) => a[0] - b[0]).slice(0, 5).map(x => x[1]);
+const nearestTo = q => PTS.map((p, i) => [d3(p, q), i]).sort((a, b) => a[0] - b[0])[0][1];
+const HOPS = [nearestTo([-1, -.9, .9]), nearestTo([.5, 1.3, .6]), nearestTo([.9, 1.1, 1.2]), NEAR[2], NEAR[0]];
+const CAMK = [   // [time, yaw, pitch, dist, tx, ty, tz]
+  () => [T.ye, -.62, .30, 7.8, -.35, -.15, 1.05], () => [T.paas + .8, -.5, .32, 7.2, -.1, .05, 1.1],
+  () => [T.l12 + .9, -.62, .38, 9.6, 0, 0, 1.35], () => [T.bd, -.5, .35, 9.1, 0, 0, 1.35],
+  () => [T.bd + 1.4, -.38, .32, 6.6, .75, .55, 1.5], () => [T.l15, -.28, .30, 6.9, .65, .5, 1.5],
+  () => [T.l16 - .5, -.62, .36, 9.8, 0, 0, 1.35], () => [T.end, -.45, .34, 9.6, 0, 0, 1.35]];
+function camAt(t) {
+  const K = CAMK.map(f => f()); let i = 0; while (i < K.length - 2 && t > K[i + 1][0]) i++;
+  const a = K[i], b = K[i + 1], x = eio(P(t, a[0], b[0]));
+  CAM = {yaw: lerp(a[1], b[1], x), pitch: lerp(a[2], b[2], x), dist: lerp(a[3], b[3], x), tx: lerp(a[4], b[4], x), ty: lerp(a[5], b[5], x), tz: lerp(a[6], b[6], x)};
+}
+function pr(p) {
+  const x = p[0] - CAM.tx, y = p[1] - CAM.ty, z = p[2] - CAM.tz, cy = Math.cos(CAM.yaw), sy = Math.sin(CAM.yaw);
+  const x1 = x * cy - y * sy, y1 = x * sy + y * cy, cp = Math.cos(CAM.pitch), sp = Math.sin(CAM.pitch);
+  const dep = y1 * cp - z * sp + CAM.dist, z2 = y1 * sp + z * cp;
+  return [540 + F3 * x1 / dep, CY3 - F3 * z2 / dep, dep];
+}
+const L3 = (a, b, x) => [lerp(a[0], b[0], x), lerp(a[1], b[1], x), lerp(a[2], b[2], x)];
+function seg3(a, b, col, w, al) {
+  const A = pr(a), B = pr(b); if (A[2] < .6 || B[2] < .6) return;
+  ctx.globalAlpha = al; ctx.strokeStyle = col; ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(A[0], A[1]); ctx.lineTo(B[0], B[1]); ctx.stroke();
+}
+function floor3(al) {
+  ctx.lineWidth = 1.4;
+  for (let i = -5; i <= 5; i += .5) for (let j = -5; j < 5; j += .5) {
+    for (const [a, b] of [[[i, j, 0], [i, j + .5, 0]], [[j, i, 0], [j + .5, i, 0]]]) {
+      const A = pr(a), B = pr(b); if (A[2] < .8 || B[2] < .8) continue;
+      const f = cl(1.4 - Math.hypot(a[0], a[1]) / 5); ctx.globalAlpha = al * .32 * f; ctx.strokeStyle = '#6f8fd0';
+      ctx.beginPath(); ctx.moveTo(A[0], A[1]); ctx.lineTo(B[0], B[1]); ctx.stroke();
+    }
+  }
+}
+function arrow3(to, col, p, al, w = 9) {
+  if (p <= 0) return; const e = L3(O3, to, eo(p)), A = pr(O3), B = pr(e);
+  ctx.save(); ctx.globalAlpha = al; ctx.shadowColor = col; ctx.shadowBlur = 18; ctx.strokeStyle = col; ctx.fillStyle = col; ctx.lineCap = 'round';
+  ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(A[0], A[1]); ctx.lineTo(B[0], B[1]); ctx.stroke();
+  const ang = Math.atan2(B[1] - A[1], B[0] - A[0]), hs = 34;
+  ctx.beginPath(); ctx.moveTo(B[0] + Math.cos(ang) * 8, B[1] + Math.sin(ang) * 8);
+  ctx.lineTo(B[0] - Math.cos(ang - .45) * hs, B[1] - Math.sin(ang - .45) * hs); ctx.lineTo(B[0] - Math.cos(ang + .45) * hs, B[1] - Math.sin(ang + .45) * hs); ctx.fill();
+  ctx.shadowBlur = 0; ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(B[0], B[1], 8, 0, 7); ctx.fill(); ctx.restore();
+}
+function label3(p, txt, col, al, dx = 0, dy = -70) {
+  if (al <= 0) return; const A = pr(p); ctx.save(); ctx.globalAlpha = al; ctx.font = '700 22px JetBrains Mono';
+  const w = ctx.measureText(txt).width + 30, x = cl(A[0] + dx - w / 2, 20, W - 20 - w), y = A[1] + dy;
+  ctx.strokeStyle = col; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(A[0], A[1]); ctx.lineTo(cl(A[0], x + 10, x + w - 10), y + 22); ctx.stroke();
+  ctx.fillStyle = 'rgba(8,16,34,.92)'; ctx.beginPath(); ctx.roundRect(x, y - 2, w, 46, 8); ctx.fill(); ctx.lineWidth = 2.5; ctx.stroke();
+  ctx.fillStyle = '#fff'; ctx.fillText(txt, x + 15, y + 29); ctx.restore();
+}
+const CUBE = [[-2, -2, 0], [2, -2, 0], [2, 2, 0], [-2, 2, 0], [-2, -2, 3], [2, -2, 3], [2, 2, 3], [-2, 2, 3]];
+const EDG = [[0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4], [0, 4], [1, 5], [2, 6], [3, 7]];
+function s3d(t) {
+  const on = P(t, T.ye - .3, T.ye + .4) * (1 - P(t, T.l15 - .35, T.l15 + .15)) + P(t, T.l16 - .5, T.l16 + .1) * .32 * (1 - P(t, T.reel, T.reel + .5) * .4);
+  const phoneDim = (t > T.up && t < T.bd + .3) ? lerp(1, .45, P(t, T.l13 - .3, T.l13 + .2)) * (1 - P(t, T.bd - .1, T.bd + .4)) + P(t, T.bd - .1, T.bd + .4) : 1;
+  const al = on * (t > T.up ? phoneDim : 1); if (al <= .002) return;
+  const late = t > T.l16 - .6;
+  camAt(t); floor3(al);
+  // cube + points (step 4 on)
+  const cube = eio(P(t, T.vec - .2, T.vec + 1.0)); if (cube > 0) EDG.forEach(([a, b], i) => { const p = cl(cube * 1.6 - i * .05); if (p > 0) seg3(CUBE[a], L3(CUBE[a], CUBE[b], p), '#d9a84a', 2, al * .75); });
+  const npts = Math.floor(lerp(0, PTS.length, eio(P(t, T.sare - .1, T.db + .6))));
+  const hiNear = P(t, T.kaun - .1, T.kaun + .3), top5 = P(t, T.top5 - .1, T.top5 + .3);
+  const order = []; for (let i = 0; i < npts; i++) { const q = pr(PTS[i]); if (q[2] > .6) order.push([q, i]); }
+  order.sort((a, b) => b[0][2] - a[0][2]);
+  for (const [q, i] of order) {
+    const r = cl(F3 * .032 / q[2], 2, 9), isN = NEAR.includes(i);
+    ctx.globalAlpha = al * cl(1.25 - q[2] / 16) * (late ? .8 : 1); ctx.fillStyle = '#fff';
+    if (isN && (hiNear > 0 || top5 > 0) && !late) { ctx.fillStyle = '#f5c518'; ctx.shadowColor = '#f5c518'; ctx.shadowBlur = 16; }
+    ctx.beginPath(); ctx.arc(q[0], q[1], isN && !late ? r * (1 + .5 * Math.max(hiNear, top5)) : r, 0, 7); ctx.fill(); ctx.shadowBlur = 0;
+  }
+  const ring = Math.max(hiNear, top5) * (1 - P(t, T.l15 - .4, T.l15));
+  if (ring > 0 && !late) NEAR.forEach(ni => { if (ni >= npts) return; const q = pr(PTS[ni]); ctx.globalAlpha = al * ring; ctx.strokeStyle = '#f5c518'; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.arc(q[0], q[1], 22 + 4 * Math.sin(t * 6), 0, 7); ctx.stroke(); });
+  // chunk vectors
+  const lab = 1 - P(t, T.l12 + .3, T.l12 + .8), dv = late ? .5 : 1 - .6 * P(t, T.bd, T.bd + .5);
+  arrow3(VC, '#ff8fd8', P(t, T.l11 - .1, T.l11 + .6), al * dv, 7);
+  arrow3(VA, '#4fe6ff', P(t, T.mean - .15, T.mean + .55), al * dv);
+  arrow3(VB, '#4fe6ff', P(t, T.kitne - .15, T.kitne + .55), al * dv);
+  if (!late) {
+    label3(VA, 'Claim kab tak karna hai? → [0.82, 0.71, …]', '#4fe6ff', al * P(t, T.mean + .3, T.mean + .6) * lab, -60, -110);
+    label3(VB, 'Kitne din mein report karna hai? → [0.80, 0.69, …]', '#4fe6ff', al * P(t, T.kitne + .3, T.kitne + .6) * lab, 0, 120);
+    label3(VC, 'Car ka colour kaunsa hai? → [−0.31, 0.12, …]', '#ff8fd8', al * P(t, T.l11 + .3, T.l11 + .6) * lab, 60, -100);
+    const cp = P(t, T.paas - .1, T.paas + .3) * lab;
+    if (cp > 0) { const A = pr(VA), B = pr(VB), mx = (A[0] + B[0]) / 2 + 40, my = (A[1] + B[1]) / 2;
+      ctx.save(); ctx.globalAlpha = al * cp; ctx.strokeStyle = '#3ee08f'; ctx.lineWidth = 4; ctx.shadowColor = '#3ee08f'; ctx.shadowBlur = 16;
+      ctx.beginPath(); ctx.arc(mx - 40, my, Math.max(60, Math.hypot(A[0] - B[0], A[1] - B[1]) / 2 + 40), 0, 7); ctx.stroke();
+      const rr = Math.max(60, Math.hypot(A[0] - B[0], A[1] - B[1]) / 2 + 40); ctx.font = '800 30px JetBrains Mono'; ctx.fillStyle = '#3ee08f'; ctx.fillText('CLOSE ✓', mx - 40 - rr - 190, my + 10); ctx.restore(); }
+    // VECTOR DATABASE label on the cube
+    if (cube > 0 && t < T.bd) { const A = pr([0, 2, 3]); ctx.save(); ctx.globalAlpha = al * cube; ctx.font = '700 22px JetBrains Mono'; const w = ctx.measureText('VECTOR DATABASE').width + 28;
+      ctx.fillStyle = 'rgba(8,16,34,.92)'; ctx.strokeStyle = '#d9a84a'; ctx.lineWidth = 2; ctx.beginPath(); ctx.roundRect(A[0] - w / 2, A[1] - 60, w, 44, 8); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#fff'; ctx.fillText('VECTOR DATABASE', A[0] - w / 2 + 14, A[1] - 30); ctx.restore(); }
+    // the question vector + nearest chunks
+    const qa = P(t, T.bd - .05, T.bd + .6);
+    if (qa > 0) {
+      arrow3(VQ, '#f5c518', qa, al, 11);
+      label3(VQ, 'QUESTION → [0.81, 0.70, …]', '#f5c518', al * P(t, T.bd + .5, T.bd + .8) * (1 - P(t, T.kaun - .2, T.kaun + .1)), -120, -150);
+      const Q = pr(VQ);
+      if (hiNear > 0) NEAR.forEach((ni, j) => { const p = pr(PTS[ni]), x = eo(P(t, T.kaun + j * .08, T.kaun + .4 + j * .08));
+        ctx.save(); ctx.globalAlpha = al * x; ctx.strokeStyle = '#f5c518'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(Q[0], Q[1]); ctx.lineTo(lerp(Q[0], p[0], x), lerp(Q[1], p[1], x)); ctx.stroke(); ctx.restore();
+        if (j < 3) label3(PTS[ni], ['0.92', '0.89', '0.87'][j], '#f5c518', al * P(t, T.close - .2 + j * .1, T.close + .1 + j * .1) * (1 - P(t, T.l14 - .3, T.l14)), [-60, 70, 0][j], [-70, -60, 50][j]); });
+      // compare with all 600? no
+      const rc = P(t, T.cmp - .3, T.cmp + .3) * (1 - P(t, T.nahi2, T.nahi2 + .5));
+      if (rc > 0) { ctx.save(); ctx.strokeStyle = '#ff5a6e'; ctx.lineWidth = 1; for (let i = 0; i < PTS.length; i += 3) { const p = pr(PTS[i]); if (p[2] < .6) continue;
+        ctx.globalAlpha = al * rc * .35; ctx.beginPath(); ctx.moveTo(Q[0], Q[1]); ctx.lineTo(p[0], p[1]); ctx.stroke(); } ctx.restore(); }
+      // index hops
+      if (t > T.idx) { ctx.save(); ctx.strokeStyle = '#3ee08f'; ctx.lineWidth = 6; ctx.shadowColor = '#3ee08f'; ctx.shadowBlur = 18; ctx.lineCap = 'round'; ctx.globalAlpha = al * (1 - P(t, T.l15 - .5, T.l15));
+        for (let h = 0; h < HOPS.length - 1; h++) { const x = eo(P(t, T.kuch - .5 + h * .35, T.kuch - .15 + h * .35)); if (x <= 0) break;
+          const a = pr(PTS[HOPS[h]]), b = pr(PTS[HOPS[h + 1]]); ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(lerp(a[0], b[0], x), lerp(a[1], b[1], x)); ctx.stroke();
+          ctx.fillStyle = '#3ee08f'; ctx.beginPath(); ctx.arc(a[0], a[1], 9, 0, 7); ctx.fill(); }
+        ctx.restore(); }
+    }
+  }
+  ctx.globalAlpha = 1;
+}
+function s8(t) {
+  if (!sc('s8', t > T.l12 - .2 && t < T.l15 + .2)) return;
+  const n = Math.round(lerp(0, 600, eio(P(t, T.sare - .1, T.db + .6))));
+  $('vdbC').textContent = `${n} CHUNKS · NUMBERS + PAGE NO.`;
+  popPill('vdbC', t, T.sare - .1, 1 - P(t, T.up - .4, T.up - .1));
+  $('procP').innerHTML = t < T.hoJ ? '&#9203; UPLOAD: PROCESSING…' : '&#10003; READY';
+  popPill('procP', t, T.up + .2, 1 - P(t, T.l13 - .3, T.l13));
+  $('procP').className = 'pill ' + (t < T.hoJ ? 'y' : 'g');
+  popPill('idxP', t, T.ms - .3, 1 - P(t, T.l15 - .3, T.l15));
+}
+
+/* ---------- S10: step 6 ---------- */
+function s10(t) {
+  if (!sc('s10', t > T.l15 - .4 && t < T.l16 + .2)) return;
+  const k = 1 - eio(P(t, T.l16 - .45, T.l16 - .05)), sh = eio(P(t, T.llm - .2, T.llm + .4)), fly = t > T.bante - .1;
+  [...$('s10').querySelectorAll('.pp')].forEach((e, i) => { const [o, s] = pop(t, T.p5 - .1 + i * .08);
+    const f = eo(P(t, T.bante - .1 + i * .15, T.bante + .3 + i * .15)); vis(e, o * k * (1 - f), pillT(0, f * (360 + i * 56), s * (1 - f * .4))); });
+  popPill('pq', t, T.sw6 - .1, k * (1 - sh));
+  popEl('pbox', t, T.l15 + .2, k, `translateY(${-sh * 210}px) scale(${lerp(1, .62, sh)})`);
+  // pbox transform contains its own scale; popEl appends scale(pop) which multiplies, fine
+  [...$('pbox').querySelectorAll('.pl')].forEach((e, i) => { const f = eo(P(t, T.bante + .2 + i * .15, T.bante + .5 + i * .15)); vis(e, f, `translateX(${(1 - f) * 30}px)`); });
+  vis('pqq', P(t, T.prm - .1, T.prm + .2));
+  $('ponly').style.background = t > T.only - .05 ? `rgba(245,197,24,${.25 * P(t, T.only - .05, T.only + .2)})` : 'transparent';
+  $('ponly').style.color = t > T.only - .05 ? '#ffe680' : '#c9d4ea';
+  vis('lch', P(t, T.llm + .1, T.llm + .4) * k); popEl('llm', t, T.llm + .2, k);
+  $('llm').style.boxShadow = `0 0 ${40 + 25 * Math.sin(t * 6)}px rgba(180,140,255,.4)`;
+  popPill('llmP', t, T.yahi - .2, k);
+}
+
+/* ---------- S13: ending ---------- */
+function s13(t) {
+  if (!sc('s13', t > T.l18 - .2)) return;
+  popPill('cmt', t, T.cmt - .1, 1 - P(t, T.reel - .2, T.reel + .1));
+  popPill('shr', t, T.reel - .1); popPill('shr2', t, T.jo - .1);
+  const [o, s] = pop(t, T.padh - .15, .35); vis('fol', o, `translate(-50%,-50%) scale(${s * (1 + .03 * Math.sin(Math.max(0, t - T.padh) * 5))})`);
+}
+
+/* ---------- render ---------- */
+function render(t) {
+  ctx.clearRect(0, 0, W, H);
+  headline(t); stepHdr(t);
+  s3d(t);
+  s1(t); phone(t); s2(t); s3(t); s4(t); s5(t); s6(t); s7(t); s8(t); s10(t); s13(t);
+  vis('illus', P(t, T.l08 - .1, T.l08 + .2) * (1 - P(t, T.l16 - .4, T.l16 - .1)));
+}
+build();
+window.CUES = {len: VO.len};
+render(0);
+</script></body></html>

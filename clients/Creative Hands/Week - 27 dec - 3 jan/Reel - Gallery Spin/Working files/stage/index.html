@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<title>Creative Hands - Gallery Spin</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Jost:wght@400;500;600&display=block" rel="stylesheet">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#f7f1e6}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden}
+#bg{position:absolute;left:-60px;top:-90px;width:1200px;height:2100px;background:url(bg.jpg) center/cover;transform-origin:50% 50%}
+#floor{position:absolute;left:90px;width:900px;height:200px;border-radius:50%;background:radial-gradient(closest-side,rgba(90,60,30,.22),rgba(90,60,30,0));opacity:0}
+#ring{position:absolute;inset:0}
+.card{position:absolute;left:0;top:0;background:#fffdf8;padding:12px;border-radius:3px;box-shadow:0 26px 46px -14px rgba(70,45,20,.40),0 3px 8px rgba(70,45,20,.18);will-change:transform}
+.card img{display:block}
+.card .shade{position:absolute;inset:0;background:#2b1d12;opacity:0;border-radius:3px}
+.card .gloss{position:absolute;inset:12px;opacity:0;background:linear-gradient(115deg,rgba(255,255,255,0) 35%,rgba(255,255,255,.55) 50%,rgba(255,255,255,0) 65%);background-size:300% 100%;background-repeat:no-repeat}
+#logo{position:absolute;left:0;top:0;width:1170px;height:964px;transform-origin:0 0;z-index:5000}
+.part{position:absolute;transform-origin:50% 50%;will-change:transform}
+.part img{display:block;width:100%;height:100%}
+.shine{position:absolute;inset:0;-webkit-mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-size:100% 100%;mask-repeat:no-repeat;
+       background-repeat:no-repeat;mix-blend-mode:screen;opacity:0}
+#fx{position:absolute;left:0;top:0;z-index:6000;pointer-events:none}
+.line{position:absolute;left:0;right:0;text-align:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;
+      font-size:92px;line-height:1;color:#3a281c;z-index:7000;white-space:nowrap}
+.line span{display:inline-block;will-change:transform}
+#glow{position:absolute;left:-200px;top:300px;width:1480px;height:1500px;opacity:0;border-radius:50%}
+#mood{font-size:118px}
+#l3{font-size:80px}
+#count{position:absolute;left:0;right:0;top:1640px;text-align:center;font-family:'Jost',sans-serif;font-weight:500;font-size:30px;letter-spacing:10px;color:#8a6d55;z-index:7000}
+#classes{position:absolute;left:0;right:0;top:0;z-index:7000}
+#classes .a{position:absolute;left:0;right:0;top:1010px;text-align:center;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:136px;color:#3a281c;line-height:1}
+#classes .b{position:absolute;left:0;right:0;top:1150px;text-align:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:104px;color:#3a281c;line-height:1}
+.tag{position:absolute;font-family:'Jost',sans-serif;font-weight:500;font-size:40px;color:#3a281c;padding:14px 32px;border-radius:44px;border:3px solid;white-space:nowrap;transform-origin:50% 50%}
+#endc{position:absolute;inset:0;z-index:7000}
+#endc .t{position:absolute;left:0;right:0;text-align:center}
+#endc .h1{top:1095px;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:96px;color:#3a281c}
+#endc .pill{position:absolute;left:50%;top:1240px;transform-origin:50% 50%;font-family:'Jost',sans-serif;font-weight:600;font-size:58px;color:#fff;padding:22px 56px;border-radius:70px;white-space:nowrap;overflow:hidden;
+  background:linear-gradient(90deg,#e0393e,#f08a24 30%,#2eaa66 62%,#2a67c4 82%,#7a3fa3);box-shadow:0 18px 36px -12px rgba(60,40,20,.45)}
+#endc .pill .glint{position:absolute;top:0;bottom:0;width:120px;background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.75),rgba(255,255,255,0))}
+#endc .ad{font-family:'Jost',sans-serif;font-weight:500;font-size:46px;color:#3a281c;line-height:1.35}
+#endc .ig{font-family:'Jost',sans-serif;font-weight:500;font-size:40px;color:#7a3fa3}
+</style></head>
+<body><div id="stage">
+  <div id="bg"></div>
+  <div id="floor"></div>
+  <div id="glow"></div>
+  <div id="ring"></div>
+  <div id="logo"></div>
+  <canvas id="fx" width="1080" height="1920"></canvas>
+  <div class="line" id="l1"></div>
+  <div class="line" id="l2"></div>
+  <div class="line" id="l3"></div>
+  <div class="line" id="mood"></div>
+  <div id="count"></div>
+  <div id="classes"><div class="a">ART Classes</div><div class="b">for Everyone</div></div>
+  <div id="endc"><div class="t h1">Classes &amp; Workshops</div><div class="pill">Call 98106 42551<div class="glint"></div></div>
+    <div class="t ad" style="top:1400px">D-244, Vivek Vihar Phase-1<br>Delhi 110095</div><div class="t ig" style="top:1575px">@creativehands_nehajain</div></div>
+</div>
+<script src="logo/parts.js"></script>
+<script src="art/art.js"></script>
+<script>
+// ---------- timing: the music (Suno track 1 from 2.789 s) has a beat every 0.6002 s ----------
+const B = 0.6002, bt = n => +(n * B).toFixed(4);
+const T = {
+  shine: bt(12),          // 7.20  kick enters
+  handoff: bt(14),        // 8.40
+  spin: bt(16),           // 9.60  full beat: ring settles, first painting in front
+  step: 2 * B,            // one painting per 2 beats
+  line1: bt(16), line1out: bt(27.5), line2: bt(28),   // line 2 on the break (16.8)
+  big: bt(32),            // 19.21 big section
+  line2out: bt(41.5), line3: bt(42), line3out: bt(53.3),   // "19 paintings. One pair of hands." 25.2
+  rise: bt(54),           // 32.41 the 7 picks rise, the rest sink
+  show: bt(58), showStep: 4 * B,   // 34.81 showcase, 4 beats each -> 51.62
+  fan: bt(86),            // 51.62 fan + "ART Classes for Everyone"
+  tags: bt(88),           // 52.82 media tags, one per half beat
+  end: bt(92),            // 55.22 end card: logo back to the centre
+  pill: bt(94), addr: bt(95), handle: bt(96),
+};
+window.T = T;
+// ---------- helpers ----------
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a, b, p) => a + (b - a) * p;
+const pr = (t, t0, d) => cl((t - t0) / d);
+const eOutC = p => 1 - Math.pow(1 - p, 3), eInOutC = p => p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+const eOutBack = (p, s = 1.6) => 1 + (s + 1) * Math.pow(p - 1, 3) + s * Math.pow(p - 1, 2);
+const spring = p => p <= 0 ? 0 : p >= 1 ? 1 : 1 - Math.exp(-6.5 * p) * Math.cos(11 * p);
+const eInOutS = p => -(Math.cos(Math.PI * p) - 1) / 2;
+function rnd(seed) { let s = seed >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
+
+// ---------- logo ----------
+const LP = window.LOGO_PARTS, logo = document.getElementById('logo'), parts = {};
+const ZORDER = ['splash_left', 'splash_right', 'palette', 'brush', 'pencil_red', 'pencil_green', 'pencil_blue', 'hand_left', 'hand_right',
+                'swash', 'word_creative', 'word_hands', 'byline', 'butterfly'];
+for (const n of ZORDER) {
+  const [x, y, w, h] = LP[n], d = document.createElement('div');
+  d.className = 'part'; d.style.cssText = `left:${x}px;top:${y}px;width:${w}px;height:${h}px`;
+  d.innerHTML = `<img src="logo/${n}.png"><div class="shine" style="-webkit-mask-image:url(logo/${n}.png);mask-image:url(logo/${n}.png)"></div>`;
+  logo.appendChild(d); parts[n] = { el: d, sh: d.querySelector('.shine'), x, y, w, h };
+}
+// fly-ins: [start, duration, from {x,y,r,s}]
+const FLY = {
+  splash_left:  [bt(0),   .75, { x: 40, y: 30, r: -30, s: .15 }],
+  splash_right: [bt(.5),  .75, { x: -40, y: 30, r: 30, s: .15 }],
+  palette:      [bt(1),   .95, { x: 0, y: 640, r: -16, s: .55 }],
+  hand_left:    [bt(2),   .95, { x: -980, y: 160, r: -42, s: .9 }],
+  hand_right:   [bt(3),   .95, { x: 980, y: 160, r: 42, s: .9 }],
+  brush:        [bt(4),   .9,  { x: -60, y: -980, r: -28, s: 1 }],
+  pencil_red:   [bt(5),   .8,  { x: 30, y: -980, r: 18, s: 1 }],
+  pencil_green: [bt(5.5), .8,  { x: 0, y: -980, r: -14, s: 1 }],
+  pencil_blue:  [bt(6),   .8,  { x: 40, y: -980, r: 24, s: 1 }],
+  byline:       [bt(10),  .6,  { x: 0, y: 46, r: 0, s: 1 }],
+};
+const WIPE = { word_creative: [bt(7), 1.0], word_hands: [bt(8.5), .9], swash: [bt(10.5), .65] };
+const BFLY = [bt(7), bt(9)];          // butterfly flies 4.20 -> 5.40
+const LOGO_C = { S: 1.08, X: 540 - 587 * 1.08, Y: 900 - 459 * 1.08 }, LOGO_K = { S: .31, X: 40 - 165 * .31, Y: 36 - 48 * .31 }, LOGO_E = { S: .80, X: 540 - 587 * .80, Y: 690 - 459 * .80 };
+
+function renderLogo(t) {
+  // container: centre, then to the top-left corner on the hand-off
+  const q = eInOutC(pr(t, T.handoff, .95)), br = 1 + .018 * Math.sin(pr(t, T.shine, 1.2) * Math.PI) * (1 - q);
+  let S = lerp(LOGO_C.S, LOGO_K.S, q) * br, X = lerp(LOGO_C.X, LOGO_K.X, q) - (br - 1) * 587 * LOGO_C.S, Y = lerp(LOGO_C.Y, LOGO_K.Y, q) - (br - 1) * 459 * LOGO_C.S;
+  const qe = pr(t, T.end, .95);
+  if (qe > 0) { const e = spring(qe) , b2 = 1 + .015 * Math.sin(Math.max(0, t - T.end - 1) * 1.6);
+    S = lerp(LOGO_K.S, LOGO_E.S, e) * b2; X = lerp(LOGO_K.X, LOGO_E.X, e) - (b2 - 1) * 587 * LOGO_E.S; Y = lerp(LOGO_K.Y, LOGO_E.Y, e) - (b2 - 1) * 459 * LOGO_E.S; }
+  logo.style.transform = `translate(${X}px,${Y}px) scale(${S})`;
+  for (const n in FLY) {
+    const [t0, d, f] = FLY[n], p = pr(t, t0, d), e = n === 'byline' ? eOutC(p) : spring(p), P = parts[n];
+    const op = n === 'byline' ? p : cl((t - t0) / .12);
+    P.el.style.opacity = op;
+    P.el.style.transform = `translate(${f.x * (1 - e)}px,${f.y * (1 - e)}px) rotate(${f.r * (1 - e)}deg) scale(${lerp(f.s, 1, e)})`;
+  }
+  for (const n in WIPE) {
+    const [t0, d] = WIPE[n], p = eInOutS(pr(t, t0, d)), a = p * 130 - 15, P = parts[n];
+    const m = p >= 1 ? 'none' : `linear-gradient(90deg,#000 ${a}%,transparent ${a + 15}%)`;
+    P.el.style.webkitMaskImage = m; P.el.style.maskImage = m; P.el.style.opacity = t >= t0 ? 1 : 0;
+  }
+  // butterfly: curved flight in from the top right, wings flapping, then a gentle flap now and then
+  const bf = parts.butterfly, u = pr(t, BFLY[0], BFLY[1] - BFLY[0]), pu = eInOutS(u);
+  const dx = 900 * (1 - pu) - 160 * Math.sin(pu * Math.PI), dy = -640 * (1 - pu) + 70 * Math.sin(pu * 2 * Math.PI);
+  let flap = u < 1 ? .3 + .7 * Math.abs(Math.cos(2 * Math.PI * 6.5 * (t - BFLY[0]))) : 1;
+  if (u >= 1) { const c = (t - BFLY[1]) % 2.4; if (c < .5) flap = .55 + .45 * Math.abs(Math.cos(2 * Math.PI * 4 * c)); }
+  bf.el.style.opacity = t >= BFLY[0] ? 1 : 0;
+  bf.el.style.transform = `translate(${dx}px,${dy}px) rotate(${-14 * (1 - pu) + 6 * Math.sin(pu * 6)}deg) scaleX(${flap})`;
+  // light sweep across the finished logo (on the kick)
+  const s1 = pr(t, T.shine, .95), s2 = pr(t, T.end + 1.1, .95), sp = s2 > 0 ? s2 : s1, so = sp > 0 && sp < 1 ? Math.sin(sp * Math.PI) : 0;
+  for (const n in parts) {
+    const P = parts[n]; P.sh.style.opacity = so * .85;
+    if (so > 0) {
+      const bx = -400 + sp * 2000;   // band centre in logo px
+      P.sh.style.background = `linear-gradient(105deg,rgba(255,255,255,0) ${bx - 160 - P.x}px,rgba(255,250,235,.9) ${bx - P.x}px,rgba(255,255,255,0) ${bx + 160 - P.x}px)`;
+    }
+  }
+}
+// logo point -> stage px (for particles), at the centre layout
+const L2S = (x, y) => [LOGO_C.X + x * LOGO_C.S, LOGO_C.Y + y * LOGO_C.S];
+
+// ---------- ring of paintings ----------
+const ORDER = ['12', '04', '08', '01', '18', '07', '10', '05', '19', '02', '06', '14', '11', '15', '03', '09', '17', '16', '20'];
+const N = ORDER.length, AL = 2 * Math.PI / N, R = 760, PERS = 1450, CY = 985, LIFT = 330, AREA = 440 * 560;
+const ring = document.getElementById('ring'), cards = [];
+ORDER.forEach((id, i) => {
+  const a = window.ART[id], r = a.w / a.h; let w = Math.sqrt(AREA * r), h = Math.sqrt(AREA / r);
+  const k = Math.min(1, 600 / w, 600 / h); w = Math.round(w * k); h = Math.round(h * k);
+  const d = document.createElement('div'); d.className = 'card';
+  d.innerHTML = `<img src="art/${id}.jpg" style="width:${w}px;height:${h}px"><div class="gloss"></div><div class="shade"></div>`;
+  ring.appendChild(d); cards.push({ el: d, w: w + 24, h: h + 24, sh: d.querySelector('.shade'), gl: d.querySelector('.gloss'), id });
+});
+window.ORDER = ORDER;
+function stepPos(t) {             // which painting is in front (fractional); stops on the last one
+  if (t < T.spin) return -0.55 * N * (1 - eOutC(pr(t, T.handoff, T.spin - T.handoff)));
+  const MOVE = .46, k = Math.floor((t - T.spin) / T.step);
+  if (k >= N - 1) return N - 1;
+  const next = T.spin + (k + 1) * T.step, u = pr(t, next - MOVE, MOVE);
+  return k + eInOutC(u);
+}
+function ringGeom(i, sp) {
+  let ph = i * AL - sp * AL; ph = Math.atan2(Math.sin(ph), Math.cos(ph));
+  const cz = Math.cos(ph), d = R * (1 - cz), s = PERS / (PERS + d), f = Math.exp(-Math.pow(ph / .2, 2));
+  return { ph, s, f, x: 540 + R * Math.sin(ph) * s, y: CY - LIFT * (1 - cz) / 2, sc: s * (1 + .46 * f), ry: cl(-ph * 57.3 * .55, -62, 62) };
+}
+const FEAT = ['02', '05', '17', '03', '12', '07', '11'];          // the owner's 7, in showcase order
+const MOOD = ['Devotion', 'Softness', 'Stillness', 'Joy', 'Strength', 'Warmth', 'Faith'];
+const slotPos = j => ({ x: 540 + (j - 3) * 142, y: 470 + (j - 3) * (j - 3) * 7, sc: .27, ry: 0, rz: (j - 3) * 2.5 });
+const fanPos = j => { const a = (j - 3) * 9 * Math.PI / 180; return { x: 540 + 860 * Math.sin(a), y: 1500 - 860 * Math.cos(a), sc: .5, ry: 0, rz: (j - 3) * 9 }; };
+const mix = (A, Bp, p) => ({ x: lerp(A.x, Bp.x, p), y: lerp(A.y, Bp.y, p), sc: lerp(A.sc, Bp.sc, p), ry: lerp(A.ry || 0, Bp.ry || 0, p), rz: lerp(A.rz || 0, Bp.rz || 0, p) });
+function holdMove(j, u, P) {      // a different camera move for each showcased painting
+  const m = [{ sc: P.sc * (1 + .06 * u) }, { x: P.x + 34 - 68 * u }, { ry: 9 - 18 * u }, { sc: P.sc * (1.06 - .06 * u) },
+             { y: P.y + 26 - 52 * u }, { rz: -1.6 + 3.2 * u }, { sc: P.sc * (1 + .07 * u) }][j];
+  return Object.assign({}, P, m);
+}
+function setCard(c, P, op, z, shade) {
+  c.el.style.display = op > 0 ? 'block' : 'none';
+  c.el.style.transform = `translate(${P.x - c.w / 2}px,${P.y - c.h / 2}px) scale(${P.sc}) perspective(1400px) rotateY(${P.ry || 0}deg) rotate(${P.rz || 0}deg)`;
+  c.el.style.opacity = op; c.el.style.zIndex = z; c.sh.style.opacity = shade;
+}
+const glow = document.getElementById('glow');
+function renderRing(t) {
+  const on = t >= T.handoff + .25;
+  ring.style.display = on ? 'block' : 'none';
+  const fl = document.getElementById('floor');
+  fl.style.opacity = cl((t - T.handoff - .4) / .8) * .9 * (1 - pr(t, T.rise, .8)); fl.style.top = (CY + 330) + 'px';
+  glow.style.opacity = 0;
+  if (!on) return;
+  const sp = stepPos(t), C0 = [540, CY];
+  cards.forEach((c, i) => {
+    const g = ringGeom(i, sp), j = FEAT.indexOf(c.id);
+    c.gl.style.opacity = 0;
+    if (t < T.rise) {
+      const q = eOutC(pr(t, T.handoff + .25 + .018 * i, 1.0 - .018 * i));       // burst out of the logo into the ring
+      setCard(c, { x: lerp(C0[0], g.x, q), y: lerp(C0[1], g.y, q), sc: lerp(.04, g.sc, q), ry: g.ry * q }, cl(q * 5), Math.round(g.s * 1000), (1 - g.s) * 1.05 + (1 - g.f) * .05);
+      const kIdx = Math.round(sp), arrive = T.spin + kIdx * T.step, gp = pr(t, arrive - .1, .9);   // soft light over the painting in front
+      if (i === ((kIdx % N) + N) % N && t >= T.spin && gp > 0 && gp < 1) { c.gl.style.opacity = Math.sin(gp * Math.PI) * .75; c.gl.style.backgroundPosition = `${130 - gp * 160}% 0`; }
+      return;
+    }
+    if (j < 0) {                                                    // the other 12 sink away
+      const e = eInOutC(pr(t, T.rise + .02 * i, 1.1));
+      setCard(c, { x: g.x, y: g.y + 760 * e * e, sc: g.sc * (1 - .3 * e), ry: g.ry }, 1 - e, Math.round(g.s * 1000), (1 - g.s) * 1.05 + .2 * e);
+      return;
+    }
+    // the 7 picks: rise to a row at the upper level
+    const qr = eInOutC(pr(t, T.rise + .13 * j, 1.15)), lift = Math.sin(qr * Math.PI) * 90;
+    let P = mix({ x: g.x, y: g.y, sc: g.sc, ry: g.ry, rz: 0 }, slotPos(j), qr); P.y -= lift;
+    let z = 1200 + j, op = 1;
+    // showcase: from the row to the middle, big, with its own move, then back
+    const tin = T.show + j * T.showStep, aa = eOutC(pr(t, tin - .28, .62)), dd = j < 6 ? eInOutC(pr(t, tin + T.showStep - .28, .6)) : 0;   // next grows while this one goes back
+    const big = { x: 540, y: 990, sc: Math.min(940 / c.w, 1170 / c.h), ry: 0, rz: 0 };
+    const act = aa * (1 - dd);
+    if (aa > 0) {
+      P = mix(P, holdMove(j, pr(t, tin, T.showStep), big), aa); if (dd > 0) P = mix(P, slotPos(j), dd);
+      if (act > 0) z = 3000 + j;
+      const gp = pr(t, tin + .4, .95);
+      if (gp > 0 && gp < 1) { c.gl.style.opacity = Math.sin(gp * Math.PI) * .7; c.gl.style.backgroundPosition = `${130 - gp * 160}% 0`; }
+      if (act > .01 && act >= parseFloat(glow.style.opacity || 0)) { glow.style.opacity = act * .5;
+        glow.style.background = `radial-gradient(closest-side, ${ART[c.id].c}, rgba(247,241,230,0))`; }
+    }
+    const inShow = t > T.show - .3 && t < T.fan + .4;
+    if (inShow) op = Math.max(lerp(1, .42, cl((t - T.show + .3) / .4) * (1 - cl((t - T.fan) / .4))), cl(act * 3));   // waiting cards dim; the one on stage stays solid
+    // fan, then fly out for the end card
+    const f = eInOutC(pr(t, T.fan + .03 * j, .75)); if (f > 0) { P = mix(P, fanPos(j), f); z = 2000 + j; }
+    const e = eInOutC(pr(t, T.end + .03 * Math.abs(j - 3), .75));
+    if (e > 0) { P = Object.assign({}, P, { x: P.x + (j - 3) * 260 * e, y: P.y - 900 * e * e, sc: P.sc * (1 + .2 * e), rz: P.rz * (1 + e) }); op *= 1 - e; }
+    setCard(c, P, op, z, 0);
+  });
+}
+
+// ---------- words ----------
+function setLine(id, text, y) { const el = document.getElementById(id); el.style.top = y + 'px'; el.innerHTML = text.split(' ').map(w => `<span>${w}</span>`).join(' '); return el; }
+const l1 = setLine('l1', 'Every piece. Made by hand.', 1690), l2 = setLine('l2', 'Painted by Neha Jain', 1690), l3 = setLine('l3', 'One pair of hands. Endless colour.', 1690);
+const moodEl = document.getElementById('mood'), countEl = document.getElementById('count'); moodEl.style.top = '1690px'; let moodJ = -1;
+function renderMood(t) {
+  const j = Math.floor((t - T.show) / T.showStep), on = t >= T.show && j >= 0 && j < 7;
+  moodEl.style.display = countEl.style.display = on ? 'block' : 'none'; if (!on) return;
+  if (j !== moodJ) { moodJ = j; moodEl.innerHTML = `<span>${MOOD[j]}</span>`; countEl.textContent = `0${j + 1} / 07`; }
+  const tin = T.show + j * T.showStep, p = eOutC(pr(t, tin + .3, .45)), o = 1 - pr(t, tin + T.showStep - .32, .25);
+  const sEl = moodEl.firstChild; sEl.style.opacity = p * o; sEl.style.transform = `translateY(${(1 - p) * 40}px) scale(${.92 + .08 * p})`;
+  countEl.style.opacity = p * o * .9;
+}
+const TAGS = [['Oil Pastels', 0], ['Poster Colour', 1], ['Gouache', 4], ['Tanjore', 2], ['Acrylic', 5], ['Soft Pastels', 7], ['Water Colour', 3], ['Pencil Shading', 6]];
+const ROWS = [[0, 1, 2], [3, 4, 5], [6, 7]], classes = document.getElementById('classes'), tagEls = [];
+const PAINTC = ['#e8352b', '#f7941d', '#fcd116', '#3cb44b', '#1fb5c9', '#2b59c3', '#7b3fa0', '#ec4f9b'];
+TAGS.forEach(([txt, ci]) => { const d = document.createElement('div'); d.className = 'tag'; d.textContent = txt;
+  d.style.borderColor = PAINTC[ci]; d.style.background = PAINTC[ci] + '26'; classes.appendChild(d); tagEls.push(d); });
+function layoutTags() { const pd = classes.style.display; classes.style.display = 'block'; ROWS.forEach((row, r) => { const ws = row.map(k => tagEls[k].offsetWidth), gap = 22, tot = ws.reduce((a, b) => a + b) + gap * (row.length - 1); let x = 540 - tot / 2;
+  row.forEach((k, m) => { tagEls[k].style.left = x + 'px'; tagEls[k].style.top = (1325 + r * 108) + 'px'; x += ws[m] + gap; }); }); classes.style.display = pd; }
+function renderClasses(t) {
+  const out = pr(t, T.end, .4), on = t >= T.fan && out < 1; classes.style.display = on ? 'block' : 'none'; if (!on) return;
+  const [A, Bt] = classes.querySelectorAll('.a,.b');
+  const pa = eOutBack(pr(t, T.fan + .85, .55)), pb = eOutC(pr(t, T.fan + 1.1, .5));
+  A.style.opacity = cl(pa) * (1 - out); A.style.transform = `scale(${lerp(.7, 1, pa)})`;
+  Bt.style.opacity = pb * (1 - out); Bt.style.transform = `translateY(${(1 - pb) * 30}px)`;
+  tagEls.forEach((d, k) => { const p = pr(t, T.tags + k * B / 3, .4), e = eOutBack(p, 2.2);
+    d.style.opacity = cl(p * 3) * (1 - out); d.style.transform = `scale(${e})`; });
+}
+const endc = document.getElementById('endc'), pill = endc.querySelector('.pill'), glint = pill.querySelector('.glint');
+function renderEnd(t) {
+  const on = t >= T.end + .5; endc.style.display = on ? 'block' : 'none'; if (!on) return;
+  const [h1, ad, ig] = endc.querySelectorAll('.h1,.ad,.ig');
+  const p1 = eOutC(pr(t, T.end + .75, .55)); h1.style.opacity = p1; h1.style.transform = `translateY(${(1 - p1) * 36}px)`;
+  const pp = pr(t, T.pill, .5); pill.style.opacity = cl(pp * 3); pill.style.transform = `translateX(-50%) scale(${eOutBack(pp, 2.4) * (1 + .025 * Math.sin(Math.max(0, t - T.pill - .6) * 4.2))})`;
+  const gp = pr(t, T.pill + .45, .7); glint.style.left = `${-140 + gp * 760}px`; glint.style.opacity = gp > 0 && gp < 1 ? 1 : 0;
+  const pa = eOutC(pr(t, T.addr, .5)); ad.style.opacity = pa; ad.style.transform = `translateY(${(1 - pa) * 30}px)`;
+  const pi = eOutC(pr(t, T.handle, .5)); ig.style.opacity = pi; ig.style.transform = `translateY(${(1 - pi) * 30}px)`;
+}
+function renderLine(el, t, tin, tout) {
+  const sp = el.querySelectorAll('span');
+  sp.forEach((s, k) => {
+    const p = eOutC(pr(t, tin + k * .09, .5)), o = tout ? 1 - pr(t, tout, .3) : 1;
+    s.style.opacity = p * o; s.style.transform = `translateY(${(1 - p) * 38}px)`;
+  });
+}
+
+// ---------- particles ----------
+const fx = document.getElementById('fx'), cx = fx.getContext('2d');
+const PAINT = ['#e8352b', '#f7941d', '#fcd116', '#3cb44b', '#1fb5c9', '#2b59c3', '#7b3fa0', '#ec4f9b'];
+const BURSTS = [   // [time, logo x, logo y, count, colours]
+  [FLY.splash_left[0] + .05, 330, 430, 46, [0, 7, 1]], [FLY.splash_right[0] + .05, 840, 360, 46, [4, 3, 5]],
+  [FLY.palette[0] + .35, 590, 300, 30, [1, 2, 3, 7]],
+  [FLY.hand_left[0] + .3, 420, 440, 24, [0, 1, 2]], [FLY.hand_right[0] + .3, 760, 430, 24, [3, 4, 5]],
+];
+function drop(x, y, r, col, a) { cx.globalAlpha = a; cx.fillStyle = col; cx.beginPath(); cx.arc(x, y, r, 0, 6.2832); cx.fill(); }
+function star(x, y, r, a) {
+  cx.globalAlpha = a; cx.fillStyle = '#fff6dc'; cx.beginPath();
+  for (let k = 0; k < 8; k++) { const ang = k * Math.PI / 4, rr = k % 2 ? r * .28 : r; cx.lineTo(x + Math.cos(ang) * rr, y + Math.sin(ang) * rr); }
+  cx.fill();
+}
+function renderFx(t) {
+  cx.clearRect(0, 0, 1080, 1920);
+  if (t < T.handoff + .3) for (const [t0, lx, ly, n, cols] of BURSTS) {
+    const age = t - t0; if (age < 0 || age > 1.1) continue;
+    const [ox, oy] = L2S(lx, ly), r = rnd(Math.round(t0 * 1000));
+    for (let k = 0; k < n; k++) {
+      const ang = r() * 6.2832, v = 380 + r() * 700, sz = 3 + r() * 9, col = PAINT[cols[Math.floor(r() * cols.length)]];
+      const e = 1 - Math.exp(-age * 4.5);
+      drop(ox + Math.cos(ang) * v * e / 4.5, oy + Math.sin(ang) * v * e / 4.5 + 260 * age * age, sz * (1 - age * .5), col, cl(1 - age / 1.1) * .9);
+    }
+  }
+  // sparkles trailing the write-on of the words
+  for (const n of ['word_creative', 'word_hands']) {
+    const [t0, d] = WIPE[n], P = parts[n], r = rnd(n.length * 77);
+    for (let k = 0; k < 26; k++) {
+      const tb = t0 + d * k / 26, age = t - tb; const rr = [r(), r(), r(), r()]; if (age < 0 || age > .7) continue;
+      const pb = eInOutS(cl((tb - t0) / d)), lx = P.x + P.w * (pb * 1.3 - .15 + .075), ly = P.y + P.h * (.25 + rr[0] * .55);
+      const [sx, sy] = L2S(lx, ly); star(sx + (rr[1] - .5) * 60 * age, sy - 70 * age * rr[2], 9 + rr[3] * 10, cl(1 - age / .7) * (t < T.handoff ? 1 : 0));
+    }
+  }
+  // gold dust over the ring, and a sparkle burst on the big section
+  if (t > T.spin - .5) {
+    const r = rnd(4242), a = cl((t - T.spin + .5) / 1);
+    for (let k = 0; k < 34; k++) {
+      const x0 = r() * 1080, y0 = r() * 1920, v = 18 + r() * 40, ph = r() * 6.28, sz = 2 + r() * 4;
+      const y = ((y0 - t * v) % 1920 + 1920) % 1920, x = x0 + Math.sin(t * .7 + ph) * 26;
+      star(x, y, sz * 2.2, a * (.35 + .35 * Math.sin(t * 2.3 + ph)));
+    }
+    const age = t - T.big;
+    if (age >= 0 && age < 1.2) { const r2 = rnd(99);
+      for (let k = 0; k < 40; k++) { const ang = r2() * 6.28, v = 300 + r2() * 600, e = 1 - Math.exp(-age * 3.5);
+        star(540 + Math.cos(ang) * v * e / 3.5, CY + Math.sin(ang) * v * e / 3.5, 10 + r2() * 14, cl(1 - age / 1.2)); } }
+  }
+  { const age = t - (T.end + .55); if (age >= 0 && age < 1.3) { const r3 = rnd(777);
+    for (let k = 0; k < 70; k++) { const ang = r3() * 6.2832, v = 420 + r3() * 900, sz = 4 + r3() * 10, col = PAINT[Math.floor(r3() * 8)], e = 1 - Math.exp(-age * 4);
+      drop(540 + Math.cos(ang) * v * e / 4, 690 + Math.sin(ang) * v * e / 4 + 240 * age * age, sz * (1 - age * .4), col, cl(1 - age / 1.3) * .9); } } }
+  cx.globalAlpha = 1;
+}
+
+// ---------- background ----------
+const bg = document.getElementById('bg');
+function render(t) {
+  bg.style.transform = `translate(${Math.sin(t / 9) * 14}px,${Math.cos(t / 11) * 12}px) scale(${1.0 + t * .0009})`;
+  renderLogo(t); renderRing(t); renderFx(t);
+  renderLine(l1, t, T.line1 + .3, T.line1out); renderLine(l2, t, T.line2 + .1, T.line2out); renderLine(l3, t, T.line3 + .1, T.line3out);
+  l1.style.display = t < T.line1out + .35 ? 'block' : 'none'; l2.style.display = t >= T.line2 && t < T.line2out + .35 ? 'block' : 'none';
+  l3.style.display = t >= T.line3 && t < T.line3out + .35 ? 'block' : 'none';
+  renderMood(t); renderClasses(t); renderEnd(t);
+}
+window.render = render;
+document.fonts.ready.then(layoutTags); window.layoutTags = layoutTags;
+render(0);
+</script>
+</body></html>

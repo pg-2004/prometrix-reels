@@ -84,3 +84,41 @@ See `clients/Prometrix/_notes/dm-ad-customer-kahan-dhundta.md`.
 - **Keep the screen's active content in the top ~1000 px** of a 1212 px screen. Below that, a navy bottom fade gives the CAST serif lines a clean band.
 - **Build a grid of every screen from stills.** `render.py thumbs` renders each screen at its final state and screenshots `#screen`, with the fades and labels hidden, into `stage/img/g*.png`. Run it before the video render.
 - **Transcribing a mix:** start the window at least a second before the line. A window cut right at the first syllable made Sarvam hear "Prometrix" as "Pro Matrix", while the same mix with lead-in read correctly.
+
+## Lessons from Inside the Patient's Mind (16:9 film, 28 Dec 2026)
+
+See `clients/Prometrix-why_branding/_notes/`.
+
+- **Cues come from the voice, not hand-typed times.** `make_timing.py` places whisper word times (`stt_words.json`) by the VO placements in `tl.py` and writes `stage/words.js`. The stage calls `cue("did this doctor")`, so a new voice or take re-times the whole film by itself.
+- **No per-frame film grain.** Fresh random noise every frame made a 76 s clip **604 MB** (CAST's upload failed with a 500). PNG screenshots of noisy frames also made the render take hours. A temporal denoise (`hqdn3d=4:3:9:7`, CRF 18) rescued that clip at 48 MB.
+- **Render with JPEG screenshots in resumable 10 s chunks** (`render.py video` writes `out/chunks/<name>/NNN.mp4` and joins them). About 0.11 s a frame against several times that with PNG. One render died silently at 61 % under `| tail`, which hid the exit code, so always count the frames before uploading.
+- **Particle head:** sample points inside an SVG profile (`Path2D` + `isPointInPath`) plus points along its outline. They fly in from random positions, and a camera push through them reads as flying into the mind. Fade points as they grow and cap glow radii, or the frame washes out grey.
+- **Long films (7–8 min) in one stage:** keep the main page for the intro and principle 1, and put every later scene in `stage/scenes.js` as `{dom(t), canvas(t, ctx)}` objects. Each scene is cued only from its own voice section (`SECTIONS` in `words.js`), so re-timing one section never shifts another. Make the scene's root `display:none` when it is off: a hidden parent does **not** hide children set to `visibility:visible`, and leftovers from one scene showed up in the next.
+- **Check every cue before rendering:** `render.py check` renders every 0.25 s without screenshots and lists phrases not found inside their own section. Hyphenated words are one cue word (`plain-language`, `peak-end`), and apostrophes count (`doctors'`).
+- **Placeholder timing before the voice is approved:** `make_timing.py` estimates word times for unvoiced sections (letters per word plus punctuation pauses, calibrated on the real takes, pace 0.92). The whole film can be built and reviewed silent; the real takes re-time it later.
+- **CAST upload limits:** audio up to **40 MB** (a 7.5 min WAV is 87 MB, so send 320 kbps MP3); videos up to **150 MB** (`CAST_REEL_VIDEO_UPLOAD_MAX_BYTES`) and **600 s**. A 7.5 min 1080p stage was 174 MB at CRF 16 and fit at CRF 18.
+
+## Lessons from Creative Hands "Gallery Spin" (9:16 art portfolio reel, 29 Dec 2026)
+
+See `clients/Creative Hands/Week - 27 dec - 3 jan/Reel - Gallery Spin/` (notes and `Working files/`). It is an HTML stage for a real-world business, built from the client's own artwork, with no AI.
+
+- **Logo build from a flat logo file:** `cut_logo.py` keys out the white and cuts the logo into parts. Each pixel goes to the first part that claims it, so the parts stack back into the exact logo. Fill in whatever sits behind other parts (the palette behind the brush) or it shows holes while they fly in. Keep solid light areas opaque.
+- **Beat grid first:** start the music at a bar line (kicks from the 35–160 Hz onset envelope) so every cue is `bt(n) = n × beat`. Then the logo parts, ring steps, swaps and tags all land on the beat.
+- **3D ring without WebGL:** each card is a DOM element placed by JS on a circle (`x = R·sin φ·s`, back cards higher and smaller, `perspective() rotateY`). Step one card per 2 beats, easing into each stop.
+- **CSS `mask-image: url()` needs http**, not `file://`: `render.py` serves `stage/` from a local `ThreadingHTTPServer`.
+- **Measure layout only when visible** (a `display:none` parent gives width 0). Run any layout function after the fonts have loaded.
+- **Re-render only changed chunks:** delete the affected `out/chunks/<name>/NNN.mp4` and run again.
+- **Cover:** `render.py cover <t>` renders the frame with the bottom line fully written, so a mid-animation export frame isn't used.
+
+## Lessons from the RAG explainer (9:16 side project, 30 Dec 2026)
+
+See `side-projects/Reel - AI Aapki PDF Kaise Padhti Hai (RAG)/`. It's a format remake of an Instagram tech explainer, done as an HTML stage with an ElevenLabs voice.
+
+- **"Make this exact reel" from someone else's account:** keep the format (structure, order of scenes, look, pacing), but write our own script and on-screen words, swap in our own example (their HR policy became a car-insurance policy), use a generic chat UI instead of a real product's logo, and drop their handle. Watch the reference by seeking a Chrome `<video>` with JS every 3 s and zooming screenshots (the reel's audio can't be heard this way, so the script has to be ours anyway).
+- **3D without WebGL on a 2D canvas:** a `pr(p)` that yaws, pitches and divides by depth (focal ~1150) plus camera keyframes `[t, yaw, pitch, dist, target]` eased between cues was enough for vectors from an origin, a wireframe database cube, 600 clustered points, a query arrow, nearest-neighbour lines and index hops. Sort points by depth, size them by `F/depth`, skip anything closer than 0.6.
+- **Cue words in Devanagari work:** `cue('l14', 'पाँच')` matches the ElevenLabs alignment words directly; `render.py check` lists any misses.
+- **Audio maths on a full-length track:** `np.convolve` with a 0.3 s window over 128 s of 44.1 kHz audio ran for more than 5 minutes; use a cumulative-sum moving average (`movavg` in `mix.py`), which takes milliseconds. Loudness: a voice with sharp peaks loses about 1 dB to the limiter, so loop measure → gain → look-ahead limit (−2 dBFS) until within 0.15 dB of −14 LUFS. `loudnorm` single-pass and `alimiter` both landed about 1 dB short.
+- **PowerShell:** don't name a helper `R`; it's the `Invoke-History` alias, and every call fails. Do multi-string replacements in a small Python script.
+- **Same voice, new style:** a second stage page (`stage/whiteboard.html`) reads the same `words.js`, so a full restyle costs ₹0 and keeps every cue in sync. `render.py` picks the page with `STAGE=whiteboard.html` and the frame rate with `FPS=60`.
+- **Whiteboard sketch engine (canvas only):** `wob(id, pts)` densifies a polyline with seeded wobble (cached per id, so the strokes don't shimmer between frames); `stroke(id, pts, prog)` draws only the first part of it, so it draws itself; `write()` reveals handwriting with a clip; highlighter swipes use `multiply`; sticky notes drop in with a back-ease. A marker pen is drawn at the tip of the stroke being drawn (keep `ctx.getTransform()` with the tip so it follows strokes inside a phone or sticky). In this style, use a 2D "meaning map" instead of 3D.
+- **60 fps:** about 2× the render time (~17 min for 128 s of the DOM stage, less for canvas only) and about 1.2× the file size. **Mux without `-shortest`:** it trimmed the last 2 frames. `apad` + `-shortest` with a copied video stream never ended. Pad the audio in numpy to exactly the video's length instead (`video_len()` in `mix.py`).
