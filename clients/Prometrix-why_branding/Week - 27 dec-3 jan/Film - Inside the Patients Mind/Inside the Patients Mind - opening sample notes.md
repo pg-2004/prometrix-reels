@@ -146,3 +146,18 @@ Cost: C ₹3.18, D ₹3.18 = **₹6.36**. Running total **₹99.69**, no cap.
 The owner asked for "any energetic voice … news channel person type". Five library voices read the intro with the energetic stress and tags: Robby, David Castlemore, Pulse, Daniel (radio news) and Aaditya. They are in `Voice options round 3 (news anchors, 30 Dec)/` with a README; all are word-perfect. Robby is the liveliest by measurement (15.3 st range, 14 % pauses).
 
 Cost: 5 × ₹3.18 = **₹15.90**. Running total **₹115.59**, no cap.
+
+# Opening sample v3 (30 Dec 2026): Robby
+
+The owner picked **Robby – Dynamic and Professional** (`vl67BWhZHh0QyG35TvXt`) from the news-voice round: "Robby is good, do principle 1 with him".
+
+File: `Inside the Patients Mind - opening sample v3 (0-75s, Robby).mp4`, 16:9.
+
+- **Intro:** `robby_s0_1` (round-3 take, natural speed, 24.5 s) at 3.8 s.
+- **Principle 1:** two takes with the energetic text in `Working files/vo_energy.py`: CAPS stress (CAN'T, EASIER, LISTEN, UNDERSTAND, EVERYTHING, ONLINE, ALL, EVER), `[confident]` / `[curious]` on the three questions / `[excited]` on the online lines, and "!" on the last line. Both were word-perfect at 45.4 s, but slower than his intro (about 12 characters/s against 15). Take 2 was sped up 1.08× at the same pitch (`robby_s1_2_f108`, 42.1 s) and placed at 32.8 s.
+- **Timing:** `make_timing.py` REAL now points at the Robby takes, and the whole film re-times from them (s2 card 75.72). The opening was rendered to 75.5 s, just before the principle 2 card, with the music fading over the last 1.2 s.
+- **QC:** 75.50 s, 2,265 frames ✓, −14.0 LUFS, peak −4.4 dBFS. Whisper on the export: all 159 words match the script. Contact sheet `Working files/qc_sample_v3.jpg`: logo, chip P, cards and scenes in place.
+- **CAST:** this film's own project `686192c2…`, timeline `save sample_v3`; ids in `state.json`.
+- **Not yet re-rendered:** the full film v1 still carries Kishan on 0–76 s. Re-render it once principles 2–12 are voiced with Robby (about 11,500 characters, approx. ₹90).
+
+Cost: P1 take 1 ₹4.74, take 2 ₹4.74 = **₹9.48** (render, upload and export ₹0). Running total **₹125.07**, no cap.

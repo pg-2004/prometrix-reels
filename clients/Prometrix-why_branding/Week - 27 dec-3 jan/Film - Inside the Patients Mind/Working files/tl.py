@@ -8,7 +8,8 @@ HERE = Path(__file__).parent; ST = HERE / "state.json"; s = json.loads(ST.read_t
 def save_state(): ST.write_text(json.dumps(s, indent=2))
 # Voice: Kishan (leader voice after the owner's feedback on sample v1), v3 stability 0.5, no tag; whole takes, pauses untouched.
 # (audio key, start on film, trim in, trim out). make_timing.py turns this + stt_words.json into stage/words.js.
-VO_SAMPLE = [("kishan_s0_2", 3.80, 0.00, 24.76), ("kishan_s1_1", 32.80, 0.00, 40.20)]
+# Opening sample v3 (30 Dec): Robby, the owner's pick from the news-voice round; s1 take sped 1.08x. Kishan (v2) was kishan_s0_2 / kishan_s1_1.
+VO_SAMPLE = [("robby_s0_1", 3.80, 0.00, 24.45), ("robby_s1_2_f108", 32.80, 0.00, 42.10)]
 # Full film: only the real takes in vo_plan.json are placed; placeholder sections stay silent (music only) until the owner approves the voice.
 TAKE_LEN = {k: b for k, _, _, b in VO_SAMPLE}
 def vo_items(kind):
@@ -24,11 +25,12 @@ def img(i, key, a, b, y, w, x=0.5, tr=2, op=1.0): return {"id": f"o_{i}", "asset
 
 
 def build(kind):
-    end = SAMPLE_END
+    end = s["dur"][f"stage_{kind}"] if kind.startswith("sample") else SAMPLE_END
+    fo = 1.2 if kind.startswith("sample") else 0.0
     video = [{"id": "v_stage", "clip_id": s["clips_up"][f"stage_{kind}"], "trim_in": 0.0, "trim_out": end, "volume": 0.0, "muted": True, "transition": {"type": "cut", "duration": 0}}]
     aud = [{"id": f"a_vo{n}", "asset_id": s["audio"][k], "start": t, "trim_in": a, "trim_out": b, "volume": 1.0, "fade_in": 0.02, "fade_out": 0.05} for n, (k, t, a, b) in enumerate(vo_items(kind))]
-    aud += [{"id": "a_pad", "asset_id": s["audio"][f"pad_{kind}"], "start": 0.0, "trim_in": 0.0, "trim_out": end, "volume": PAD, "fade_in": 0.0, "fade_out": 0.0},
-            {"id": "a_sfx", "asset_id": s["audio"][f"sfx_{kind}"], "start": 0.0, "trim_in": 0.0, "trim_out": end, "volume": SFX, "fade_in": 0.0, "fade_out": 0.0}]
+    aud += [{"id": "a_pad", "asset_id": s["audio"][f"pad_{kind}"], "start": 0.0, "trim_in": 0.0, "trim_out": end, "volume": PAD, "fade_in": 0.0, "fade_out": fo},
+            {"id": "a_sfx", "asset_id": s["audio"][f"sfx_{kind}"], "start": 0.0, "trim_in": 0.0, "trim_out": end, "volume": SFX, "fade_in": 0.0, "fade_out": fo}]
     ov = [img("logo", "logo", CUES["logoIn"], CUES["logoOut"], 0.062, 0.14, x=0.097),  # wordmark top left on the principle scenes
           img("wm", "wm_chip", 3.8, CUES["logoOut"], 0.935, 0.03, x=0.962, tr=3, op=0.9)]        # colour P on its white chip, bottom right (the bare colour P vanishes on navy)
     return {"version": 2, "video": video, "text": [], "audio": aud, "overlay": ov, "captions": {"enabled": False}}

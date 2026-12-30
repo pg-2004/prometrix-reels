@@ -21,6 +21,11 @@ TEXT = {
        "[confident] In this series, we look at TWELVE principles from psychology and marketing research. "
        "They explain HOW patients choose a doctor, WHY they come to trust one, and WHAT makes them remember and return! "
        "[excited] For each principle, we'll show what it means for YOUR practice, and how your online presence can help.",
+ "s1": "[confident] Most patients CAN'T tell whether a diagnosis was right, or an operation was well done. They don't have the training. "
+       "So, without realising it, they answer an EASIER question. [curious] Did this doctor LISTEN to me? Did I UNDERSTAND what was said? Did the clinic feel well run? "
+       "[confident] Psychologists call this: substitution. For a doctor, it means your brand is EVERYTHING patients can see and judge. "
+       "[excited] Today, much of that is ONLINE: your Google profile, your website, the way you explain a condition in a short video. "
+       "Patients see ALL of this before they EVER meet you!",
 }
 def words(s): return re.sub(r"\[[^\]]*\]", "", s).lower().replace("\u2019", "'").split()
 S = json.loads((HERE / "script_lines.json").read_text(encoding="utf-8"))
