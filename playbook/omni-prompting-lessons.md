@@ -142,3 +142,20 @@ Found 2026-12-24 on [pradhan-prostate-or-cancer-reel](../clients/Dr.%20Pradhan/_
 - A second case (TCT E7, same day): "bina doctor ki, bina doctor ki salah ke". Sarvam on the whole clip wrote the phrase once; only
   the forced alignment showed it (one word 1.1 s long). Check every aligned word longer than about 0.75 s with a short crop.
   The retake added `She says the line once, straight through, without repeating any words.` and came out clean.
+
+## 3D medical animation explainers (no people) — 2026-12-30
+Found on [pradhan-kidney-stone-reel](../clients/Dr.%20Pradhan/_notes/pradhan-kidney-stone-reel.md) (6 clips, all usable first time):
+- Make **one base still** (gpt-image: "translucent glass-like human torso … faint cyan-teal light lines … deep dark navy space … only the
+  urinary system glowing warm coral red … no skin, no face, no blood … no writing of any kind"), then make **every other 3D first frame with
+  that still as the reference** and the same style sentence at the top. The shots then match without any colour work.
+- Continue a move by starting the next clip from the previous clip's own frame (extract at the cut point, upscale to 1080×1920).
+- Omni animates simple physical processes well when each is one sentence of cause and effect: "rings of light pulse from the dome … focus on
+  the stone … it crumbles into tiny grains like sand which drift down the tube"; "the scope travels up inside the tube until its tip reaches the
+  stone … small bright sparks … the stone breaks". Say what stays put ("the dome stays where it is", "the scope moves only inside the tube").
+- gpt-image moderation blocks needles entering a body even in glass; a "thin straight beam of light … no sharp objects" passes.
+
+## A real doctor standing straight, with hand gestures — 2026-12-30
+- First frame: "stands perfectly straight and upright, facing the camera squarely, head level, shoulders level … no lean and no turn of the body.
+  His arms rest naturally straight down by his sides" (folded arms read as turned and closed).
+- Omni prompt: "he uses natural, calm hand gestures at chest height: he raises his hands, opens his palms on the important words, gently counts or
+  shapes a small size with his fingers, then lowers them again", and for the last beat "lowers his hands". Lips stayed in sync after speech-to-speech.

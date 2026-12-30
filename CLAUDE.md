@@ -39,6 +39,7 @@ How to read the notes:
 2. **Money:**
    - Get a budget cap before the first paid generation. Omni video costs about ₹7/s, images about ₹1.5, voices a few rupees per line.
    - Report the exact cost after each step. Never go past the cap without asking.
+   - **Every time you finish a clip, an opening sample, a full reel or any other video, end your message with a cost report for that part.** Give each paid item and its cost (for example: first frame ₹1.5, Clip 1 10 s ₹70, voice ₹3), the total for this part, the running total for the whole reel, and the cap. Write ₹0 for free work (local stills, graphics, music, re-exports). Say so if a figure is an estimate.
    - Every generation bills the shared wallet.
 3. **Real people:**
    - Never invent a real person's face or voice.

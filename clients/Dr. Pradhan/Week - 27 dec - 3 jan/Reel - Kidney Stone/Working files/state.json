@@ -1,0 +1,70 @@
+{
+  "project_id": "0f761ac8-b16c-4bcd-8bf3-7c9bb9e89929",
+  "assets": {
+    "doc_src": "eb333620-7801-4f08-a6be-095ee6f57e78",
+    "body_a": "27dee74f-d3fb-4de1-848d-2d710ba8dda6",
+    "doc_a": "474a1d9a-599c-414a-a596-cf9f6efc61ea",
+    "doc_b": "1f8099cd-96d8-462c-95f6-5c59be13c744",
+    "body_first": "2f6cbbc5-98fc-4c2f-ab54-8296978e7064",
+    "doc_first": "57cd83c9-8193-4019-b264-c8e934f0fb3e",
+    "docs_a": "0c6d2121-609a-4dbd-8b9b-f09823857019",
+    "docs_b": "060f65d0-0732-4fae-83d4-6728ed7b67b5",
+    "body_ref": "a26009c4-4659-4145-a3f7-5174dff817a7",
+    "pass_a": "69e4466b-6158-4531-bb77-fc3da7f2b092",
+    "eswl_a": "2a4f1cd2-7d5a-435c-84e9-982f879d1f0c",
+    "urs_a": "8d2b7b61-0140-46a5-9db5-3118656ed24d",
+    "pcnl_a": "6eef9050-9f68-4427-9ce7-bf4f2bd90185",
+    "grow_first": "72830c0a-fd54-447d-af18-720e5b5c6600",
+    "pass_first": "27c8e970-be09-4eb2-90ee-fe7385088e53",
+    "eswl_first": "ed30b4a2-606c-4852-980c-4f8a3effa1b6",
+    "urs_first": "e1950b35-726a-4d8b-8b02-9ec95942c78f",
+    "pcnl_first": "53e59af9-897c-4d2e-a308-a0049a690a69",
+    "docw_first": "3b960151-c719-4714-8c3b-82047019cd77",
+    "docc_first": "3a656ed4-f6c3-4484-be4c-6b4fc6741e9c"
+  },
+  "clips": {
+    "hook": "573a1b7f-9928-4f87-aca0-3a29fceaa626",
+    "doc_speaks": "44b2078d-3cf6-4892-a335-a5f9b338dc1e",
+    "docw_speaks": "e95153bf-23b3-4ee1-b3d7-71d96a18e440",
+    "docc_size": "940fe7a1-1f1c-40ce-b3f1-7226a3703125",
+    "docw_after": "76ccc773-1566-4d19-becb-46e756ad089e",
+    "grow": "d5f6460c-54d4-4bb9-b668-f02608123712",
+    "pass": "78cda545-25c7-450e-8cea-78a2f59aa08d",
+    "eswl": "35b7f80e-25dd-497c-8d2a-4f730e2944cb",
+    "urs": "bfcc10cb-a63d-4410-bc0f-0be6f8b7f338",
+    "pcnl": "77f51880-f161-4311-bf2d-2c5f6f1c0b01"
+  },
+  "audio": {
+    "hook_vo": "f881d2d2-289e-4fc9-8135-bd20b47d0809",
+    "speaks_vo": "2702a998-49c2-409c-b32e-973f4c675adc",
+    "bed_sample": "2a8d81b5-0307-4d08-934e-46f1f6bf128e",
+    "speaksw_vo": "c9a71cb1-6d86-4f5d-8794-336e3133eb6d",
+    "size_vo": "a74b124b-e9c5-4256-b85d-c49e8e3c160b",
+    "grow_vo": "f3e06796-d7ba-4e75-a29b-46a3b0f4984c",
+    "pass_vo": "26688f49-61ca-438d-b353-a17c2212391b",
+    "eswl_vo": "b3ceadf9-8edb-4a45-9733-cbec2042b03c",
+    "urs_vo": "61039506-d439-4482-bc04-00a682675167",
+    "pcnl_vo": "6ac45c38-3135-4a85-95a1-aa306b46e3a1",
+    "after_vo": "3727f559-7b6e-4e6c-be16-3e02a4705275",
+    "cta_vo": "3a963b76-1087-46b9-9753-1ee573681181",
+    "bed_full": "214c50e5-4110-42ff-b9a0-eda85dc0cfc0"
+  },
+  "audio_dur": {
+    "hook_vo": 2.56,
+    "speaks_vo": 8.03,
+    "bed_sample": 11.0,
+    "speaksw_vo": 8.03,
+    "size_vo": 6.04,
+    "grow_vo": 4.08,
+    "pass_vo": 4.64,
+    "eswl_vo": 5.68,
+    "urs_vo": 5.36,
+    "pcnl_vo": 5.12,
+    "after_vo": 10.03,
+    "cta_vo": 2.88,
+    "bed_full": 61.5
+  },
+  "clips_up": {
+    "endcard": "485011b8-aaec-44c2-8b02-0f5114a6848d"
+  }
+}

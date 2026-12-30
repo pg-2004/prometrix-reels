@@ -1,0 +1,31 @@
+{
+  "project_id": "73eb05be-75e0-4b76-bcc6-5f414aa5b010",
+  "project_name": "Edu Consultancy - The Admission Maze (9:16)",
+  "assets": {
+    "s0_raw": "81946cb0-cde4-4a42-8bfd-fcc3d283101b",
+    "s0": "377855b6-17cd-41d8-a0dc-73a86b76b6f3",
+    "s1": "94019f95-6a61-45e9-a0aa-1a4c48aae550",
+    "logo_box": "bbc3b8d0-9273-4a7d-a124-7da8bceaca7d",
+    "hook": "413d1d7f-8a74-4313-9113-728fa2c78c30",
+    "snd_pop": "84b7e22e-2798-4ccb-bf08-a6123e435cd6",
+    "snd_music10": "2fc45978-f652-4d27-b0ed-ea730df5f588",
+    "snd_tok": "7260416c-a5db-43b3-9c85-cbb19d838dc9",
+    "snd_deadend": "2334d981-3168-49e0-9764-cb0ba081f378",
+    "vo_kanika_in_l1_1": "02d88e1e-3a25-408f-a41c-52a247313696",
+    "vo_kanika_in_l2_1": "78ee0700-d414-4158-8e69-5073c84dc364",
+    "patch_entr": "dcf062df-b06e-4e09-b72a-5bf9b559b9eb",
+    "x1": "6cb90ae7-e11d-4de7-9214-df9a3c041adb"
+  },
+  "clips": {
+    "c1": "6d9beb8c-e384-4723-ad65-ae232ade824e"
+  },
+  "costs": {
+    "s0_raw": 1.5,
+    "c1": 70,
+    "voice_l1_l2": 3,
+    "total": 74.5
+  },
+  "exports": {
+    "opening_v1": "../EDU_Reel4_opening_v1.mp4"
+  }
+}
