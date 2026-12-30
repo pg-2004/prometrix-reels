@@ -140,3 +140,9 @@ The owner: Abbott's voice is fine, but takes A/B "feel sleepy, too lazy"; the re
 - The film's music bed is a soft ambient pad, which also makes the opening feel calm; an energetic bed is offered separately.
 
 Cost: C ₹3.18, D ₹3.18 = **₹6.36**. Running total **₹99.69**, no cap.
+
+### Round 3: news-channel voices (30 Dec 2026)
+
+The owner asked for "any energetic voice … news channel person type". Five library voices read the intro with the energetic stress and tags: Robby, David Castlemore, Pulse, Daniel (radio news) and Aaditya. They are in `Voice options round 3 (news anchors, 30 Dec)/` with a README; all are word-perfect. Robby is the liveliest by measurement (15.3 st range, 14 % pauses).
+
+Cost: 5 × ₹3.18 = **₹15.90**. Running total **₹115.59**, no cap.
