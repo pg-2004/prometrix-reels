@@ -123,3 +123,9 @@ The Prometrix wordmark (top left) and the white-chip P (bottom right) run until 
 ## Voice round 2 (29 Dec 2026)
 
 The owner rejected Kishan: "still not good, I want the exciting, commanding and authority voice". 14 library voices were shortlisted from their free preview clips (₹0), in `Voice options round 2 (commanding, 29 Dec)/` with a README. ElevenLabs is out of characters (134,328 of 130,047 used, renews 17 Jan 2027), so auditions on our script wait for a top-up: approx. ₹4 per voice for the 540-character passage. Running total unchanged: ₹87.30.
+
+### Abbott intro takes (30 Dec 2026)
+
+The owner picked **Abbott – Expressive sincere authority** (`AtEtJxZcH8TRn1nNhXol`, American) from the round-2 previews. Two takes of the intro paragraph (s0), v3, `language_code` en, stability 0.0 (Creative): A `[confident]` (23.5 s), B `[excited]` (23.8 s). Both word-perfect on Whisper; pitch range 12.4 / 11.7 st against Kishan's 7.5–8.3 on the same paragraph. Files: `Voice options round 2 (commanding, 29 Dec)/Abbott intro - take A/B …` (voice only, and over the film's first 30 s of music at −14 LUFS). One earlier call dropped with no response and was not billed.
+
+Cost: take A ₹3.02, take B ₹3.01 (credit log) = **₹6.03**. Running total **₹93.33**, no cap.
