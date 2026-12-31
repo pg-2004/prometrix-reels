@@ -15,8 +15,9 @@ def build(kind, wm=False):
     end = round(s["dur"][f"stage_{kind}"] - 0.1, 2)            # a few frames short of the clip (export frame rule)
     video = [{"id": "v_stage", "clip_id": s["clips_up"][f"stage_{kind}"], "trim_in": 0.0, "trim_out": end, "volume": 0.0, "muted": True,
               "transition": {"type": "cut", "duration": 0}}]
-    aud = [{"id": f"a_vo{n}", "asset_id": s["audio"][k], "start": t, "trim_in": 0.0, "trim_out": s["dur"][k], "speed": sp,
-            "volume": 1.0, "fade_in": 0.0, "fade_out": 0.03} for n, (k, t) in enumerate(P["vo"])]
+    # each voice item: [take, start, trim_in, trim_out]; a take is split in two (the number / the agent), trim_out None = to the end
+    aud = [{"id": f"a_vo{n}", "asset_id": s["audio"][k], "start": t0, "trim_in": a, "trim_out": b if b is not None else s["dur"][k], "speed": sp,
+            "volume": 1.0, "fade_in": 0.0, "fade_out": 0.03} for n, (k, t0, a, b) in enumerate(P["vo"])]
     aud += [{"id": "a_sfx", "asset_id": s["audio"][f"sfx_{kind}"], "start": 0.0, "trim_in": 0.0, "trim_out": end, "volume": SFX, "fade_in": 0.0, "fade_out": 0.0},
             {"id": "a_music", "asset_id": s["audio"]["music"], "start": 0.0, "trim_in": 0.0, "trim_out": end, "volume": MUSIC, "fade_in": 0.2, "fade_out": 1.2}]
     ov = [{"id": "o_prometrix_wm", "asset_id": s["assets"]["watermark_color"], "full": True, "start": 0.0, "end": 0.0, "track": 0,

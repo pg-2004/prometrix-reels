@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Prometrix - Countdown to 2027</title>
+<style>
+@font-face{font-family:Anton;src:url(../fonts/Anton-Regular.ttf)}
+@font-face{font-family:Inter;src:url(../fonts/Inter.ttf);font-weight:100 900}
+html,body{margin:0;background:#06142F;overflow:hidden}
+canvas{display:block}
+</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="timing.js"></script>
+<script>
+/* Prometrix "Countdown to 2027". Each number is wiped into an agent's NAME by the tallest cyan bar of the Prometrix logo:
+   the bar shoots up like a signal meter, slides across (name on its left, number on its right), then shrinks into the NAME's full stop.
+   At 0 the four logo bars rise, burst into fireworks made of tiny bars, and "2027." lands with the four bars as its full stop. */
+const W=1080,H=1920,c=document.getElementById('c'),g=c.getContext('2d');
+const NAVY='#06142F', CYAN='#2CA7C7', CYAN2='#77C9DD', PALE='#A9C8EE', WHITE='#FFFFFF', INK='#04122B';
+const BARS=['#E9F2F5','#B6DEE8','#77C9DD','#2CA7C7'];            // the logo's four bars, palest to brightest
+const YB=1010, NUM=560, NAME_MAX=300, NAME_FIT=840, BARW=46;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a));
+const out=x=>1-Math.pow(1-x,3), io=x=>.5-.5*Math.cos(Math.PI*clamp(x));
+const back=x=>{x=clamp(x);const s=1.9;return 1+(s+1)*Math.pow(x-1,3)+s*Math.pow(x-1,2);};
+function rng(seed){return ()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+
+/* sparkles: fixed points that twinkle and drift up slowly (deterministic in t) */
+const SP=(()=>{const r=rng(11),a=[];for(let i=0;i<80;i++)a.push({x:r()*W,y:r()*H,s:1.2+r()*2.6,f:.6+r()*1.6,p:r()*6.3,v:4+r()*10});return a;})();
+function bg(t){
+  g.fillStyle=NAVY; g.fillRect(0,0,W,H);
+  const rg=g.createRadialGradient(540,880,30,540,880,980); rg.addColorStop(0,'rgba(22,70,150,.62)'); rg.addColorStop(1,'rgba(22,70,150,0)');
+  g.fillStyle=rg; g.fillRect(0,0,W,H);
+  for(const p of SP){ const y=((p.y-p.v*t)%H+H)%H, a=.18+.32*(.5+.5*Math.sin(t*p.f+p.p));
+    g.fillStyle=`rgba(200,230,255,${a.toFixed(3)})`; g.beginPath(); g.arc(p.x,y,p.s,0,6.283); g.fill(); }
+}
+
+function rrect(x,y,w,h,r){g.beginPath();g.roundRect(x,y,w,h,r);}
+function fontA(s){return `${s}px Anton`;}
+function wrap(text,maxW){const words=text.split(' '),L=[];let cur='';for(const w of words){const t=cur?cur+' '+w:w;if(g.measureText(t).width>maxW&&cur){L.push(cur);cur=w;}else cur=t;}if(cur)L.push(cur);return L;}
+
+/* the logo mark: four rising bars standing on (x, y) */
+function mark(x,y,h,k,a=1){ const w=h*0.2, gap=h*0.09;
+  for(let i=0;i<4;i++){ const hh=h*(0.34+0.22*i)*k[i]; if(hh<=0) continue; g.globalAlpha=a; g.fillStyle=BARS[i];
+    rrect(x+i*(w+gap), y-hh, w, hh, Math.min(w*0.22,hh/2)); g.fill(); }
+  g.globalAlpha=1; return 4*w+3*gap; }
+
+/* geometry of every beat, once the fonts are in */
+let GEO=null;
+function layout(){
+  GEO=CUE.beats.map(b=>{
+    g.font=fontA(NAME_MAX); const w0=g.measureText(b.name).width; const s=Math.min(NAME_MAX, NAME_FIT/(w0+0.3*NAME_MAX)*NAME_MAX);
+    g.font=fontA(s); const tw=g.measureText(b.name).width, dotW=Math.max(30,s*0.17), dotH=dotW*1.15, gap=s*0.06;
+    const left=540-(tw+gap+dotW)/2, dotX=left+tw+gap+dotW/2;
+    g.font=fontA(NUM); const nw=g.measureText(String(b.num)).width;
+    const barL=Math.min(left, 540-nw/2)-BARW, top=YB-NUM*0.74-30;
+    g.font='700 52px Inter'; const job=b.job.split('\n').flatMap(l=>wrap(l,900));
+    return {s,tw,left,dotX,dotW,dotH,nw,barL,top,job};
+  });
+}
+
+function numberPop(n,t0,t,alpha=1){
+  const k=seg(t,t0,t0+.16), sc=1.25-.25*out(k);
+  g.save(); g.globalAlpha=alpha*clamp(k*3); g.translate(540,YB); g.scale(sc,sc); g.font=fontA(NUM); g.fillStyle=WHITE; g.textAlign='center';
+  g.fillText(String(n),0,0); g.restore();
+}
+
+function beat(i,t){
+  const b=CUE.beats[i], q=GEO[i], na=b.name_at;
+  if(t<b.at||t>b.end+0.2) return;
+  const ex=seg(t,b.end-0.12,b.end+0.02), fade=1-ex, lift=-34*out(ex);
+  g.save(); g.translate(0,lift);
+  // bar path: rise, slide, shrink into the full stop
+  const r1=na-0.42, r2=na-0.28, r3=na, r4=na+0.16;
+  let bx=q.barL+BARW/2, bTop=H+40, bBot=H+400, bw=BARW;
+  if(t>=r1){ const u=out(seg(t,r1,r2)); bTop=H+40+(q.top-(H+40))*u; bBot=YB+30; }
+  if(t>=r2){ bx=q.barL+BARW/2+(q.dotX-(q.barL+BARW/2))*io(seg(t,r2,r3)); }
+  if(t>=r3){ const u=out(seg(t,r3,r4)); bTop=q.top+((YB-q.dotH)-q.top)*u; bBot=YB+30-30*u; bw=BARW+(q.dotW-BARW)*u; }
+  const wiping=t>=r2;
+  // the NAME, left of the bar
+  if(wiping){ g.save(); g.globalAlpha=fade; g.beginPath(); g.rect(0,0,bx,H); g.clip(); g.font=fontA(q.s); g.fillStyle=WHITE; g.textAlign='left';
+    g.fillText(b.name,q.left,YB); g.restore(); }
+  // the number, right of the bar; fades as the bar nears the full stop so no tail is left
+  const na_=1-seg(bx, q.dotX-0.35*(q.dotX-q.barL), q.dotX-10);
+  if(na_>0){ g.save(); if(wiping){ g.beginPath(); g.rect(bx,0,W-bx,H); g.clip(); } numberPop(b.num,b.at,t,na_*fade); g.restore(); }
+  // the bar (glowing), and after it lands, the full stop with a small settle
+  if(t>=r1){ let top=bTop, bot=bBot;
+    if(t>r4){ const dt=t-r4, k=1+0.14*Math.exp(-7*dt)*Math.sin(2*Math.PI*2.2*dt); top=YB-q.dotH*k; bot=YB; }
+    const gr=g.createLinearGradient(0,top,0,bot); gr.addColorStop(0,CYAN2); gr.addColorStop(1,CYAN);
+    g.save(); g.globalAlpha=fade; g.shadowColor='rgba(44,167,199,.85)'; g.shadowBlur=t<r4?38:16; g.fillStyle=gr;
+    rrect(bx-bw/2,top,bw,Math.max(2,bot-top),Math.min(bw*0.3,10)); g.fill(); g.restore(); }
+  // the job line
+  const ja=out(seg(t,na+0.12,na+0.42))*fade;
+  if(ja>0){ g.save(); g.globalAlpha=ja; g.font='700 52px Inter'; g.fillStyle=PALE; g.textAlign='center';
+    q.job.forEach((l,j)=>g.fillText(l,540,YB+118+j*66+24*(1-ja))); g.restore(); }
+  g.restore();
+}
+
+/* fireworks made of tiny bars */
+const BURSTS=[[540,800,0],[290,520,.32],[800,600,.55],[540,400,.9],[330,880,1.25],[760,330,1.5]];
+const PARTS=BURSTS.map(([x,y,d],bi)=>{const r=rng(100+bi),a=[];const n=bi==0?64:44;
+  for(let i=0;i<n;i++){const an=r()*6.283,sp=(bi==0?520:380)+r()*(bi==0?520:360);a.push({an,sp,c:r()<.18?WHITE:BARS[1+Math.floor(r()*3)],l:.9+r()*.8});}return {x,y,d,a};});
+function fireworks(t0,t){
+  for(const B of PARTS){ const dt=t-(t0+B.d); if(dt<0||dt>2.2) continue;
+    if(dt<0.12){ g.save(); g.globalAlpha=1-dt/0.12; g.fillStyle=WHITE; g.shadowColor=CYAN2; g.shadowBlur=60; g.beginPath(); g.arc(B.x,B.y,30*(1-dt/0.12)+6,0,6.283); g.fill(); g.restore(); }
+    for(const p of B.a){ const life=p.l*1.5; if(dt>life) continue;
+      const k=2.2, d=(1-Math.exp(-k*dt))/k*p.sp, x=B.x+Math.cos(p.an)*d, y=B.y+Math.sin(p.an)*d+160*dt*dt;
+      const v=p.sp*Math.exp(-k*dt), vx=Math.cos(p.an)*v, vy=Math.sin(p.an)*v+320*dt, sp=Math.hypot(vx,vy)+1e-6;
+      const len=6+Math.min(26,sp*0.04), a=clamp(1-dt/life)*(.65+.35*Math.sin(dt*30+p.an*7));
+      g.save(); g.globalAlpha=Math.max(0,a); g.translate(x,y); g.rotate(Math.atan2(vy,vx)); g.fillStyle=p.c; rrect(-len/2,-3,len,6,3); g.fill(); g.restore(); }
+  }
+}
+
+let LOGO=new Image(); LOGO.src='logo_light.png';
+function brand(a){ if(a<=0||!LOGO.complete) return; const lw=420, lh=lw*LOGO.height/LOGO.width;
+  g.save(); g.globalAlpha=a; g.drawImage(LOGO,540-lw/2,1452,lw,lh);
+  g.textAlign='center'; g.font='600 24px Inter'; g.fillStyle=PALE; g.letterSpacing='6px'; g.fillText('AI AGENTS FOR YOUR BUSINESS',540,1452+lh+52); g.letterSpacing='0px'; g.restore(); }
+function label(t,a){ if(a<=0) return; g.save(); g.globalAlpha=a; g.textAlign='left'; g.font='600 26px Inter'; g.fillStyle=PALE; g.letterSpacing='6px';
+  g.fillText('COUNTDOWN TO 2027',72,128); g.letterSpacing='0px';
+  CUE.beats.forEach((b,i)=>{ const on=t>=b.name_at; const h=14+i*2.2; g.fillStyle=on?CYAN:'rgba(255,255,255,.18)'; rrect(72+i*20,190-h,11,h,3); g.fill(); });
+  g.restore(); }
+
+function intro(t){
+  const E=CUE.intro_end; if(t>E+0.05) return;
+  const ex=seg(t,E-0.25,E), a=1-ex; g.save(); g.translate(0,-40*out(ex)); g.globalAlpha=a; g.textAlign='center';
+  const a1=out(seg(t,.12,.5)); g.globalAlpha=a*a1; g.font='700 54px Inter'; g.fillStyle=PALE; g.letterSpacing='10px'; g.fillText('COUNTDOWN TO',540+5,700+20*(1-a1)); g.letterSpacing='0px';
+  const k=back(seg(t,.3,.72)); g.globalAlpha=a*clamp(seg(t,.3,.42)*1.0);
+  g.font=fontA(360); const tw=g.measureText('2027').width; const mw=360*0.2*4+360*0.09*3*0.5;
+  g.save(); g.translate(540,1060); g.scale(.7+.3*k,.7+.3*k); g.textAlign='left'; g.fillStyle=WHITE; g.fillText('2027',-(tw+30+130)/2,0);
+  const kk=[0,1,2,3].map(i=>out(seg(t,.62+i*.09,.86+i*.09))); mark(-(tw+30+130)/2+tw+30,0,150,kk,1); g.restore();
+  const a3=out(seg(t,1.45,1.85)); g.globalAlpha=a*a3; g.font='700 52px Inter'; g.fillStyle=WHITE; g.textAlign='center'; g.fillText('10 AI agents for your business',540,1190+20*(1-a3));
+  g.restore();
+}
+
+function zero(t){
+  if(CUE.z0===undefined||t<CUE.z0||t>CUE.e0+0.05) return;
+  const z0=CUE.z0, B=CUE.burst, L=CUE.land, ex=seg(t,CUE.e0-0.25,CUE.e0), a=1-ex;
+  g.save(); g.globalAlpha=a; g.translate(0,-40*out(ex));
+  if(t<B){ numberPop(0,z0,t,1);
+    const kk=[0,1,2,3].map(i=>out(seg(t,z0+0.3+i*0.06,B-0.06+i*0.0))); const h=420, w=h*0.2, gap=h*0.09, x0=540-(4*w+3*gap)/2;
+    for(let i=0;i<4;i++){ if(kk[i]<=0) continue; const hh=h*(0.34+0.22*i), y=YB+(H-YB+hh)*(1-kk[i]); g.fillStyle=BARS[i]; g.shadowColor='rgba(119,201,221,.7)'; g.shadowBlur=30; rrect(x0+i*(w+gap),y-hh,w,hh,10); g.fill(); }
+    g.shadowBlur=0; }
+  fireworks(B,t);
+  if(t>=L-0.05){ const k=back(seg(t,L-0.05,L+0.3)); g.font=fontA(330); const tw=g.measureText('2027').width, mw=4*130*0.2+3*130*0.09, tot=tw+28+mw;
+    g.save(); g.translate(540,YB); g.scale(.75+.25*k,.75+.25*k); g.globalAlpha=a*clamp(seg(t,L-0.05,L+0.08)); g.fillStyle=WHITE; g.textAlign='left';
+    g.fillText('2027',-tot/2,0); const kk=[0,1,2,3].map(i=>out(seg(t,L+0.12+i*0.08,L+0.36+i*0.08))); mark(-tot/2+tw+28,0,130,kk,1); g.restore();
+    const h1=out(seg(t,L+0.1,L+0.5)); g.globalAlpha=a*h1; g.font='italic 112px Georgia'; g.fillStyle=WHITE; g.textAlign='center'; g.fillText('Happy New Year!',540,YB+190+24*(1-h1));
+    const h2=out(seg(t,CUE.sub,CUE.sub+0.4)); g.globalAlpha=a*h2; g.font='700 50px Inter'; g.fillStyle=PALE; g.fillText('2027 mein, aapki team mein AI bhi.',540,YB+300+20*(1-h2)); }
+  g.restore();
+}
+
+function endcard(t){
+  if(CUE.e0===undefined||t<CUE.e0) return;
+  const e=CUE.e0, vc=CUE.cta;
+  const a1=out(seg(t,e,e+0.45)); if(LOGO.complete){ const lw=820*(.96+.04*a1), lh=lw*LOGO.height/LOGO.width; g.globalAlpha=a1; g.drawImage(LOGO,540-lw/2,560-lh/2+30*(1-a1),lw,lh); g.globalAlpha=1; }
+  const a2=out(seg(t,e+0.25,e+0.7)); g.globalAlpha=a2; g.font='italic 92px Georgia'; g.fillStyle=WHITE; g.textAlign='center';
+  g.fillText('Naye saal mein,',540,860+24*(1-a2)); g.fillText('team mein AI bhi.',540,970+24*(1-a2));
+  const k=back(seg(t,vc+0.05,vc+0.4)), pulse=1+0.025*Math.sin(Math.max(0,t-vc-0.6)*5.5)*clamp(t-vc-0.6);
+  if(t>vc){ g.save(); g.translate(540,1190); g.scale(k*pulse,k*pulse); g.globalAlpha=clamp(seg(t,vc,vc+0.12));
+    g.shadowColor='rgba(44,167,199,.6)'; g.shadowBlur=40; g.fillStyle=CYAN; rrect(-330,-70,660,140,70); g.fill(); g.shadowBlur=0;
+    g.font='800 64px Inter'; g.fillStyle=INK; g.textAlign='center'; g.fillText('Demo book kijiye',0,23); g.restore(); }
+  const a4=out(seg(t,vc+0.45,vc+0.85)); g.globalAlpha=a4; g.font='700 58px Inter'; g.fillStyle=WHITE; g.textAlign='center'; g.fillText('prometrix.ai',540,1385+16*(1-a4));
+  g.globalAlpha=1;
+}
+
+function render(t){
+  if(!GEO) layout();
+  bg(t);
+  const inBeats=t>=CUE.intro_end-0.1 && (CUE.z0===undefined||t<CUE.z0+0.2);
+  label(t, inBeats? Math.min(seg(t,CUE.intro_end-0.1,CUE.intro_end+0.25), CUE.z0===undefined?1:1-seg(t,CUE.z0,CUE.z0+0.2)) : 0);
+  intro(t);
+  for(let i=0;i<CUE.beats.length;i++) beat(i,t);
+  zero(t);
+  endcard(t);
+  brand(CUE.e0===undefined?1:1-seg(t,CUE.e0-0.25,CUE.e0));
+}
+window.render=render;
+</script></body></html>

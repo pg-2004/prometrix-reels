@@ -4,7 +4,7 @@
     "watermark_color": "f70ebaa2-4524-4808-ba70-18d0efcbf8f4"
   },
   "audio": {
-    "sfx_sample": "56c80182-d2c4-4d89-b990-1ef9b2421442",
+    "sfx_sample": "d4be7a4f-76ac-455d-979e-434246d66017",
     "music": "97c27400-f993-4830-856a-6e260b4b3d98",
     "aarush_intro_2": "f24a444e-e693-42a0-a294-f0d9e8bdc7e5",
     "aarush_a10_2": "dee78e77-eea3-48ad-8d3f-a16d7efe9dc0",
@@ -12,11 +12,11 @@
     "aarush_a8b_1": "c4b5c1d0-8ed1-4e3b-83a8-d9c7dc1aec13"
   },
   "clips_up": {
-    "stage_sample": "ed0c625b-3e16-4d5b-89c9-888bcd50be32"
+    "stage_sample": "26ed602b-9049-4c8c-9c1d-a09aa296c352"
   },
   "dur": {
-    "stage_sample": 15.2,
-    "sfx_sample": 15.18,
+    "stage_sample": 16.3,
+    "sfx_sample": 16.31,
     "music": 87.59,
     "aarush_intro_2": 3.71,
     "aarush_a10_2": 3.16,
