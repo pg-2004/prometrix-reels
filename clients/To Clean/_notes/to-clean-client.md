@@ -65,3 +65,10 @@ ToClean sells home-cleaning products at toclean.in (Shopify). The owner asked fo
 - All eight bottles fit one 9:16 frame as two tiers: four floor cleaners (400 px tall) above, three sprays (450) and the handwash (365) below. Overlapping rows hid the floor labels.
 - Sound: the owner/teammate didn't like a glassy plink for the drops or a plucked groove; v2 is a liquid "bloop" per drop and calm felt piano + pad, no drums (`bed.py`). Use this softer sound for To Clean's premium/natural reels.
 - Kanika slurred "To Clean" at the start of a line twice ("har To Clean bottle"); 2 more takes fixed it. Transcribe every take.
+
+**Reel 4, "Naye saal ki pehli safai", first-person checklist** in `Week - 27 dec - 3 jan/Reel - Pehli Safai/` (the teammate picked it from 4 new formats on 31 Dec; "no cap").
+- Full v1 delivered 31 Dec: 30.3 s, 909 frames, −14.1 LUFS, P in the main file. ₹190.39. CAST project `1620508a-5ba0-4c99-8349-f45d0426b0d0`. Notes and caption in `Pehli Safai - notes.md`.
+- Format: the viewer's own eyes and hands; a drawn checklist top-right ticks as each job is done; the real packshot appears as a small card under the list. **Keep the bottle out of the AI frame** ("the bottle itself stays out of frame", the spray mist comes in from the edge): Omni never draws a fake label, the real packshot carries the brand.
+- All 7 Omni clips were first takes. One weak spot: liquid poured into a bucket swirled into a jellyfish-like shape after about 2.4 s; use the pour only.
+- Prices on 31 Dec (products.json): combo ₹749 / ₹1,299; floor cleaners Rose and Lavender ₹700 / ₹1,000, Lemon ₹599 / ₹1,000, Tea Tree ₹599 / ₹2,000 (that MRP looks like a typo; don't quote it). Floor directions: "1–2 capfuls to half a bucket", no rinsing.
+- Formats used so far for To Clean: kitchen montage (1), problem → install demo (2), drawn drops on packshots (3), POV checklist (4). Still unused: quiz ("Kaunsa spray kahan?"), no-voice satisfying clean, top-down stop-motion flat-lay.

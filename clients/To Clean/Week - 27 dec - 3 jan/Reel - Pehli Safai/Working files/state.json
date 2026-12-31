@@ -1,0 +1,59 @@
+{
+  "project_id": "1620508a-5ba0-4c99-8349-f45d0426b0d0",
+  "assets": {
+    "s_hook": "e52da9e9-ee3a-4eed-ae6b-4196dcd966d5",
+    "s_hob": "73053462-be8b-41a2-97a3-e4dbd36839c9",
+    "s_tiles": "617b82ae-16a3-4a7a-b5b9-9cdb62f980f6",
+    "s_hook_916": "d52c5e31-29d0-4601-b267-b763f5dc23bc",
+    "s_hob_916": "7c8c72d5-127f-4dc8-aefa-2afe95985d21",
+    "s_tiles_916": "f4cca401-223c-4368-90c4-01e098570e25",
+    "logo_oval": "5d65208a-7832-4bfc-b243-3c887edd4af0",
+    "prometrix_p": "406cf8f2-1e95-45cf-acbb-b7d3e271a9c7",
+    "s_tap": "17a0035c-6fad-4c7f-aca8-69d2ea75e6d1",
+    "s_pour": "f654f2cb-4272-440f-9181-0e9a979df73e",
+    "s_mop": "a0761eea-60aa-4ca7-8287-ef1c0c334f09",
+    "s_end": "0163ed66-32f9-40b5-befd-881bfbe98787",
+    "c3_last": "bacbd43e-916f-4e1e-88e5-23ebc33137f7",
+    "s_tap_916": "a42962b8-0172-405a-b590-46edbce9fe05",
+    "s_pour_916": "4e93722c-5732-4525-9c81-d1ffb8956ce9",
+    "s_mop_916": "2b64abac-39ea-4b35-bb25-29390e878571",
+    "s_end_916": "a4de5044-9809-4fad-a3b1-bc1526de225a",
+    "price": "66fc9434-2983-46d7-a012-131ced08d390",
+    "button": "aa411de7-63de-44ec-8976-5afaf0af88a8"
+  },
+  "clips": {
+    "c1": "dcb0f70f-b837-4077-b0f4-6f9ed503d89f",
+    "c2": "37cff60b-52a9-4b02-bc79-4868cc2418e4",
+    "c3": "2956fead-bc95-41b9-8852-f2ad9305dbc2",
+    "c4": "ce3cf5ca-0a52-48bb-a77d-82a64341352c",
+    "c5": "b1c22b25-dc03-4a68-a877-a9568f577b42",
+    "c6": "6ea7f8c6-21ae-4291-b09f-65151e68be75",
+    "c7": "9efd718f-dec0-47f9-80f7-43523c76119e"
+  },
+  "audio": {
+    "kanika_v1_1": "92bd796e-1dec-4b36-a03d-d1186c968a49",
+    "kanika_v2_1": "ff8470ff-cb5c-40e8-9086-5c26619e7831",
+    "kanika_v3_1": "80e4391e-1a82-4bad-9b9e-eed1059adbbe",
+    "bed_sample": "6b5766e1-8e2d-4705-ad48-5a351a3b0d96",
+    "kanika_v4_2": "a7a3038b-4550-4044-a292-d4739ac86e7b",
+    "kanika_v5_1": "909ab837-316c-491f-a4f5-93b7212738d4",
+    "kanika_v6_2": "047a2b98-4aa8-4428-9317-3ac92331bc03",
+    "bed_full": "11209f3e-42d4-44f9-83eb-4c0a84d5490d"
+  },
+  "dur": {
+    "kanika_v1_1": 3.12,
+    "kanika_v2_1": 2.96,
+    "kanika_v3_1": 4.16,
+    "bed_sample": 11.8,
+    "pic_sample": 11.8,
+    "kanika_v4_2": 4.0,
+    "kanika_v5_1": 3.6,
+    "kanika_v6_2": 4.48,
+    "bed_full": 30.3,
+    "pic_full": 30.3
+  },
+  "clips_up": {
+    "pic_sample": "abde5f28-42d0-41ed-990f-47fafa3c2ba8",
+    "pic_full": "858db0cb-91f2-4cf9-9509-e0f00d4b55a1"
+  }
+}

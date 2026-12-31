@@ -1,0 +1,26 @@
+{
+  "project_id": "b7089583-9045-483d-8053-d1b159382cb3",
+  "clips_up": {
+    "pic": "61e2acef-e0e6-4b5a-9b92-b57be941c37f",
+    "final_wm": "84a0f50f-2539-4c6b-884a-6e79c3c24d83"
+  },
+  "audio": {
+    "bed": "075550e0-5bd9-4255-9643-da766bd45157",
+    "n1": "9871ca15-2e4f-4211-939e-52b8955c7434",
+    "n2": "48d93839-f6a7-48a4-91de-6ef5ad6dff3f"
+  },
+  "audio_dur": {
+    "bed": 26.0,
+    "n1": 3.52,
+    "n2": 4.08
+  },
+  "vo_used": {
+    "n1": "kanika_n1_2.mp3 @16.9",
+    "n2": "kanika_n2_2.mp3 @20.75"
+  },
+  "cost_inr": {
+    "voice": 1.6,
+    "total": 1.6
+  },
+  "final": "local ffmpeg mix of the CAST timeline (CAST export failed)"
+}

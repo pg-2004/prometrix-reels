@@ -164,3 +164,9 @@ Found 2026-12-31 on [kreo-calm-desk-reel](../clients/Kreo/_notes/kreo-calm-desk-
 - **The safety filter blocked a spoken dictation line** twice (unbilled, no reason given): first with a full name ("Anjali Verma, paid by UPI…"), then without the name ("Paid by UPI. Send her bill on WhatsApp."). "Consultation done. Send her bill on WhatsApp." passed at once from the same first frame. An earlier name line ("Rohan Khanna, forty-one, male…") had passed. Keep payment wording off the spoken line and show it on screen instead. If a line is blocked, change one thing at a time.
 - **Running `studio.py clip` in parallel races on state.json:** each process saves its own copy, so clip ids get lost. Log each run's output and rebuild state.json from the logs, or run them one after another.
 - A first frame taken from the previous clip's last frame (`-sseof -0.1`) gives a seamless cut on the character's own motion.
+
+**Found 2026-12-31 on ToClean reel 4 (first-person cleaning checklist):**
+- **Product in an AI hand without a fake label:** write "a fine mist of cleaning spray comes in from the right edge of the frame (the bottle itself stays out of frame)". Omni kept the bottle out in all four spray clips (only a plain nozzle peeked in for a moment). Show the real packshot as a composited card instead.
+- **POV chores read well from a first frame with the hand already in it** (the left hand holding a yellow cloth at the bottom edge): spray → wipe → clean surface came out right on the first take for hob, tiles and tap.
+- **Liquid poured into water** turns into a stylised, jellyfish-like swirl after about 2 s. Use only the pour.
+- A scrub clip from the previous clip's last frame (extract it with ffmpeg `-ss <dur-0.08>`, upload, use as the first frame) keeps the foam and tiles continuous across the cut.
