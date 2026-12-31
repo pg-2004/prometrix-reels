@@ -123,3 +123,41 @@ The Prometrix wordmark (top left) and the white-chip P (bottom right) run until 
 ## Voice round 2 (29 Dec 2026)
 
 The owner rejected Kishan: "still not good, I want the exciting, commanding and authority voice". 14 library voices were shortlisted from their free preview clips (₹0), in `Voice options round 2 (commanding, 29 Dec)/` with a README. ElevenLabs is out of characters (134,328 of 130,047 used, renews 17 Jan 2027), so auditions on our script wait for a top-up: approx. ₹4 per voice for the 540-character passage. Running total unchanged: ₹87.30.
+
+### Abbott intro takes (30 Dec 2026)
+
+The owner picked **Abbott – Expressive sincere authority** (`AtEtJxZcH8TRn1nNhXol`, American) from the round-2 previews. Two takes of the intro paragraph (s0), v3, `language_code` en, stability 0.0 (Creative): A `[confident]` (23.5 s), B `[excited]` (23.8 s). Both word-perfect on Whisper; pitch range 12.4 / 11.7 st against Kishan's 7.5–8.3 on the same paragraph. Files: `Voice options round 2 (commanding, 29 Dec)/Abbott intro - take A/B …` (voice only, and over the film's first 30 s of music at −14 LUFS). One earlier call dropped with no response and was not billed.
+
+Cost: take A ₹3.02, take B ₹3.01 (credit log) = **₹6.03**. Running total **₹93.33**, no cap.
+
+### Abbott energetic takes C/D (30 Dec 2026)
+
+The owner: Abbott's voice is fine, but takes A/B "feel sleepy, too lazy"; the reading must be energetic, exciting and commanding. Same words, redirected with `Working files/vo_energy.py`: CAPS on the stressed words (DON'T, THINK, TWELVE, HOW/WHY/WHAT, YOUR), "!" on the hook and the payoff line, and a short tag per sentence (`[excited]`, `[confident]`, `[excited]`). v3 stability 0.0. The script asserts the words still match `script_lines.json`.
+
+- Result: the voice sits higher (F0 114 Hz against 106) with more pitch movement (12.1–13.8 st), but the stress slowed it down (25.5–26.2 s against 23.5).
+- Fix: both takes sped up 1.10× at the same pitch (atempo), giving 23.2–23.9 s and 2.64–2.72 words/s. Whisper: word-perfect.
+- Files: `Abbott intro - take C/D energetic, faster …`.
+- The film's music bed is a soft ambient pad, which also makes the opening feel calm; an energetic bed is offered separately.
+
+Cost: C ₹3.18, D ₹3.18 = **₹6.36**. Running total **₹99.69**, no cap.
+
+### Round 3: news-channel voices (30 Dec 2026)
+
+The owner asked for "any energetic voice … news channel person type". Five library voices read the intro with the energetic stress and tags: Robby, David Castlemore, Pulse, Daniel (radio news) and Aaditya. They are in `Voice options round 3 (news anchors, 30 Dec)/` with a README; all are word-perfect. Robby is the liveliest by measurement (15.3 st range, 14 % pauses).
+
+Cost: 5 × ₹3.18 = **₹15.90**. Running total **₹115.59**, no cap.
+
+# Opening sample v3 (30 Dec 2026): Robby
+
+The owner picked **Robby – Dynamic and Professional** (`vl67BWhZHh0QyG35TvXt`) from the news-voice round: "Robby is good, do principle 1 with him".
+
+File: `Inside the Patients Mind - opening sample v3 (0-75s, Robby).mp4`, 16:9.
+
+- **Intro:** `robby_s0_1` (round-3 take, natural speed, 24.5 s) at 3.8 s.
+- **Principle 1:** two takes with the energetic text in `Working files/vo_energy.py`: CAPS stress (CAN'T, EASIER, LISTEN, UNDERSTAND, EVERYTHING, ONLINE, ALL, EVER), `[confident]` / `[curious]` on the three questions / `[excited]` on the online lines, and "!" on the last line. Both were word-perfect at 45.4 s, but slower than his intro (about 12 characters/s against 15). Take 2 was sped up 1.08× at the same pitch (`robby_s1_2_f108`, 42.1 s) and placed at 32.8 s.
+- **Timing:** `make_timing.py` REAL now points at the Robby takes, and the whole film re-times from them (s2 card 75.72). The opening was rendered to 75.5 s, just before the principle 2 card, with the music fading over the last 1.2 s.
+- **QC:** 75.50 s, 2,265 frames ✓, −14.0 LUFS, peak −4.4 dBFS. Whisper on the export: all 159 words match the script. Contact sheet `Working files/qc_sample_v3.jpg`: logo, chip P, cards and scenes in place.
+- **CAST:** this film's own project `686192c2…`, timeline `save sample_v3`; ids in `state.json`.
+- **Not yet re-rendered:** the full film v1 still carries Kishan on 0–76 s. Re-render it once principles 2–12 are voiced with Robby (about 11,500 characters, approx. ₹90).
+
+Cost: P1 take 1 ₹4.74, take 2 ₹4.74 = **₹9.48** (render, upload and export ₹0). Running total **₹125.07**, no cap.

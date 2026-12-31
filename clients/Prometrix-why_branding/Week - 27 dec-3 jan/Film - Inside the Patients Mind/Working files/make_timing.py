@@ -8,7 +8,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 S = json.loads((HERE / "script_lines.json").read_text(encoding="utf-8"))
 W = json.loads((HERE / "stt_words.json").read_text())
-REAL = {"s0": ("kishan_s0_2", 3.80), "s1": ("kishan_s1_1", 32.80)}   # section -> (take, start on film). s0/s1 keep the sample's placement
+REAL = {"s0": ("robby_s0_1", 3.80), "s1": ("robby_s1_2_f108", 32.80)}   # Robby (owner 30 Dec); s1 take sped 1.08x to match his intro pace. Kishan was kishan_s0_2 / kishan_s1_1
 ORDER = ["s0", "s1", "s2", "s3", "s4", "s5", "s6", "s7", "s8", "s9", "s10", "s11", "s12", "close", "cta"]
 PACE = 0.92
 CARD = 3.75; VO_IN_CARD = 3.25; GAP = 0.9                          # as in the sample: card [end+0.9, +3.75], voice at card start +3.25

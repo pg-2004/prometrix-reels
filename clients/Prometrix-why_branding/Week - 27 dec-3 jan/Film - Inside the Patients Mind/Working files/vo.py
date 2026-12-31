@@ -16,7 +16,9 @@ from services.elevenlabs_service import ELEVENLABS_BASE_URL, _get_headers       
 HERE = Path(__file__).parent; VOD = HERE / "out" / "vo"; VOD.mkdir(parents=True, exist_ok=True); LOG = HERE / "vo.json"
 PID = json.loads((HERE / "state.json").read_text())["project_id"]
 TENANT = dotenv_values(BACKEND / ".env").get("DEV_TENANT_ID") or None
-VOICES = {"nivaan": ("UksqaCE9jifDW7sC50OM", 0.0, "[warmly] "), "kishan": ("37frHvUllvzviJDpT2Qa", 0.5, "")}
+VOICES = {"nivaan": ("UksqaCE9jifDW7sC50OM", 0.0, "[warmly] "), "kishan": ("37frHvUllvzviJDpT2Qa", 0.5, ""),
+          # round 2 (owner 30 Dec: Abbott, "exciting, commanding, authority"): v3 Creative (stability 0.0) with a short tag
+          "abbott": ("AtEtJxZcH8TRn1nNhXol", 0.0, "[confident] "), "abbott_x": ("AtEtJxZcH8TRn1nNhXol", 0.0, "[excited] ")}
 SCRIPT = json.loads((HERE / "script_lines.json").read_text(encoding="utf-8"))
 LINES = {k: v["vo"].replace("\u2019", "'").replace("\u2018", "'").replace("\u201c", '"').replace("\u201d", '"') for k, v in SCRIPT.items()}
 

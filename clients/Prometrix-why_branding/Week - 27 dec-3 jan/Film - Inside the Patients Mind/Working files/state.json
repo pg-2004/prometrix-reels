@@ -15,7 +15,11 @@
     "pad_sample_v2": "0e38a0b5-9959-4c01-a98b-c2e1ec923d1e",
     "sfx_sample_v2": "69af94fd-d45a-469b-85e3-705169b67546",
     "pad_full": "0bc677e6-0ca7-4966-81c0-19b8d68239ec",
-    "sfx_full": "51e54cc9-6737-494c-a123-319b697cccc3"
+    "sfx_full": "51e54cc9-6737-494c-a123-319b697cccc3",
+    "robby_s0_1": "8e62dc0b-4997-4861-ba1f-b58d57c5460b",
+    "robby_s1_2_f108": "be35e4de-f2ee-4de6-ae00-d79afe616b1c",
+    "pad_sample_v3": "a098a8a2-8316-4244-8274-1ae94a918857",
+    "sfx_sample_v3": "acecde46-3f96-49eb-8132-c945b5c056ff"
   },
   "dur": {
     "nivaan_s0_2": 22.67,
@@ -30,11 +34,17 @@
     "stage_sample_v2": 75.73,
     "pad_full": 451.08,
     "sfx_full": 451.08,
-    "stage_full": 450.93
+    "stage_full": 450.93,
+    "robby_s0_1": 24.53,
+    "robby_s1_2_f108": 42.14,
+    "pad_sample_v3": 76.0,
+    "sfx_sample_v3": 76.0,
+    "stage_sample_v3": 75.5
   },
   "clips_up": {
     "stage_sample": "e26ed968-2a3d-4e50-950b-70944c210fe4",
     "stage_sample_v2": "a15ca4b0-18b7-456a-a2f4-d18cd34f5e77",
-    "stage_full": "1919305a-7b54-484d-86e5-c71992e2e686"
+    "stage_full": "1919305a-7b54-484d-86e5-c71992e2e686",
+    "stage_sample_v3": "7899e056-9a3d-4e4f-b2c1-7d65070606df"
   }
 }
