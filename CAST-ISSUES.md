@@ -60,3 +60,14 @@ When a Reel Lab timeline's only sound is one music item, the export measures the
 - Workaround used: Creative Hands Gold Foil teaser, `Working files/music.py` sends the same body plus `"callBackUrl": "http://localhost/suno-callback"` (a dummy, nothing is sent out), then polls `record-info`; it returned two V5 tracks of about 2 minutes in under a minute.
 - Suggested fix: send a `callBackUrl` (configurable, a dummy is fine if polling is used), and treat a body `code` other than 200, or a missing `taskId`, as an error right away instead of polling.
 - Also: Suno generations are not logged in `credit_service` (there is no `record_music`), so they do not show in the shared wallet.
+
+## 31 Dec 2026: export fails twice over on the teammate's machine (Konkan "Countdown 2027")
+- CAST's Export (POST /render) fails with "The export failed while processing the video" (the known ffmpeg 9 `-filter_complex_script` problem).
+- The workaround `cast_export.py` now also fails: `psycopg_pool.PoolTimeout: couldn't get a connection after 30.00 sec`, even a plain
+  `SELECT 1` through `reel_project_store.get_db_connection()`, while CAST servers are running (the API itself answers fine). It looks like the
+  running servers' pools use up the database's connection limit, so a second process can't get one.
+- Done instead: mixed the MP4 locally with ffmpeg from the same timeline. Asks: fix the ffmpeg 9 export, and lower the pool size or let the export run through the API.
+
+## 2026-12-31: local export (`cast_export.py` → `reel_render.render_project`) fails with `psycopg_pool.PoolTimeout`
+Achievers "Sorted." reel, project e1c2bf28. The running server answered the same project (GET/PUT timeline 200), but a separate process calling `get_db_connection()` timed out after 30 s, three times in a row over a few minutes. Worked around by mixing the saved timeline with ffmpeg (`mix_local.py` in that reel). Asks: why a second process can't get a pool connection (pool size / DB limit?), and a render path that doesn't need its own DB connection.
+

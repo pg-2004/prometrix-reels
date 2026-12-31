@@ -16,3 +16,6 @@ See [rightstep-ghar-wali-lines-reel](../clients/RightStep/_notes/rightstep-ghar-
 
 **2026-12-22 (Kreo "Six clinics"):** one-word lines can be heard as another word. "Ears." on its own came back as "Years" in both takes (Sarvam), with nothing around it to fix the meaning. Say a fuller phrase ("Ear, nose and throat.") and keep the one word on screen. "Teeth.", "Skin.", "Movement." and "Eyes." were all heard right. Transcribe every single-word take too.
 **Same day, later:** the teammate said those one-word cuts felt **empty**: "Teeth." took 0.6 s of a 4.8 s cut, then silence. A one-word label belongs on screen; the voice should say what the screen shows ("Skin. Every mole and lesion, marked on a map of the body."). Size each cut from its line (about 0.5 s in, the line, 0.75 s out) and land the screen changes on their words. Start the line with the label word, so voice and text still match.
+
+**2026-12-31 (Achievers "Sorted."):** very short Hinglish lines in Latin letters can slur: "Achhe mics?" came back as "Achemics" in both takes (Aarush, v3, language_code hi). Written in Devanagari ("अच्छे माइक्स?") both takes were clean. For one- or two-word Hindi/Hinglish lines, try Devanagari first.
+

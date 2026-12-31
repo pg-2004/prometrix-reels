@@ -8,10 +8,17 @@
     "music": "0ddef0ae-8433-4694-90c9-86295297364b",
     "aarush_q1_2": "7f79bc68-3d23-4fa8-b06a-272799c63392",
     "aarush_q2_1": "dd8df16d-4f98-4f94-84b8-982c1f91b242",
-    "aarush_q3d_1": "679dc718-1734-495a-9371-41bab56c3d48"
+    "aarush_q3d_1": "679dc718-1734-495a-9371-41bab56c3d48",
+    "sfx_full": "15c8fbd3-b910-455f-a1d8-ace83d9638b6",
+    "aarush_q4_2": "6fc128d9-32e4-47fd-973c-f47ea2a41199",
+    "aarush_q5_2": "30fce0e3-0912-42c6-b16b-77a64f8aedc0",
+    "aarush_q6_1": "ae689c61-c9bb-4f84-88b4-e4e2ff14bdfb",
+    "aarush_q7_2": "f99628d8-e294-4ca4-948a-21c5bc595d14",
+    "aarush_end_2": "df64dc1f-b98b-4bfe-b8a0-39f8ebad94c4"
   },
   "clips_up": {
-    "stage_sample": "cc0ca192-3a02-4dca-9ff2-2aa0ae6df8b0"
+    "stage_sample": "cc0ca192-3a02-4dca-9ff2-2aa0ae6df8b0",
+    "stage_full": "8ae248e4-abbb-496b-b0e1-d7b9f32faa44"
   },
   "dur": {
     "stage_sample": 8.8,
@@ -19,6 +26,13 @@
     "music": 124.5,
     "aarush_q1_2": 0.72,
     "aarush_q2_1": 0.88,
-    "aarush_q3d_1": 1.28
+    "aarush_q3d_1": 1.28,
+    "stage_full": 26.8,
+    "sfx_full": 26.98,
+    "aarush_q4_2": 1.28,
+    "aarush_q5_2": 1.52,
+    "aarush_q6_1": 1.68,
+    "aarush_q7_2": 2.56,
+    "aarush_end_2": 0.88
   }
 }

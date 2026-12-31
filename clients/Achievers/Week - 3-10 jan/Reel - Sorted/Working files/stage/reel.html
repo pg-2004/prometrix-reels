@@ -15,6 +15,7 @@ const W=1080,H=1920,c=document.getElementById('c'),g=c.getContext('2d');
 const BLUE='#062B73',BLUE2='#0C3FA6',YEL='#FFC928',YEL2='#E0A812',QCOL='#A9BBE3',WHITE='#FFFFFF';
 const HEAD=27, BODY=78, BODYW=24;           // mic head radius, handle length / width
 const PX=540, PY=-1250;                      // pivot, off the top of the frame
+const QX=120, QW=840;                        // question block: left edge, wrap width
 const A_MAX=250, A_FIT=800, QS=132, QLH=1.08, GAP=12, YB=930;   // answer size, fit width, question size, line height, gap before the dot, baseline of "Sorted"
 const io=x=>x<=0?0:x>=1?1:.5-.5*Math.cos(Math.PI*x);
 const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
@@ -22,8 +23,8 @@ const seg=(t,a,b)=>clamp((t-a)/(b-a));
 const out=x=>1-Math.pow(1-x,3);
 
 function aFont(s){return `${s}px Anton`;}
-function qFont(){return `${QS}px Anton`;}
-function wrap(text,maxW){g.font=qFont(); const words=text.split(' '); const lines=[]; let cur='';
+function qFont(z){return `${z||QS}px Anton`;}
+function wrap(text,maxW,z){g.font=qFont(z); const words=text.split(' '); const lines=[]; let cur='';
   for(const w of words){const t=cur?cur+' '+w:w; if(g.measureText(t).width>maxW&&cur){lines.push(cur);cur=w;}else cur=t;} if(cur)lines.push(cur); return lines;}
 
 /* geometry for every pair, computed once fonts are in */
@@ -33,10 +34,11 @@ function layout(){
     g.font=aFont(A_MAX); let s=Math.min(A_MAX, A_FIT/g.measureText(p.a).width*A_MAX); g.font=aFont(s);
     const tw=g.measureText(p.a).width, grp=tw+GAP+2*HEAD, left=540-grp/2;
     const xR=left+tw+GAP+HEAD;
-    const qW=Math.max(300, grp-2*HEAD-40), lines=p.q?wrap(p.q,qW):[];
-    g.font=qFont(); const qw=lines.length?Math.max(...lines.map(l=>g.measureText(l).width)):0;
-    const xL=left-HEAD-22;               // questions start where "Sorted" starts, the mic rests just before them
-    return {s, tw, left, xR, xL, lines, qx:left+8, yb:YB};
+    // questions use the full width (QX..QX+QW) and get smaller when they run past two lines; the mic rests just before them
+    let qs=QS, lines=p.q?wrap(p.q,QW,qs):[];
+    if(lines.length>2){ qs=112; lines=wrap(p.q,QW,qs); }
+    const xL=QX-HEAD-22;
+    return {s, tw, left, xR, xL, lines, qs, qx:QX, yb:YB};
   });
   const g0=GEO[0]; L=Math.hypot(g0.xR-PX, (g0.yb-HEAD*0.9)-PY);           // cable length: the head sits on the baseline of "Sorted"
   GEO.forEach(q=>{ q.yb=PY+Math.sqrt(L*L-(q.xR-PX)**2)+HEAD*0.9; });         // other answers sit where the head lands for them
@@ -87,9 +89,11 @@ function render(t){
   g.save(); g.beginPath(); g.rect(0,0,x,H); g.clip();
   g.font=aFont(GA.s); g.fillStyle=WHITE; g.textBaseline='alphabetic'; g.textAlign='left'; g.fillText(A.a, GA.left, GA.yb); g.restore();
   // question: right of the cable, centred on the answer's middle
-  if(GQ.lines.length){ g.save(); g.beginPath(); g.rect(x,0,W-x,H); g.clip(); g.font=qFont(); g.fillStyle=QCOL; g.textAlign='left';
-    const mid=GQ.yb-GA.s*0.0-0.37*GEO[st.qi].s, h=GQ.lines.length*QS*QLH, y0=mid-h/2+QS*0.86;
-    GQ.lines.forEach((l,i)=>g.fillText(l,GQ.qx,y0+i*QS*QLH)); g.restore(); }
+  // the question fades as the mic nears the full stop, so no tail of it is left beside "Sorted."
+  const qa=1-seg(x, GQ.xR-0.3*(GQ.xR-GQ.xL), GQ.xR-20);
+  if(GQ.lines.length&&qa>0){ const z=GQ.qs; g.save(); g.globalAlpha=qa; g.beginPath(); g.rect(x,0,W-x,H); g.clip(); g.font=qFont(z); g.fillStyle=QCOL; g.textAlign='left';
+    const mid=GQ.yb-0.37*GEO[st.qi].s, h=GQ.lines.length*z*QLH, y0=mid-h/2+z*0.86;
+    GQ.lines.forEach((l,i)=>g.fillText(l,GQ.qx,y0+i*z*QLH)); g.restore(); }
   mic(x,y);
 
   // end card extras, under "WhatsApp karo."
