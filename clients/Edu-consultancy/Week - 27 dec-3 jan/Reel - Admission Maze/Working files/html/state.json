@@ -1,0 +1,17 @@
+{
+  "project_id": "ff9021f4-aa34-4474-b67c-f403a55defa2",
+  "assets": {
+    "logo_box": "b375eda6-7d74-4587-a07f-b3d94c001239",
+    "hook": "4294018d-7029-4edd-b118-f2b99f2c8540",
+    "x1": "2eedb370-7321-4878-a427-65ae982efd22",
+    "snd_pop": "d0d8b84f-a167-47ef-a1bf-0e6339f9100c",
+    "snd_music10": "93c258b2-0ee2-4401-bde7-7093039ebbd9",
+    "snd_tok": "da316183-771a-46a4-bef6-8c7ae0f70edb",
+    "snd_deadend": "7d52b2f5-3023-4985-a86c-23297353e146",
+    "vo_kanika_in_l1_1": "307b2e08-282a-44d9-a66a-7b8b5af48682",
+    "vo_kanika_in_l2_1": "26987e16-a459-4647-808e-0926d2fe38d6"
+  },
+  "clips": {
+    "opening_html_v1": "853fede9-45ae-49e5-bb68-6a4e08cce7fb"
+  }
+}

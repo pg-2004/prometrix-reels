@@ -12,6 +12,24 @@ Plan v1, 29 Dec 2026. The teammate chose this idea from four new formats ("go wi
   - `sound.py`: marimba loop at 100 BPM with the beat grid on the lamp (7.042 s); rhythm joins when the pawn moves (4.042 s); wooden ticks at the start, turn and stop; a bonk + buzz on the red lamp. `tl.py`: l1 at 0.4 s, l2 placed so "lose" lands on the red lamp, hook card 0.3–4.54 s, ✕ card from 7.042 s, cards in the bottom band (y 0.885), logo top-left.
   - **Cost so far: about ₹75** (S0 ₹1.5, c1 ₹70, voice ₹3). Cap for this step ₹90.
 
+## 31 Dec: switched to a 3D HTML stage (no Omni)
+The owner asked: "make it using HTML, but complex the maze and 3D… speed up the pawn a little… improve the building at the maze end and make it 3D too."
+- **Built in `html/`** (the Omni files above stay as they were; the teammate's CAST project `73eb05be` is untouched and read-only).
+  - `html/stage/stage.js` is a Three.js scene with `render(t)`: a 9×13 maze (seeded growing-tree generator, `SEED = 1552`), with extruded rounded walls on a dark model base.
+  - The seed was picked by score: 3 dead ends off the true route (low-left, mid-right, high-left) and pawn legs of 2.9–3.6 cells/s.
+  - Glossy yellow lathe pawn: it leans into its motion and bounces off the dead-end wall. The lamps on the end walls glow red, with bloom and a red point light.
+  - A modelled college at the exit: steps, a 6-column portico with a pediment, wings with windows, a ribbed dome with a lantern, a gate arch at the maze exit, and white foam model trees.
+  - Guide line: a glowing yellow tube drawn from the pawn to the college, used up behind the pawn as it walks. The college windows light up warm when the pawn arrives, then the camera pushes in.
+  - **Hook:** the camera starts low behind the pawn, looking up the maze at the college, and cranes up to the overhead story view by 3.9 s.
+  - Tilt-shift blur at the top and bottom, and a vignette.
+- **Same timing as the Omni sample,** so the audio was reused: the pawn starts at 4.042 s, the first lamp turns red at 7.042 s, and "lose" lands on it.
+  - The voice takes l1/l2, music, tok, deadend and pop were downloaded from `73eb05be`.
+  - `render.py` renders on the GPU in Chrome at about 0.2 s a frame (300 frames in 55 s).
+- **CAST project "Edu Consultancy - The Admission Maze, 3D HTML (9:16)"** `ff9021f4-aa34-4474-b67c-f403a55defa2` (`html/state.json`). `html/tl.py` lays out the stage clip (muted), the voice, sound, logo, hook card and x1 card; then `tools/add_watermark.py`.
+- **Opening sample:** `..\EDU_Reel4_opening_3D_html_v1.mp4`, 10.0 s, 300 frames, −14.0 LUFS, peak −1.5 dBFS. **Cost ₹0** (the voice takes were reused, already paid for in the Omni sample).
+- **No AI footage any more:** every frame is modelled in code. The end card no longer needs "Some scenes made with AI" (the voice is still ElevenLabs).
+- **Rest of the reel:** beats 2–7 are already in the scene with placeholder times (`T` in `stage.js`). Once voice lines 3–7 are made (about ₹8), set `T` from their timing and render the full reel. Omni c2–c5 (about ₹147) are no longer needed.
+
 ## Idea
 After 12th, admission feels like a maze. A tiny yellow game piece (the student) tries a tabletop maze and hits three dead ends, each one a real admission mistake. Then a line of yellow light shows the way through, the piece follows it to a small college gate, and the voice says we'll guide you, free.
 
