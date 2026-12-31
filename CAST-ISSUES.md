@@ -30,7 +30,7 @@ Format:
 
 ## 2026-12-12: speech-to-speech cost report rejected (HTTP 422)  [open]
 - Where: `services/credit_service.record_tts` → `https://prometrix.ai/api/v1/cost-computation/report`, called with `model_name="eleven_multilingual_sts_v2"` (the reels' `sts.py`).
-- What happened: each speech-to-speech call printed "credit: report to Prometrix failed … 422 Unprocessable Entity". The audio was made, but the cost was not recorded centrally. Two calls on TCT "Nuskhe" (project 650b356a, 12 Dec). Again on 15 Dec: 10 calls on Achievers "Booking itni aasaan" (project 5cbf56ec). Again on 24 Dec: 6 calls on Dr Pradhan "Prostate Or Cancer" opening sample (project 7c0f8152). Again on 29-30 Dec: 8 calls on Dr Pradhan "Kidney Stone" (project 0f761ac8).
+- What happened: each speech-to-speech call printed "credit: report to Prometrix failed … 422 Unprocessable Entity". The audio was made, but the cost was not recorded centrally. Two calls on TCT "Nuskhe" (project 650b356a, 12 Dec). Again on 15 Dec: 10 calls on Achievers "Booking itni aasaan" (project 5cbf56ec). Again on 24 Dec: 6 calls on Dr Pradhan "Prostate Or Cancer" opening sample (project 7c0f8152). Again on 29-30 Dec: 8 calls on Dr Pradhan "Kidney Stone" (project 0f761ac8). Again on 31 Dec: 2 calls on Kreo "The Calm Desk" (project 60af5043).
 - Also: `sts.py` / alignment calls that go straight to ElevenLabs (e.g. `/v1/forced-alignment`) have no cost report at all.
 - Workaround used: none. The costs are listed by hand in the reel's notes so the owner can reconcile the wallet. Likely fix: add the STS model (and forced alignment) to the cost-computation model list, or map STS to a known TTS model name.
 
@@ -70,4 +70,9 @@ When a Reel Lab timeline's only sound is one music item, the export measures the
 
 ## 2026-12-31: local export (`cast_export.py` → `reel_render.render_project`) fails with `psycopg_pool.PoolTimeout`
 Achievers "Sorted." reel, project e1c2bf28. The running server answered the same project (GET/PUT timeline 200), but a separate process calling `get_db_connection()` timed out after 30 s, three times in a row over a few minutes. Worked around by mixing the saved timeline with ffmpeg (`mix_local.py` in that reel). Asks: why a second process can't get a pool connection (pool size / DB limit?), and a render path that doesn't need its own DB connection.
+
+## 2026-12-31: shared database refuses connections ("too many clients already")  [open]
+- Where: `services.reel_project_store.get_db_connection` (the local export script `cast_export.py`, which reads the project row), against the shared Postgres in `backend/.env`.
+- What happened: every connection failed with `FATAL: sorry, too many clients already`, then `psycopg_pool.PoolTimeout` after 30 s. It lasted about 4 minutes, and the 4th retry worked. The running CAST server kept answering API calls meanwhile (it already held pooled connections).
+- Workaround used: retry once a minute. Likely fix: lower each process's pool size (`min_size`/`max_size`) or raise `max_connections` on the server; several machines and scripts each open their own pool.
 

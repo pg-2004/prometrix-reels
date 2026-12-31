@@ -1,0 +1,12 @@
+Locked camera with a very slow, gentle push-in. The receptionist sits behind the counter. Her hands rest still on the counter; she does not type and does not touch anything.
+
+[0-0.8s] She glances at the patient, then turns her eyes to the monitor.
+[0.8-8.4s] Looking at the monitor, she speaks to it in a calm, clear, unhurried Indian English voice, the way you dictate to a computer:
+"Rohan Khanna, forty-one, male. Fever and cough, three days. Book him today, quarter past twelve, with Doctor Neha."
+[8.4-10s] She stops speaking, turns her head back towards the patient on the left and gives a small calm nod. Lips closed.
+
+Only she speaks; the patient stays silent and still. Her face stays relaxed the whole time, no big smile. The monitor screen is never visible. Same woman, same sky-blue tunic, same room and light as the first frame.
+
+Sound: her voice, plus a very soft murmur of a waiting room far behind. No ringing, no beeps, no music.
+
+No writing of any kind anywhere: no text, no logos, no labels, no screen content.

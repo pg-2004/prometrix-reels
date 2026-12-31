@@ -1,6 +1,8 @@
 # PLAN: Kreo "The Calm Desk" (9:16, about 56 s)
 
-Status: **plan only. Waits for the owner's "go".** Nothing generated, ₹0 spent.
+Status: **go from the teammate (no cap), 31 Dec 2026. Opening sample v1 done (18.1 s, approx. ₹117)**; see the notes file. Owner's lift of the no-AI rule still open.
+
+**Change after seeing the real screen:** KreoPMS voice registration fills the form **and** books the visit from one sentence, so the register and book beats are one line: "Rohan Khanna, forty-one, male. Fever and cough, three days. Book him today, quarter past twelve, with Doctor Neha." The patient line then becomes "Aapka appointment sawa baarah baje hai" (12:15).
 Idea by the teammate (31 Dec 2026), built as given.
 
 ## Idea
