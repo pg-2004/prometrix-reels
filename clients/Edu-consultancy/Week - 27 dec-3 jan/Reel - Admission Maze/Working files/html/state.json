@@ -9,9 +9,38 @@
     "snd_tok": "da316183-771a-46a4-bef6-8c7ae0f70edb",
     "snd_deadend": "7d52b2f5-3023-4985-a86c-23297353e146",
     "vo_kanika_in_l1_1": "307b2e08-282a-44d9-a66a-7b8b5af48682",
-    "vo_kanika_in_l2_1": "26987e16-a459-4647-808e-0926d2fe38d6"
+    "vo_kanika_in_l2_1": "26987e16-a459-4647-808e-0926d2fe38d6",
+    "x2": "f2b2799e-0fb0-4740-bea3-0cb20800b73f",
+    "x3": "879e38ec-75c0-49ba-8f67-4575fcf41f02",
+    "turn": "1fc64957-eaec-4f81-8c1c-a66e5f55c8e3",
+    "ok1": "9a64515b-9924-4a54-b9bb-667d47b4d38a",
+    "ok2": "652c8339-05d3-4fc9-b825-dd8d58c06574",
+    "free": "392ef256-9c37-4b3e-8217-ffc27825bd71",
+    "cta": "c989ccda-48f4-4db9-9290-e27912c8b5dd",
+    "end_overlay": "410b8ab4-a7d5-4de0-bd50-08ed522205be",
+    "snd_music38": "d1004647-a098-41b4-bb0e-494c4f9dfcc3",
+    "snd_chime": "5cc5fec9-549a-4c59-b4c4-56b0810c1bea",
+    "snd_swell": "4e417f32-cc2f-4e52-90fd-05ae6fc644ae",
+    "vo_kanika_in_l3_1": "a111b6b2-0529-4088-b832-a87d3efe59fe",
+    "vo_kanika_in_l4_2": "4b61fb73-2277-4771-bad7-6905ac8901db",
+    "vo_kanika_in_l5_1": "22b761df-4dc2-489a-9ae5-4640e7b74855",
+    "vo_kanika_in_l6_1": "6d2ac966-cda4-4f17-ac6e-e199a49a1c87",
+    "vo_kanika_in_l7_1": "671daaf8-127e-4eff-b249-383db8df680e"
   },
   "clips": {
-    "opening_html_v1": "853fede9-45ae-49e5-bb68-6a4e08cce7fb"
+    "opening_html_v1": "853fede9-45ae-49e5-bb68-6a4e08cce7fb",
+    "full_html_v1": "f9a5923d-9db8-42fe-bfe6-366bd6f79707"
+  },
+  "costs": {
+    "voice_l3_l7_10_takes_billed": 4.4,
+    "renders_exports": 0,
+    "earlier_omni_sample_teammate": 74.5,
+    "reel_total": 78.9,
+    "cap": 300
+  },
+  "exports": {
+    "opening": "../../EDU_Reel4_opening_3D_html_v1.mp4",
+    "full_clean": "../../EDU_Reel4_full_3D_v1.mp4",
+    "full_wm": "../../EDU_Reel4_full_3D_v1 + Prometrix watermark.mp4"
   }
 }

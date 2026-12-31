@@ -13,17 +13,18 @@ import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 const W = 1080, H = 1920;
 
 // ------------------------------------------------------------------ timing (seconds)
-// Opening (0-10 s) keeps the teammate's audio grid: pawn starts 4.042 s, first red lamp 7.042 s (music beat, "lose").
-// Later beats are placeholders until the full-reel voice lines exist.
+// Every beat sits on the music's 0.6 s grid (beats at 0.442 + 0.6 n), from the voice takes chosen in tl.py:
+// red lamps on "lose" (l2), "Stop" (l3), "everyone" (l4); the guide line lights on "guide" (l5).
 export const T = {
   craneEnd: 3.9,
   go1: 4.042, bump1: 7.042,
-  go2: 9.6, bump2: 12.6,
-  go3: 14.4, bump3: 17.4,
-  go4: 19.0, stop4: 20.3,
-  guide0: 20.7, guide1: 22.6,
-  go5: 23.6, arrive: 28.8,
-  push0: 29.2, push1: 35.0,
+  go2: 8.842, bump2: 11.842,
+  go3: 13.642, bump3: 16.642,
+  go4: 17.842, stop4: 19.042,
+  guide0: 21.442, guide1: 23.242,
+  go5: 23.242, arrive: 28.642,
+  push0: 28.9, push1: 34.0,
+  end0: 34.0, end1: 34.7,          // darken + blur under the end card
 };
 
 // ------------------------------------------------------------------ maze
@@ -398,13 +399,13 @@ composer.addPass(new RenderPass(scene, camera));
 const bloom = new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), 0.7, 0.45, 1.6); composer.addPass(bloom);
 composer.addPass(new OutputPass());
 const TILT = { uniforms: { tDiffuse: { value: null }, dir: { value: new THREE.Vector2(1, 0) }, res: { value: new THREE.Vector2(W, H) },
-  center: { value: 0.5 }, band: { value: 0.3 }, maxR: { value: 7 }, vig: { value: 0 } },
+  center: { value: 0.5 }, band: { value: 0.3 }, maxR: { value: 7 }, vig: { value: 0 }, dark: { value: 0 } },
   vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
-  fragmentShader: `uniform sampler2D tDiffuse; uniform vec2 dir, res; uniform float center, band, maxR, vig; varying vec2 vUv;
+  fragmentShader: `uniform sampler2D tDiffuse; uniform vec2 dir, res; uniform float center, band, maxR, vig, dark; varying vec2 vUv;
     void main(){ float d = max(0.0, abs(vUv.y - center) - band) / max(0.001, 0.5 - band); float r = maxR * smoothstep(0.0, 1.0, d);
       vec4 s = vec4(0.0); float ws = 0.0;
       for (int i = -7; i <= 7; i++) { float w = exp(-float(i*i) / 24.0); s += texture2D(tDiffuse, vUv + dir * float(i) * r / 7.0 / res) * w; ws += w; }
-      vec4 c = s / ws; vec2 q = vUv - 0.5; c.rgb *= 1.0 - vig * smoothstep(0.35, 0.85, length(q * vec2(1.25, 1.0)));
+      vec4 c = s / ws; vec2 q = vUv - 0.5; c.rgb *= 1.0 - vig * smoothstep(0.35, 0.85, length(q * vec2(1.25, 1.0))); c.rgb *= 1.0 - dark;
       gl_FragColor = c; }` };
 const tiltH = new ShaderPass(TILT); const tiltV = new ShaderPass(TILT);
 tiltV.uniforms.dir.value = new THREE.Vector2(0, 1); tiltV.uniforms.vig.value = 0.38;
@@ -416,7 +417,9 @@ function render(t) {
   // camera
   placeCamera(viewAt(t));
   const hookU = clamp01(t / T.craneEnd);
-  for (const p of [tiltH, tiltV]) { p.uniforms.band.value = 0.17 + 0.11 * ease(hookU); p.uniforms.center.value = 0.56 - 0.06 * ease(hookU); p.uniforms.maxR.value = 9 - 2 * ease(hookU); }
+  const endU = ease(clamp01((t - T.end0) / (T.end1 - T.end0)));
+  for (const p of [tiltH, tiltV]) { p.uniforms.band.value = (0.17 + 0.11 * ease(hookU)) * (1 - endU); p.uniforms.center.value = 0.56 - 0.06 * ease(hookU); p.uniforms.maxR.value = 9 - 2 * ease(hookU) + 9 * endU; }
+  tiltV.uniforms.dark.value = 0.62 * endU;
   // light breathing
   sun.intensity = 2.6 * (1 + 0.012 * Math.sin(t * 1.4));
   // pawn

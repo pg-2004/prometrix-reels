@@ -28,6 +28,11 @@ The owner asked: "make it using HTML, but complex the maze and 3D… speed up th
 - **CAST project "Edu Consultancy - The Admission Maze, 3D HTML (9:16)"** `ff9021f4-aa34-4474-b67c-f403a55defa2` (`html/state.json`). `html/tl.py` lays out the stage clip (muted), the voice, sound, logo, hook card and x1 card; then `tools/add_watermark.py`.
 - **Opening sample:** `..\EDU_Reel4_opening_3D_html_v1.mp4`, 10.0 s, 300 frames, −14.0 LUFS, peak −1.5 dBFS. **Cost ₹0** (the voice takes were reused, already paid for in the Omni sample).
 - **No AI footage any more:** every frame is modelled in code. The end card no longer needs "Some scenes made with AI" (the voice is still ElevenLabs).
+- **31 Dec, full reel v1 done** after the owner's "perfect, go ahead with full reel":
+  - 38.0 s, 1140 frames, −14.0 LUFS, peak −1.4 dBFS, transcript word for word.
+  - Voice l3–l7: 10 takes, ₹4.40 billed.
+  - Every beat is on the 0.6 s music grid, and the lamps land on "lose", "Stop" and "everyone".
+  - Files are listed in `..\The Admission Maze - notes.md`. **Reel total about ₹78.9.**
 - **Rest of the reel:** beats 2–7 are already in the scene with placeholder times (`T` in `stage.js`). Once voice lines 3–7 are made (about ₹8), set `T` from their timing and render the full reel. Omni c2–c5 (about ₹147) are no longer needed.
 
 ## Idea
