@@ -93,3 +93,11 @@ It's 31 Dec. After "go": an opening sample (intro + 10, 9, 8) in about 45 minute
 2. **The 10th agent.** The list had 9 different names (VOXA twice). The site has 13 agents. Choose one of: **FLARE** (Instagram reels, captions, hashtags; default), **AIVA** (tracks your brand in AI search engines), **FORGE** (LinkedIn), **PULSE** (Facebook).
 3. **Voice:** Aarush, as in "Sorted." (default), or a 3-voice audition.
 4. **BEACON's line:** the site describes local presence on Google and AI search, not ads. The line stays to the site's words unless the owner sends a source for "ads".
+
+## Progress
+- 31 Dec: owner "go, use FLARE and Aarush, ₹50 cap". CAST project `20456be9-060e-4d0d-aa97-0689f0407fd4` (state.json).
+- Voice: 13 lines × 2 takes + 2 retakes of 8 = 28 takes, **₹9.74** (wallet log). Picks: intro_2, a10_2 (a10_1 said "leg se aaye"), a9_2, a8b_1, a7_1 (a7_2 "saath prizn"), a6_2, a5_1, a4_1, a3_1, a2_1, a1_1, zero_2, cta_1.
+  - "आठ" next to "Cast" transcribes as "आर्ट" in every take; cut alone it transcribes "8", and in the full mix "आठ". Kept a8b_1.
+  - The lines run longer than planned (47.5 s of speech), so the voice plays at **1.1×** (CAST audio speed, pitch kept): full reel about 52 s, not 34 s.
+- Opening sample v1 (intro + 10, 9, 8): 15.1 s, 453 frames, −14.2 LUFS, peak −1.3 dBFS, CAST export OK. Mix transcribed word-perfect; each name lands inside its wipe.
+- Music: Pixabay music_576194 (team's licensed set, see source/SOURCES.txt) at 0.15. Sounds code-made (sfx.py).
