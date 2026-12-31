@@ -133,3 +133,8 @@ See `clients/Edu-consultancy/Week - 27 dec-3 jan/Reel - Admission Maze/Working f
 - **Look:** use ACES tone mapping. Set the bloom threshold **above** the lit walls (1.6 on a HalfFloat target), or white walls glow. Use emissive only for lamps and the guide line. Keep the fog start beyond the camera distance, or the whole scene goes grey. ACES dulls bright yellow, so use `#ffb300` with a little emissive for a brand-yellow object.
 - **Maze generator:** a growing tree (70 % newest cell, 30 % random) gives long corridors with many branches. Score seeds for the story (dead ends low-left / mid-right / high-left, even leg speeds), then pin the winning `SEED` so the maze never changes.
 - **Motion:** a rounded-corner polyline with arc-length lookup. A pawn that hits a wall eases in and arrives at speed, so the impact frame equals the sound-effect time. Then a damped bounce back and a wobble lean.
+
+## Kinetic-type countdown with a pendulum (Prometrix "Countdown to 2027", 31 Dec 2026)
+- **Copy the reference's mechanic exactly when the owner names a reel** ("same visual and same type"). The first sample used a new device of my own and was rejected; the close copy of "Sorted." with a different hanging object (a bulb) was approved.
+- **One take, two moments:** to make a voice line say the number on one beat and the rest on the next, split the take at its quiet gap (loudness envelope, below peak −30 dB) and place the halves as two CAST audio items with `trim_in`/`trim_out`. Transcribe both halves before building on them.
+- **Light changes on a beat:** a per-landing colour list, a radial glow drawn before the text (it lights the wall), and a short flash `exp(-(t - land) * 7)` read clearly in a 270 px contact sheet.

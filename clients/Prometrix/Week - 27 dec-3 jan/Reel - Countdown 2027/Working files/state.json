@@ -9,10 +9,21 @@
     "aarush_intro_2": "f24a444e-e693-42a0-a294-f0d9e8bdc7e5",
     "aarush_a10_2": "dee78e77-eea3-48ad-8d3f-a16d7efe9dc0",
     "aarush_a9_2": "5d037d41-f3b5-487e-a97b-478c4edc75ec",
-    "aarush_a8b_1": "c4b5c1d0-8ed1-4e3b-83a8-d9c7dc1aec13"
+    "aarush_a8b_1": "c4b5c1d0-8ed1-4e3b-83a8-d9c7dc1aec13",
+    "sfx_full": "c1c309b1-b124-46c7-a7ac-b749ed455501",
+    "aarush_a1_1": "6c168046-7506-4ae4-9dd4-f2d4b3098bd8",
+    "aarush_a2_1": "93b8274a-7f65-4fce-b595-8c78c060e6e3",
+    "aarush_a3_1": "0c77a3e7-2398-405f-a49e-9305698227d2",
+    "aarush_a4_1": "a265f5c5-2ef5-4a96-9725-5a6edc7ccfd3",
+    "aarush_a5_1": "839b6e1b-ada0-4080-8f56-ec689db385ee",
+    "aarush_a6_2": "bf7e8047-c394-4503-b3a1-15a8e3bd9c37",
+    "aarush_a7_1": "dbc67fd2-4530-4e7b-83a9-0829d07fbf63",
+    "aarush_cta_1": "dc66fe7e-6e24-47a2-93e9-c42433b88748",
+    "aarush_zero_2": "68ca7692-a653-4617-ae35-73497105c6f5"
   },
   "clips_up": {
-    "stage_sample": "26ed602b-9049-4c8c-9c1d-a09aa296c352"
+    "stage_sample": "26ed602b-9049-4c8c-9c1d-a09aa296c352",
+    "stage_full": "0f67d715-ed95-4c72-bf7b-f7ceab731014"
   },
   "dur": {
     "stage_sample": 16.3,
@@ -21,6 +32,17 @@
     "aarush_intro_2": 3.71,
     "aarush_a10_2": 3.16,
     "aarush_a9_2": 3.4,
-    "aarush_a8b_1": 4.05
+    "aarush_a8b_1": 4.05,
+    "sfx_full": 56.37,
+    "aarush_a1_1": 4.52,
+    "aarush_a2_1": 3.63,
+    "aarush_a3_1": 4.13,
+    "aarush_a4_1": 4.21,
+    "aarush_a5_1": 4.13,
+    "aarush_a6_2": 3.4,
+    "aarush_a7_1": 3.4,
+    "aarush_cta_1": 2.77,
+    "aarush_zero_2": 4.83,
+    "stage_full": 56.33
   }
 }
