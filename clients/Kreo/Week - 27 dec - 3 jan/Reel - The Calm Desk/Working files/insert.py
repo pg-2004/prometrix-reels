@@ -73,6 +73,49 @@ def reg():
             yield compose(base, win, ch, (t - T_CHIP) / 0.35)
 
 
+def pan(cap, crop, end, chip_text, t_chip, focus, z_end, t_move=(0.2, 2.0)):
+    """One real screen: a fixed window, the camera eases from the whole crop in on `focus` (crop px), then a done-green chip."""
+    src = Image.open(CAP / f"{cap}.png").convert("RGB").crop(crop); sw, sh = src.size
+    fit = WIN_W / sw; wh = sh * fit; base = bg(); ch = chip(chip_text)
+    for i in range(round(end * FPS)):
+        t = i / FPS; k = ease((t - t_move[0]) / (t_move[1] - t_move[0]))
+        z = lerp(fit, z_end, k); cx = lerp(sw / 2, focus[0], k); cy = lerp(sh / 2, focus[1], k)
+        yield compose(base, window(src, z, cx, cy, wh), ch, (t - t_chip) / 0.35)
+
+
+def bill():   # Collect payment for Anjali Verma (demo), UPI picked; camera in on the bill lines and "Paid by"
+    return pan("bill_2_upi", (1024, 48, 2176, 955), 2.85, "Bill sent on WhatsApp", 0.9, (576, 500), 0.95)
+
+
+def rx():     # WhatsApp message log: Anjali Verma, 11:19 "Prescription after it's written", 11:21 "Bill after payment"
+    return pan("wa_1_messages", (620, 480, 1960, 1060), 2.65, "Prescription sent on WhatsApp", 0.8, (560, 200), 0.85)
+
+
+def rem():    # WhatsApp campaign: "Check-up due" list (checkup_recall template)
+    return pan("wa_0", (640, 400, 2200, 1280), 2.65, "Check-up reminder on WhatsApp", 0.8, (560, 420), 0.75)
+
+
+def end():    # end card on Kreo paper: logo, the line from Kreo's own film, one button, AI note
+    PAPER, INK = (246, 247, 245), (18, 20, 23)
+    logo = Image.open(HERE / "brand" / "KreoHealth_logo_redrawn.png").convert("RGBA")
+    serif = ImageFont.truetype("C:/Windows/Fonts/times.ttf", 92); small = ImageFont.truetype("C:/Windows/Fonts/segoeui.ttf", 34)
+    btn_f = ImageFont.truetype(FONT, 54)
+    for i in range(round(5.15 * FPS)):
+        t = i / FPS; fr = Image.new("RGB", (W, H), PAPER)
+        k = ease(t / 0.6); lw = int(lerp(760, 860, k)); lg = logo.resize((lw, round(logo.size[1] * lw / logo.size[0])), Image.LANCZOS)
+        lg.putalpha(lg.getchannel("A").point(lambda a: int(a * k))); fr.paste(lg, ((W - lw) // 2, 640 - lg.size[1] // 2), lg)
+        d = ImageDraw.Draw(fr, "RGBA")
+        k2 = ease((t - 0.8) / 0.5)
+        if k2 > 0: d.text((W / 2, 900 + 20 * (1 - k2)), "Run your clinic by voice.", font=serif, fill=INK + (int(255 * k2),), anchor="mm")
+        k3 = ease((t - 1.4) / 0.4)
+        if k3 > 0:
+            bw, bh, by = 620, 128, 1480
+            d.rounded_rectangle(((W - bw) / 2, by, (W + bw) / 2, by + bh), radius=bh // 2, fill=NAVY + (int(255 * k3),))
+            d.text((W / 2, by + bh / 2), "kreohealth.com", font=btn_f, fill=(255, 255, 255, int(255 * k3)), anchor="mm")
+            d.text((W / 2, 1780), "Some scenes made with AI.", font=small, fill=(110, 116, 122, int(255 * k3)), anchor="mm")
+        yield fr
+
+
 if __name__ == "__main__":
     name = sys.argv[1]; out = OUT / f"ins_{name}.mp4"
     p = subprocess.Popen([cast_paths.FFMPEG, "-hide_banner", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),

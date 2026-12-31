@@ -76,3 +76,8 @@ Achievers "Sorted." reel, project e1c2bf28. The running server answered the same
 - What happened: every connection failed with `FATAL: sorry, too many clients already`, then `psycopg_pool.PoolTimeout` after 30 s. It lasted about 4 minutes, and the 4th retry worked. The running CAST server kept answering API calls meanwhile (it already held pooled connections).
 - Workaround used: retry once a minute. Likely fix: lower each process's pool size (`min_size`/`max_size`) or raise `max_connections` on the server; several machines and scripts each open their own pool.
 
+## 2026-12-31: finished Omni clips (and one still) logged at ₹0 in the credit log  [open]
+- Where: the credit log (`backend/generated_audio/cast_credit_tx.log`) for Kreo "The Calm Desk" (project 60af5043).
+- What happened: five Omni clips were made in parallel. c6 (₹56) and the retried c4 (₹70) were logged correctly. c3, c7 and c8 (6 s each, ready, downloaded and used) were logged with `cost_inr: 0.0`, and so was the still s4 (made in a row of three). The wallet understates the reel by about ₹127.50.
+- Workaround used: the real cost is listed by rate in the reel's notes, for the owner to reconcile. Likely cause: the cost lookup fails under concurrent requests, or a per-request price cache is missed. Check whether the actual provider bill matches.
+

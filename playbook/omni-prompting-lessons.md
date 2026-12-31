@@ -159,3 +159,8 @@ Found on [pradhan-kidney-stone-reel](../clients/Dr.%20Pradhan/_notes/pradhan-kid
   His arms rest naturally straight down by his sides" (folded arms read as turned and closed).
 - Omni prompt: "he uses natural, calm hand gestures at chest height: he raises his hands, opens his palms on the important words, gently counts or
   shapes a small size with his fingers, then lowers them again", and for the last beat "lowers his hands". Lips stayed in sync after speech-to-speech.
+
+Found 2026-12-31 on [kreo-calm-desk-reel](../clients/Kreo/_notes/kreo-calm-desk-reel.md):
+- **The safety filter blocked a spoken dictation line** twice (unbilled, no reason given): first with a full name ("Anjali Verma, paid by UPI…"), then without the name ("Paid by UPI. Send her bill on WhatsApp."). "Consultation done. Send her bill on WhatsApp." passed at once from the same first frame. An earlier name line ("Rohan Khanna, forty-one, male…") had passed. Keep payment wording off the spoken line and show it on screen instead. If a line is blocked, change one thing at a time.
+- **Running `studio.py clip` in parallel races on state.json:** each process saves its own copy, so clip ids get lost. Log each run's output and rebuild state.json from the logs, or run them one after another.
+- A first frame taken from the previous clip's last frame (`-sseof -0.1`) gives a seamless cut on the character's own motion.

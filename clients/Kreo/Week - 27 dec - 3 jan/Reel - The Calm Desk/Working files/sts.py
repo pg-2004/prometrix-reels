@@ -14,7 +14,7 @@ from services.elevenlabs_service import ELEVENLABS_BASE_URL, _get_headers       
 HERE = Path(__file__).parent; VOD = HERE / "out" / "vo"
 PID = json.loads((HERE / "state.json").read_text())["project_id"]
 TENANT = dotenv_values(BACKEND / ".env").get("DEV_TENANT_ID") or None
-VOICES = {"pradhan": "DWhzI4BxthACocpV8wdY", "danish_calm": "xZp4zaaBzoWhWxxrcAij", "nivaan": "UksqaCE9jifDW7sC50OM", "kanika": "C2S5J6WvmHnrQWjUu6Rg"}
+VOICES = {"pradhan": "DWhzI4BxthACocpV8wdY", "danish_calm": "xZp4zaaBzoWhWxxrcAij", "nivaan": "UksqaCE9jifDW7sC50OM", "kanika": "C2S5J6WvmHnrQWjUu6Rg", "saira": "vghiSqG5ezdhd8F3tKAD"}
 MODEL = "eleven_multilingual_sts_v2"
 
 
