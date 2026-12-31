@@ -1,0 +1,24 @@
+{
+  "project_id": "e1c2bf28-b600-4fb9-8ac7-d0257061e623",
+  "assets": {
+    "watermark_color": "b016935e-5334-4827-999b-78dc6b37a09e"
+  },
+  "audio": {
+    "sfx_sample": "8ffdae1a-d6df-4d74-8dd3-c1a3d878ca21",
+    "music": "0ddef0ae-8433-4694-90c9-86295297364b",
+    "aarush_q1_2": "7f79bc68-3d23-4fa8-b06a-272799c63392",
+    "aarush_q2_1": "dd8df16d-4f98-4f94-84b8-982c1f91b242",
+    "aarush_q3d_1": "679dc718-1734-495a-9371-41bab56c3d48"
+  },
+  "clips_up": {
+    "stage_sample": "cc0ca192-3a02-4dca-9ff2-2aa0ae6df8b0"
+  },
+  "dur": {
+    "stage_sample": 8.8,
+    "sfx_sample": 8.96,
+    "music": 124.5,
+    "aarush_q1_2": 0.72,
+    "aarush_q2_1": 0.88,
+    "aarush_q3d_1": 1.28
+  }
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Achievers Studio - Sorted.</title>
+<style>
+@font-face{font-family:Anton;src:url(../fonts/Anton-Regular.ttf)}
+@font-face{font-family:Inter;src:url(../fonts/Inter.ttf);font-weight:100 900}
+html,body{margin:0;background:#062B73;overflow:hidden}
+canvas{display:block}
+</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="timing.js"></script>
+<script>
+/* "Sorted." kinetic-type reel. A yellow podcast mic hangs on its cable and swings like a pendulum.
+   Left of the cable: the answer (white Anton). Right of it: the question (pale blue). At rest on the right the mic head is the full stop. */
+const W=1080,H=1920,c=document.getElementById('c'),g=c.getContext('2d');
+const BLUE='#062B73',BLUE2='#0C3FA6',YEL='#FFC928',YEL2='#E0A812',QCOL='#A9BBE3',WHITE='#FFFFFF';
+const HEAD=27, BODY=78, BODYW=24;           // mic head radius, handle length / width
+const PX=540, PY=-1250;                      // pivot, off the top of the frame
+const A_MAX=250, A_FIT=800, QS=132, QLH=1.08, GAP=12, YB=930;   // answer size, fit width, question size, line height, gap before the dot, baseline of "Sorted"
+const io=x=>x<=0?0:x>=1?1:.5-.5*Math.cos(Math.PI*x);
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const seg=(t,a,b)=>clamp((t-a)/(b-a));
+const out=x=>1-Math.pow(1-x,3);
+
+function aFont(s){return `${s}px Anton`;}
+function qFont(){return `${QS}px Anton`;}
+function wrap(text,maxW){g.font=qFont(); const words=text.split(' '); const lines=[]; let cur='';
+  for(const w of words){const t=cur?cur+' '+w:w; if(g.measureText(t).width>maxW&&cur){lines.push(cur);cur=w;}else cur=t;} if(cur)lines.push(cur); return lines;}
+
+/* geometry for every pair, computed once fonts are in */
+let L=0, GEO=[];
+function layout(){
+  GEO=PAIRS.map(p=>{
+    g.font=aFont(A_MAX); let s=Math.min(A_MAX, A_FIT/g.measureText(p.a).width*A_MAX); g.font=aFont(s);
+    const tw=g.measureText(p.a).width, grp=tw+GAP+2*HEAD, left=540-grp/2;
+    const xR=left+tw+GAP+HEAD;
+    const qW=Math.max(300, grp-2*HEAD-40), lines=p.q?wrap(p.q,qW):[];
+    g.font=qFont(); const qw=lines.length?Math.max(...lines.map(l=>g.measureText(l).width)):0;
+    const xL=left-HEAD-22;               // questions start where "Sorted" starts, the mic rests just before them
+    return {s, tw, left, xR, xL, lines, qx:left+8, yb:YB};
+  });
+  const g0=GEO[0]; L=Math.hypot(g0.xR-PX, (g0.yb-HEAD*0.9)-PY);           // cable length: the head sits on the baseline of "Sorted"
+  GEO.forEach(q=>{ q.yb=PY+Math.sqrt(L*L-(q.xR-PX)**2)+HEAD*0.9; });         // other answers sit where the head lands for them
+}
+const yOn=x=>PY+Math.sqrt(L*L-(x-PX)**2);
+
+/* which pair, and where the mic is (s: 0 = left, 1 = right; the overshoot keeps the pendulum feel) */
+const settle=dt=>dt<0?0:.06*Math.exp(-4.5*dt)*Math.sin(2*Math.PI*1.5*dt);
+function state(t){
+  const P=PAIRS, n=P.length; let j=P.findIndex(p=>p.land>t); if(j<0) j=n-1;
+  const qi=j, ai=(t>=P[j].go||j==0)?j:j-1;
+  let s, xa, xb;                                 // s between the left stop of the current question and the right stop of the current answer
+  const p=P[j];
+  if(t<p.go){                                   // swinging left from the last answer, or waiting on the left
+    const back=j>0?P[j-1].land+HOLDT():-1e9;
+    if(j>0&&t<p.show){ const u=io(seg(t,back,p.show)); xa=GEO[j-1].xR; xb=GEO[j].xL; return {qi,ai:j-1,x:xa+(xb-xa)*u}; }
+    const since=j>0?t-p.show:t+0.6; return {qi,ai, x:GEO[j].xL-settle(since)*(GEO[j].xR-GEO[j].xL)};
+  }
+  if(t<p.land){ const u=io(seg(t,p.go,p.land)); return {qi,ai:j,x:GEO[j].xL+(GEO[j].xR-GEO[j].xL)*u}; }
+  return {qi,ai:j, x:GEO[j].xR+settle(t-p.land)*(GEO[j].xR-GEO[j].xL)};
+}
+function HOLDT(){ return window.HOLD||0.6; }
+
+function mic(x,y){
+  const th=Math.asin((x-PX)/L);
+  g.save(); g.strokeStyle='rgba(255,255,255,.75)'; g.lineWidth=2.5; g.beginPath(); g.moveTo(PX,PY);
+  const top=[x-Math.sin(th)*(HEAD+BODY), y-Math.cos(th)*(HEAD+BODY)]; g.lineTo(top[0],top[1]); g.stroke();
+  g.translate(x,y); g.rotate(-th);
+  g.fillStyle=YEL2; g.beginPath(); g.roundRect(-BODYW/2,-HEAD-BODY,BODYW,BODY,BODYW/2); g.fill();          // handle
+  g.fillStyle='#C78F0A'; g.fillRect(-BODYW/2-3,-HEAD-8,BODYW+6,9);                                         // collar
+  g.fillStyle=YEL; g.beginPath(); g.arc(0,0,HEAD,0,Math.PI*2); g.fill();                                   // head = the full stop
+  g.save(); g.beginPath(); g.arc(0,0,HEAD-4,0,Math.PI*2); g.clip(); g.strokeStyle='rgba(150,100,0,.35)'; g.lineWidth=2;
+  for(let k=-HEAD;k<=HEAD;k+=8){g.beginPath();g.moveTo(-HEAD,k);g.lineTo(HEAD,k);g.stroke();}
+  g.restore(); g.restore();
+}
+
+let LOGO=new Image(); LOGO.src='logo.png';
+function render(t){
+  if(!GEO.length) layout();
+  // background: brand blue, a soft lift behind the words
+  g.fillStyle=BLUE; g.fillRect(0,0,W,H);
+  const rg=g.createRadialGradient(540,860,40,540,860,900); rg.addColorStop(0,'rgba(12,63,166,.55)'); rg.addColorStop(1,'rgba(12,63,166,0)');
+  g.fillStyle=rg; g.fillRect(0,0,W,H);
+
+  const st=state(t), x=st.x, y=yOn(x);
+  const A=PAIRS[st.ai], GA=GEO[st.ai], Q=PAIRS[st.qi], GQ=GEO[st.qi];
+  // answer: left of the cable
+  g.save(); g.beginPath(); g.rect(0,0,x,H); g.clip();
+  g.font=aFont(GA.s); g.fillStyle=WHITE; g.textBaseline='alphabetic'; g.textAlign='left'; g.fillText(A.a, GA.left, GA.yb); g.restore();
+  // question: right of the cable, centred on the answer's middle
+  if(GQ.lines.length){ g.save(); g.beginPath(); g.rect(x,0,W-x,H); g.clip(); g.font=qFont(); g.fillStyle=QCOL; g.textAlign='left';
+    const mid=GQ.yb-GA.s*0.0-0.37*GEO[st.qi].s, h=GQ.lines.length*QS*QLH, y0=mid-h/2+QS*0.86;
+    GQ.lines.forEach((l,i)=>g.fillText(l,GQ.qx,y0+i*QS*QLH)); g.restore(); }
+  mic(x,y);
+
+  // end card extras, under "WhatsApp karo."
+  const last=PAIRS[PAIRS.length-1];
+  if(last.end){ const e1=out(seg(t,last.land+.35,last.land+.85)), e2=out(seg(t,last.land+.7,last.land+1.2));
+    g.textAlign='center';
+    g.globalAlpha=e1; g.font='800 64px Inter'; g.fillStyle=YEL; g.fillText('₹999/hour se', 540, GEO[GEO.length-1].yb+150+(1-e1)*20);
+    g.globalAlpha=e2; g.font='600 50px Inter'; g.fillStyle=WHITE; g.fillText('98990 91521  ·  98992 71521', 540, GEO[GEO.length-1].yb+240+(1-e2)*20);
+    g.globalAlpha=1; }
+
+  // the studio, small at the bottom, the whole time
+  const lw=430, lh=lw*199/1189; if(LOGO.complete) g.drawImage(LOGO,540-lw/2,1440,lw,lh);
+  g.textAlign='center'; g.font='600 25px Inter'; g.fillStyle=QCOL; g.letterSpacing='6px';
+  g.fillText('PODCAST STUDIO  ·  RAMPRASTHA, GHAZIABAD',540,1440+lh+56); g.letterSpacing='0px';
+}
+window.render=render;
+window.CUES={len:END_T, pairs:PAIRS};
+</script></body></html>
