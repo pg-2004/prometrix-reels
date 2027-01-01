@@ -15,5 +15,11 @@
   },
   "clips": {
     "ny_v1": "629911c6-b434-4f1f-a2b3-0ee36362476a"
+  },
+  "costs": {
+    "voice_4_takes_billed": 1.08,
+    "renders_exports": 0,
+    "total": 1.08,
+    "cap": 10
   }
 }

@@ -1,6 +1,6 @@
 # Edu Consultancy: New Year 2027 greeting (10 s)
 
-Plan v1, 1 Jan 2027. The owner asked: "Create one 10 seconds reel from Education consultancy for New Year greetings". **Nothing is made or paid for yet.** It waits for the owner's "go" and a budget cap.
+Plan v1, 1 Jan 2027. The owner asked: "Create one 10 seconds reel from Education consultancy for New Year greetings". **1 Jan: go from the owner** ("go ahead with voice and the number button", cap ₹10). **v1 made the same day:** 10.0 s, 300 frames, −14.1 LUFS, voice ₹1.08. See `..\Happy New Year 2027 - notes.md`.
 
 **Slot:** post 1–3 Jan 2027 (the greeting goes stale after the first week). **Format:** 9:16, 1080×1920, 10.0 s.
 
