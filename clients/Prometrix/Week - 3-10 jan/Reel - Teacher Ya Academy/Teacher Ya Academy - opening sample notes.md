@@ -1,8 +1,10 @@
-# VIDYA "Owner ho… ya clerk?" — opening sample (beats 1–4)
+# VIDYA "Teacher ho… ya academy run karte ho?" — opening sample (beats 1–4)
 
 Made 2 Jan 2027 after the owner's go (cap ₹600, teal studio, "Link bio mein"). Waiting for the owner's OK before the full reel.
 
-**File:** `Owner Ya Clerk - opening sample v2 (21s, Kanika).mp4` (CAST export): 21.27 s, 1080×1920, 30 fps, 638 frames, −14.1 LUFS, peak −1.9 dBFS.
+**File:** `Teacher Ya Academy - opening sample v3 (21.5s, Kanika).mp4` (CAST export): 21.5 s, 1080×1920, 30 fps, 645 frames, −14.1 LUFS, peak −2.1 dBFS.
+
+**v3 (2 Jan, the owner's change):** the hook is now "Kya aap ek teacher ho… ya academy run karte ho?" instead of "Aap academy ke owner ho… ya uske clerk?" (owner: nobody says "clerk"). It is a separate 5 s Omni clip (h1, `87716a09…`, ₹35) from the same first frame, 1.1x tighter, cut into Take A just before "Subah roll call"; the cut lands on the window change from the hook words to the clock. The reel was renamed from "Owner Ya Clerk" to "Teacher Ya Academy". v2 is kept in `Working files/out/`.
 
 ## What's in it
 
@@ -10,7 +12,7 @@ Split screen as asked: the "show" window on top, Ananya talking below for the wh
 
 | Time | Upper window | Ananya says |
 |---|---|---|
-| 0–3.3 s | "Aap academy ke…" small, then **Owner…** / ***ya clerk?*** in big serif | "Aap academy ke owner ho… ya uske clerk?" |
+| 0–3.7 s | *Kya aap ek…* small, then **Teacher ho…**, then *ya academy / run karte ho?* | "Kya aap ek teacher ho… ya academy run karte ho?" |
 | 3.5–10.5 s | A day clock 9:00 AM → 7:00 PM → 11:30 PM, the sky turning to night with stars; chips stack: Roll call · Parents ke phone · Question paper | "Subah roll call. Shaam ko parents ke phone. Aur raat ko… question paper." |
 | 12–13.6 s | The chips wobble and sag, the clock races | "Padhane ka time kab bachta hai?" (subtitle) |
 | 13.7–14.5 s | She glances up; a light bar sweeps the pile away | — |
@@ -28,7 +30,7 @@ Omni left out one pain line, **"Dopahar fees ke reminder"**: her fingers count t
 
 - Transcript of the export (Sarvam, hi-IN): every line word for word. "Prometrix" is transcribed "प्रोमैट्रिक्स", the usual spoken form.
 - Face: crops every ~3 s compared with her portrait; it's the same face throughout (`Working files/qc/faces_a.jpg`).
-- v2 export: 638 frames, −14.1 LUFS, peak −1.9 dBFS. v1 (not sent) had an empty window for the first second and small subtitles that wrapped onto her hair; v2 fixes both.
+- v3 export: 645 frames, −14.1 LUFS, peak −2.1 dBFS; transcript word for word with the new hook. (v1, not sent, had an empty window for the first second and small subtitles that wrapped onto her hair; v2 fixed both.)
 - Her panel is the 16:9 Omni clip cropped 810×720 and scaled 1.33× to 1080×960.
 
 ## CAST
@@ -44,6 +46,8 @@ Omni left out one pain line, **"Dopahar fees ke reminder"**: her fingers count t
 | Omni Clip 1, 12 s | 84.00 |
 | Omni extension, 10 s | 70.00 |
 | Speech-to-speech, 3 voice auditions (the wallet log shows ₹0: known CAST 422 issue; approx.) | ~8 (approx.) |
+| v3: new hook clip h1, Omni 5 s | 35.00 |
+| v3: hook line speech-to-speech into Kanika (not in the wallet log, approx.) | ~1 (approx.) |
 | Upper-window animation, bed, exports, uploads | 0 |
-| **Sample total** | **₹155.50 billed + ~₹8 approx. ≈ ₹163.50** |
-| Reel running total / cap | ≈ ₹163.50 / ₹600 |
+| **Sample total (v1–v3)** | **₹190.50 billed + ~₹9 approx. ≈ ₹199.50** |
+| Reel running total / cap | ≈ ₹199.50 / ₹600 |

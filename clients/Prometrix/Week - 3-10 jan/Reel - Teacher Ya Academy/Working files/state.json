@@ -7,7 +7,8 @@
   },
   "clips": {
     "a1": "58aad105-d75b-4bd9-b876-ed04900a1afb",
-    "a2": "f046392a-7252-4256-8bb2-038d3ba1a0f8"
+    "a2": "f046392a-7252-4256-8bb2-038d3ba1a0f8",
+    "h1": "87716a09-8680-41f6-9cfe-aa7f7f7a2f30"
   },
   "audio": {},
   "edit_project_id": "0709c239-dc31-4b32-80f8-f61e067710e9",
@@ -18,13 +19,16 @@
     },
     "clips": {
       "sample": "29d74a1f-015f-4916-b449-348744c03fb4",
-      "sample2": "42a38433-dfa0-4a26-92a4-e3146e4269de"
+      "sample2": "42a38433-dfa0-4a26-92a4-e3146e4269de",
+      "sample3": "a19625c0-de00-4c36-b1ac-d8409de831cd"
     },
     "audio": {
       "bed_sample": "05df575f-8800-4979-a7ea-dcbe8492470d",
       "vo_sample": "59429b89-3e98-4cdf-8f15-0fa64ed6086f",
       "bed_sample2": "6cd72e89-8f88-428e-8db7-14514a3753b5",
-      "vo_sample2": "c6c4c099-7382-4227-97b9-f6379f4e87f2"
+      "vo_sample2": "c6c4c099-7382-4227-97b9-f6379f4e87f2",
+      "bed_sample3": "0ed3b8d6-303d-41b0-9489-754c9f099728",
+      "vo_sample3": "283cc159-266c-4dd0-8ed0-3f33379de770"
     }
   }
 }

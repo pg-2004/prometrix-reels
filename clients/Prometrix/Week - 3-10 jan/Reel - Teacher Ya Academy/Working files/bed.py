@@ -7,7 +7,8 @@ import numpy as np
 import pic
 
 SR = 48000
-S = {k: v - pic.T0 for k, v in pic.S.items()}
+S = {k: pic.tA(v) for k, v in pic.S.items()}
+HT = {k: v - pic.H0 for k, v in pic.HT.items()}
 
 
 def env(n, a, r):
@@ -55,13 +56,13 @@ def build(total):
     pad(A * 2.38, night_in, night_out - night_in + 0.6, 0.016, a=0.8, r=0.6)           # C (minor) at night
     pad(A * 2.52, turn, total - turn + 0.3, 0.02, a=0.6)                               # major again, brighter
     pad(A * 3, turn + 0.3, total - turn, 0.012, a=1.0)
-    hit(S["owner"] - 0.16, 0.22); hit(S["clerk"] - 0.16, 0.26, 52)
+    hit(HT["teacher"] - 0.16, 0.22); hit(HT["academy"] - 0.16, 0.26, 52)
     t = night_in; k = 0                                                                # tick-tock through the pain
     while t < S["sting_end"]:
         tick(t, 0.05 if k % 2 == 0 else 0.035, 2600 if k % 2 == 0 else 2050)
         t += 0.5 if t < S["sting"] else 0.22; k += 1
     for key in ("roll", "parents", "paper"): pop(S[key] - 0.02, 0.10, 760 if key != "paper" else 620)
-    whoosh(14.45 - pic.T0, 0.8, 0.05)
+    whoosh(pic.tA(14.45), 0.8, 0.05)
     chime(S["vidya"] - 0.2, 0.05); hit(S["vidya"] - 0.55, 0.14, 48)
     out = np.stack([L, R], 1); out *= env(n, 0.05, 1.0)[:, None]
     return out / max(1e-9, np.abs(out).max()) * 0.6

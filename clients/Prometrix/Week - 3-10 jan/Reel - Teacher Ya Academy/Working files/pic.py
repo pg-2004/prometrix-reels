@@ -1,6 +1,8 @@
-"""Picture for the VIDYA "Owner ya clerk?" OPENING SAMPLE (beats 1-4): split screen, 1080x1920, 30 fps, muted.
+"""Picture for the VIDYA opening sample (beats 1-4): split screen, 1080x1920, 30 fps, muted.
 Upper half (0-960): the "show" window, drawn here frame by frame with PIL (render_upper).
-Lower half (960-1920): Ananya's Take A (out/a2.mp4, Omni 16:9 720p) cropped 810x720 around her and scaled to 1080x960.
+Lower half (960-1920): Ananya. v3 (owner, 2 Jan): the hook is "Kya aap ek teacher ho... ya academy run karte ho?", a separate
+5 s clip (out/h1.mp4, slight punch-in), then Take A (out/a2.mp4) from just before "Subah roll call". The cut lands where the
+window changes from the hook words to the clock. Both are Omni 16:9 720p, cropped around her and scaled to 1080x960.
 Every subtitle is a CAST text item (TEXTS, in sample time); the Prometrix logo is a CAST overlay.
   python pic.py frames         -> out/up/00000.png ...
   python pic.py still <t>      -> qc/still_<t>.jpg (upper + lower, for checking)
@@ -11,15 +13,22 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 from cast_paths import FFMPEG, FONTS
 
 HERE = Path(__file__).parent; OUT = HERE / "out"; UP = OUT / "up"
-SRC = OUT / "a2.mp4"                 # Take A, the whole 22.04 s take (Clip 12 s + Extend)
-T0 = 0.75                            # sample time 0 = clip time 0.75 (her first word lands at 0.15 s)
-DUR = 21.25                          # sample ends at clip time 22.0
+SRC = OUT / "a2.mp4"                 # Take A, the whole 22.04 s take (Clip 12 s + Extend); used from A0
+HOOK = OUT / "h1.mp4"                # the new hook line (5.03 s)
+H0, H1 = 0.70, 4.35                  # hook clip in/out (speech 0.86-3.77, then a small nod)
+HOOK_LEN = round(H1 - H0, 3)         # 3.65 s
+A0 = 4.15                            # Take A in-point, just before "Subah" (4.47)
+DUR = round(HOOK_LEN + 22.0 - A0, 3) # 21.5 s
+T0 = A0 - HOOK_LEN                   # sample t = clip time c - T0 once past the hook
+def tA(c): return round(c - T0, 3)
 FPS = 30
 W, H = 1080, 960
 CROP = "crop=810:720:235:0"          # her centred, full height (about 1.33x up to 1080x960)
+CROP_H = "crop=738:656:271:0"        # the hook, 1.1x tighter (the framing change hides the cut)
 
 # Speech in CLIP time (silencedetect on the take, checked by transcript)
-S = {"owner": 1.55, "clerk": 2.55, "roll": 4.47, "parents": 5.97, "raat": 7.81, "paper": 9.74,
+HT = {"kya": 0.86, "teacher": 1.35, "academy": 2.45}   # hook words, in HOOK clip time
+S = {"roll": 4.47, "parents": 5.97, "raat": 7.81, "paper": 9.74,
      "sting": 12.94, "sting_end": 14.37, "isiliye": 15.56, "vidya": 17.40, "aapki": 18.96, "end": 21.27}
 
 F_SERIF_B = str(FONTS / "CastSerif-Bold.ttf"); F_SERIF_BI = str(FONTS / "CastSerif-BoldItalic.ttf")
@@ -163,13 +172,15 @@ def draw_logo(img, c):
 def render_upper(t):
     c = t + T0
     img, night = background(c)
-    # HOOK: "Owner..." then "ya clerk?", up and out before the pain
-    out = ease((c - 3.75) / 0.5)
-    p0 = ease((c - 0.85) / 0.3)                                        # her first words, small, so the window is never empty
-    text_layer(img, "Aap academy ke\u2026", font(F_SERIF_BI, 74), 540, 236 + (1 - p0) * 20 - out * 60, p0 * (1 - out) * 0.88)
-    for txt, fnt, tt, y in (("Owner…", F_SERIF_B, S["owner"] - 0.15, 380), ("ya clerk?", F_SERIF_BI, S["clerk"] - 0.05, 560)):
-        p = ease((c - tt) / 0.35)
-        text_layer(img, txt, font(fnt, 168), 540, y + (1 - p) * 34 - out * 60, p * (1 - out))
+    # HOOK: "Kya aap ek..." / "Teacher ho..." / "ya academy / run karte ho?" (hook clip time h), out at the cut
+    h = t + H0; out = ease((t - (HOOK_LEN - 0.3)) / 0.3)
+    if t < HOOK_LEN + 0.05:
+        for txt, fnt, size, tt, y in (("Kya aap ek\u2026", F_SERIF_BI, 74, HT["kya"] - 0.05, 220),
+                                      ("Teacher ho\u2026", F_SERIF_B, 160, HT["teacher"] - 0.1, 370),
+                                      ("ya academy", F_SERIF_BI, 116, HT["academy"] - 0.05, 535),
+                                      ("run karte ho?", F_SERIF_BI, 116, HT["academy"] + 0.35, 660)):
+            p = ease((h - tt) / 0.35)
+            text_layer(img, txt, font(fnt, size), 540, y + (1 - p) * 30 - out * 50, p * (1 - out) * (0.88 if size < 100 else 1))
     # PAIN: day clock + chips, swept left after the sting
     sweep = ease((c - 14.45) / 0.75); dx = -sweep * 1250
     ca = ease((c - (S["roll"] - 0.35)) / 0.35) * (1 - sweep)
@@ -185,7 +196,7 @@ def render_upper(t):
 
 # CAST text items (sample time). Subtitles sit on the seam between the halves (y 0.5); the hook and pain words are already
 # in the window (big serif / chips), so they are not repeated as subtitles.
-def st(a): return round(a - T0, 3)
+def st(a): return tA(a)
 TEXTS = [
     ("Padhane ka time kab bachta hai?", st(S["sting"] - 0.1), st(S["sting_end"] + 0.45)),
     ("Isiliye Prometrix ne banaya hai\u2026", st(S["isiliye"] - 0.1), st(S["vidya"] + 0.5)),
@@ -203,7 +214,8 @@ def frames():
 
 def lower_at(t):
     p = OUT / "tmp_lower.png"
-    subprocess.run([FFMPEG, "-v", "error", "-y", "-ss", f"{t + T0:.3f}", "-i", str(SRC), "-frames:v", "1", "-vf", f"{CROP},scale=1080:960", str(p)], check=True)
+    src, at, crop = (HOOK, t + H0, CROP_H) if t < HOOK_LEN else (SRC, t + T0, CROP)
+    subprocess.run([FFMPEG, "-v", "error", "-y", "-ss", f"{at:.3f}", "-i", str(src), "-frames:v", "1", "-vf", f"{crop},scale=1080:960", str(p)], check=True)
     return Image.open(p).convert("RGB")
 
 
@@ -215,9 +227,10 @@ def still(t):
 def build():
     n = int(round(DUR * FPS)); out = OUT / "pic_sample.mp4"
     subprocess.run([FFMPEG, "-v", "error", "-y", "-framerate", str(FPS), "-i", str(UP / "%05d.png"),
-                    "-ss", f"{T0:.3f}", "-t", f"{DUR + 0.3:.3f}", "-i", str(SRC),
-                    "-filter_complex", f"[1:v]{CROP},scale=1080:960:flags=lanczos,tpad=stop_mode=clone:stop_duration=0.3,fps={FPS}[lo];"
-                                       f"[0:v]fps={FPS}[up];[up][lo]vstack=inputs=2,format=yuv420p[v]",
+                    "-i", str(HOOK), "-i", str(SRC),
+                    "-filter_complex", f"[1:v]trim={H0}:{H1},setpts=PTS-STARTPTS,{CROP_H},scale=1080:960:flags=lanczos,fps={FPS},setsar=1[h];"
+                                       f"[2:v]trim={A0}:22.04,setpts=PTS-STARTPTS,{CROP},scale=1080:960:flags=lanczos,tpad=stop_mode=clone:stop_duration=0.3,fps={FPS},setsar=1[a];"
+                                       f"[h][a]concat=n=2:v=1:a=0[lo];[0:v]fps={FPS}[up];[up][lo]vstack=inputs=2,format=yuv420p[v]",
                     "-map", "[v]", "-frames:v", str(n), "-an", "-c:v", "libx264", "-crf", "14", "-preset", "medium", "-r", str(FPS), str(out)], check=True)
     print("built", out, n, "frames")
 

@@ -1,4 +1,4 @@
-# VIDYA sales reel: "Owner ho… ya clerk?" (PLAN v2, split screen, waiting for the owner's go)
+# VIDYA sales reel: "Teacher ho… ya academy run karte ho?" (PLAN v2, split screen; sample v3)
 
 Planned 2 Jan 2027. v2 the same day: the owner asked for a split screen (VIDYA screens in the upper half, Ananya talking in the lower half), after an aifiesta.ai reel. Prometrix's own sales reel for VIDYA. Ananya Sharma (the owner's female character, `cast/`) presents the whole reel to camera.
 
@@ -16,7 +16,7 @@ Planned 2 Jan 2027. v2 the same day: the owner asked for a split screen (VIDYA s
 
 ## Strategy (why this should sell)
 
-1. **Identity hook, not a feature hook.** "Aap academy ke owner ho… ya uske clerk?" Every owner who does their own registers feels it in one second. It's a question, so people stay for the answer.
+1. **Identity hook, not a feature hook.** "Kya aap ek teacher ho… ya academy run karte ho?" (the owner's wording, 2 Jan; it replaced "owner ho… ya clerk?", because nobody says "clerk"). It picks out academy owners in one second, and it's a question, so people stay for the answer.
 2. **Pain in a rule of three, then a break.** Morning roll call, afternoon fee reminders, evening parent calls… and at night, the question paper. A clock chip in the corner runs from 9 AM to 11:30 PM, so the pain is seen as well as heard.
 3. **Turn:** VIDYA as the answer, with Prometrix named (the brand is also on screen from frame 1 as the top-left logo).
 4. **Proof = real product, four beats, one line each.** These are the four jobs owners hate most: attendance, fees, papers, homework/slipping students. The product is shown four times (Meta: product shown more than once is 2.7x).
@@ -57,7 +57,7 @@ Planned 2 Jan 2027. v2 the same day: the owner asked for a split screen (VIDYA s
 
 | # | Time | Upper window (the "show") | Lower half: Ananya says (Hinglish) |
 |---|---|---|---|
-| 1 HOOK | 0–4 s | Huge serif on the teal: **Owner… ya clerk?** (the two words land one after the other) | Looks straight at us, eyebrow slightly raised, half smile: "Aap academy ke owner ho… ya uske clerk?" |
+| 1 HOOK | 0–3.7 s | Serif builds with her words: *Kya aap ek…* / **Teacher ho…** / *ya academy run karte ho?* | Curious, playful, slight head tilt: "Kya aap ek teacher ho… ya academy run karte ho?" (its own 5 s clip, cut into Take A before "Subah") |
 | 2 PAIN | 4–12 s | A day clock runs 9:00 AM → 2:00 PM → 7:00 PM → 11:30 PM with a soft tick. Under it, four chips stack up: **Roll call · Fees reminder · Parents ke phone · Question paper**. The sky tint goes from morning to night | Counts on her fingers: "Subah roll call. Dopahar fees ke reminder. Shaam ko parents ke phone. Aur raat ko… question paper." |
 | 3 STING | 12–14 s | The chips pile up and blur | A small tired smile, shakes her head: "Padhane ka time kab bachta hai?" |
 | 4 TURN | 14–19 s | The pile is swept away; the VIDYA logo rises with a light sweep, "by Prometrix" under it | Glances up at it, then back to us: "Isiliye Prometrix ne banaya hai विद्या — aapki academy ka AI assistant." |
