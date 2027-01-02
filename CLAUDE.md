@@ -49,6 +49,18 @@ How to read the notes:
      - Say so when a cost is outside the wallet log (Suno), and give the best estimate.
      - Use the real billed amount when the wallet or credit log shows it, otherwise the rates above, marked "approx.".
      - Also put the final cost in the reel's notes file.
+   - **Cost table format (the owner's standing rule, 2 Jan 2027: "I need always this report in all chats"):** at the end of every message that finishes a generation step (a sample, a clip, a full reel, a re-render), give the cost as a **table**, never as a sentence. One row per item, with billed and free items both listed, then a row for this part and a row for the reel total against the cap. Mark estimates "approx." and say when an item is missing from the wallet log. Example (the VIDYA "Owner Ya Clerk" opening sample):
+
+     **Cost (opening sample)**
+     | Item | ₹ |
+     |---|---|
+     | First frame (1 image) | 1.50 |
+     | Omni clip 1, 12 s | 84.00 |
+     | Omni extension, 10 s | 70.00 |
+     | 3 voice auditions (speech-to-speech; not in the wallet log, approx.) | ~8 |
+     | Animation, sound bed, exports, uploads, first export (not sent) | 0 |
+     | **This sample** | **₹155.50 billed + ~₹8 approx.** |
+     | **Reel total so far / cap** | **≈ ₹163.50 / ₹600** |
 3. **Real people:**
    - Never invent a real person's face or voice.
    - Use their own photos or footage, or their own cloned voice. They must approve every word the clone says.
