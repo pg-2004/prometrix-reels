@@ -1,6 +1,6 @@
-# VIDYA sales reel: "Owner ho… ya clerk?" (PLAN, waiting for the owner's go)
+# VIDYA sales reel: "Owner ho… ya clerk?" (PLAN v2, split screen, waiting for the owner's go)
 
-Planned 2 Jan 2027. Prometrix's own sales reel for VIDYA. Ananya Sharma (the owner's female character, `cast/`) presents the whole reel to camera.
+Planned 2 Jan 2027. v2 the same day: the owner asked for a split screen (VIDYA screens in the upper half, Ananya talking in the lower half), after an aifiesta.ai reel. Prometrix's own sales reel for VIDYA. Ananya Sharma (the owner's female character, `cast/`) presents the whole reel to camera.
 
 ## Brief
 
@@ -26,34 +26,62 @@ Planned 2 Jan 2027. Prometrix's own sales reel for VIDYA. Ananya Sharma (the own
 
 ## The reel, beat by beat (times are targets; the voice sets the final timing)
 
-Layout: Ananya stands in the **left 55 %** of the frame in a warm, bright coaching-academy office. The right side is a calm plain wall, where the real VIDYA screens float in (a phone frame, about 0.42 of the frame wide) as she gestures to them. The Prometrix logo sits top-left all the way through, and the colour P watermark goes bottom-right (on the watermark file). Subtitles are short phrases in big white serif in the bottom band; data and UI text are sans.
+**Layout: split screen, like the owner's reference reel** (aifiesta.ai, "One photo. An entire ad campaign.": a dark gradient background, the product playing in a rounded window with a small numbered label, a caption line at the middle).
 
-| # | Time | Picture | Ananya says (Hinglish) | On screen |
-|---|---|---|---|---|
-| 1 HOOK | 0–4 s | Tight punch-in (1.25x). She looks straight at us, one eyebrow slightly raised, a half smile | "Aap academy ke owner ho… ya uske clerk?" | Big serif: **Owner… ya clerk?** |
-| 2 PAIN | 4–12 s | Wide (1.0). She counts on her fingers. A clock chip top-right jumps 9:00 AM → 2:00 PM → 7:00 PM → 11:30 PM, with a soft tick on each | "Subah roll call. Dopahar fees ke reminder. Shaam ko parents ke phone. Aur raat ko… question paper." | Clock chip only (the subtitle carries the words) |
-| 3 STING | 12–14 s | Medium (1.12x). A small tired smile, she shakes her head | "Padhane ka time kab bachta hai?" | Subtitle |
-| 4 TURN | 14–19 s | Wide. She opens her palm to the right: the VIDYA logo card rises into the empty space with a light sweep | "Isiliye Prometrix ne banaya hai विद्या — aapki academy ka AI assistant." | VIDYA logo card, "by Prometrix" |
-| 5 PROOF: voice roll call | 19–26 s | The phone slides in on the right: VIDYA *Today* → roll call. A voice chip ("Class 10 Maths batch mein Riya aur Arjun absent hain") → the two rows flip to Absent → "✓ Roll call marked · 2 parents queued" | "Bas boliye — 'Class 10 Maths mein Riya aur Arjun absent hain.' Roll call ho gayi, parents ko message ready." | Voice chip + UI (sans) |
-| 6 PROOF: fees | 26–32 s | Phone: the Fees screen → a student's fee month → "Send UPI link". A WhatsApp notification card drops in (VIDYA's real template text) → the serial-numbered receipt | "Fees ka hisaab विद्या khud lagati hai — parents ko WhatsApp pe UPI link, aur receipt turant." | UI + WhatsApp card |
-| 7 PROOF: question paper | 32–38 s | Phone: Question papers → the typed/spoken brief "Class X Maths, 80 marks, chapters 1–6" → the blueprint → the finished paper scrolls, with the marking-scheme check | "'Class 10 Maths, assi marks, chapter ek se chhe' — paper minutes mein, marking scheme ke saath." | UI |
-| 8 PROOF: homework + slipping | 38–47 s | Phone: Homework → AI-suggested marks on a checked copy, with an "Approve" ring → then Progress: chapter mastery tiles, a "2 students slipping in Physics" flag | "Homework ki copies AI check karta hai — final marks aap dete ho. Aur jo bachcha peeche reh raha hai… exam se pehle pata chal jaata hai." | UI |
-| 9 WALL | 47–49 s | No voice, music swell. A quick 2x3 wall of the other real screens behind her: timetable with clash check, admissions bot, Scribe, reports, batches, courses | — | Small label: **Timetable · Admissions · Reports · Hindi, English, Hinglish** |
-| 10 PROMISE | 49–53 s | Tight (1.12x), warm, calm. Screens gone; just her | "Subah sirf das minute. Baaki poora din… bas padhaiye." | Big serif: **10 minute subah. Baaki din, padhaai.** |
-| 11 CTA | 53–58 s | Wide. She nods at us. The end card builds around her: VIDYA name huge in serif, a price line, the button at the bottom | "Free demo book kijiye. Link bio mein." | **VIDYA** · by Prometrix · "₹1,999/month se · Cancel anytime" · button **Free demo book kijiye** · small "Some scenes made with AI" |
+```
+┌──────────────────────────┐ 0.00
+│ [Prometrix logo]         │
+│   ┌──────────────────┐   │
+│   │  real VIDYA      │   │  UPPER HALF (0–0.50): the "show" window
+│   │  screen clip     │   │  deep VIDYA-teal gradient, the screen in a
+│   │  (taps, rings)   │   │  rounded card with a soft shadow, a small
+│   └──────────────────┘   │  label under it: "01 · Roll call"
+│   01 · Roll call         │
+│  Aur raat ko… paper.     │ ← subtitle on the seam (0.46–0.54)
+├──────────────────────────┤ 0.50
+│                          │
+│         Ananya           │  LOWER HALF (0.50–1.00): Ananya talking,
+│    (head + shoulders     │  chest-up, head at about y 0.60,
+│      to waist)           │  always on screen, one continuous look
+│                       [P]│ ← colour P watermark (watermark file)
+└──────────────────────────┘ 1.00
+```
+
+**Layout mock-up:** `layout mock-up (split screen).jpg` (made for free: her portrait and the site's hero mock-up stand in for the real Omni panel and demo screens).
+
+- **Ananya never leaves the lower half.** All the cutting happens in the upper window, so she feels like one continuous take. At the start of each new beat she **glances up with her eyes** towards the window (face still to camera), so it reads as her presenting what's above.
+- **Her background:** a soft deep-teal studio with a warm key light, so the top and bottom look like one designed piece, as in the reference. The alternative is the warm office from her portrait; say if you prefer it.
+- **The upper window:** real VIDYA screens in a rounded card (about 0.84 wide), with taps, highlight rings, a voice chip and gentle camera moves into the part that matters. A small sans label sits under the card ("01 · Roll call", "02 · Fees"…), like the reference's "01 Photoshoot".
+- **Subtitles** sit on the seam between the halves, so they never cover her face or the UI. They're short phrases in big white serif with a soft shadow, no box (your style). The reference uses a black pill behind the caption; I can switch to that if you like it better.
+- The Prometrix logo is top-left over the window, and the P watermark bottom-right in the lower half, clear of her.
+
+| # | Time | Upper window (the "show") | Lower half: Ananya says (Hinglish) |
+|---|---|---|---|
+| 1 HOOK | 0–4 s | Huge serif on the teal: **Owner… ya clerk?** (the two words land one after the other) | Looks straight at us, eyebrow slightly raised, half smile: "Aap academy ke owner ho… ya uske clerk?" |
+| 2 PAIN | 4–12 s | A day clock runs 9:00 AM → 2:00 PM → 7:00 PM → 11:30 PM with a soft tick. Under it, four chips stack up: **Roll call · Fees reminder · Parents ke phone · Question paper**. The sky tint goes from morning to night | Counts on her fingers: "Subah roll call. Dopahar fees ke reminder. Shaam ko parents ke phone. Aur raat ko… question paper." |
+| 3 STING | 12–14 s | The chips pile up and blur | A small tired smile, shakes her head: "Padhane ka time kab bachta hai?" |
+| 4 TURN | 14–19 s | The pile is swept away; the VIDYA logo rises with a light sweep, "by Prometrix" under it | Glances up at it, then back to us: "Isiliye Prometrix ne banaya hai विद्या — aapki academy ka AI assistant." |
+| 5 PROOF 01 · Roll call | 19–26 s | The real *Today* screen → roll call. A voice chip ("Class 10 Maths batch mein Riya aur Arjun absent hain") → the two rows flip to Absent → "✓ Roll call marked · 2 parents queued" | "Bas boliye — 'Class 10 Maths mein Riya aur Arjun absent hain.' Roll call ho gayi, parents ko message ready." |
+| 6 PROOF 02 · Fees | 26–32 s | The Fees screen → a student's fee month → Send UPI link → a WhatsApp notification card drops in (VIDYA's real template text) → the serial-numbered receipt | "Fees ka hisaab विद्या khud lagati hai — parents ko WhatsApp pe UPI link, aur receipt turant." |
+| 7 PROOF 03 · Question paper | 32–38 s | The brief "Class X Maths, 80 marks, chapters 1–6" types in → the blueprint → the finished paper scrolls, with the marking-scheme check | "'Class 10 Maths, assi marks, chapter ek se chhe' — paper minutes mein, marking scheme ke saath." |
+| 8 PROOF 04 · Homework + 05 · Progress | 38–47 s | A checked copy with AI-suggested marks and an Approve ring → Progress: chapter mastery tiles, the "2 students slipping in Physics" flag | "Homework ki copies AI check karta hai — final marks aap dete ho. Aur jo bachcha peeche reh raha hai… exam se pehle pata chal jaata hai." |
+| 9 WALL | 47–49 s | A fast 2x3 wall of the other real screens: timetable with clash check, admissions bot, Scribe, reports, batches, courses. Label: **Timetable · Admissions · Reports · Hindi, English, Hinglish** | A short beat: she nods and smiles (music swell, no words) |
+| 10 PROMISE | 49–53 s | The screens fade; big serif: **10 minute subah. Baaki din, padhaai.** | Warm, calm: "Subah sirf das minute. Baaki poora din… bas padhaiye." |
+| 11 CTA | 53–58 s | End card in the window: **VIDYA** huge in serif, "by Prometrix", "₹1,999/month se · Cancel anytime", the white button **Free demo book kijiye**, a small "Some scenes made with AI" | Nods at us: "Free demo book kijiye. Link bio mein." |
 
 About 134 spoken words. If her natural delivery runs past 58 s, I'll say so and trim a line rather than squeeze the pauses. The easiest cut is "Padhane ka time kab bachta hai?" or the homework half of beat 8.
 
 ## How it gets made
 
 **Ananya (Omni, from a controlled first frame)**
-- One 9:16 first frame from her portrait via image edit: same face, hair, cream shirt, watch and hoops; a warm coaching-academy office with a blurred whiteboard and empty desks; she stands left of centre with a plain wall on the right. 2–3 tries, I pick the closest face match.
-- Frames mode with her board photos named as face references (front + 3/4), "for the face only, never shown". Her face stays towards the camera; no full profile (we have no good side reference).
+- One **16:9** first frame from her portrait via image edit: same face, hair, cream shirt, watch and hoops; a soft deep-teal studio backdrop with a warm key light; chest-up, centred, with headroom. 2–3 tries, I pick the closest face match.
+- **Why 16:9:** the lower half is 1080×960. Omni renders 720p natively (1080p is only an upscale), so a 16:9 clip cropped to that panel is about 1.33x, the sharpest option. A 9:16 clip would need 1.5x. I'll check the sharpness on the sample.
+- Frames mode with her board photos named as face references (front + 3/4), "for the face only, never shown". Her face stays towards the camera; she looks up with her eyes only, never a full profile.
 - The Omni lesson for a presenter over 10 s is **Clip + Extend**, which keeps the face, room and voice identical. I'll approve Clip 1 before extending.
   - **Take A** (beats 1–4, about 19 s): Clip 10 s + Extend.
-  - **Take B** (beats 5–8, about 28 s): a fresh Clip from the same first frame + 2 Extends. Her gestures are to her left (frame right), towards the empty wall.
+  - **Take B** (beats 5–9, about 30 s): a fresh Clip from the same first frame + 2 Extends.
   - **Take C** (beats 10–11, about 9 s): one Clip.
-  - Each take starts from the first frame, not a chained last frame, and the framing changes at each cut (1.25 / 1.0 / 1.12) hide the pose reset.
+  - Each take starts from the first frame. The cuts between takes land exactly on an upper-window change, where the eye is, with a small reframe in the panel, so the pose reset doesn't show.
 - Numbers are written as Hindi words in the prompt (assi, ek se chhe, das). "No writing of any kind anywhere." Colours in words.
 - Faces get checked up close every half second against the board, not only on a contact sheet.
 
@@ -64,10 +92,10 @@ About 134 spoken words. If her natural delivery runs past 58 s, I'll say so and 
 
 Two takes per line, every line transcribed, wrong words rejected.
 
-**Real screens:** the live prometrix.ai/vidya account is empty (0 students, 0 classes), and it's real data, so I won't touch it. Screens come from the local demo VIDYA (the "Saksham Tutorials" demo tenant used for the explainer). I'll capture at phone width @3x and open dialogs without saving anything. Fictional names only (Riya, Arjun, as on the site). The Students screen that showed real school names stays out of frame. The WhatsApp screens are gated in the demo, so the WhatsApp message is a notification card drawn from VIDYA's real template text.
+**Real screens:** the live prometrix.ai/vidya account is empty (0 students, 0 classes), and it's real data, so I won't touch it. Screens come from the local demo VIDYA (the "Saksham Tutorials" demo tenant used for the explainer). I'll capture at tablet/phone width @3x so the UI reads in the wide card and open dialogs without saving anything. Fictional names only (Riya, Arjun, as on the site). The Students screen that showed real school names stays out of frame. The WhatsApp screens are gated in the demo, so the WhatsApp message is a notification card drawn from VIDYA's real template text.
 
 **Assembly:**
-- An HTML stage (`render(t)`) does the floating phone, taps, rings, voice chip, clock chip, wall and end card, rendered frame by frame at 30 fps. It's composited with the Omni takes (punch-ins done locally) into one clip.
+- An HTML stage (`render(t)`) draws the whole upper window: the teal background, the screen cards, taps, rings, voice chip, day clock and chips, wall and end card, rendered frame by frame at 30 fps. It's stacked over Ananya's cropped panel into one 1080×1920 clip.
 - That clip is uploaded to a **new Reel Lab project**. Subtitles and statements are CAST text items, so the words stay editable; the Prometrix logo goes top-left.
 - Sound: her voice, a soft bed with a tap/whoosh on every screen cue, the clock ticks in beat 2, −14 LUFS, peak < −1 dBFS.
 - Export frame rule followed and frames counted. Two files: clean, and + colour P watermark bottom-right.
